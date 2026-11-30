@@ -251,7 +251,9 @@ export type CompanyId =
   | "mistermoon"
   | "ace"
   | "tranformmissionhavocsetof"
-  | "tfevo";
+  | "tfevo"
+  | "nacelle"
+  | "yototoy";
 
 export type ItemKind = "figure" | "kit";
 

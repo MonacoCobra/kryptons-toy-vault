@@ -2298,6 +2298,24 @@ export const COMPANIES: Company[] = [
     hq: "China",
     accent: "#457b9d",
   },
+  {
+    id: "nacelle",
+    name: "The Nacelle Company",
+    short: "Nacelle",
+    blurb: "Licensed action figures: Wild West C.O.W.-Boys of Moo Mesa, The Expanse.",
+    founded: "Various",
+    hq: "Various",
+    accent: "#b5651d",
+  },
+  {
+    id: "yototoy",
+    name: "YoToToY",
+    short: "YoToToY",
+    blurb: "1/12 scale Dungeon Adventure figures, including BonyBitz.",
+    founded: "Various",
+    hq: "Various",
+    accent: "#6c757d",
+  },
 ];
 
 export const COMPANY_BY_ID: Record<CompanyId, Company> = Object.fromEntries(
