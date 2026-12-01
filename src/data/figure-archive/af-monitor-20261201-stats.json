@@ -1,0 +1,103 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T15:35:26Z",
+  "added": 20,
+  "skipped": [],
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "bbts_blocker": "2026-12-01: EE newly-added (p1+p2, 60+60) + hot-off-the-truck (p1+p2, 60+60) = 214 unique names. BBTS SortOrder=New ProductType=43624 PageSize=100 pages 1-2 (100+100, page 2 fully disjoint, merged 200). Curl 403 Cloudflare on both official sites. Listing names via webFetch; SKUs/images from 2026-11-30 raw matched by name, plus official product pages for 10 new EE WWE AF (Elite 132 / Main Event 172 / Championship Showdown 32) and 8 new BBTS JoyToy Horus Heresy AF. EE WWE product photos were generic logo placeholders \u2014 imageUrl left empty. Shopify Super7 + Boss Fight + Good Smile US feeds also checked. Skipped as already in catalog: EE figma Fluted Armor / Vash STAMPEDE, MAFEX KnightsEnd Batman / Cassandra Cain Batgirl, Toy Story Interactables Rex & Buzz, BBTS GI Joe Night-Creeper D.I.R.E. Tech, McFarlane Mary Shazam / Val-Zod Chase (existing Wave 17 rows). Held/skipped unmapped boutique: INART Neo & Bruce Lee, Grey Knight Lancelot, Fish Toys Giant Wolf Titan (2 versions). Nendoroids, statues, plush, Funko, case packs rejected.",
+  "ee_detail_blocker": "listing cards only via data-sku/add-to-cart attrs (no detail fetches; 429 risk). Combined /s/action-figures/p + hot-off-the-truck + newly-added + new-and-trending + upcoming + preorders.",
+  "counts": {
+    "candidates_seen": 308,
+    "ee_candidates": 14,
+    "bbts_candidates": 89,
+    "added": 20,
+    "skipped_dupes": 120,
+    "rejected_non_af": 99,
+    "unmapped_company": 48,
+    "postfilter_rejected": 0,
+    "shopify_candidates": 58,
+    "skipped_family_dupes": 2,
+    "held": 1
+  },
+  "oneshotBefore": 36837,
+  "oneshotAfter": 36857,
+  "ee_added": 10,
+  "bbts_added": 8,
+  "shopify_added": 2,
+  "samples": [
+    {
+      "sku": "MTJRD01",
+      "name": "WWE Elite Collection Series 132 CM Punk Action Figure",
+      "id": "afmon-mattel-wwe-elite-collection-series-132-cm-punk-action-figure-mtjrd01",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJWT35",
+      "name": "WWE Elite Collection Series 132 Kit Wilson Action Figure",
+      "id": "afmon-mattel-wwe-elite-collection-series-132-kit-wilson-action-figure-mtjwt35",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJRD03",
+      "name": "WWE Elite Collection Series 132 Trick Williams Action Figure",
+      "id": "afmon-mattel-wwe-elite-collection-series-132-trick-williams-action-figure-mtjrd03",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJRD04",
+      "name": "WWE Elite Collection Series 132 El Grande Americano Action Figure",
+      "id": "afmon-mattel-wwe-elite-collection-series-132-el-grande-americano-action-figure-mtjrd04",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJRD05",
+      "name": "WWE Elite Collection Series 132 Jordynne Grace Action Figure",
+      "id": "afmon-mattel-wwe-elite-collection-series-132-jordynne-grace-action-figure-mtjrd05",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJPF33",
+      "name": "WWE Main Event Series 172 Joe Hendry Action Figure",
+      "id": "afmon-mattel-wwe-main-event-series-172-joe-hendry-action-figure-mtjpf33",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJPF32",
+      "name": "WWE Main Event Series 172 Drew McIntyre Action Figure",
+      "id": "afmon-mattel-wwe-main-event-series-172-drew-mcintyre-action-figure-mtjpf32",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJPF35",
+      "name": "WWE Main Event Series 172 Trick Williams Action Figure",
+      "id": "afmon-mattel-wwe-main-event-series-172-trick-williams-action-figure-mtjpf35",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJPF07",
+      "name": "WWE Championship Showdown Series 32 John Cena vs Gunther Action Figure 2-Pack",
+      "id": "afmon-mattel-wwe-championship-showdown-series-32-john-cena-vs-gunther-action-figure-2-pack-mtjpf07",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJPF08",
+      "name": "WWE Championship Showdown Series 32 Finn Balor & Dominik Mysterio Action Figure 2-Pack",
+      "id": "afmon-mattel-wwe-championship-showdown-series-32-finn-balor-dominik-mysterio-action-figure-mtjpf08",
+      "source": "ee"
+    },
+    {
+      "sku": "BBTS-203013",
+      "name": "Warhammer: The Horus Heresy Iron Warriors Saturnine Terminator 2 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-the-horus-heresy-iron-warriors-saturnine-terminator-2-1-18-scal-bbts-203013",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203012",
+      "name": "Warhammer: The Horus Heresy Iron Warriors Saturnine Terminator 1 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-the-horus-heresy-iron-warriors-saturnine-terminator-1-1-18-scal-bbts-203012",
+      "source": "bbts"
+    }
+  ]
+}
