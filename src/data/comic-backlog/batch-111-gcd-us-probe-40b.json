@@ -1,0 +1,74 @@
+{
+  "id": "batch-111-gcd-us-probe-40b",
+  "title": "GCD probe modern indies (Space Ghost 2025 base holes)",
+  "created": "2026-12-02",
+  "status": "injected",
+  "focus": "Probe of Dynamite/BOOM/Oni/Valiant/AfterShock/Titan/Archie 1985-2026: 14 candidates; kept 3 Space Ghost (2025) base issues; dropped 10 ISBN trades mislabeled single (Valiant/Dynamite $9.99) and Josie Annual Spectacular 2025 (series-label collision with 2024 annual)",
+  "source": "gcd-dump",
+  "addedCount": 3,
+  "byPublisher": {
+    "Dynamite Entertainment": 3
+  },
+  "rows": [
+    [
+      "dyn-space-ghost-2025-12",
+      "Space Ghost (2025)",
+      "12",
+      "Dynamite Entertainment",
+      "2026-06-10",
+      "",
+      "",
+      "Space Ghost #12",
+      4.99,
+      "single",
+      0.55,
+      0,
+      "ea580c,111827,f8fafc",
+      {
+        "upc": "72513035712012011",
+        "streetDate": "2026-06-10",
+        "gcdIssueId": "2839148"
+      }
+    ],
+    [
+      "dyn-space-ghost-2025-10",
+      "Space Ghost (2025)",
+      "10",
+      "Dynamite Entertainment",
+      "2026-04-08",
+      "",
+      "",
+      "Space Ghost #10",
+      4.99,
+      "single",
+      0.55,
+      0,
+      "ea580c,111827,f8fafc",
+      {
+        "upc": "72513035712010011",
+        "streetDate": "2026-04-08",
+        "gcdIssueId": "2825228"
+      }
+    ],
+    [
+      "dyn-space-ghost-2025-7",
+      "Space Ghost (2025)",
+      "7",
+      "Dynamite Entertainment",
+      "2026-01-14",
+      "",
+      "",
+      "Space Ghost #7",
+      4.99,
+      "single",
+      0.55,
+      0,
+      "ea580c,111827,f8fafc",
+      {
+        "upc": "72513035712007011",
+        "streetDate": "2026-01-14",
+        "gcdIssueId": "2803156"
+      }
+    ]
+  ]
+}
