@@ -2316,6 +2316,24 @@ export const COMPANIES: Company[] = [
     hq: "Various",
     accent: "#6c757d",
   },
+  {
+    id: "formo",
+    name: "Formo Toys",
+    short: "Formo Toys",
+    blurb: "Retro 5.5-inch fantasy action figures: Warriors of the Galaxy and Legends of Dragonore.",
+    founded: "Various",
+    hq: "Various",
+    accent: "#8d5a2b",
+  },
+  {
+    id: "aegisart",
+    name: "Aegis Art",
+    short: "Aegis Art",
+    blurb: "1/6 scale collectible action figures, including the Dark Fairy Tale series.",
+    founded: "Various",
+    hq: "Various",
+    accent: "#7b2d3b",
+  },
 ];
 
 export const COMPANY_BY_ID: Record<CompanyId, Company> = Object.fromEntries(

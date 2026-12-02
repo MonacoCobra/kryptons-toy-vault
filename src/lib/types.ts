@@ -253,7 +253,9 @@ export type CompanyId =
   | "tranformmissionhavocsetof"
   | "tfevo"
   | "nacelle"
-  | "yototoy";
+  | "yototoy"
+  | "formo"
+  | "aegisart";
 
 export type ItemKind = "figure" | "kit";
 
