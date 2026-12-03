@@ -1,0 +1,97 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T15:30:33Z",
+  "added": 11,
+  "skipped": [],
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "bbts_blocker": "2026-12-03: EE newly-added (p1+p2+p3, 60+60+60) + hot-off-the-truck (p1 46 + p2 59) = 283 unique names. BBTS SortOrder=New ProductType=43624 PageSize=100 pages 1-2 (100+100, page 2 fully disjoint, merged 200). Curl/httpFetch 403 Cloudflare on both official sites. Listing names via webFetch; SKUs/images from prior raw matched by name, plus official product pages for new AF. Added/verified: EE G.I. Joe Classified Retro Cardback B.A.T. HSG0962 (UPC 5010996297600); BBTS Hot Toys MMS946 Battle Damaged Integrated Suit Deluxe BBTS-202695 (held 2026-12-02 for missing product URL; retrieved today); Formo Legends of Dragonore Auritor Red/Blue BBTS-202524/202523 (held earlier as unmapped; Formo company approved 2026-12-02); JoyToy Dark Source UNSC Assaulter Luke/Cole/Bennett Premium Painted BBTS-203099/203097/203094 and APOC Thor Fire Strike ST-86 / Mystic Armor ST-67 / Cosmic Zenith ST-66 BBTS-203093/203098/203095 (product pages via box browser). Shopify Super7 + Boss Fight + Good Smile US feeds checked; GSC official products.json provided figma Ookami Mio 4545784070604 (Max Factory). Unmapped boutique skipped: InArt/Queen Studios (TDKR Bane Standard/Deluxe, Matrix Neo, Bruce Lee Kung Fu Outfit), Grey Knight Lancelot, Fish Toys/D20studio Giant Wolf Titan variants. Equivalent skips: EE Classified 209 Toxo-Viper HSG2288 already aliased to joec-classified-toxoviper; Night-Creeper (D.I.R.E. Tech) #202 already mph-4ca085caadfd; X-Men 97 Polaris already BBTS-199115; ThunderCats Deluxe Mumm-Ra (Old Man) already DE-THUN-11962; Formo Warriors of the Galaxy / Aegis Little Red Riding Hood added 2026-12-02; DAH-146/DAH-148 already cataloged; Mondo OTGW Chapter 1 GITD treated as COL-018A/B. Case packs, Sanrio/Kirby Fluffy Puffy static mini-figures, Funko Bitty, statues, Super7 bundles without SKUs rejected.",
+  "ee_detail_blocker": "listing cards only via data-sku/add-to-cart attrs (no detail fetches; 429 risk). Combined /s/action-figures/p + hot-off-the-truck + newly-added + new-and-trending + upcoming + preorders.",
+  "counts": {
+    "candidates_seen": 299,
+    "ee_candidates": 22,
+    "bbts_candidates": 83,
+    "added": 11,
+    "skipped_dupes": 142,
+    "rejected_non_af": 91,
+    "unmapped_company": 46,
+    "postfilter_rejected": 0,
+    "shopify_candidates": 57,
+    "skipped_family_dupes": 2,
+    "held": 0
+  },
+  "oneshotBefore": 36968,
+  "oneshotAfter": 36979,
+  "ee_added": 1,
+  "bbts_added": 9,
+  "shopify_added": 1,
+  "samples": [
+    {
+      "sku": "HSG0962",
+      "name": "G.I. Joe Classified Series Retro Cardback B.A.T. (Battle Android Trooper) 6-Inch Action Figure",
+      "id": "afmon-hasbro-g-i-joe-classified-series-retro-cardback-b-a-t-battle-android-trooper-6-inch-hsg0962",
+      "source": "ee"
+    },
+    {
+      "sku": "BBTS-202524",
+      "name": "Legends of Dragonore Auritor (Red Variant) Exclusive Action Figure",
+      "id": "afmon-formo-legends-of-dragonore-auritor-red-variant-exclusive-action-figure-bbts-202524",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202523",
+      "name": "Legends of Dragonore Auritor (Blue Variant) Exclusive Action Figure",
+      "id": "afmon-formo-legends-of-dragonore-auritor-blue-variant-exclusive-action-figure-bbts-202523",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202695",
+      "name": "Spider-Man: No Way Home MMS946 Spider-Man (Battle Damaged Integrated Suit) (Deluxe Ver.) 1/6th Scale Collectible Figure",
+      "id": "afmon-hottoys-spider-man-no-way-home-mms946-spider-man-battle-damaged-integrated-suit-bbts-202695",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203099",
+      "name": "Dark Source UNSC Assaulter Luke (Premium Painted Edition) 1/25 Scale Action Figure",
+      "id": "afmon-joytoy-dark-source-unsc-assaulter-luke-premium-painted-edition-1-25-scale-action-bbts-203099",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203097",
+      "name": "Dark Source UNSC Assaulter Cole (Premium Painted Edition) 1/25 Scale Action Figure",
+      "id": "afmon-joytoy-dark-source-unsc-assaulter-cole-premium-painted-edition-1-25-scale-action-bbts-203097",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203094",
+      "name": "Dark Source UNSC Assaulter Bennett (Premium Painted Edition) 1/25 Scale Action Figure",
+      "id": "afmon-joytoy-dark-source-unsc-assaulter-bennett-premium-painted-edition-1-25-scale-act-bbts-203094",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203093",
+      "name": "Dark Source APOC Series Thor Fire Strike Mech ST-86 (Premium Painted Edition) 1/25 Scale Action Figure",
+      "id": "afmon-joytoy-dark-source-apoc-series-thor-fire-strike-mech-st-86-premium-painted-editi-bbts-203093",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203098",
+      "name": "Dark Source APOC Series Mystic Armor Heavy Assault Mech ST-67 (Premium Painted Edition) 1/25 Scale Action Figure",
+      "id": "afmon-joytoy-dark-source-apoc-series-mystic-armor-heavy-assault-mech-st-67-premium-pai-bbts-203098",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203095",
+      "name": "Dark Source APOC Series Cosmic Zenith Fire Support Mech ST-66 (Premium Painted Edition) 1/25 Scale Action Figure",
+      "id": "afmon-joytoy-dark-source-apoc-series-cosmic-zenith-fire-support-mech-st-66-premium-pai-bbts-203095",
+      "source": "bbts"
+    },
+    {
+      "sku": "4545784070604",
+      "name": "hololive production - figma Ookami Mio Figure",
+      "id": "afmon-figma-hololive-production-figma-ookami-mio-figure-4545784070604",
+      "source": "shopify"
+    }
+  ]
+}
