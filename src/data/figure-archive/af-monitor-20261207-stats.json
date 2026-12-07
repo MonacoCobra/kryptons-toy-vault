@@ -1,0 +1,130 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T15:38:27Z",
+  "added": 42,
+  "skipped": [],
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "bbts_blocker": "2026-12-07: EE newly-added (p1-p4, 60x4) + hot-off-the-truck (p1-p3, 60+60+51) = 407 unique names. BBTS SortOrder=New ProductType=43624 PageSize=100 pages 1-2 (100+100, page 2 fully disjoint, merged 200). Curl/httpFetch 403 Cloudflare on official sites; listing names via webFetch; SKUs/images from official product pages or Shopify feeds (Super7/BFS/GSC products.json). Unmapped boutique skipped: InArt/Queen Studios, Grey Knight, Fish Toys/D20studio, CGC-TOYZ, Maestro Union. Equivalent SKU skips: EE Classified #208 Duke HSG2286 already HASG2286 joec-camo-duke; EE AOA Gambit HSG0794 already G0794 ml2-gambit-aes; Krillin Earth's Strongest Man treated as existing shf2-krillin. Held: Dragon Ball Shenron S.H.Figuarts 2nd reissue (no official product page found today). Prop replicas, case packs, Super7 bundles without SKUs, Sanrio/Kirby Fluffy Puffy, Chuuu, Tiny Shiny Hineys rejected.",
+  "ee_detail_blocker": "listing cards via webFetch markdown (no detail fetches at listing time; 429 risk). Combined newly-added p1-p4 + hot-off-the-truck p1-p3. Official product pages fetched only for new AF.",
+  "counts": {
+    "candidates_seen": 757,
+    "ee_candidates": 407,
+    "bbts_candidates": 200,
+    "added": 42,
+    "skipped_dupes": 246,
+    "rejected_non_af": 429,
+    "unmapped_company": 14,
+    "postfilter_rejected": 0,
+    "shopify_candidates": 150,
+    "held": 1
+  },
+  "oneshotBefore": 37043,
+  "oneshotAfter": 37085,
+  "ee_added": 1,
+  "bbts_added": 38,
+  "shopify_added": 3,
+  "samples": [
+    {
+      "sku": "LL0018",
+      "name": "Legends of Lucha Libre Premium Action Figure: DMT Azul",
+      "id": "afmon-bossfight-legends-of-lucha-libre-premium-action-figure-dmt-azul-ll0018",
+      "source": "shopify"
+    },
+    {
+      "sku": "LL0019",
+      "name": "Legends of Lucha Libre Premium Action Figure: Mascarita Dorada",
+      "id": "afmon-bossfight-legends-of-lucha-libre-premium-action-figure-mascarita-dorada-ll0019",
+      "source": "shopify"
+    },
+    {
+      "sku": "LL0020",
+      "name": "Legends of Lucha Libre Premium Action Figure: Fray Tormenta",
+      "id": "afmon-bossfight-legends-of-lucha-libre-premium-action-figure-fray-tormenta-ll0020",
+      "source": "shopify"
+    },
+    {
+      "sku": "JD36098",
+      "name": "Ultra Street Fighter II Ken Player 2 Version 6-Inch Scale Action Figure - Entertainment Earth Exclusive",
+      "id": "afmon-jada-ultra-street-fighter-ii-ken-player-2-version-6-inch-scale-action-figure-enterta-jd36098",
+      "source": "ee"
+    },
+    {
+      "sku": "BBTS-203240",
+      "name": "Magic Knight Rayearth Umi Ryuuzaki Action Figure",
+      "id": "afmon-sentinel-magic-knight-rayearth-umi-ryuuzaki-action-figure-bbts-203240",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203239",
+      "name": "Magic Knight Rayearth Fuu Hououji Action Figure",
+      "id": "afmon-sentinel-magic-knight-rayearth-fuu-hououji-action-figure-bbts-203239",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203241",
+      "name": "Magic Knight Rayearth Hikaru Shidou Action Figure",
+      "id": "afmon-sentinel-magic-knight-rayearth-hikaru-shidou-action-figure-bbts-203241",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-191179",
+      "name": "Marvel: The Infinity Saga DLX Iron Spider (Black x Gold) BBTS Exclusive Action Figure",
+      "id": "afmon-threezero-marvel-the-infinity-saga-dlx-iron-spider-black-x-gold-bbts-exclusive-a-bbts-191179",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-201415",
+      "name": "Masters of the Universe: Origins Skeletor Action Figure (Shadow Beast BAF)",
+      "id": "afmon-mattel-masters-of-the-universe-origins-skeletor-action-figure-shadow-beast-baf-bbts-201415",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-201414",
+      "name": "Masters of the Universe: Origins Mer-Man Action Figure (Shadow Beast BAF)",
+      "id": "afmon-mattel-masters-of-the-universe-origins-mer-man-action-figure-shadow-beast-baf-bbts-201414",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-201413",
+      "name": "Masters of the Universe: Origins Man-E-Faces Action Figure (Shadow Beast BAF)",
+      "id": "afmon-mattel-masters-of-the-universe-origins-man-e-faces-action-figure-shadow-beast-ba-bbts-201413",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202701",
+      "name": "Naughty or Nice Collection Larry the Agent Elf 1/12 Scale BBTS Exclusive Action Figure",
+      "id": "afmon-freshmonkey-naughty-or-nice-collection-larry-the-agent-elf-1-12-scale-bbts-exclu-bbts-202701",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202688",
+      "name": "Naughty or Nice Collection Cliff the Adventure Elf 1/12 Scale BBTS Exclusive Action Figure",
+      "id": "afmon-freshmonkey-naughty-or-nice-collection-cliff-the-adventure-elf-1-12-scale-bbts-e-bbts-202688",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202698",
+      "name": "Naughty or Nice Collection Tommy the Wise Elf 1/12 Scale BBTS Exclusive Action Figure",
+      "id": "afmon-freshmonkey-naughty-or-nice-collection-tommy-the-wise-elf-1-12-scale-bbts-exclus-bbts-202698",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202699",
+      "name": "Naughty or Nice Collection Spike the Naughty Elf 1/12 Scale BBTS Exclusive Action Figure",
+      "id": "afmon-freshmonkey-naughty-or-nice-collection-spike-the-naughty-elf-1-12-scale-bbts-exc-bbts-202699",
+      "source": "bbts"
+    }
+  ],
+  "held": [
+    "Dragon Ball S.H.Figuarts Shenron Action Figure (2nd Reissue) \u2014 no official product page/SKU today"
+  ],
+  "unmapped": [
+    "InArt/Queen Studios",
+    "Grey Knight",
+    "Fish Toys/D20studio",
+    "CGC-TOYZ",
+    "Maestro Union"
+  ]
+}
