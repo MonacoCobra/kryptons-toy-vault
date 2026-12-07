@@ -7,7 +7,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from metron_pub import norm, nissue
 wt, bid, title, cf, pubre = sys.argv[1:6]
 drop = set(sys.argv[6].split('|')) if len(sys.argv) > 6 and sys.argv[6] else set()
-TODAY = '2026-12-04'
+import datetime
+TODAY = datetime.date.today().isoformat()
 rows = pickle.load(open('/tmp/ktvrows.pkl', 'rb'))
 same = {(norm(r[1]), nissue(r[2])) for r in rows if re.search(pubre, r[3], re.I)}
 d = json.load(open(cf))
