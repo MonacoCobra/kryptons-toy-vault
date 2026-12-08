@@ -1,0 +1,78 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T15:31:43Z",
+  "added": 9,
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "notes": "EE newly-added p1-p4 + hot-off-the-truck p1-p3 (411 unique) and BBTS New AF p1-p2 (200, disjoint) via webFetch listing markdown; Shopify Super7/Boss Fight/Good Smile products.json (250 each). Compared against 2026-12-07 listings: EE 85 new names, BBTS 9 new names. Equivalent dupe skipped: EE Black Series Mandalorian Super Commando Kebris HSG2581 = existing bs5-bs-mando-season3 (same UPC 5010996421104; row titled 'The Mandalorian Season 3' but its image is Kebris). Chainsaw Man Denji S.H.Figuarts reissue = existing Denji SHF rows. Unmapped boutique skipped: Hobby Frog (Milk Frog 1/12), Harvinger Studios (Savage Crucible Strahl Naledi). Rejected non-AF: Transformers 2027 X Yearly Version Optimus Prime Iridescent Archive Box Set (6x boxed set), Marvel Avengers Hulk Gamma Smash Fists (role-play), Sesame Street ReAction Wave 7 Random Figure (blind box), Funko/statues/nendoroids/model kits/cases.",
+  "oneshotBefore": 37087,
+  "oneshotAfter": 37096,
+  "ee_added": 4,
+  "bbts_added": 4,
+  "shopify_added": 1,
+  "samples": [
+    {
+      "sku": "BBTS-203169",
+      "name": "Warhammer 40,000 Space Wolves Blood Claw 1 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-40-000-space-wolves-blood-claw-1-1-18-scale-action-figure-bbts-203169",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203168",
+      "name": "Warhammer 40,000 Space Wolves Blood Claw 2 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-40-000-space-wolves-blood-claw-2-1-18-scale-action-figure-bbts-203168",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203170",
+      "name": "Warhammer 40,000 Space Wolves Blood Claw Pack Leader 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-40-000-space-wolves-blood-claw-pack-leader-1-18-scale-action-fi-bbts-203170",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203575",
+      "name": "Warhammer 40,000 Death Guard Plague Marine 2 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-40-000-death-guard-plague-marine-2-1-18-scale-action-figure-bbts-203575",
+      "source": "bbts"
+    },
+    {
+      "sku": "HSG2689",
+      "name": "Star Wars Titan Series Stormtrooper 12-Inch Action Figure",
+      "id": "afmon-hasbro-star-wars-titan-series-stormtrooper-12-inch-action-figure-hsg2689",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG2338",
+      "name": "Transformers NFL Buffalo Bills Blizz-herd",
+      "id": "afmon-hasbro-transformers-nfl-buffalo-bills-blizz-herd-hsg2338",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG2337",
+      "name": "Transformers NFL San Francisco 49ers Goldrush",
+      "id": "afmon-hasbro-transformers-nfl-san-francisco-49ers-goldrush-hsg2337",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG3627",
+      "name": "Transformers x Macross7 Synergenex Basara Prime",
+      "id": "afmon-hasbro-transformers-x-macross7-synergenex-basara-prime-hsg3627",
+      "source": "ee"
+    },
+    {
+      "sku": "4545784070611",
+      "name": "BUNNY GARDEN 2 - figma Erisa Figure",
+      "id": "afmon-figma-bunny-garden-2-figma-erisa-figure-4545784070611",
+      "source": "shopify"
+    }
+  ],
+  "skippedEquivalent": [
+    "Star Wars The Black Series Mandalorian Super Commando Kebris (HSG2581) = bs5-bs-mando-season3",
+    "Chainsaw Man Denji S.H.Figuarts Action Figure - Reissue = existing Denji SHF"
+  ],
+  "unmapped": [
+    "Hobby Frog",
+    "Harvinger Studios"
+  ]
+}
