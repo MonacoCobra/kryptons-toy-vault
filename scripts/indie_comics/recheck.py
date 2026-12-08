@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Second-pass fuzzy dedupe of a backlog batch vs whole catalog (loose names: brackets/parens content kept & dropped,
 TMNT alias, punctuation). Moves fuzzy hits to held. usage: recheck.py <batch.json> <pubregex> [apply]"""
-import json, sys, re, pickle
+import json, sys, re, pickle, unicodedata
 from collections import defaultdict
 def L(s):
-    s = s.lower().replace('’', "'").replace('&', 'and')
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower().replace('’', "'").replace('&', 'and')
     s = s.replace('teenage mutant ninja turtles', 'tmnt')
     s = re.sub(r'^the\s+', '', s.strip())
     s = re.sub(r'\s*[-:]?\s*one[- ]shot\b', '', s)
+    s = re.sub(r'\bthe\b', ' ', s)
     return s
 def keys(s):
     s = L(s); out = set()
@@ -17,7 +18,7 @@ def keys(s):
         x = re.sub(r'\b(vol\.?|volume)\s*\d+\b', '', x)
         out.add(re.sub(r'[^a-z0-9]+', '', x))
     return out
-def ni(i): return str(i).strip().lstrip('#').lower().lstrip('0') or '0'
+def ni(i): return re.sub(r'\s*\(.*?\)', '', str(i)).strip().lstrip('#').lower().lstrip('0') or '0'
 def main():
   bf, pubre = sys.argv[1], sys.argv[2]; apply = len(sys.argv) > 3
   rows = pickle.load(open('/tmp/ktvrows.pkl', 'rb'))
