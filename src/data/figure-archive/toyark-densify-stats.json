@@ -1,21 +1,21 @@
 {
   "source": "toyark-densify",
-  "finishedAt": "2026-12-01T18:51:19Z",
+  "finishedAt": "2026-12-08T18:50:22Z",
   "mode": "apply",
   "cap": 50,
-  "acceptedCandidates": 2,
-  "applied": 2,
+  "acceptedCandidates": 7,
+  "applied": 7,
   "skippedApply": 0,
-  "rejectedRows": 6,
-  "withImage": 2,
-  "aliasAdded": 6,
+  "rejectedRows": 10,
+  "withImage": 7,
+  "aliasAdded": 16,
   "byCompany": {
     "hasbro": {
       "accepted": 0,
       "rejected": 0
     },
     "mcfarlane": {
-      "accepted": 1,
+      "accepted": 0,
       "rejected": 0
     },
     "neca": {
@@ -28,18 +28,18 @@
     },
     "super7": {
       "accepted": 0,
-      "rejected": 0
+      "rejected": 1
     },
     "hottoys": {
-      "accepted": 0,
+      "accepted": 6,
       "rejected": 0
     },
     "mondo": {
-      "accepted": 1,
+      "accepted": 0,
       "rejected": 0
     },
     "threezero": {
-      "accepted": 0,
+      "accepted": 1,
       "rejected": 0
     },
     "enterbay": {
@@ -60,45 +60,125 @@
     }
   },
   "byRejectReason": {
-    "company-not-allowlisted": 2,
-    "sponsor-newsletter": 4
+    "news-event-post": 2,
+    "company-unknown": 1,
+    "company-not-allowlisted": 5,
+    "no-new-product-identity": 1,
+    "vehicles-props-only": 1
   },
   "appliedIds": [
-    "ta-810c03b5c738",
-    "ta-93ba83739754"
+    "ta-f53bfd3eb154",
+    "ta-103b21fa1f2f",
+    "ta-7c7e24717c44",
+    "ta-e624ec9d176b",
+    "ta-69489c2bb240",
+    "ta-4131934fea92",
+    "ta-6a91b3be0ce7"
   ],
   "appliedSample": [
     {
-      "id": "ta-810c03b5c738",
-      "name": "King Hiss",
-      "company": "mondo",
-      "line": "Mondo Masters of the Universe 1/6",
-      "year": 2027,
-      "variant": "Masters of the Universe",
+      "id": "ta-f53bfd3eb154",
+      "name": "Spider-Man",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": "3 – Venomized",
       "sku": null,
       "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Mondo-King-Hiss-001.jpg",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Vemonized-Spider-Man-002.jpg",
       "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/01/masters-of-the-universe-mondo-king-hiss-figure-603257",
-      "toyarkPostId": 603257
+      "sourceUrl": "https://www.toyark.com/2026/12/08/spider-man-3-hot-toys-venomized-spider-man-603613",
+      "toyarkPostId": 603613
     },
     {
-      "id": "ta-93ba83739754",
-      "name": "King Spawn",
-      "company": "mcfarlane",
-      "line": "Spawn",
-      "year": 2027,
+      "id": "ta-103b21fa1f2f",
+      "name": "Avengers: Doomsday – 1/6th Scale The Thing Collectible",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2026,
       "variant": null,
       "sku": null,
       "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/11/McFarlane-King-Spawn-003.jpg",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
       "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/11/25/mcfarlane-toys-king-spawn-603208",
-      "toyarkPostId": 603208
+      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
+      "toyarkPostId": 603542
+    },
+    {
+      "id": "ta-7c7e24717c44",
+      "name": "Avengers: Doomsday – 1/6th scale Mister Fantastic Collectible",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": null,
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
+      "toyarkPostId": 603542
+    },
+    {
+      "id": "ta-e624ec9d176b",
+      "name": "Avengers: Doomsday – 1/6th Scale Haazareth Emerald Collectible",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": null,
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
+      "toyarkPostId": 603542
+    },
+    {
+      "id": "ta-69489c2bb240",
+      "name": "Avengers: Doomsday – 1/6th Scale Mystique Collectible",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": null,
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
+      "toyarkPostId": 603542
+    },
+    {
+      "id": "ta-4131934fea92",
+      "name": "Clone Commander Doom",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2027,
+      "variant": "Star Wars: The Clone Wars",
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Clone-Commander-Doom-001.jpg",
+      "aliases": [
+        "TMS194"
+      ],
+      "sourceUrl": "https://www.toyark.com/2026/12/08/star-wars-the-clone-wars-hot-toys-clone-commander-doom-603521",
+      "toyarkPostId": 603521
+    },
+    {
+      "id": "ta-6a91b3be0ce7",
+      "name": "Iron Spider",
+      "company": "threezero",
+      "line": "threezero DLX",
+      "year": 2027,
+      "variant": "Marvel DLX – BBTS Exclusive Black and Gold",
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/ThreeZero-BBTS-Iron-Spider-008.webp",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/07/marvel-dlx-bbts-exclusive-black-and-gold-iron-spider-figure-603486",
+      "toyarkPostId": 603486
     }
   ],
   "skippedSample": [],
-  "archiveSize": 36858,
+  "archiveSize": 37102,
   "fetchBlocker": null,
   "wroteOneshot": true,
   "comics": "untouched"
