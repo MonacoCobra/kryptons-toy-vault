@@ -1,0 +1,666 @@
+{
+  "id": "batch-119-metron-indie-idw-recent",
+  "title": "Metron indie expansion 6: IDW 2024-2026 recents",
+  "created": "2026-12-08",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=40; second-pass loose-name recheck dropped 30; [nn] one-shot/manual recheck dropped 54; [nn] one-shot/manual recheck dropped 3",
+  "source": "metron-api",
+  "addedCount": 34,
+  "byPublisher": {
+    "IDW Publishing": 34
+  },
+  "rows": [
+    [
+      "idwp-hello-kitty-cinnamoroll-2026-1",
+      "Hello Kitty: Cinnamoroll",
+      "1",
+      "IDW Publishing",
+      "2026-12-01",
+      "",
+      "",
+      "Hello Kitty: Cinnamoroll #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/05/adb78b4f5e6b45a092e403bb29525b91.jpg"
+      }
+    ],
+    [
+      "idwp-the-horror-of-godzilla-kai-sei-era-2026-2",
+      "The Horror of Godzilla (Kai-Sei Era)",
+      "2",
+      "IDW Publishing",
+      "2026-11-01",
+      "",
+      "",
+      "The Horror of Godzilla (Kai-Sei Era) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/19/2cff6a23cecb4699832f55e2aa32dd73.jpg"
+      }
+    ],
+    [
+      "idwp-godzilla-vs-america-new-york-city-2026-1",
+      "Godzilla vs. America: New York City",
+      "1",
+      "IDW Publishing",
+      "2026-11-01",
+      "",
+      "",
+      "Godzilla vs. America: New York City #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/3caa6af4b6944cb783ac00a548e38d24.jpg"
+      }
+    ],
+    [
+      "idwp-teenage-mutant-ninja-turtles-journeys-2025-14",
+      "Teenage Mutant Ninja Turtles: Journeys",
+      "14",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Teenage Mutant Ninja Turtles: Journeys #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/24/6b5b97ddb21041029ef0852e971e7647.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-holo-ween-ii-2026-1",
+      "Star Trek: Holo-ween II",
+      "1",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Star Trek: Holo-ween II #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/28/9ea86ab3790e4dcba6c2e827e1fe9665.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-holo-ween-ii-2026-2",
+      "Star Trek: Holo-ween II",
+      "2",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Star Trek: Holo-ween II #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-14",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/29/423896e6c8d44f118ffa08b35334f199.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-holo-ween-ii-2026-3",
+      "Star Trek: Holo-ween II",
+      "3",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Star Trek: Holo-ween II #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-21",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/30/b217e72b018c4de787662f5b51e850ab.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-holo-ween-ii-2026-4",
+      "Star Trek: Holo-ween II",
+      "4",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Star Trek: Holo-ween II #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/07/492a128c53b54096a9d2cc0541f2feb1.jpg"
+      }
+    ],
+    [
+      "idwp-halloween-trick-or-read-2026-beneath-the-2026-1",
+      "Halloween Trick-or-Read 2026: Beneath the Trees Where Nobody Sees",
+      "1",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Halloween Trick-or-Read 2026: Beneath the Trees Where Nobody Sees #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-21",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/30/933f51d2084a4338ad38560b78f1dace.jpg"
+      }
+    ],
+    [
+      "idwp-godzilla-s-monsterpiece-theatre-presents-2026-1",
+      "Godzilla's Monsterpiece Theatre Presents: The Kaiju of Oz",
+      "1",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Godzilla's Monsterpiece Theatre Presents: The Kaiju of Oz #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/28/6f5faeaf631f444a90c33f9c74eebc7d.jpg"
+      }
+    ],
+    [
+      "idwp-beneath-the-trees-where-nobody-sees-hall-2026-1",
+      "Beneath the Trees Where Nobody Sees: Halloween Special",
+      "1",
+      "IDW Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Beneath the Trees Where Nobody Sees: Halloween Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/28/505e3caabbcd4a6e8a07538f064422f6.jpg"
+      }
+    ],
+    [
+      "idwp-the-rocketeer-infiltrator-2026-3",
+      "The Rocketeer: Infiltrator",
+      "3",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "The Rocketeer: Infiltrator #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/28/355e1324e0d643ee92d00151a2f1fa16.jpg"
+      }
+    ],
+    [
+      "idwp-teenage-mutant-ninja-turtles-shredder-2025-12",
+      "Teenage Mutant Ninja Turtles: Shredder",
+      "12",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Teenage Mutant Ninja Turtles: Shredder #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/ac7f77207adc44838722cc9bcbf97a5a.jpg"
+      }
+    ],
+    [
+      "idwp-teenage-mutant-ninja-turtles-saturday-mo-2023-41",
+      "Teenage Mutant Ninja Turtles: Saturday Morning Adventures",
+      "41",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Teenage Mutant Ninja Turtles: Saturday Morning Adventures #41",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/92dd69f56a304f81ac982a239578bcde.jpg"
+      }
+    ],
+    [
+      "idwp-teenage-mutant-ninja-turtles-journeys-2025-13",
+      "Teenage Mutant Ninja Turtles: Journeys",
+      "13",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Teenage Mutant Ninja Turtles: Journeys #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/24/52b31e097a89427da6a2a980b4ace0a1.jpg"
+      }
+    ],
+    [
+      "idwp-tales-of-the-teenage-mutant-ninja-turtle-2026-1",
+      "Tales of the Teenage Mutant Ninja Turtles: Coastal Chaos",
+      "1",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Tales of the Teenage Mutant Ninja Turtles: Coastal Chaos #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/05/c36403760abf42a8a41b2a6ece1f5813.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-the-last-starship-2025-11",
+      "Star Trek: The Last Starship",
+      "11",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Star Trek: The Last Starship #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/d693174c3e274a26a58c082460ab7029.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-red-shirts-ghost-of-the-21st-c-2026-2",
+      "Star Trek: Red Shirts \u2013- Ghost of the 21st Century",
+      "2",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Star Trek: Red Shirts \u2013- Ghost of the 21st Century #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/9f29c76f7e6e4dd4b9715f115e284f46.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-deviations-evermore-2026-1",
+      "Star Trek: Deviations \u2013 Evermore",
+      "1",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Star Trek: Deviations \u2013 Evermore #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/dc99cee450c34f01a2d32838bea3b80d.jpg"
+      }
+    ],
+    [
+      "idwp-star-trek-60th-anniversary-special-2026-1",
+      "Star Trek: 60th Anniversary Special",
+      "1",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Star Trek: 60th Anniversary Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/8cf4a43dd678432f8909adddaf7f53df.jpg"
+      }
+    ],
+    [
+      "idwp-sonic-the-hedgehog-x-godzilla-2026-2",
+      "Sonic the Hedgehog x Godzilla",
+      "2",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Sonic the Hedgehog x Godzilla #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/05/93db2769d6a3422e84433e2dc3f5d1fc.jpg"
+      }
+    ],
+    [
+      "idwp-sonic-the-hedgehog-2018-89",
+      "Sonic the Hedgehog (2018)",
+      "89",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Sonic the Hedgehog (2018) #89",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/73201c73229e4b6f9217980063c93f5a.jpg"
+      }
+    ],
+    [
+      "idwp-sonic-the-hedgehog-2018-90",
+      "Sonic the Hedgehog (2018)",
+      "90",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Sonic the Hedgehog (2018) #90",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-30",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/20/5e8eac25d9ca4111accb53b42e5fe7b1.jpg"
+      }
+    ],
+    [
+      "idwp-sleepy-hollow-the-witches-of-the-western-2026-5",
+      "Sleepy Hollow: The Witches of the Western Wood",
+      "5",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Sleepy Hollow: The Witches of the Western Wood #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/86486e22e7104b3493687131c35cfeda.jpg"
+      }
+    ],
+    [
+      "idwp-operation-iron-coffin-2026-3",
+      "Operation: Iron Coffin",
+      "3",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Operation: Iron Coffin #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-30",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/28/3fb405fcc9294c41977b01e50762e3b2.jpg"
+      }
+    ],
+    [
+      "idwp-killer-influences-2026-3",
+      "Killer Influences",
+      "3",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Killer Influences #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/b4fda0ec14ca4a1483516f2a903ee9d8.jpg"
+      }
+    ],
+    [
+      "idwp-hello-kitty-and-friends-hello-world-2026-2",
+      "Hello Kitty and Friends: Hello World!",
+      "2",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Hello Kitty and Friends: Hello World! #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-30",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/30/559fe6b0af68470bbd4cb0732d821a6f.jpg"
+      }
+    ],
+    [
+      "idwp-fixation-2026-1",
+      "Fixation",
+      "1",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Fixation #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/aa6adcc6684743d890f8280819273069.jpg"
+      }
+    ],
+    [
+      "idwp-event-horizon-inferno-2026-5",
+      "Event Horizon: Inferno",
+      "5",
+      "IDW Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Event Horizon: Inferno #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/19/09ad3ffd74a1495280310fa5873cbb00.jpg"
+      }
+    ],
+    [
+      "idwp-the-hunger-and-the-dusk-book-two-2024-6",
+      "The Hunger and the Dusk: Book Two",
+      "6",
+      "IDW Publishing",
+      "2026-03-01",
+      "",
+      "",
+      "The Hunger and the Dusk: Book Two #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-03-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/03/12/848e3a5cb0394d1a91a084a036f7d7f3.jpg"
+      }
+    ],
+    [
+      "idwp-the-hunger-and-the-dusk-book-two-2024-5",
+      "The Hunger and the Dusk: Book Two",
+      "5",
+      "IDW Publishing",
+      "2026-01-01",
+      "",
+      "",
+      "The Hunger and the Dusk: Book Two #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/2fb18d46eb5546dc9d8abdbb733594e1.jpg"
+      }
+    ],
+    [
+      "idwp-tuatha-2025-1",
+      "Tuatha",
+      "1",
+      "IDW Publishing",
+      "2025-11-01",
+      "",
+      "",
+      "Tuatha #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-12",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/07/89ebc5b108d348158e291cd268a68f4b.jpg"
+      }
+    ],
+    [
+      "idwp-the-hunger-and-the-dusk-book-two-2024-4",
+      "The Hunger and the Dusk: Book Two",
+      "4",
+      "IDW Publishing",
+      "2025-06-01",
+      "",
+      "",
+      "The Hunger and the Dusk: Book Two #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-06-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/07/12/546e857f317c4b1f85049a4c86ac60aa.jpg"
+      }
+    ],
+    [
+      "idwp-monster-high-pride-2024-2024-1",
+      "Monster High Pride 2024",
+      "1",
+      "IDW Publishing",
+      "2024-06-01",
+      "",
+      "",
+      "Monster High Pride 2024 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-06-05",
+        "cover": "https://static.metron.cloud/media/issue/2024/05/04/1331d2e33a714ccb801bf8062e1ac659.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
