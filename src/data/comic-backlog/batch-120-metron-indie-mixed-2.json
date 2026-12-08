@@ -1,0 +1,725 @@
+{
+  "id": "batch-120-metron-indie-mixed-2",
+  "title": "Metron indie expansion 7: DSTLRY, AWA Studios, Ablaze (all years)",
+  "created": "2026-12-08",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=8; second-pass loose-name recheck dropped 2; [nn] one-shot/manual recheck dropped 5",
+  "source": "metron-api",
+  "addedCount": 37,
+  "byPublisher": {
+    "Ablaze Publishing": 32,
+    "AWA Studios [Artists Writers & Artisans]": 4,
+    "DSTLRY": 1
+  },
+  "rows": [
+    [
+      "abla-the-cimmerian-a-witch-shall-be-born-2026-1",
+      "The Cimmerian: A Witch Shall Be Born",
+      "1",
+      "Ablaze Publishing",
+      "2026-12-01",
+      "",
+      "",
+      "The Cimmerian: A Witch Shall Be Born #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/16/88f463da6b664dc4badaa11a033a85b0.jpg"
+      }
+    ],
+    [
+      "abla-the-book-of-nosferatu-2026-1",
+      "The Book of Nosferatu",
+      "1",
+      "Ablaze Publishing",
+      "2026-12-01",
+      "",
+      "",
+      "The Book of Nosferatu #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/26/798afda7717b48c78ed471e530b9067b.jpg"
+      }
+    ],
+    [
+      "abla-valhallaw-2026-3",
+      "Valhallaw",
+      "3",
+      "Ablaze Publishing",
+      "2026-11-01",
+      "",
+      "",
+      "Valhallaw #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/25/5a03f6f0fc8f42d2bc55a37fdcf175b9.jpg"
+      }
+    ],
+    [
+      "abla-valhallaw-2026-4",
+      "Valhallaw",
+      "4",
+      "Ablaze Publishing",
+      "2026-11-01",
+      "",
+      "",
+      "Valhallaw #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-18",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/25/fed878d00e9948ae8b13065af31b1e8d.jpg"
+      }
+    ],
+    [
+      "abla-the-cimmerian-xuthal-of-the-dusk-2026-3",
+      "The Cimmerian: Xuthal of the Dusk",
+      "3",
+      "Ablaze Publishing",
+      "2026-11-01",
+      "",
+      "",
+      "The Cimmerian: Xuthal of the Dusk #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/25/d153ac2155e04f0b97732b3df94fcf9f.jpg"
+      }
+    ],
+    [
+      "abla-valhallaw-2026-2",
+      "Valhallaw",
+      "2",
+      "Ablaze Publishing",
+      "2026-10-01",
+      "",
+      "",
+      "Valhallaw #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/25/a97a695a9122405683de3bd24f538c78.jpg"
+      }
+    ],
+    [
+      "abla-valhallaw-2026-1",
+      "Valhallaw",
+      "1",
+      "Ablaze Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "Valhallaw #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-30",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/25/baaca8e89b1847658fd20743727a0a6a.jpg"
+      }
+    ],
+    [
+      "awas-the-rising-2026-1",
+      "The Rising",
+      "1",
+      "AWA Studios [Artists Writers & Artisans]",
+      "2026-09-01",
+      "",
+      "",
+      "The Rising #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/fc9628f7ffb541f2a847da48bdec68ca.jpg"
+      }
+    ],
+    [
+      "abla-the-cimmerian-xuthal-of-the-dusk-2026-1",
+      "The Cimmerian: Xuthal of the Dusk",
+      "1",
+      "Ablaze Publishing",
+      "2026-09-01",
+      "",
+      "",
+      "The Cimmerian: Xuthal of the Dusk #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-30",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/25/5399e987a06b48148cdfb31609ce52eb.jpg"
+      }
+    ],
+    [
+      "dstl-a-mischief-of-magpies-2026-2",
+      "A Mischief of Magpies",
+      "2",
+      "DSTLRY",
+      "2026-09-01",
+      "",
+      "",
+      "A Mischief of Magpies #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/ae183147f0904da6af934c75441a707c.jpg"
+      }
+    ],
+    [
+      "awas-kill-or-be-killed-2025-1",
+      "Kill or Be Killed (2025)",
+      "1",
+      "AWA Studios [Artists Writers & Artisans]",
+      "2025-08-01",
+      "",
+      "",
+      "Kill or Be Killed (2025) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-08-20",
+        "cover": "https://static.metron.cloud/media/issue/2025/08/04/093774a727d149e3b957ee71b650a18d.jpg"
+      }
+    ],
+    [
+      "awas-look-out-2025-1",
+      "Look Out",
+      "1",
+      "AWA Studios [Artists Writers & Artisans]",
+      "2025-05-01",
+      "",
+      "",
+      "Look Out #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-05-07",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/08/7ea53bb3db90457c9802f3d01e3feb47.jpg"
+      }
+    ],
+    [
+      "abla-torpedo-1972-2024-6",
+      "Torpedo 1972",
+      "6",
+      "Ablaze Publishing",
+      "2024-09-01",
+      "",
+      "",
+      "Torpedo 1972 #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/26/6b58bc25e8e74039ae204d15ef6391e1.jpg"
+      }
+    ],
+    [
+      "abla-torpedo-1972-2024-5",
+      "Torpedo 1972",
+      "5",
+      "Ablaze Publishing",
+      "2024-08-01",
+      "",
+      "",
+      "Torpedo 1972 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-14",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/26/842ec3489c3f4b00b2952fea51fbfcd5.jpg"
+      }
+    ],
+    [
+      "abla-torpedo-1972-2024-3",
+      "Torpedo 1972",
+      "3",
+      "Ablaze Publishing",
+      "2024-05-01",
+      "",
+      "",
+      "Torpedo 1972 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-05-29",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/26/63b084aebb3d4db7b8294aba87b0174d.jpg"
+      }
+    ],
+    [
+      "abla-almost-dead-2023-4",
+      "Almost Dead",
+      "4",
+      "Ablaze Publishing",
+      "2024-01-01",
+      "",
+      "",
+      "Almost Dead #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-01-03",
+        "cover": "https://static.metron.cloud/media/issue/2023/11/01/985eb40ea8e241f0bd9676fec55362fc.jpg"
+      }
+    ],
+    [
+      "abla-the-prism-2023-3",
+      "The Prism",
+      "3",
+      "Ablaze Publishing",
+      "2023-12-01",
+      "",
+      "",
+      "The Prism #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-20",
+        "cover": "https://static.metron.cloud/media/issue/2023/11/19/Prism3.jpg"
+      }
+    ],
+    [
+      "abla-almost-dead-2023-3",
+      "Almost Dead",
+      "3",
+      "Ablaze Publishing",
+      "2023-12-01",
+      "",
+      "",
+      "Almost Dead #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-27",
+        "cover": "https://static.metron.cloud/media/issue/2023/11/01/5c7c95837a2c44dda5cc6a9aad23a889.jpg"
+      }
+    ],
+    [
+      "abla-the-prism-2023-2",
+      "The Prism",
+      "2",
+      "Ablaze Publishing",
+      "2023-11-01",
+      "",
+      "",
+      "The Prism #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-11-15",
+        "cover": "https://static.metron.cloud/media/issue/2023/11/19/Prism2.jpg"
+      }
+    ],
+    [
+      "awas-emmett-2022-1",
+      "Emmett",
+      "1",
+      "AWA Studios [Artists Writers & Artisans]",
+      "2022-08-01",
+      "",
+      "",
+      "Emmett #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-08-24",
+        "cover": "https://static.metron.cloud/media/issue/2022/08/09/emmett-1.jpg"
+      }
+    ],
+    [
+      "abla-he-who-fights-with-monsters-2021-4",
+      "He Who Fights With Monsters",
+      "4",
+      "Ablaze Publishing",
+      "2021-12-01",
+      "",
+      "",
+      "He Who Fights With Monsters #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-12-15",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/17/000_IGAsXLZ.jpg"
+      }
+    ],
+    [
+      "abla-space-pirate-captain-harlock-2021-6",
+      "Space Pirate Captain Harlock",
+      "6",
+      "Ablaze Publishing",
+      "2021-11-01",
+      "",
+      "",
+      "Space Pirate Captain Harlock #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-11-24",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/02/3db057cb02c64e068a2638dd3e09318b.jpg"
+      }
+    ],
+    [
+      "abla-space-pirate-captain-harlock-2021-5",
+      "Space Pirate Captain Harlock",
+      "5",
+      "Ablaze Publishing",
+      "2021-10-01",
+      "",
+      "",
+      "Space Pirate Captain Harlock #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-27",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/02/9676adad7e30458faf70582d81a8282d.jpg"
+      }
+    ],
+    [
+      "abla-space-pirate-captain-harlock-2021-4",
+      "Space Pirate Captain Harlock",
+      "4",
+      "Ablaze Publishing",
+      "2021-09-01",
+      "",
+      "",
+      "Space Pirate Captain Harlock #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-22",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/02/7d7fc1a7057e473aa5b5c4dd9d05ebe0.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-anger-2021-4",
+      "Gung-Ho: Anger",
+      "4",
+      "Ablaze Publishing",
+      "2021-08-01",
+      "",
+      "",
+      "Gung-Ho: Anger #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-08-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_RejsL0e.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-anger-2021-3",
+      "Gung-Ho: Anger",
+      "3",
+      "Ablaze Publishing",
+      "2021-07-01",
+      "",
+      "",
+      "Gung-Ho: Anger #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-07-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_aM9xB8I.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-anger-2021-2",
+      "Gung-Ho: Anger",
+      "2",
+      "Ablaze Publishing",
+      "2021-06-01",
+      "",
+      "",
+      "Gung-Ho: Anger #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-06-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_QFscHRi.jpg"
+      }
+    ],
+    [
+      "abla-the-cimmerian-iron-shadows-in-the-moon-2020-2",
+      "The Cimmerian: Iron Shadows in the Moon",
+      "2",
+      "Ablaze Publishing",
+      "2021-05-01",
+      "",
+      "",
+      "The Cimmerian: Iron Shadows in the Moon #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-05-19",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/17/000_jsySAVf.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-2019-7",
+      "Gung-Ho",
+      "7",
+      "Ablaze Publishing",
+      "2020-08-01",
+      "",
+      "",
+      "Gung-Ho #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-12",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_owzTde4.jpg"
+      }
+    ],
+    [
+      "abla-kidz-2020-4",
+      "Kidz",
+      "4",
+      "Ablaze Publishing",
+      "2020-07-01",
+      "",
+      "",
+      "Kidz #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/24/b1374acd63de45babccc2b96ac9c3fb8.jpg"
+      }
+    ],
+    [
+      "abla-kidz-2020-5",
+      "Kidz",
+      "5",
+      "Ablaze Publishing",
+      "2020-07-01",
+      "",
+      "",
+      "Kidz #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-22",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/24/96f2339d4e3244208fe638fc511e072f.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-2019-6",
+      "Gung-Ho",
+      "6",
+      "Ablaze Publishing",
+      "2020-07-01",
+      "",
+      "",
+      "Gung-Ho #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-15",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_JuEx6Nt.jpg"
+      }
+    ],
+    [
+      "abla-kidz-2020-3",
+      "Kidz",
+      "3",
+      "Ablaze Publishing",
+      "2020-06-01",
+      "",
+      "",
+      "Kidz #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-06-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/24/7f36606b5ba642f8b0e7435257d0d0e7.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-2019-4",
+      "Gung-Ho",
+      "4",
+      "Ablaze Publishing",
+      "2020-06-01",
+      "",
+      "",
+      "Gung-Ho #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-06-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_gPUrlb6.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-2019-5",
+      "Gung-Ho",
+      "5",
+      "Ablaze Publishing",
+      "2020-06-01",
+      "",
+      "",
+      "Gung-Ho #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-06-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_CGG24y4.jpg"
+      }
+    ],
+    [
+      "abla-kidz-2020-2",
+      "Kidz",
+      "2",
+      "Ablaze Publishing",
+      "2020-02-01",
+      "",
+      "",
+      "Kidz #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/24/4cf6b1141e3c48639d757f537cd1f21b.jpg"
+      }
+    ],
+    [
+      "abla-gung-ho-2019-3",
+      "Gung-Ho",
+      "3",
+      "Ablaze Publishing",
+      "2020-02-01",
+      "",
+      "",
+      "Gung-Ho #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/000_pp4whHk.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}

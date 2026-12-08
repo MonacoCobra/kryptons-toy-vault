@@ -15,8 +15,8 @@ for r in rows:
 b = json.load(open(bf)); keep, hits = [], []
 for r in b['rows']:
     if r[1] in drop: hits.append([r[0], r[1], r[2], 'manual-drop']); continue
-    ks = keys(r[1]) | keys(f'{r[1]} #{r[2]}') | keys(f'{r[1]} {r[2]}')
-    if r[2] not in ('1', '0', '500') and not r[2].isdigit(): pass
+    ks = keys(r[1]) | keys(f'{r[1]} #{r[2]}') | keys(f'{r[1]} {r[2]}') | (keys(r[1].split(':')[0]) if ':' in r[1] else set())
+    if r[2] != '1': keep.append(r); continue  # only one-shot style #1 vs [nn]
     m = []
     for k in ks:
         for c in nn.get(k, []):

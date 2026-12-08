@@ -7,6 +7,7 @@ def L(s):
     s = s.lower().replace('’', "'").replace('&', 'and')
     s = s.replace('teenage mutant ninja turtles', 'tmnt')
     s = re.sub(r'^the\s+', '', s.strip())
+    s = re.sub(r'\s*[-:]?\s*one[- ]shot\b', '', s)
     return s
 def keys(s):
     s = L(s); out = set()
