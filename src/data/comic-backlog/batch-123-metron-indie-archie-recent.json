@@ -1,0 +1,153 @@
+{
+  "id": "batch-123-metron-indie-archie-recent",
+  "title": "Metron indie expansion 10: Archie 2024-2026 recents",
+  "created": "2026-12-09",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=4; second-pass loose-name recheck dropped 17; [nn] one-shot/manual recheck dropped 1; [nn] one-shot/manual recheck dropped 10; manual eyeball drops: Cursed Library Part One/Two/Three #1-3 (= catalog \"The Cursed Library\" #1-3), Nine Lives of Salem #1, B&V Friends Forever #22-25 (= catalog \"1 (22)\"..\"1 (25)\"), FCBD 2025 Archie's Comics Spectacular (= \"...FCBD Edition\"); Archie Jumbo Comic Magazine #2 skipped (humor magazine rule)",
+  "source": "metron-api",
+  "addedCount": 7,
+  "byPublisher": {
+    "Archie": 7
+  },
+  "rows": [
+    [
+      "arch-shaquille-o-neil-presents-vengeance-unch-2026-1",
+      "Shaquille O'Neil Presents... Vengeance Unchained: The Legend of Black Caesar",
+      "1",
+      "Archie",
+      "2027-02-01",
+      "",
+      "",
+      "Shaquille O'Neil Presents... Vengeance Unchained: The Legend of Black Caesar #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/27/legend-black-caersar-1.jpg"
+      }
+    ],
+    [
+      "arch-archie-comics-double-digest-2025-9",
+      "Archie (Comics) Double Digest",
+      "9",
+      "Archie",
+      "2027-02-01",
+      "",
+      "",
+      "Archie (Comics) Double Digest #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/20/793d70ca448f4734bd85b4ec0aa305a7.jpg"
+      }
+    ],
+    [
+      "arch-josie-and-the-pussycats-rock-on-2026-1",
+      "Josie and the Pussycats: Rock On!",
+      "1",
+      "Archie",
+      "2027-01-01",
+      "",
+      "",
+      "Josie and the Pussycats: Rock On! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/26/1bcdf12a389945889f182185d55fa9ad.jpg"
+      }
+    ],
+    [
+      "arch-archie-s-christmas-spectacular-2026-1",
+      "Archie's Christmas Spectacular",
+      "1",
+      "Archie",
+      "2026-12-01",
+      "",
+      "",
+      "Archie's Christmas Spectacular #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/28/293365fa81f24c44bdd2cfbf10356322.jpg"
+      }
+    ],
+    [
+      "arch-archie-comics-double-digest-2025-8",
+      "Archie (Comics) Double Digest",
+      "8",
+      "Archie",
+      "2026-12-01",
+      "",
+      "",
+      "Archie (Comics) Double Digest #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-21",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/21/b47ddf1e7b9942959e00aeafe6e1f938.jpg"
+      }
+    ],
+    [
+      "arch-archie-s-valentine-s-spectacular-2026-1",
+      "Archie's Valentine's Spectacular (2026)",
+      "1",
+      "Archie",
+      "2026-03-01",
+      "",
+      "",
+      "Archie's Valentine's Spectacular (2026) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-21",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/06/79a0e404a4cf4971a18222668ecee942.jpg"
+      }
+    ],
+    [
+      "arch-archie-s-valentine-s-spectacular-2025-1",
+      "Archie's Valentine's Spectacular (2025)",
+      "1",
+      "Archie",
+      "2025-04-01",
+      "",
+      "",
+      "Archie's Valentine's Spectacular (2025) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-02-05",
+        "cover": "https://static.metron.cloud/media/issue/2025/01/27/1cd0864479174cf993245d6fcff43ee3.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
