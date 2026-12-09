@@ -1,0 +1,84 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T15:29:45Z",
+  "added": 10,
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "notes": "EE newly-added p1-p4 + hot-off-the-truck p1-p3 (416 unique) and BBTS New AF p1-p2 (200) via webFetch listing markdown (direct curl/httpFetch 403 Cloudflare); Shopify Super7/Boss Fight/Good Smile products.json via curl (250 each). Compared against all prior listing snapshots in /tmp/afmon2026*. EE hot-off-the-truck reshuffled heavily (50/180 overlap with Dec 8) so it was not used as a new-listing signal. EE newly-added: GI Joe Retro Cardback Zarana/Tunnel Rat/Chuckles = BBTS The Movie 40th Anniversary Retro Collection (added once via BBTS SKU); SS86 Commander Rodimus Prime = BBTS 202629. Equivalent dupe skipped: EE Usagi Yojimbo Samurai Usagi Yojimbo Black & White 7-Inch (NC54505) = existing neca-tmnt-w100-samurai-usagi-yojimbo-black-and-white-mirage-comics-10876. Unmapped boutique skipped (no company id): Eden Industry (Shark-Girl Hammon 1/12, BBTS 203734), Fext Hobby (Acid Rain World Novark FXH-AR-010 Sand Trooper, BBTS 203724), Hobby Frog (Milk Frog 1/12). EE product pages for Titan Series The Thing (HSG3661) and Golden Girls Blanche (NC44898) exposed no product image URL (logo/category image only), so those rows have no imageUrl. Live overlay skipped (DATABASE_URL unset); no Build Publish.",
+  "oneshotBefore": 37102,
+  "oneshotAfter": 37112,
+  "ee_added": 2,
+  "bbts_added": 6,
+  "shopify_added": 2,
+  "samples": [
+    {
+      "sku": "BBTS-176473",
+      "name": "One-Punch Man Amazing Yamaguchi Revoltech NR099 Saitama Action Figure (Reissue)",
+      "id": "afmon-kaiyodo-one-punch-man-amazing-yamaguchi-revoltech-nr099-saitama-action-figure-re-bbts-176473",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-169000",
+      "name": "One-Punch Man Amazing Yamaguchi Revoltech NR098 Garou Action Figure",
+      "id": "afmon-kaiyodo-one-punch-man-amazing-yamaguchi-revoltech-nr098-garou-action-figure-bbts-169000",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202626",
+      "name": "G.I. Joe: The Movie 40th Anniversary Classified Series Retro Collection Philip \"Chuckles\" Provost Action Figure",
+      "id": "afmon-hasbro-g-i-joe-the-movie-40th-anniversary-classified-series-retro-collection-phi-bbts-202626",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202628",
+      "name": "G.I. Joe: The Movie 40th Anniversary Classified Series Retro Collection Tunnel Rat Action Figure",
+      "id": "afmon-hasbro-g-i-joe-the-movie-40th-anniversary-classified-series-retro-collection-tun-bbts-202628",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202627",
+      "name": "G.I. Joe: The Movie 40th Anniversary Classified Series Retro Collection Zarana Action Figure",
+      "id": "afmon-hasbro-g-i-joe-the-movie-40th-anniversary-classified-series-retro-collection-zar-bbts-202627",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202629",
+      "name": "The Transformers: The Movie Studio Series Commander Class Rodimus Prime Action Figure",
+      "id": "afmon-hasbro-the-transformers-the-movie-studio-series-commander-class-rodimus-prime-ac-bbts-202629",
+      "source": "bbts"
+    },
+    {
+      "sku": "OR-UNIV-12285",
+      "name": "Universal Monsters ReAction+ Creature from the Black Lagoon Lives! Action Figure & Comic Set",
+      "id": "afmon-super7-universal-monsters-reaction-creature-from-the-black-lagoon-lives-action-or-univ-12285",
+      "source": "shopify"
+    },
+    {
+      "sku": "4570232599109",
+      "name": "Makeine: Too Many Losing Heroines! - figma Anna Yanami Figure",
+      "id": "afmon-figma-makeine-too-many-losing-heroines-figma-anna-yanami-figure-4570232599109",
+      "source": "shopify"
+    },
+    {
+      "sku": "HSG3661",
+      "name": "Avengers: Doomsday Titan Series Marvel's The Thing 12-Inch Action Figure",
+      "id": "afmon-hasbro-avengers-doomsday-titan-series-marvel-s-the-thing-12-inch-action-figure-hsg3661",
+      "source": "ee"
+    },
+    {
+      "sku": "NC44898",
+      "name": "Golden Girls Blanche Devereaux 8-Inch Clothed Action Figure",
+      "id": "afmon-neca-golden-girls-blanche-devereaux-8-inch-clothed-action-figure-nc44898",
+      "source": "ee"
+    }
+  ],
+  "skippedEquivalent": [
+    "Usagi Yojimbo Samurai Usagi Yojimbo Black & White 7-Inch Scale Action Figure (NC54505) = neca-tmnt-w100-samurai-usagi-yojimbo-black-and-white-mirage-comics-10876"
+  ],
+  "unmapped": [
+    "Eden Industry",
+    "Fext Hobby",
+    "Hobby Frog"
+  ]
+}
