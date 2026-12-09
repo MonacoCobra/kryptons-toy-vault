@@ -1,0 +1,59 @@
+{
+  "id": "batch-126-metron-indie-manual-approved-2026",
+  "title": "Metron indie: Shelby-approved 2026 one-shots held as same-pub other-year (2026-12-09)",
+  "created": "2026-12-09",
+  "status": "injected",
+  "focus": "Two 2026 one-shots held by the 2026-12-09 gap fill as possible duplicates of older same-publisher editions, approved by Shelby as new books on 2026-12-09: Kilroy Is Here (2026) #1 (Image; catalog has the 2006 Image [nn] trade) and Archie Christmas Spectacular (2026) #1 (Archie; catalog has the 2018/2019/2020 editions). Rows copied from the held Metron candidate records (cand_imgc_4.json, cand_arch_13.json); no UPC on Metron, UPC left empty.",
+  "source": "metron-api",
+  "addedCount": 2,
+  "byPublisher": {
+    "Image": 1,
+    "Archie": 1
+  },
+  "rows": [
+    [
+      "imgc-kilroy-is-here-2026-1",
+      "Kilroy Is Here (2026)",
+      "1",
+      "Image",
+      "2026-04-01",
+      "",
+      "",
+      "Kilroy Is Here (2026) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-01",
+        "cover": "https://static.metron.cloud/media/issue/2026/03/27/22107fe4f30c4f3dbea3216ae07defcf.jpg"
+      }
+    ],
+    [
+      "arch-archie-christmas-spectacular-2026-1",
+      "Archie Christmas Spectacular (2026)",
+      "1",
+      "Archie",
+      "2026-02-01",
+      "",
+      "",
+      "Archie Christmas Spectacular (2026) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/12/03/73a0a7ca16b54074b33a2fd6d062eb0a.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
