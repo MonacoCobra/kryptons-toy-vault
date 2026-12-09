@@ -1,4 +1,5 @@
 {
+  "coversAfter": 9848,
   "coversBefore": 9796,
   "cvHourlyCap": 150,
   "cvMinInterval": 24.0,
@@ -253,29 +254,42 @@
       "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7175266-04a.jpg",
       "id": "dh-steeple-4",
       "source": "cv"
+    },
+    {
+      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6745217-04a.jpg",
+      "id": "dh-stranger-things-4",
+      "source": "cv"
+    },
+    {
+      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6745218-05a.jpg",
+      "id": "dh-sword-daughter-5",
+      "source": "cv"
     }
   ],
   "errors": 2,
-  "filled": 50,
-  "filledCv": 50,
+  "filled": 52,
+  "filledCv": 52,
   "filledMetron": 0,
   "metronDailyCap": 2500,
-  "metronDailyUsed": 382,
+  "metronDailyUsed": 455,
   "metronRpm": 10,
   "missTtlDays": 14.0,
-  "misses": 1,
+  "misses": 31,
   "recentMissSkips": {
     "cv": 398,
     "metron": 749
   },
   "requests": {
-    "cv": 105,
-    "metron": 0
+    "cv": 109,
+    "metron": 73
   },
-  "skipped": 0,
+  "skipped": 1,
   "source": "both",
-  "sourceMinutes": {},
-  "stoppedReason": null,
-  "updatedAt": "2026-12-09T18:56:52Z",
+  "sourceMinutes": {
+    "cv": 60.3,
+    "metron": 7.09
+  },
+  "stoppedReason": "cv max-minutes 60 reached; Metron 429 \u2014 pulled back",
+  "updatedAt": "2026-12-09T20:52:05Z",
   "yearBand": "2010-2019 singles"
 }
