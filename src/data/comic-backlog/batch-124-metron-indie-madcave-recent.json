@@ -1,0 +1,96 @@
+{
+  "id": "batch-124-metron-indie-madcave-recent",
+  "title": "Metron indie expansion 11: Mad Cave 2025-2026 recents",
+  "created": "2026-12-09",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=32; second-pass loose-name recheck dropped 0; [nn] one-shot/manual recheck dropped 0",
+  "source": "metron-api",
+  "addedCount": 4,
+  "byPublisher": {
+    "Mad Cave Studios": 4
+  },
+  "rows": [
+    [
+      "madr-the-omega-book-2026-5",
+      "The Omega Book",
+      "5",
+      "Mad Cave Studios",
+      "2026-12-01",
+      "",
+      "",
+      "The Omega Book #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/24/19d2f77f7f0a48d7bef7d32ec85bfbcc.jpg"
+      }
+    ],
+    [
+      "madr-sunder-2026-3",
+      "Sunder",
+      "3",
+      "Mad Cave Studios",
+      "2026-12-01",
+      "",
+      "",
+      "Sunder #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/24/a4677cbf09304d3190b20b3611c627f7.jpg"
+      }
+    ],
+    [
+      "madr-speed-racer-2025-12",
+      "Speed Racer (2025)",
+      "12",
+      "Mad Cave Studios",
+      "2026-12-01",
+      "",
+      "",
+      "Speed Racer (2025) #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/24/b331ac85f09d418eb1e14b0eb275cfa8.jpg"
+      }
+    ],
+    [
+      "madr-satanic-panic-2026-2",
+      "Satanic Panic",
+      "2",
+      "Mad Cave Studios",
+      "2026-12-01",
+      "",
+      "",
+      "Satanic Panic #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/24/b90c95d83b9c431d8d17a142ee1dc185.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
