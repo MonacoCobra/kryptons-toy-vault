@@ -1,0 +1,116 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T15:45:06Z",
+  "added": 14,
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "notes": "BBTS New AF p1-p2 (200) and EE newly-added p1-p4 (238 tiles with item #/company/image from rendered HTML via headless Chrome; direct curl 403 Cloudflare). EE product pages still Cloudflare-challenged in headless Chrome; EE SKUs/images taken from listing tiles. Shopify Super7/Boss Fight/Good Smile products.json via curl (250 each). Compared to prior listing snapshots /tmp/afmon2026* and origin/main oneshot (37112, 5aff6e58). Equivalent dupes skipped: Hot Toys Avengers: Doomsday Mystique/Haazareth Emerald/Mister Fantastic/The Thing (ToyArk rows from 12-09 night), ML Ghost Rider (Sgt. Sal Romero) & Motorcycle (ta-74be38aa9e39), Mezco Gotham by Gaslight Joker reissue (MEZ761221), figma Erisa (4545784070611), figma Anna Yanami (4570232599109), McFarlane Vault Mr. Freeze (DC Classic) and Power Girl (Reborn). Unmapped boutique skipped (no company id): Wind Toys Super Action Lean Muscle Body Stick Figure Man split/integrated neck (BBTS 203715/203746), KEYAKI Seductive Beast's Fruit No.002 Ranran (BBTS 173341). Live overlay skipped (DATABASE_URL unset); no Build Publish.",
+  "oneshotBefore": 37112,
+  "oneshotAfter": 37126,
+  "shopify_added": 10,
+  "ee_added": 4,
+  "bbts_added": 0,
+  "samples": [
+    {
+      "sku": "OR-GIJO-13612",
+      "name": "G.I. Joe ReAction+ Wave 13 - Alpine",
+      "id": "afmon-super7-g-i-joe-reaction-wave-13-alpine-or-gijo-13612",
+      "source": "shopify"
+    },
+    {
+      "sku": "OR-GIJO-13613",
+      "name": "G.I. Joe ReAction+ Wave 13 - Cobra Commander Battle Armor (Cartoon)",
+      "id": "afmon-super7-g-i-joe-reaction-wave-13-cobra-commander-battle-armor-cartoon-or-gijo-13613",
+      "source": "shopify"
+    },
+    {
+      "sku": "OR-GIJO-13614",
+      "name": "G.I. Joe ReAction+ Wave 13 - Firefly Blue (Comic)",
+      "id": "afmon-super7-g-i-joe-reaction-wave-13-firefly-blue-comic-or-gijo-13614",
+      "source": "shopify"
+    },
+    {
+      "sku": "OR-GIJO-13615",
+      "name": "G.I. Joe ReAction+ Figures - Zartan (Python Patrol)",
+      "id": "afmon-super7-g-i-joe-reaction-figures-zartan-python-patrol-or-gijo-13615",
+      "source": "shopify"
+    },
+    {
+      "sku": "OR-GIJO-12986",
+      "name": "G.I. Joe ReAction+ Wave 12 (Ninja Force) - Quick Kick (Ninja Force)",
+      "id": "afmon-super7-g-i-joe-reaction-wave-12-ninja-force-quick-kick-ninja-force-or-gijo-12986",
+      "source": "shopify"
+    },
+    {
+      "sku": "OR-GIJO-12987",
+      "name": "G.I. Joe ReAction+ Wave 12 (Ninja Force) - Destro (Ninja Force)",
+      "id": "afmon-super7-g-i-joe-reaction-wave-12-ninja-force-destro-ninja-force-or-gijo-12987",
+      "source": "shopify"
+    },
+    {
+      "sku": "HSG4092",
+      "name": "X-Men Marvel Legends Series Cyclops & Jean Grey, X-Factor 6-Inch Action Figures",
+      "id": "afmon-hasbro-x-men-marvel-legends-series-cyclops-jean-grey-x-factor-6-inch-action-figures-hsg4092",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG2107",
+      "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch Action Figure",
+      "id": "afmon-hasbro-magic-the-gathering-marvel-legends-black-panther-6-inch-action-figure-hsg2107",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG2589",
+      "name": "Star Wars The Black Series Geonosian Warrior 6-Inch Action Figure",
+      "id": "afmon-hasbro-star-wars-the-black-series-geonosian-warrior-6-inch-action-figure-hsg2589",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJPV27",
+      "name": "DC Premier 2027 Wave 1 Armored Batman 12-Inch Scale Action Figure",
+      "id": "afmon-mattel-dc-premier-2027-wave-1-armored-batman-12-inch-scale-action-figure-mtjpv27",
+      "source": "ee"
+    },
+    {
+      "sku": "4570245868612",
+      "name": "JoJo's Bizarre Adventure: Stone Ocean - Chozokado Jolyne Cujoh Figure (Rerelease)",
+      "id": "afmon-figma-jojo-s-bizarre-adventure-stone-ocean-chozokado-jolyne-cujoh-figure-rerel-4570245868612",
+      "source": "shopify"
+    },
+    {
+      "sku": "4570245868643",
+      "name": "JoJo's Bizarre Adventure: Stone Ocean - Chozokado Ws Figure (Rerelease)",
+      "id": "afmon-figma-jojo-s-bizarre-adventure-stone-ocean-chozokado-ws-figure-rerelease-4570245868643",
+      "source": "shopify"
+    },
+    {
+      "sku": "4570245868636",
+      "name": "JoJo's Bizarre Adventure: Stone Ocean - Chozokado Enrico・P Figure (Rerelease)",
+      "id": "afmon-figma-jojo-s-bizarre-adventure-stone-ocean-chozokado-enrico-p-figure-rerelease-4570245868636",
+      "source": "shopify"
+    },
+    {
+      "sku": "4570245868629",
+      "name": "JoJo's Bizarre Adventure: Stone Ocean - Chozokado「S・F」Figure (Rerelease)",
+      "id": "afmon-figma-jojo-s-bizarre-adventure-stone-ocean-chozokado-s-f-figure-rerelease-4570245868629",
+      "source": "shopify"
+    }
+  ],
+  "skippedEquivalent": [
+    "Hot Toys Avengers: Doomsday MMS947 Mystique (BBTS 204765) = ta-69489c2bb240",
+    "Hot Toys Avengers: Doomsday MMS948 Haazareth Emerald (BBTS 204761) = ta-e624ec9d176b",
+    "Hot Toys Avengers: Doomsday MMS950 Mister Fantastic (BBTS 204758) = ta-7c7e24717c44",
+    "Hot Toys Avengers: Doomsday MMS950 The Thing (BBTS 204756) = ta-103b21fa1f2f",
+    "ML Ghost Rider (Sgt. Sal Romero) & Motorcycle (EE HSG4091 / BBTS 202641) = ta-74be38aa9e39",
+    "Mezco Gotham by Gaslight Joker Deluxe reissue (EE MZ76122 / BBTS 203231) = o12t-185-the-joker-gotham-by-gaslight (MEZ761221)",
+    "figma Erisa (BBTS 204807) = afmon-figma-bunny-garden-2-figma-erisa-figure-4545784070611",
+    "figma Anna Yanami (BBTS 204808) = afmon-figma-makeine-too-many-losing-heroines-figma-anna-yanami-figure-4570232599109",
+    "McFarlane Vault Mr. Freeze (DC Classic) (BBTS 192628) = mcf-vault-w20-mr-freeze-dc-classic-14156",
+    "McFarlane Vault Power Girl (Reborn) (BBTS 192626) = mcf-vault-w20-power-girl-reborn-14157"
+  ],
+  "unmapped": [
+    "Wind Toys (Super Action Lean Muscle Body Stick Figure Man, split/integrated neck)",
+    "KEYAKI Hobby (Seductive Beast's Fruit No.002 Ranran)"
+  ]
+}
