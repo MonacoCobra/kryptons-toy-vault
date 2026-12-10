@@ -1,0 +1,1747 @@
+{
+  "id": "batch-128-metron-indie-valiant",
+  "title": "Metron indie expansion: Valiant (all years)",
+  "created": "2026-12-10",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=47; second-pass loose-name recheck dropped 12; [nn] one-shot/manual recheck dropped 9; manual eyeball dropped 20 (KI-6: Killers = catalog Killers, Doctor Tomorrow = Dr. Tomorrow 1997, Eternal Warriors 1997 #1-6 = subtitled one-shots, Valiant Beyond: Bloodshot - Man Made Hell held vs Alien Books VALIANT BEYOND: BLOODSHOT #6-8); restored 5 [nn] false positives (subtitle one-shots vs old [nn])",
+  "source": "metron-api",
+  "addedCount": 91,
+  "byPublisher": {
+    "Valiant Entertainment": 91
+  },
+  "rows": [
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-da-2026-1",
+      "Valiant Beyond: Tales of the Shadowman \u2013 Darque Legacy",
+      "1",
+      "Valiant Entertainment",
+      "2026-12-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman \u2013 Darque Legacy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/27/eda4550f5db04e9c93c3682be9bf88e6.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-bloodshot-toy-soldiers-2026-1",
+      "Valiant Beyond: Bloodshot \u2013 Toy Soldiers",
+      "1",
+      "Valiant Entertainment",
+      "2026-12-01",
+      "",
+      "",
+      "Valiant Beyond: Bloodshot \u2013 Toy Soldiers #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/26/b47a67d59aff4fb0bda348178b878f6d.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-the-wed-2026-1",
+      "Valiant Beyond: All-New Harbinger \u2013 The Wedding",
+      "1",
+      "Valiant Entertainment",
+      "2026-12-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger \u2013 The Wedding #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/05/c6c6fb5b309d40adb663671d411190a2.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-the-pilgr-2026-1",
+      "Valiant Beyond: The X-O Manowar \u2013 The Pilgrimage",
+      "1",
+      "Valiant Entertainment",
+      "2026-10-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar \u2013 The Pilgrimage #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-21",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/23/x-o-pilgrimage-1.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-risen-2026-2",
+      "Valiant Beyond: All-New Harbinger \u2013 Risen",
+      "2",
+      "Valiant Entertainment",
+      "2026-09-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger \u2013 Risen #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/19/76896c27b36548ff84a0c0ef62f590f1.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-le-2026-2",
+      "Valiant Beyond: Tales of the Shadowman \u2013 Legacy of LeRoi",
+      "2",
+      "Valiant Entertainment",
+      "2026-08-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman \u2013 Legacy of LeRoi #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-26",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/04/0da61c0657254a6eaca5d23f28350df3.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-le-2026-1",
+      "Valiant Beyond: Tales of the Shadowman \u2013 Legacy of LeRoi",
+      "1",
+      "Valiant Entertainment",
+      "2026-07-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman \u2013 Legacy of LeRoi #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-07-01",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/04/112d9fcf5b014766a5bb5d51a832cb9e.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-risen-2026-1",
+      "Valiant Beyond: All-New Harbinger \u2013 Risen",
+      "1",
+      "Valiant Entertainment",
+      "2026-07-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger \u2013 Risen #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-07-29",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/19/d5945906a6184d1485ca07a253117eb4.jpg"
+      }
+    ],
+    [
+      "vali-street-fighter-vs-the-valiant-universe-s-2026-1",
+      "Street Fighter vs. The Valiant Universe Special",
+      "1",
+      "Valiant Entertainment",
+      "2026-07-01",
+      "",
+      "",
+      "Street Fighter vs. The Valiant Universe Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-07-29",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/30/2cadc95840c04462a2008f48c0fe1e34.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-the-god-h-2026-4",
+      "Valiant Beyond: The X-O Manowar: The God Hunt",
+      "4",
+      "Valiant Entertainment",
+      "2026-05-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar: The God Hunt #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-05-27",
+        "cover": "https://static.metron.cloud/media/issue/2026/03/19/71cd96163f8e4d409523e6063af485b1.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-it-neve-2026-3",
+      "Valiant Beyond: All-New Harbinger - It Never Stops",
+      "3",
+      "Valiant Entertainment",
+      "2026-04-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger - It Never Stops #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-29",
+        "cover": "https://static.metron.cloud/media/issue/2026/03/13/7bd1244282c942eb8727df3c53cf62c1.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-the-god-h-2026-3",
+      "Valiant Beyond: The X-O Manowar: The God Hunt",
+      "3",
+      "Valiant Entertainment",
+      "2026-03-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar: The God Hunt #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-03-18",
+        "cover": "https://static.metron.cloud/media/issue/2026/03/19/a61cc92071d54afaa64c87ede28dd706.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-gh-2025-3",
+      "Valiant Beyond: Tales of the Shadowman - Ghosts of the Bayou",
+      "3",
+      "Valiant Entertainment",
+      "2026-03-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman - Ghosts of the Bayou #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-03-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/11/02/6584243caf264c1a9bf9ca34cb9ac22c.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-it-neve-2026-2",
+      "Valiant Beyond: All-New Harbinger - It Never Stops",
+      "2",
+      "Valiant Entertainment",
+      "2026-03-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger - It Never Stops #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-03-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/03/13/4ae04829297d4ca28d5546d30454ae22.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-the-god-h-2026-2",
+      "Valiant Beyond: The X-O Manowar: The God Hunt",
+      "2",
+      "Valiant Entertainment",
+      "2026-02-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar: The God Hunt #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-02-18",
+        "cover": "https://static.metron.cloud/media/issue/2025/12/08/df65bfcb5e4846b28a39c1469f9cf560.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-it-neve-2026-1",
+      "Valiant Beyond: All-New Harbinger - It Never Stops",
+      "1",
+      "Valiant Entertainment",
+      "2026-02-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger - It Never Stops #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-02-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/10/18/f72144e04d0e40dd8e61f10bf2d47cf0.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-the-god-h-2026-1",
+      "Valiant Beyond: The X-O Manowar: The God Hunt",
+      "1",
+      "Valiant Entertainment",
+      "2026-01-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar: The God Hunt #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-14",
+        "cover": "https://static.metron.cloud/media/issue/2025/12/08/def0488f46cc49919afbeacbfcbca181.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-gh-2025-2",
+      "Valiant Beyond: Tales of the Shadowman - Ghosts of the Bayou",
+      "2",
+      "Valiant Entertainment",
+      "2026-01-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman - Ghosts of the Bayou #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/11/02/2e1353019a38441d99b99339d83126c1.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-2025-4",
+      "Valiant Beyond: The X-O Manowar",
+      "4",
+      "Valiant Entertainment",
+      "2025-12-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/29/3f66527cbf004a3bb2270c0d34b3070f.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-gh-2025-1",
+      "Valiant Beyond: Tales of the Shadowman - Ghosts of the Bayou",
+      "1",
+      "Valiant Entertainment",
+      "2025-12-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman - Ghosts of the Bayou #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/07/e7a5777613fe4ab59143fe46b6d56b38.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-bloodshot-2025-3",
+      "Valiant Beyond: Bloodshot",
+      "3",
+      "Valiant Entertainment",
+      "2025-12-01",
+      "",
+      "",
+      "Valiant Beyond: Bloodshot #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-10",
+        "cover": "https://static.metron.cloud/media/issue/2025/08/14/bf741de4683f455d9068393442321d43.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-2025-3",
+      "Valiant Beyond: The X-O Manowar",
+      "3",
+      "Valiant Entertainment",
+      "2025-11-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/18/2d73975099824dd0b8f64228804f764e.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-2025-3",
+      "Valiant Beyond: Tales of the Shadowman",
+      "3",
+      "Valiant Entertainment",
+      "2025-11-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-05",
+        "cover": "https://static.metron.cloud/media/issue/2025/08/21/6a39dc9c92b04307b7c71ab0721180e7.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-2025-3",
+      "Valiant Beyond: All-New Harbinger",
+      "3",
+      "Valiant Entertainment",
+      "2025-11-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-19",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/07/0f4a3cd9bbdb42d8bfe73cc4997c8428.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-2025-2",
+      "Valiant Beyond: The X-O Manowar",
+      "2",
+      "Valiant Entertainment",
+      "2025-10-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/18/7ff2e8005cb04493a921d10f6ef46e65.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-2025-2",
+      "Valiant Beyond: Tales of the Shadowman",
+      "2",
+      "Valiant Entertainment",
+      "2025-10-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/08/21/7cc26ae5494f45ea805ee513a3dde5a2.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-bloodshot-2025-2",
+      "Valiant Beyond: Bloodshot",
+      "2",
+      "Valiant Entertainment",
+      "2025-10-01",
+      "",
+      "",
+      "Valiant Beyond: Bloodshot #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-08",
+        "cover": "https://static.metron.cloud/media/issue/2025/08/14/d1d756d592154e6ebd5853ab2e5ab585.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-2025-2",
+      "Valiant Beyond: All-New Harbinger",
+      "2",
+      "Valiant Entertainment",
+      "2025-10-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-22",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/07/34718f707b934f8c9adddca582337f59.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-the-x-o-manowar-2025-1",
+      "Valiant Beyond: The X-O Manowar",
+      "1",
+      "Valiant Entertainment",
+      "2025-09-01",
+      "",
+      "",
+      "Valiant Beyond: The X-O Manowar #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-09-17",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/18/dfc1fc360b6c4984bd73383146788d83.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-all-new-harbinger-2025-1",
+      "Valiant Beyond: All-New Harbinger",
+      "1",
+      "Valiant Entertainment",
+      "2025-09-01",
+      "",
+      "",
+      "Valiant Beyond: All-New Harbinger #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-09-10",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/07/c8b88b8d89834539a3b352a2ceb67d2b.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-tales-of-the-shadowman-2025-1",
+      "Valiant Beyond: Tales of the Shadowman",
+      "1",
+      "Valiant Entertainment",
+      "2025-08-01",
+      "",
+      "",
+      "Valiant Beyond: Tales of the Shadowman #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-08-20",
+        "cover": "https://static.metron.cloud/media/issue/2025/08/21/a9ffa183f6304b5f875053378b432152.jpg"
+      }
+    ],
+    [
+      "vali-valiant-beyond-bloodshot-2025-1",
+      "Valiant Beyond: Bloodshot",
+      "1",
+      "Valiant Entertainment",
+      "2025-08-01",
+      "",
+      "",
+      "Valiant Beyond: Bloodshot #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-08-13",
+        "cover": "https://static.metron.cloud/media/issue/2025/08/14/e04277aac5284ee68136d42cd28f18b5.jpg"
+      }
+    ],
+    [
+      "vali-free-comic-book-day-2025-valiant-zombies-2025-1",
+      "Free Comic Book Day 2025: Valiant Zombies \u2013 Resurrection",
+      "1",
+      "Valiant Entertainment",
+      "2025-05-01",
+      "",
+      "",
+      "Free Comic Book Day 2025: Valiant Zombies \u2013 Resurrection #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-05-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/26/8d3143b82d584c8cae0c9b6612359b95.jpg"
+      }
+    ],
+    [
+      "vali-shadowman-soul-eaters-2024-4",
+      "Shadowman: Soul Eaters",
+      "4",
+      "Valiant Entertainment",
+      "2025-01-01",
+      "",
+      "",
+      "Shadowman: Soul Eaters #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-01-08",
+        "cover": "https://static.metron.cloud/media/issue/2025/01/10/7b2e8815b3044e50b2b34dd296c5534a.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-bloodshot-2025-1",
+      "Resurgence: Bloodshot",
+      "1",
+      "Valiant Entertainment",
+      "2025-01-01",
+      "",
+      "",
+      "Resurgence: Bloodshot #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-01-15",
+        "cover": "https://static.metron.cloud/media/issue/2025/01/17/5a5df9820ae645f0b0b30827a0acca70.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-of-the-valiant-universe-final-2025-1",
+      "Resurgence of the Valiant Universe: Finale",
+      "1",
+      "Valiant Entertainment",
+      "2025-01-01",
+      "",
+      "",
+      "Resurgence of the Valiant Universe: Finale #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-01-22",
+        "cover": "https://static.metron.cloud/media/issue/2025/01/25/8065885f8dae4b7dba95ac5d6162f95f.jpg"
+      }
+    ],
+    [
+      "vali-shadowman-soul-eaters-2024-3",
+      "Shadowman: Soul Eaters",
+      "3",
+      "Valiant Entertainment",
+      "2024-12-01",
+      "",
+      "",
+      "Shadowman: Soul Eaters #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-12-18",
+        "cover": "https://static.metron.cloud/media/issue/2024/10/03/dc530e8a7f0c4d44a9564c5a8c834c29.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-of-the-valiant-universe-2024-4",
+      "Resurgence of the Valiant Universe",
+      "4",
+      "Valiant Entertainment",
+      "2024-12-01",
+      "",
+      "",
+      "Resurgence of the Valiant Universe #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-12-18",
+        "cover": "https://static.metron.cloud/media/issue/2024/12/06/c523fa2851bd44d1a99ea92637532575.jpg"
+      }
+    ],
+    [
+      "vali-black-white-bloodshot-2024-4",
+      "Black White & Bloodshot",
+      "4",
+      "Valiant Entertainment",
+      "2024-12-01",
+      "",
+      "",
+      "Black White & Bloodshot #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-12-11",
+        "cover": "https://static.metron.cloud/media/issue/2024/11/07/b5f163be37e24777bee5c37d9bfb1a3c.jpg"
+      }
+    ],
+    [
+      "vali-shadowman-soul-eaters-2024-2",
+      "Shadowman: Soul Eaters",
+      "2",
+      "Valiant Entertainment",
+      "2024-11-01",
+      "",
+      "",
+      "Shadowman: Soul Eaters #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-11-06",
+        "cover": "https://static.metron.cloud/media/issue/2024/10/03/329d495e74274c2fbdb31f6e5fe4fa41.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-x-o-manowar-2024-1",
+      "Resurgence: X-O Manowar",
+      "1",
+      "Valiant Entertainment",
+      "2024-11-01",
+      "",
+      "",
+      "Resurgence: X-O Manowar #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-11-13",
+        "cover": "https://static.metron.cloud/media/issue/2024/11/17/97b67e47104749638f9410520ba691c4.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-of-the-valiant-universe-2024-3",
+      "Resurgence of the Valiant Universe",
+      "3",
+      "Valiant Entertainment",
+      "2024-11-01",
+      "",
+      "",
+      "Resurgence of the Valiant Universe #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-11-20",
+        "cover": "https://static.metron.cloud/media/issue/2024/09/19/069d9a521e19448a9a4f765467d060d8.jpg"
+      }
+    ],
+    [
+      "vali-black-white-bloodshot-2024-3",
+      "Black White & Bloodshot",
+      "3",
+      "Valiant Entertainment",
+      "2024-11-01",
+      "",
+      "",
+      "Black White & Bloodshot #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-11-20",
+        "cover": "https://static.metron.cloud/media/issue/2024/08/29/ea288ac07f4e4950a414350e672d5ecd.jpg"
+      }
+    ],
+    [
+      "vali-tales-from-the-deadside-2024-1",
+      "Tales from the Deadside",
+      "1",
+      "Valiant Entertainment",
+      "2024-10-01",
+      "",
+      "",
+      "Tales from the Deadside #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-10-09",
+        "cover": "https://static.metron.cloud/media/issue/2024/10/11/add0d3a7716540be90382a9998f3fdf0.jpg"
+      }
+    ],
+    [
+      "vali-shadowman-soul-eaters-2024-1",
+      "Shadowman: Soul Eaters",
+      "1",
+      "Valiant Entertainment",
+      "2024-10-01",
+      "",
+      "",
+      "Shadowman: Soul Eaters #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-10-02",
+        "cover": "https://static.metron.cloud/media/issue/2024/10/03/a0e18e1fc4334a6a80ec43ccab15eb85.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-eternal-warrior-2024-1",
+      "Resurgence: Eternal Warrior",
+      "1",
+      "Valiant Entertainment",
+      "2024-10-01",
+      "",
+      "",
+      "Resurgence: Eternal Warrior #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-10-16",
+        "cover": "https://static.metron.cloud/media/issue/2024/10/17/bad50c5617014e829c347a298cce51d1.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-of-the-valiant-universe-2024-2",
+      "Resurgence of the Valiant Universe",
+      "2",
+      "Valiant Entertainment",
+      "2024-10-01",
+      "",
+      "",
+      "Resurgence of the Valiant Universe #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-10-23",
+        "cover": "https://static.metron.cloud/media/issue/2024/09/19/7968f3e6c03b4d68bd5f01aab457564c.jpg"
+      }
+    ],
+    [
+      "vali-black-white-bloodshot-2024-2",
+      "Black White & Bloodshot",
+      "2",
+      "Valiant Entertainment",
+      "2024-10-01",
+      "",
+      "",
+      "Black White & Bloodshot #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-10-30",
+        "cover": "https://static.metron.cloud/media/issue/2024/08/29/63101962ba1f4b08b8dd5ccd1796da0c.jpg"
+      }
+    ],
+    [
+      "vali-resurgence-of-the-valiant-universe-2024-1",
+      "Resurgence of the Valiant Universe",
+      "1",
+      "Valiant Entertainment",
+      "2024-09-01",
+      "",
+      "",
+      "Resurgence of the Valiant Universe #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-09-18",
+        "cover": "https://static.metron.cloud/media/issue/2024/09/19/0e03e382da9747f9a1db390d30bc7355.jpg"
+      }
+    ],
+    [
+      "vali-ninjak-vs-roku-2024-4",
+      "Ninjak vs. Roku",
+      "4",
+      "Valiant Entertainment",
+      "2024-09-01",
+      "",
+      "",
+      "Ninjak vs. Roku #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-09-11",
+        "cover": "https://static.metron.cloud/media/issue/2024/08/24/6ca4840fa19448a1a13f46d4648bf1e5.jpg"
+      }
+    ],
+    [
+      "vali-black-white-bloodshot-2024-1",
+      "Black White & Bloodshot",
+      "1",
+      "Valiant Entertainment",
+      "2024-09-01",
+      "",
+      "",
+      "Black White & Bloodshot #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-09-25",
+        "cover": "https://static.metron.cloud/media/issue/2024/08/29/774d750770ac4743ada7c5bc12f9c34a.jpg"
+      }
+    ],
+    [
+      "vali-archer-armstrong-assassin-nation-2024-2",
+      "Archer & Armstrong: Assassin Nation",
+      "2",
+      "Valiant Entertainment",
+      "2024-09-01",
+      "",
+      "",
+      "Archer & Armstrong: Assassin Nation #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-09-04",
+        "cover": "https://static.metron.cloud/media/issue/2024/08/17/911261f1bfca496e925afded014d13e0.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-invictus-2024-4",
+      "X-O Manowar: Invictus",
+      "4",
+      "Valiant Entertainment",
+      "2024-08-01",
+      "",
+      "",
+      "X-O Manowar: Invictus #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-07",
+        "cover": "https://static.metron.cloud/media/issue/2024/06/13/de8c54e3c8d043109e9c02d182e04220.jpg"
+      }
+    ],
+    [
+      "vali-the-valiants-2024-4",
+      "The Valiants",
+      "4",
+      "Valiant Entertainment",
+      "2024-08-01",
+      "",
+      "",
+      "The Valiants #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-14",
+        "cover": "https://static.metron.cloud/media/issue/2024/06/28/3b64d881d1624b1ea8558c4fb09f75d5.jpg"
+      }
+    ],
+    [
+      "vali-the-darques-2024-2",
+      "The Darques",
+      "2",
+      "Valiant Entertainment",
+      "2024-08-01",
+      "",
+      "",
+      "The Darques #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-28",
+        "cover": "https://static.metron.cloud/media/issue/2024/07/25/bf41e08b9570430fa94d2b2a5d9fbca3.jpg"
+      }
+    ],
+    [
+      "vali-ninjak-vs-roku-2024-3",
+      "Ninjak vs. Roku",
+      "3",
+      "Valiant Entertainment",
+      "2024-08-01",
+      "",
+      "",
+      "Ninjak vs. Roku #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-07",
+        "cover": "https://static.metron.cloud/media/issue/2024/06/24/d6dd8e522dcb452f984372833296d740.jpg"
+      }
+    ],
+    [
+      "vali-eternal-warriors-last-ride-of-the-immort-2024-2",
+      "Eternal Warriors: Last Ride of the Immortals",
+      "2",
+      "Valiant Entertainment",
+      "2024-08-01",
+      "",
+      "",
+      "Eternal Warriors: Last Ride of the Immortals #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-09-11",
+        "cover": "https://static.metron.cloud/media/issue/2024/07/19/31613b8ba2fa4b458221ae5c6ffb0f8e.jpg"
+      }
+    ],
+    [
+      "vali-archer-armstrong-assassin-nation-2024-1",
+      "Archer & Armstrong: Assassin Nation",
+      "1",
+      "Valiant Entertainment",
+      "2024-08-01",
+      "",
+      "",
+      "Archer & Armstrong: Assassin Nation #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-21",
+        "cover": "https://static.metron.cloud/media/issue/2024/08/17/496ec7d477664fd2bc6bab6bdb21f5dc.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-invictus-2024-3",
+      "X-O Manowar: Invictus",
+      "3",
+      "Valiant Entertainment",
+      "2024-07-01",
+      "",
+      "",
+      "X-O Manowar: Invictus #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-07-10",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/22/8a66ad2850db441f9e60bde0650d885b.jpg"
+      }
+    ],
+    [
+      "vali-the-valiants-2024-3",
+      "The Valiants",
+      "3",
+      "Valiant Entertainment",
+      "2024-07-01",
+      "",
+      "",
+      "The Valiants #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-07-17",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/22/d7ffdb4c2dfa4085b44a4639241c645a.jpg"
+      }
+    ],
+    [
+      "vali-the-darques-2024-1",
+      "The Darques",
+      "1",
+      "Valiant Entertainment",
+      "2024-07-01",
+      "",
+      "",
+      "The Darques #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-07-24",
+        "cover": "https://static.metron.cloud/media/issue/2024/07/25/c069ee5919fa449baab5219256f86639.jpg"
+      }
+    ],
+    [
+      "vali-ninjak-vs-roku-2024-2",
+      "Ninjak vs. Roku",
+      "2",
+      "Valiant Entertainment",
+      "2024-07-01",
+      "",
+      "",
+      "Ninjak vs. Roku #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-07-31",
+        "cover": "https://static.metron.cloud/media/issue/2024/06/24/e2590f17ce60473cb778ea9175c814ad.jpg"
+      }
+    ],
+    [
+      "vali-eternal-warriors-last-ride-of-the-immort-2024-1",
+      "Eternal Warriors: Last Ride of the Immortals",
+      "1",
+      "Valiant Entertainment",
+      "2024-07-01",
+      "",
+      "",
+      "Eternal Warriors: Last Ride of the Immortals #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-07-24",
+        "cover": "https://static.metron.cloud/media/issue/2024/07/19/31135b8606814b80a15883abfdfb00ab.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-invictus-2024-2",
+      "X-O Manowar: Invictus",
+      "2",
+      "Valiant Entertainment",
+      "2024-06-01",
+      "",
+      "",
+      "X-O Manowar: Invictus #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-06-12",
+        "cover": "https://static.metron.cloud/media/issue/2024/06/13/xo-invictus-2.jpg"
+      }
+    ],
+    [
+      "vali-ninjak-vs-roku-2024-1",
+      "Ninjak vs. Roku",
+      "1",
+      "Valiant Entertainment",
+      "2024-06-01",
+      "",
+      "",
+      "Ninjak vs. Roku #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-06-26",
+        "cover": "https://static.metron.cloud/media/issue/2024/06/24/321d4d34602b4d3480ccb90636194fe6.jpg"
+      }
+    ],
+    [
+      "vali-faith-returns-2024-2",
+      "Faith Returns",
+      "2",
+      "Valiant Entertainment",
+      "2024-06-01",
+      "",
+      "",
+      "Faith Returns #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-06-19",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/22/d9d52de199064081bfa5320dd68d5c3c.jpg"
+      }
+    ],
+    [
+      "vali-bloodshot-unleashed-reloaded-2024-4",
+      "Bloodshot Unleashed: Reloaded",
+      "4",
+      "Valiant Entertainment",
+      "2024-06-01",
+      "",
+      "",
+      "Bloodshot Unleashed: Reloaded #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-06-26",
+        "cover": "https://static.metron.cloud/media/issue/2024/06/07/d330df6fd919400eb15030dfbe0bd4c6.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-invictus-2024-1",
+      "X-O Manowar: Invictus",
+      "1",
+      "Valiant Entertainment",
+      "2024-05-01",
+      "",
+      "",
+      "X-O Manowar: Invictus #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-05-15",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/22/ee0e3196256045ec863a3165f32f414e.jpg"
+      }
+    ],
+    [
+      "vali-punk-mambo-the-punk-witch-project-2024-1",
+      "Punk Mambo: The Punk Witch Project",
+      "1",
+      "Valiant Entertainment",
+      "2024-05-01",
+      "",
+      "",
+      "Punk Mambo: The Punk Witch Project #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-05-08",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/07/38d4b118fa42493e942b6667dbe165bd.jpg"
+      }
+    ],
+    [
+      "vali-faith-returns-2024-1",
+      "Faith Returns",
+      "1",
+      "Valiant Entertainment",
+      "2024-05-01",
+      "",
+      "",
+      "Faith Returns #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-05-08",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/22/008f4e2dd6b84d6ab4b48863bcad8642.jpg"
+      }
+    ],
+    [
+      "vali-fcbd-2024-the-valiants-2024-1",
+      "FCBD 2024 The Valiants",
+      "1",
+      "Valiant Entertainment",
+      "2024-05-01",
+      "",
+      "",
+      "FCBD 2024 The Valiants #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-05-04",
+        "cover": "https://static.metron.cloud/media/issue/2024/05/07/cd7828898d3d45978de0f5e0f32f93a3.jpg"
+      }
+    ],
+    [
+      "vali-bloodshot-unleashed-reloaded-2024-2",
+      "Bloodshot Unleashed: Reloaded",
+      "2",
+      "Valiant Entertainment",
+      "2024-04-01",
+      "",
+      "",
+      "Bloodshot Unleashed: Reloaded #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-04-17",
+        "cover": "https://static.metron.cloud/media/issue/2024/03/21/5db59713b41c4349bc91664106c85209.jpg"
+      }
+    ],
+    [
+      "vali-livewire-the-secret-weapons-2024-1",
+      "Livewire & The Secret Weapons",
+      "1",
+      "Valiant Entertainment",
+      "2024-03-01",
+      "",
+      "",
+      "Livewire & The Secret Weapons #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-04-03",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/07/91de970d49134c559b7d4dd774d0682c.jpg"
+      }
+    ],
+    [
+      "vali-britannia-the-great-fire-of-rome-2024-1",
+      "Britannia: The Great Fire of Rome",
+      "1",
+      "Valiant Entertainment",
+      "2024-03-01",
+      "",
+      "",
+      "Britannia: The Great Fire of Rome #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-04-03",
+        "cover": "https://static.metron.cloud/media/issue/2024/04/07/a16a9fb64ff24ce1a2fa448dccd30f03.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-unconquered-2023-6",
+      "X-O Manowar: Unconquered",
+      "6",
+      "Valiant Entertainment",
+      "2024-02-01",
+      "",
+      "",
+      "X-O Manowar: Unconquered #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/11/4a9a1be9b1914aa6964251353e80cabe.jpg"
+      }
+    ],
+    [
+      "vali-a-very-valiantine-s-special-2024-1",
+      "A Very Valiantine's Special",
+      "1",
+      "Valiant Entertainment",
+      "2024-02-01",
+      "",
+      "",
+      "A Very Valiantine's Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-02-07",
+        "cover": "https://static.metron.cloud/media/issue/2024/02/08/valiantines-special-1.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-unconquered-2023-5",
+      "X-O Manowar: Unconquered",
+      "5",
+      "Valiant Entertainment",
+      "2024-01-01",
+      "",
+      "",
+      "X-O Manowar: Unconquered #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-27",
+        "cover": "https://static.metron.cloud/media/issue/2024/02/11/953edd5472224a0491f5c11dabab8995.jpg"
+      }
+    ],
+    [
+      "vali-ninjak-superkillers-2023-1",
+      "Ninjak: Superkillers",
+      "1",
+      "Valiant Entertainment",
+      "2023-12-01",
+      "",
+      "",
+      "Ninjak: Superkillers #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-20",
+        "cover": "https://static.metron.cloud/media/issue/2023/12/08/26573b7d713a4464a41abb0cd47ef76f.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-unconquered-2023-4",
+      "X-O Manowar: Unconquered",
+      "4",
+      "Valiant Entertainment",
+      "2023-06-01",
+      "",
+      "",
+      "X-O Manowar: Unconquered #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-07-05",
+        "cover": "https://static.metron.cloud/media/issue/2023/06/15/50e0b99aa02b48d09fe447a876b406b9.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-unconquered-2023-3",
+      "X-O Manowar: Unconquered",
+      "3",
+      "Valiant Entertainment",
+      "2023-05-01",
+      "",
+      "",
+      "X-O Manowar: Unconquered #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-05-24",
+        "cover": "https://static.metron.cloud/media/issue/2023/05/27/094cc864f6254cfeaefe9ce8259fb08e.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-unconquered-2023-2",
+      "X-O Manowar: Unconquered",
+      "2",
+      "Valiant Entertainment",
+      "2023-04-01",
+      "",
+      "",
+      "X-O Manowar: Unconquered #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-04-19",
+        "cover": "https://static.metron.cloud/media/issue/2023/04/23/9283dac02eb4441ea874f811d12f057c.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-unconquered-2023-1",
+      "X-O Manowar: Unconquered",
+      "1",
+      "Valiant Entertainment",
+      "2023-03-01",
+      "",
+      "",
+      "X-O Manowar: Unconquered #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-03-22",
+        "cover": "https://static.metron.cloud/media/issue/2023/03/27/ad1a5153179d41b0a6e9b94e55a15f97.jpg"
+      }
+    ],
+    [
+      "vali-bloodshot-unleashed-2022-4",
+      "Bloodshot Unleashed",
+      "4",
+      "Valiant Entertainment",
+      "2022-12-01",
+      "",
+      "",
+      "Bloodshot Unleashed #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-12-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/26/a48ec043ecd24a58ba66d3fa993749b9.jpg"
+      }
+    ],
+    [
+      "vali-bloodshot-unleashed-2022-3",
+      "Bloodshot Unleashed",
+      "3",
+      "Valiant Entertainment",
+      "2022-11-01",
+      "",
+      "",
+      "Bloodshot Unleashed #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-11-23",
+        "cover": "https://static.metron.cloud/media/issue/2022/09/28/bloodshot-unleashed-3.jpg"
+      }
+    ],
+    [
+      "vali-bloodshot-unleashed-2022-2",
+      "Bloodshot Unleashed",
+      "2",
+      "Valiant Entertainment",
+      "2022-10-01",
+      "",
+      "",
+      "Bloodshot Unleashed #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-10-26",
+        "cover": "https://static.metron.cloud/media/issue/2022/09/28/bloodshot-unleashed-2.jpg"
+      }
+    ],
+    [
+      "vali-bloodshot-unleashed-2022-1",
+      "Bloodshot Unleashed",
+      "1",
+      "Valiant Entertainment",
+      "2022-09-01",
+      "",
+      "",
+      "Bloodshot Unleashed #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-09-21",
+        "cover": "https://static.metron.cloud/media/issue/2022/09/28/bloodshot-unleashed-1.jpg"
+      }
+    ],
+    [
+      "vali-armorclads-2022-5",
+      "Armorclads",
+      "5",
+      "Valiant Entertainment",
+      "2022-07-01",
+      "",
+      "",
+      "Armorclads #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-07-20",
+        "cover": "https://static.metron.cloud/media/issue/2022/07/16/armorclads-5.jpg"
+      }
+    ],
+    [
+      "vali-armorclads-2022-4",
+      "Armorclads",
+      "4",
+      "Valiant Entertainment",
+      "2022-06-01",
+      "",
+      "",
+      "Armorclads #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-06-22",
+        "cover": "https://static.metron.cloud/media/issue/2022/06/13/armorclads-4.jpg"
+      }
+    ],
+    [
+      "vali-armorclads-2022-3",
+      "Armorclads",
+      "3",
+      "Valiant Entertainment",
+      "2022-05-01",
+      "",
+      "",
+      "Armorclads #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-05-18",
+        "cover": "https://static.metron.cloud/media/issue/2022/05/18/armorclads-3.jpg"
+      }
+    ],
+    [
+      "vali-armorclads-2022-2",
+      "Armorclads",
+      "2",
+      "Valiant Entertainment",
+      "2022-04-01",
+      "",
+      "",
+      "Armorclads #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-04-20",
+        "cover": "https://static.metron.cloud/media/issue/2022/04/16/armorclads-2.jpg"
+      }
+    ],
+    [
+      "vali-x-o-manowar-1992--",
+      "X-O Manowar",
+      "\u00bd",
+      "Valiant Entertainment",
+      "1994-11-01",
+      "",
+      "",
+      "X-O Manowar #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/06/de4dea92facb4c64a7754eab85b6a1e8.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
