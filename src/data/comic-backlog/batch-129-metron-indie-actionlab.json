@@ -1,0 +1,305 @@
+{
+  "id": "batch-129-metron-indie-actionlab",
+  "title": "Metron indie expansion: Action Lab Comics (all years)",
+  "created": "2026-12-10",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=4; second-pass loose-name recheck dropped 0; [nn] one-shot/manual recheck dropped 1; manual eyeball dropped 32 (Hero Cats = Hero Cats of Stellar City, Ghoul Scouts = Night of the Unliving Undead, Aero-Girl = The Adventures of Aero-Girl, Zoe Dare vs. the Disasteroid); renamed to catalog series names",
+  "source": "metron-api",
+  "addedCount": 15,
+  "byPublisher": {
+    "Action Lab Comics": 15
+  },
+  "rows": [
+    [
+      "actl-herald-lovecraft-and-tesla-2014-12",
+      "Herald: Lovecraft & Tesla",
+      "12",
+      "Action Lab Comics",
+      "2019-10-01",
+      "",
+      "",
+      "Herald: Lovecraft & Tesla #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-16",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/78b071a15f694241aca8d0dfaaae3768.jpg"
+      }
+    ],
+    [
+      "actl-herald-lovecraft-and-tesla-2014-11",
+      "Herald: Lovecraft & Tesla",
+      "11",
+      "Action Lab Comics",
+      "2019-09-01",
+      "",
+      "",
+      "Herald: Lovecraft & Tesla #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/e4410a9da92149ac96d908f1824c3f33.jpg"
+      }
+    ],
+    [
+      "actl-herald-lovecraft-and-tesla-2014-10",
+      "Herald: Lovecraft & Tesla",
+      "10",
+      "Action Lab Comics",
+      "2019-08-01",
+      "",
+      "",
+      "Herald: Lovecraft & Tesla #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/1f4009711b634e788c54cded4b067534.jpg"
+      }
+    ],
+    [
+      "actl-miraculous-2016-24",
+      "Miraculous",
+      "24",
+      "Action Lab Comics",
+      "2018-04-01",
+      "",
+      "",
+      "Miraculous #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-04-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/d78eb29e9dfc4b97812bb3539c8aa09b.jpg"
+      }
+    ],
+    [
+      "actl-miraculous-2016-23",
+      "Miraculous",
+      "23",
+      "Action Lab Comics",
+      "2018-03-01",
+      "",
+      "",
+      "Miraculous #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-03-07",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/721ac8ee24ce49d3b3e1a24a7eb7a832.jpg"
+      }
+    ],
+    [
+      "actl-miraculous-2016-22",
+      "Miraculous",
+      "22",
+      "Action Lab Comics",
+      "2018-02-01",
+      "",
+      "",
+      "Miraculous #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-02-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/99a86a4a61e0449f84e5a542457e898f.jpg"
+      }
+    ],
+    [
+      "actl-action-lab-dog-of-wonder-2016-8",
+      "Action Lab: Dog of Wonder (2016)",
+      "8",
+      "Action Lab Comics",
+      "2017-08-01",
+      "",
+      "",
+      "Action Lab: Dog of Wonder (2016) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-08-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/123a70058a4f496191fdf5dcfd1b6826.jpg"
+      }
+    ],
+    [
+      "actl-tomboy-2015-12",
+      "Tomboy",
+      "12",
+      "Action Lab Comics",
+      "2017-07-01",
+      "",
+      "",
+      "Tomboy #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-07-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/24/4b4e0a7d967145c0bb776e2e6383b8e5.jpg"
+      }
+    ],
+    [
+      "actl-action-lab-dog-of-wonder-2016-7",
+      "Action Lab: Dog of Wonder (2016)",
+      "7",
+      "Action Lab Comics",
+      "2017-05-01",
+      "",
+      "",
+      "Action Lab: Dog of Wonder (2016) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-05-10",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/30b3fe60f1e340d4b8ac6d598d91ab3f.jpg"
+      }
+    ],
+    [
+      "actl-the-adventures-of-miru-2016-4",
+      "The Adventures of Miru",
+      "4",
+      "Action Lab Comics",
+      "2017-01-01",
+      "",
+      "",
+      "The Adventures of Miru #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-01-11",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/dc8f47f4a6594b16b1bd70d281034b3f.jpg"
+      }
+    ],
+    [
+      "actl-the-adventures-of-miru-2016-3",
+      "The Adventures of Miru",
+      "3",
+      "Action Lab Comics",
+      "2016-11-01",
+      "",
+      "",
+      "The Adventures of Miru #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-09",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/2e3fc8f7ad5a4bb5b4e95328e4924e7a.jpg"
+      }
+    ],
+    [
+      "actl-the-house-of-montresor-2014-2",
+      "House of Montresor",
+      "2",
+      "Action Lab Comics",
+      "2015-03-01",
+      "",
+      "",
+      "House of Montresor #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-03-11",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/f04b53ae2dac4c6b827cce28e9a96f49.jpg"
+      }
+    ],
+    [
+      "actl-fight-like-a-girl-2014-3",
+      "Fight Like a Girl",
+      "3",
+      "Action Lab Comics",
+      "2014-12-01",
+      "",
+      "",
+      "Fight Like a Girl #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-18",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/43d650bf119241bf9a495ae9d684409e.jpg"
+      }
+    ],
+    [
+      "actl-the-house-of-montresor-2014-1",
+      "House of Montresor",
+      "1",
+      "Action Lab Comics",
+      "2014-11-01",
+      "",
+      "",
+      "House of Montresor #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-19",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/20/aa68f139d1eb4d1f93e375e9977eb920.jpg"
+      }
+    ],
+    [
+      "actl-zombie-tramp-2014-0",
+      "Zombie Tramp (2014)",
+      "0",
+      "Action Lab Comics",
+      "2014-05-01",
+      "",
+      "",
+      "Zombie Tramp (2014) #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/08/ZT001.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
