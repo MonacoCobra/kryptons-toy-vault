@@ -1,0 +1,126 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T15:31:07Z",
+  "added": 16,
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "notes": "BBTS New AF p1-p2 (200) and EE newly-added p1-p4 plus EE Hot Off The Truck p1-p3 rendered with headless Chrome (direct curl 403 Cloudflare). Shopify Super7/Boss Fight/Good Smile products.json via curl (250 each). Compared with 2026-12-10 listing snapshots. New BBTS AF: 11 listings (2 Nendoroids skipped as non-AF; 4 JoJo Chozokado reissues skipped as equivalent to 12-10 GSC rows). New EE newly-added AF: Black Series sets, Civil War ML Mark 46, JoJo reissues (dupes), Nendoroids skipped. EE Hot Off The Truck AF not in earlier snapshots checked against catalog: SportsPicks MLB/NBA Wave 1, NECA 1:4 Michelangelo, Burster/Spitter set, TVC Mandalorian & Grogu Deluxe, Orlok B&W, Casey Jones B&W added; others already cataloged. Super7 new products were Holideal bundles with no SKU (Mandora; TMNT Mutagen Ooze 4-pack already cataloged) - skipped. Good Smile new products were Nendoroids/plush/statues/accessories - skipped. Live overlay skipped (DATABASE_URL unset); no Build Publish.",
+  "oneshotBefore": 37126,
+  "oneshotAfter": 37142,
+  "bbts_added": 3,
+  "ee_added": 13,
+  "shopify_added": 0,
+  "samples": [
+    {
+      "sku": "BBTS-204968",
+      "name": "Acid Rain World: Project Blackbox PBB-AR017 Aspisframe Draevor AF-R2s 1/18 Scale Action Figure",
+      "id": "afmon-acidrain-acid-rain-world-project-blackbox-pbb-ar017-aspisframe-draevor-af-r2s-1-bbts-204968",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-204967",
+      "name": "Acid Rain World: Project Blackbox PBB-AR016 Aspisframe Varken AF-C1s (Random Camouflage Pattern) 1/18 Scale Action Figure",
+      "id": "afmon-acidrain-acid-rain-world-project-blackbox-pbb-ar016-aspisframe-varken-af-c1s-ran-bbts-204967",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-203497",
+      "name": "DC Comics Amazing Yamaguchi Revoltech NR158 Cyborg Superman Action Figure",
+      "id": "afmon-kaiyodo-dc-comics-amazing-yamaguchi-revoltech-nr158-cyborg-superman-action-figur-bbts-203497",
+      "source": "bbts"
+    },
+    {
+      "sku": "HSG3196",
+      "name": "Star Wars The Black Series Mission Vao & Carth Onasi 6-Inch Action Figures",
+      "id": "afmon-hasbro-star-wars-the-black-series-mission-vao-carth-onasi-6-inch-action-figures-hsg3196",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG3277",
+      "name": "Star Wars The Black Series The Mandalorian and Mercenary Guard Droid & STAP 6-Inch Action Figures",
+      "id": "afmon-hasbro-star-wars-the-black-series-the-mandalorian-and-mercenary-guard-droid-stap-6-i-hsg3277",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG2546",
+      "name": "Star Wars The Black Series ARC Trooper & Commando Droid 6-Inch Action Figures",
+      "id": "afmon-hasbro-star-wars-the-black-series-arc-trooper-commando-droid-6-inch-action-figures-hsg2546",
+      "source": "ee"
+    },
+    {
+      "sku": "HSF6517",
+      "name": "Captain America: Civil War Marvel Legends Iron Man Mark 46 6-Inch Action Figure",
+      "id": "afmon-hasbro-captain-america-civil-war-marvel-legends-iron-man-mark-46-6-inch-action-figur-hsf6517",
+      "source": "ee"
+    },
+    {
+      "sku": "MF11741",
+      "name": "MLB McFarlane SportsPicks Wave 1 Los Angeles Dodgers Shohei Ohtani 6-Inch Action Figure",
+      "id": "afmon-mcfarlane-mlb-mcfarlane-sportspicks-wave-1-los-angeles-dodgers-shohei-ohtani-6-inch-mf11741",
+      "source": "ee"
+    },
+    {
+      "sku": "MF11742",
+      "name": "MLB McFarlane SportsPicks Wave 1 New York Yankees Aaron Judge 6-Inch Action Figure",
+      "id": "afmon-mcfarlane-mlb-mcfarlane-sportspicks-wave-1-new-york-yankees-aaron-judge-6-inch-actio-mf11742",
+      "source": "ee"
+    },
+    {
+      "sku": "MF11747",
+      "name": "MLB McFarlane SportsPicks Wave 1 New York Mets Francisco Lindor 6-Inch Action Figure",
+      "id": "afmon-mcfarlane-mlb-mcfarlane-sportspicks-wave-1-new-york-mets-francisco-lindor-6-inch-act-mf11747",
+      "source": "ee"
+    },
+    {
+      "sku": "MF10556",
+      "name": "NBA McFarlane SportsPicks Wave 1 Toronto Raptors Brandon Ingram 6-Inch Action Figure",
+      "id": "afmon-mcfarlane-nba-mcfarlane-sportspicks-wave-1-toronto-raptors-brandon-ingram-6-inch-act-mf10556",
+      "source": "ee"
+    },
+    {
+      "sku": "NC54054",
+      "name": "Teenage Mutant Ninja Turtles Movie 1990 Michelangelo 1:4 Scale Action Figure",
+      "id": "afmon-neca-teenage-mutant-ninja-turtles-movie-1990-michelangelo-1-4-scale-action-figure-nc54054",
+      "source": "ee"
+    },
+    {
+      "sku": "NC51724AA",
+      "name": "Aliens: Fireteam Elite Burster and Spitter Alien 7-Inch Scale Action Figure Series 2 Set of 2",
+      "id": "afmon-neca-aliens-fireteam-elite-burster-and-spitter-alien-7-inch-scale-action-figure-se-nc51724aa",
+      "source": "ee"
+    },
+    {
+      "sku": "HSG2532",
+      "name": "Star Wars The Vintage Collection The Mandalorian & Grogu Deluxe 3 3/4-Inch Action Figure",
+      "id": "afmon-hasbro-star-wars-the-vintage-collection-the-mandalorian-grogu-deluxe-3-3-4-inch-acti-hsg2532",
+      "source": "ee"
+    },
+    {
+      "sku": "NC06102",
+      "name": "Nosferatu Ultimate Count Orlok Black & White 7-Inch Scale Action Figure",
+      "id": "afmon-neca-nosferatu-ultimate-count-orlok-black-white-7-inch-scale-action-figure-nc06102",
+      "source": "ee"
+    },
+    {
+      "sku": "NC54387",
+      "name": "Teenage Mutant Ninja Turtles Mirage Comics Casey Jones Black & White Variant 7-Inch Scale Action Figure",
+      "id": "afmon-neca-teenage-mutant-ninja-turtles-mirage-comics-casey-jones-black-white-variant-7-in-nc54387",
+      "source": "ee"
+    }
+  ],
+  "skippedEquivalent": [
+    "JoJo's Bizarre Adventure: Stone Ocean Chozokado Jolyne Cujoh (Rerelease) (BBTS 204889 / EE MST86861) = afmon-figma-...-4570245868612",
+    "JoJo's Bizarre Adventure: Stone Ocean Chozokado Stone Free (Rerelease) (BBTS 204890 / EE MST86862) = afmon-figma-...-4570245868629",
+    "JoJo's Bizarre Adventure: Stone Ocean Chozokado Enrico Pucci (Rerelease) (BBTS 204891 / EE MST86863) = afmon-figma-...-4570245868636",
+    "JoJo's Bizarre Adventure: Stone Ocean Chozokado Whitesnake (Rerelease) (BBTS 204892 / EE MST86864) = afmon-figma-...-4570245868643",
+    "EE Hot Off The Truck AF already cataloged: MF17809 Darkseid vs Orion, SUP84870 Mako (Hybrid), SUP81962 Mumm-Ra (Old Man), MF18219 Batman Red Santa (alias), MF12854 CoD Ghost, HSG0629 Extremis & Mandarin, HSG2367 Blade, HSG1065 Classified Zandar, HSG2193 SS86 Cyclonus, HSG0566 SS Transformers One Starscream, MF11831 MK Klassic Jax, NC30625 Flasher, NC45429 Blood Pennywise, NC51589 Stone Heart, NC41604 Hitchhiker, NC14905 Mummy Eddie, HSG3135 Mother Talzin, HSG2096 Sentinels, HSG2363 Polaris, BLFBAS65043 SS Goku reissue, BLFBAS65145/BLFBAS64051 Chainsaw Man SHF, DC253696 Composite Superman",
+    "Super7 Holideal bundles without SKU: ThunderCats ULTIMATES! Mandora - Holideal (existing Mandora rows), TMNT ReAction+ Mutagen Ooze Turtles 4-Pack Glow Holideal (OR-TMNT-12932)"
+  ],
+  "skippedNonAF": [
+    "BBTS 204883/204882 Great Ace Attorney Nendoroids",
+    "EE nendoroids MST59337/MST59056",
+    "statues, plush, keychains, model kits, props on EE listings",
+    "Good Smile new products (Nendoroid, plush, POP UP PARADE, accessories)"
+  ]
+}
