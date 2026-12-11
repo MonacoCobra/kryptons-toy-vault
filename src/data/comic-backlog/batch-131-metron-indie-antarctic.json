@@ -1,13 +1,13 @@
 {
   "id": "batch-131-metron-indie-antarctic",
-  "title": "Metron indie expansion: Antarctic Press (all years) - QUEUED, eyeball before inject",
+  "title": "Metron indie expansion: Antarctic Press (all years) - hand-checked 2026-12-11",
   "created": "2026-12-10",
-  "status": "queued",
-  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=9; second-pass loose-name recheck dropped 7; [nn] one-shot/manual recheck dropped 18",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=9; second-pass loose-name recheck dropped 7; [nn] one-shot/manual recheck dropped 18; 2026-12-11 hand-check dropped 70 (Exciting Comics x60 legacy numbering, Blade Bunny V2 x9, Coaraptor #5), held 7, renamed to catalog series names",
   "source": "metron-api",
-  "addedCount": 185,
+  "addedCount": 108,
   "byPublisher": {
-    "Antarctic Press": 185
+    "Antarctic Press": 108
   },
   "rows": [
     [
@@ -145,13 +145,13 @@
     ],
     [
       "antp-furrlough-2024-203",
-      "Furrlough",
+      "Furrlough (2024)",
       "203",
       "Antarctic Press",
       "2026-06-01",
       "",
       "",
-      "Furrlough #203",
+      "Furrlough (2024) #203",
       3.99,
       "single",
       0.55,
@@ -163,33 +163,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-60",
-      "Exciting Comics (2019)",
-      "60",
-      "Antarctic Press",
-      "2026-06-01",
-      "",
-      "",
-      "Exciting Comics (2019) #60",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2026-06-10",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/58a28733f54f43c4ad73f49e73abed3c.jpg"
-      }
-    ],
-    [
       "antp-furrlough-2024-202",
-      "Furrlough",
+      "Furrlough (2024)",
       "202",
       "Antarctic Press",
       "2026-04-01",
       "",
       "",
-      "Furrlough #202",
+      "Furrlough (2024) #202",
       3.99,
       "single",
       0.55,
@@ -201,52 +182,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-58",
-      "Exciting Comics (2019)",
-      "58",
-      "Antarctic Press",
-      "2026-04-01",
-      "",
-      "",
-      "Exciting Comics (2019) #58",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2026-04-22",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/dd114fe61db74594a437c6530b6786c8.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-59",
-      "Exciting Comics (2019)",
-      "59",
-      "Antarctic Press",
-      "2026-04-01",
-      "",
-      "",
-      "Exciting Comics (2019) #59",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2026-05-13",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/895ca4161aaf406ab1adfdb355248a2b.jpg"
-      }
-    ],
-    [
       "antp-furrlough-2024-201",
-      "Furrlough",
+      "Furrlough (2024)",
       "201",
       "Antarctic Press",
       "2026-03-01",
       "",
       "",
-      "Furrlough #201",
+      "Furrlough (2024) #201",
       3.99,
       "single",
       0.55,
@@ -255,44 +198,6 @@
       {
         "streetDate": "2026-03-11",
         "cover": "https://static.metron.cloud/media/issue/2026/06/29/851f036c93054a329d9a5e3897a4489e.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-57",
-      "Exciting Comics (2019)",
-      "57",
-      "Antarctic Press",
-      "2026-03-01",
-      "",
-      "",
-      "Exciting Comics (2019) #57",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2026-03-25",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/7cf59fd057884e88ad659c0e4df43ca9.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-56",
-      "Exciting Comics (2019)",
-      "56",
-      "Antarctic Press",
-      "2026-02-01",
-      "",
-      "",
-      "Exciting Comics (2019) #56",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2026-02-11",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/a86dccf0904c4a3994014000dc7cf099.jpg"
       }
     ],
     [
@@ -315,33 +220,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-55",
-      "Exciting Comics (2019)",
-      "55",
-      "Antarctic Press",
-      "2026-01-01",
-      "",
-      "",
-      "Exciting Comics (2019) #55",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2026-02-04",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/b52882313c914236850fad543ea50934.jpg"
-      }
-    ],
-    [
       "antp-furrlough-2024-200",
-      "Furrlough",
+      "Furrlough (2024)",
       "200",
       "Antarctic Press",
       "2025-11-01",
       "",
       "",
-      "Furrlough #200",
+      "Furrlough (2024) #200",
       3.99,
       "single",
       0.55,
@@ -350,25 +236,6 @@
       {
         "streetDate": "2026-02-25",
         "cover": "https://static.metron.cloud/media/issue/2026/06/29/21fcf76f81db444d9e45d7e35f786bbc.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-54",
-      "Exciting Comics (2019)",
-      "54",
-      "Antarctic Press",
-      "2025-11-01",
-      "",
-      "",
-      "Exciting Comics (2019) #54",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2026-01-28",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/f5b08c734aca4e1db0dad02728218f1e.jpg"
       }
     ],
     [
@@ -388,25 +255,6 @@
       {
         "streetDate": "2026-01-07",
         "cover": "https://static.metron.cloud/media/issue/2026/12/03/cc0c552b915c4e639f1e27dafbf00058.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-53",
-      "Exciting Comics (2019)",
-      "53",
-      "Antarctic Press",
-      "2025-09-01",
-      "",
-      "",
-      "Exciting Comics (2019) #53",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2025-09-24",
-        "cover": "https://static.metron.cloud/media/issue/2026/12/10/bdd7fd2e8b084ebbb6b2d1956a56043c.jpg"
       }
     ],
     [
@@ -449,13 +297,13 @@
     ],
     [
       "antp-tifanny-charlotte-on-another-world-2025-2",
-      "Tifanny & Charlotte On Another World",
+      "Tiffany & Charlotte: On Another World",
       "2",
       "Antarctic Press",
       "2025-06-01",
       "",
       "",
-      "Tifanny & Charlotte On Another World #2",
+      "Tiffany & Charlotte: On Another World #2",
       3.99,
       "single",
       0.55,
@@ -468,13 +316,13 @@
     ],
     [
       "antp-furrlough-2024-199",
-      "Furrlough",
+      "Furrlough (2024)",
       "199",
       "Antarctic Press",
       "2025-06-01",
       "",
       "",
-      "Furrlough #199",
+      "Furrlough (2024) #199",
       3.99,
       "single",
       0.55,
@@ -486,33 +334,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-52",
-      "Exciting Comics (2019)",
-      "52",
-      "Antarctic Press",
-      "2025-05-01",
-      "",
-      "",
-      "Exciting Comics (2019) #52",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2025-05-28",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/b5e829a0669245c79581eadd869610ac.jpg"
-      }
-    ],
-    [
       "antp-tifanny-charlotte-on-another-world-2025-1",
-      "Tifanny & Charlotte On Another World",
+      "Tiffany & Charlotte: On Another World",
       "1",
       "Antarctic Press",
       "2025-04-01",
       "",
       "",
-      "Tifanny & Charlotte On Another World #1",
+      "Tiffany & Charlotte: On Another World #1",
       3.99,
       "single",
       0.8,
@@ -524,33 +353,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-51",
-      "Exciting Comics (2019)",
-      "51",
-      "Antarctic Press",
-      "2025-04-01",
-      "",
-      "",
-      "Exciting Comics (2019) #51",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2025-04-09",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/96a34e23274a40688fe3772a5c7558c0.jpg"
-      }
-    ],
-    [
       "antp-critter-2024-8",
-      "Critter (2024)",
+      "Critter",
       "8",
       "Antarctic Press",
       "2025-04-01",
       "",
       "",
-      "Critter (2024) #8",
+      "Critter #8",
       3.99,
       "single",
       0.55,
@@ -562,33 +372,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-50",
-      "Exciting Comics (2019)",
-      "50",
-      "Antarctic Press",
-      "2025-03-01",
-      "",
-      "",
-      "Exciting Comics (2019) #50",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2025-03-19",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/0fe16afff0184107a8126736c03b46f2.jpg"
-      }
-    ],
-    [
       "antp-critter-2024-7",
-      "Critter (2024)",
+      "Critter",
       "7",
       "Antarctic Press",
       "2025-03-01",
       "",
       "",
-      "Critter (2024) #7",
+      "Critter #7",
       3.99,
       "single",
       0.55,
@@ -601,13 +392,13 @@
     ],
     [
       "antp-yor-the-hunter-from-the-future-2024-4",
-      "Yor: The Hunter From the Future",
+      "Yor: The Hunter from the Future",
       "4",
       "Antarctic Press",
       "2025-01-01",
       "",
       "",
-      "Yor: The Hunter From the Future #4",
+      "Yor: The Hunter from the Future #4",
       3.99,
       "single",
       0.55,
@@ -616,25 +407,6 @@
       {
         "streetDate": "2025-02-19",
         "cover": "https://static.metron.cloud/media/issue/2025/04/04/Cover_a_pI5seY8.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-49",
-      "Exciting Comics (2019)",
-      "49",
-      "Antarctic Press",
-      "2025-01-01",
-      "",
-      "",
-      "Exciting Comics (2019) #49",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2025-01-29",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/28bca446b30c4fb7bd7104bee0708347.jpg"
       }
     ],
     [
@@ -657,25 +429,6 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-48",
-      "Exciting Comics (2019)",
-      "48",
-      "Antarctic Press",
-      "2024-11-01",
-      "",
-      "",
-      "Exciting Comics (2019) #48",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-12-11",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/1fa69eadb2984cd1817a5c5db4129aa7.jpg"
-      }
-    ],
-    [
       "antp-wicked-witches-2024-1",
       "Wicked Witches",
       "1",
@@ -695,71 +448,14 @@
       }
     ],
     [
-      "antp-valkyrie-saviors-key-of-storms-2023-2",
-      "Valkyrie Saviors: Key of Storms",
-      "2",
-      "Antarctic Press",
-      "2024-09-01",
-      "",
-      "",
-      "Valkyrie Saviors: Key of Storms #2",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-09-25",
-        "cover": "https://static.metron.cloud/media/issue/2025/04/04/2b6f28d2ba72451fbd6da61c62658cdc.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-47",
-      "Exciting Comics (2019)",
-      "47",
-      "Antarctic Press",
-      "2024-09-01",
-      "",
-      "",
-      "Exciting Comics (2019) #47",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-10-02",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/b1ff8a8b42494433a2f01bc17d5a4087.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-46",
-      "Exciting Comics (2019)",
-      "46",
-      "Antarctic Press",
-      "2024-08-01",
-      "",
-      "",
-      "Exciting Comics (2019) #46",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-09-18",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/ee8fa5c1a39148288c09f27313ab7bff.jpg"
-      }
-    ],
-    [
       "antp-critter-2024-4",
-      "Critter (2024)",
+      "Critter",
       "4",
       "Antarctic Press",
       "2024-08-01",
       "",
       "",
-      "Critter (2024) #4",
+      "Critter #4",
       3.99,
       "single",
       0.55,
@@ -772,13 +468,13 @@
     ],
     [
       "antp-nyobi-outbreak-2024-2",
-      "Nyobi Outbreak",
+      "Nyobi: Outbreak",
       "2",
       "Antarctic Press",
       "2024-07-01",
       "",
       "",
-      "Nyobi Outbreak #2",
+      "Nyobi: Outbreak #2",
       3.99,
       "single",
       0.55,
@@ -790,33 +486,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-45",
-      "Exciting Comics (2019)",
-      "45",
-      "Antarctic Press",
-      "2024-07-01",
-      "",
-      "",
-      "Exciting Comics (2019) #45",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-07-24",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/27ebe221033741ad9a399cf8d986c9a4.jpg"
-      }
-    ],
-    [
       "antp-critter-2024-3",
-      "Critter (2024)",
+      "Critter",
       "3",
       "Antarctic Press",
       "2024-06-01",
       "",
       "",
-      "Critter (2024) #3",
+      "Critter #3",
       3.99,
       "single",
       0.55,
@@ -829,13 +506,13 @@
     ],
     [
       "antp-nyobi-outbreak-2024-1",
-      "Nyobi Outbreak",
+      "Nyobi: Outbreak",
       "1",
       "Antarctic Press",
       "2024-05-01",
       "",
       "",
-      "Nyobi Outbreak #1",
+      "Nyobi: Outbreak #1",
       3.99,
       "single",
       0.8,
@@ -847,33 +524,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-44",
-      "Exciting Comics",
-      "44",
-      "Antarctic Press",
-      "2024-05-01",
-      "",
-      "",
-      "Exciting Comics #44",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-05-29",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/ec3246cda126414e9bbcd54610878c8a.jpg"
-      }
-    ],
-    [
       "antp-critter-2024-2",
-      "Critter (2024)",
+      "Critter",
       "2",
       "Antarctic Press",
       "2024-04-01",
       "",
       "",
-      "Critter (2024) #2",
+      "Critter #2",
       3.99,
       "single",
       0.55,
@@ -904,25 +562,6 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-43",
-      "Exciting Comics (2019)",
-      "43",
-      "Antarctic Press",
-      "2024-03-01",
-      "",
-      "",
-      "Exciting Comics (2019) #43",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-03-27",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/ee69f665e0dd4dea9f9842d5f97f9596.jpg"
-      }
-    ],
-    [
       "antp-penguina-blackfoot-2024-1",
       "Penguina Blackfoot",
       "1",
@@ -939,25 +578,6 @@
       {
         "streetDate": "2024-02-07",
         "cover": "https://static.metron.cloud/media/issue/2025/03/23/Cover-A_Z1DRxJA.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-42",
-      "Exciting Comics (2019)",
-      "42",
-      "Antarctic Press",
-      "2024-01-01",
-      "",
-      "",
-      "Exciting Comics (2019) #42",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-02-21",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/4493c042b3a243b1873810e31386fc24.jpg"
       }
     ],
     [
@@ -998,62 +618,6 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-41",
-      "Exciting Comics (2019)",
-      "41",
-      "Antarctic Press",
-      "2023-11-01",
-      "",
-      "",
-      "Exciting Comics (2019) #41",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2024-02-07",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/d4db361cab1c4983bf8054822e22c4bc.jpg"
-      }
-    ],
-    [
-      "antp-tomorrow-girl-the-early-years-2023-3",
-      "Tomorrow Girl: The Early Years",
-      "3",
-      "Antarctic Press",
-      "2023-10-01",
-      "",
-      "",
-      "Tomorrow Girl: The Early Years #3",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "cover": "https://static.metron.cloud/media/issue/2025/04/04/33ac2a2d3de54cf497cd4360b0e07699.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-40",
-      "Exciting Comics (2019)",
-      "40",
-      "Antarctic Press",
-      "2023-10-01",
-      "",
-      "",
-      "Exciting Comics (2019) #40",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-11-29",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/398b6f1c6bb34d76b3160687ccd5333a.jpg"
-      }
-    ],
-    [
       "antp-tomorrow-girl-2023-3",
       "Tomorrow Girl",
       "3",
@@ -1070,232 +634,6 @@
       {
         "streetDate": "2023-10-25",
         "cover": "https://static.metron.cloud/media/issue/2025/04/02/c3b0ae5586a54a1481d4d7f076bb24d4.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-39",
-      "Exciting Comics (2019)",
-      "39",
-      "Antarctic Press",
-      "2023-09-01",
-      "",
-      "",
-      "Exciting Comics (2019) #39",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-09-20",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/ec377977bdf640db9e8797b3cd6aa263.jpg"
-      }
-    ],
-    [
-      "antp-tomorrow-girl-the-early-years-2023-2",
-      "Tomorrow Girl: The Early Years",
-      "2",
-      "Antarctic Press",
-      "2023-08-01",
-      "",
-      "",
-      "Tomorrow Girl: The Early Years #2",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "cover": "https://static.metron.cloud/media/issue/2025/04/04/480fcf5046e74b628c6af147b49196b0.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-38",
-      "Exciting Comics (2019)",
-      "38",
-      "Antarctic Press",
-      "2023-08-01",
-      "",
-      "",
-      "Exciting Comics (2019) #38",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-08-30",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/3683e3e8499d4ea59d3ee633cd936953.jpg"
-      }
-    ],
-    [
-      "antp-tomorrow-girl-the-early-years-2023-1",
-      "Tomorrow Girl: The Early Years",
-      "1",
-      "Antarctic Press",
-      "2023-07-01",
-      "",
-      "",
-      "Tomorrow Girl: The Early Years #1",
-      3.99,
-      "single",
-      0.8,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "cover": "https://static.metron.cloud/media/issue/2025/04/04/48f26c1a32d9449a9a8ca546269f70be.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-37",
-      "Exciting Comics (2019)",
-      "37",
-      "Antarctic Press",
-      "2023-07-01",
-      "",
-      "",
-      "Exciting Comics (2019) #37",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-07-26",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/89438d248f4947e9a89d87832373ebb8.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-36",
-      "Exciting Comics (2019)",
-      "36",
-      "Antarctic Press",
-      "2023-05-01",
-      "",
-      "",
-      "Exciting Comics (2019) #36",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-07-12",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/626f0c4220da47279e626b69749dfbf1.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-35",
-      "Exciting Comics (2019)",
-      "35",
-      "Antarctic Press",
-      "2023-04-01",
-      "",
-      "",
-      "Exciting Comics (2019) #35",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-06-21",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/acecc2704e9d4a039e7faa9d1cb8d730.jpg"
-      }
-    ],
-    [
-      "antp-coaraptor-kaiju-of-the-wind-2020-5",
-      "Coaraptor: Kaiju of the Wind",
-      "5",
-      "Antarctic Press",
-      "2023-04-01",
-      "",
-      "",
-      "Coaraptor: Kaiju of the Wind #5",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-04-12",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/27/Cover-A_rNaki8l.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-34",
-      "Exciting Comics (2019)",
-      "34",
-      "Antarctic Press",
-      "2023-03-01",
-      "",
-      "",
-      "Exciting Comics (2019) #34",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-05-17",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/936bd9078acd4a3ba1f81e3f89d47bd9.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-33",
-      "Exciting Comics (2019)",
-      "33",
-      "Antarctic Press",
-      "2023-02-01",
-      "",
-      "",
-      "Exciting Comics (2019) #33",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-04-26",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/3c3c7ef6a5fe42a2b7ef09f6d810ebc4.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-32",
-      "Exciting Comics (2019)",
-      "32",
-      "Antarctic Press",
-      "2023-01-01",
-      "",
-      "",
-      "Exciting Comics (2019) #32",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-03-22",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/24949f0c8ec14b08a9f2761c3e83637c.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-31",
-      "Exciting Comics (2019)",
-      "31",
-      "Antarctic Press",
-      "2022-12-01",
-      "",
-      "",
-      "Exciting Comics (2019) #31",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-03-01",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/283d343fe3c1438bb3782ecaec627765.jpg"
       }
     ],
     [
@@ -1318,25 +656,6 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-30",
-      "Exciting Comics",
-      "30",
-      "Antarctic Press",
-      "2022-11-01",
-      "",
-      "",
-      "Exciting Comics #30",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-02-15",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/08c57963c2ea4d9db0c5debf31bfa429.jpg"
-      }
-    ],
-    [
       "antp-gold-digger-1999-293",
       "Gold Digger",
       "293",
@@ -1353,253 +672,6 @@
       {
         "streetDate": "2022-10-19",
         "cover": "https://static.metron.cloud/media/issue/2025/02/04/1576ace9aadb41ed9b1c2ecec502bc3b.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-29",
-      "Exciting Comics",
-      "29",
-      "Antarctic Press",
-      "2022-10-01",
-      "",
-      "",
-      "Exciting Comics #29",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2023-01-11",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/17452ed788e749c9a8a6c47e4da59c13.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-28",
-      "Exciting Comics (2019)",
-      "28",
-      "Antarctic Press",
-      "2022-09-01",
-      "",
-      "",
-      "Exciting Comics (2019) #28",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-12-28",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/29a3076bd9ad412fa6df9159ed5148f5.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-27",
-      "Exciting Comics",
-      "27",
-      "Antarctic Press",
-      "2022-08-01",
-      "",
-      "",
-      "Exciting Comics #27",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-11-02",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/f011f774c2a040d7be94ec32c0b28689.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-26",
-      "Exciting Comics",
-      "26",
-      "Antarctic Press",
-      "2022-07-01",
-      "",
-      "",
-      "Exciting Comics #26",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-10-19",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/dac3092bcb8a4303bc88d3b851a8973a.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-25",
-      "Exciting Comics",
-      "25",
-      "Antarctic Press",
-      "2022-06-01",
-      "",
-      "",
-      "Exciting Comics #25",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-10-19",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/d07131ec0c934bf792ad224b046ef911.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-24",
-      "Exciting Comics",
-      "24",
-      "Antarctic Press",
-      "2022-05-01",
-      "",
-      "",
-      "Exciting Comics #24",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-10-12",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/4f775befc3194592bfb00372a9f60bec.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-23",
-      "Exciting Comics",
-      "23",
-      "Antarctic Press",
-      "2022-04-01",
-      "",
-      "",
-      "Exciting Comics #23",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-08-03",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/8c76840677874280b378106989857527.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-22",
-      "Exciting Comics",
-      "22",
-      "Antarctic Press",
-      "2022-03-01",
-      "",
-      "",
-      "Exciting Comics #22",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-07-20",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/3e2490136bbb4512903f182d17655267.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-20",
-      "Exciting Comics",
-      "20",
-      "Antarctic Press",
-      "2022-02-01",
-      "",
-      "",
-      "Exciting Comics #20",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-05-25",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/7523d30bb9fa4fc3919baa7f150cf761.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-21",
-      "Exciting Comics",
-      "21",
-      "Antarctic Press",
-      "2022-02-01",
-      "",
-      "",
-      "Exciting Comics #21",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-07-13",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/bfddc30f7b5943a79ee28f90d96ad6fc.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-17",
-      "Exciting Comics",
-      "17",
-      "Antarctic Press",
-      "2021-12-01",
-      "",
-      "",
-      "Exciting Comics #17",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-12-29",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/307840b6cbe54e419715c5fab8d88c3a.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-19",
-      "Exciting Comics",
-      "19",
-      "Antarctic Press",
-      "2021-12-01",
-      "",
-      "",
-      "Exciting Comics #19",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-03-16",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/27a98da13feb4681a5f0408abe48ca18.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-18",
-      "Exciting Comics",
-      "18",
-      "Antarctic Press",
-      "2021-11-01",
-      "",
-      "",
-      "Exciting Comics #18",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2022-03-02",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/1b108f6da00b438e80b7018ff070135f.jpg"
       }
     ],
     [
@@ -1622,33 +694,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-16",
-      "Exciting Comics",
-      "16",
-      "Antarctic Press",
-      "2021-09-01",
-      "",
-      "",
-      "Exciting Comics #16",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-10-27",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/ea017fff38874df9bfcfcd243cca1567.jpg"
-      }
-    ],
-    [
       "antp-coaraptor-kaiju-of-the-wind-2020-4",
-      "Coaraptor: Kaiju of the Wind",
+      "Coaraptor",
       "4",
       "Antarctic Press",
       "2021-09-01",
       "",
       "",
-      "Coaraptor: Kaiju of the Wind #4",
+      "Coaraptor #4",
       3.99,
       "single",
       0.55,
@@ -1657,25 +710,6 @@
       {
         "streetDate": "2021-09-22",
         "cover": "https://static.metron.cloud/media/issue/2025/02/27/Cover-A_7JWLHTR.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-15",
-      "Exciting Comics",
-      "15",
-      "Antarctic Press",
-      "2021-08-01",
-      "",
-      "",
-      "Exciting Comics #15",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-11-03",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/f7db2d55bfa744d58d5867aeaf84863a.jpg"
       }
     ],
     [
@@ -1698,25 +732,6 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-14",
-      "Exciting Comics",
-      "14",
-      "Antarctic Press",
-      "2021-07-01",
-      "",
-      "",
-      "Exciting Comics #14",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-09-01",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/314c0004484940e7ae392e237a5c2c87.jpg"
-      }
-    ],
-    [
       "antp-death-by-life-2021-6",
       "Death by Life",
       "6",
@@ -1733,44 +748,6 @@
       {
         "streetDate": "2021-09-29",
         "cover": "https://static.metron.cloud/media/issue/2025/02/27/Cover-A_Ij6A7xE.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-13",
-      "Exciting Comics",
-      "13",
-      "Antarctic Press",
-      "2021-06-01",
-      "",
-      "",
-      "Exciting Comics #13",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-08-18",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/09633a96217649c9814dc47c36913499.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-12",
-      "Exciting Comics",
-      "12",
-      "Antarctic Press",
-      "2021-05-01",
-      "",
-      "",
-      "Exciting Comics #12",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-07-28",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/6a1494b48f2045abb822b7110320f782.jpg"
       }
     ],
     [
@@ -1794,13 +771,13 @@
     ],
     [
       "antp-punchline-2018-12",
-      "PunchLine",
+      "Punchline",
       "12",
       "Antarctic Press",
       "2021-03-01",
       "",
       "",
-      "PunchLine #12",
+      "Punchline #12",
       3.99,
       "single",
       0.55,
@@ -1831,52 +808,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-10",
-      "Exciting Comics",
-      "10",
-      "Antarctic Press",
-      "2021-03-01",
-      "",
-      "",
-      "Exciting Comics #10",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-04-21",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/b68793165d1f45e0afd57b36bac9ecb1.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-11",
-      "Exciting Comics",
-      "11",
-      "Antarctic Press",
-      "2021-03-01",
-      "",
-      "",
-      "Exciting Comics #11",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-07-14",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/b30ba118f188496aaa3d5c8c408137cb.jpg"
-      }
-    ],
-    [
       "antp-coaraptor-kaiju-of-the-wind-2020-3",
-      "Coaraptor: Kaiju of the Wind",
+      "Coaraptor",
       "3",
       "Antarctic Press",
       "2021-03-01",
       "",
       "",
-      "Coaraptor: Kaiju of the Wind #3",
+      "Coaraptor #3",
       3.99,
       "single",
       0.55,
@@ -1885,25 +824,6 @@
       {
         "streetDate": "2021-03-31",
         "cover": "https://static.metron.cloud/media/issue/2025/02/27/Cover-A_9kN4N8n.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-9",
-      "Exciting Comics",
-      "9",
-      "Antarctic Press",
-      "2021-02-01",
-      "",
-      "",
-      "Exciting Comics #9",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-04-07",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/43f1274dda82476481fdd52712523674.jpg"
       }
     ],
     [
@@ -1945,33 +865,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-8",
-      "Exciting Comics",
-      "8",
-      "Antarctic Press",
-      "2020-12-01",
-      "",
-      "",
-      "Exciting Comics #8",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2021-03-24",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/4cb5cbe39a2543dab09a0682e78c63c8.jpg"
-      }
-    ],
-    [
       "antp-coaraptor-kaiju-of-the-wind-2020-2",
-      "Coaraptor: Kaiju of the Wind",
+      "Coaraptor",
       "2",
       "Antarctic Press",
       "2020-12-01",
       "",
       "",
-      "Coaraptor: Kaiju of the Wind #2",
+      "Coaraptor #2",
       3.99,
       "single",
       0.55,
@@ -1984,13 +885,13 @@
     ],
     [
       "antp-punchline-2018-11",
-      "PunchLine",
+      "Punchline",
       "11",
       "Antarctic Press",
       "2020-11-01",
       "",
       "",
-      "PunchLine #11",
+      "Punchline #11",
       3.99,
       "single",
       0.55,
@@ -2135,33 +1036,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-7",
-      "Exciting Comics",
-      "7",
-      "Antarctic Press",
-      "2020-04-01",
-      "",
-      "",
-      "Exciting Comics #7",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2020-07-08",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/efd4e7e1fec24f1f89af7b568d2fe0a9.jpg"
-      }
-    ],
-    [
       "antp-punchline-2018-10",
-      "PunchLine",
+      "Punchline",
       "10",
       "Antarctic Press",
       "2020-03-01",
       "",
       "",
-      "PunchLine #10",
+      "Punchline #10",
       3.99,
       "single",
       0.55,
@@ -2249,52 +1131,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-5",
-      "Exciting Comics",
-      "5",
-      "Antarctic Press",
-      "2019-12-01",
-      "",
-      "",
-      "Exciting Comics #5",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2020-02-26",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/b8998a9c4df0481db1b187122488ab4d.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-6",
-      "Exciting Comics",
-      "6",
-      "Antarctic Press",
-      "2019-12-01",
-      "",
-      "",
-      "Exciting Comics #6",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2020-05-27",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/16492255f4f449eeadf3f26c45968f2d.jpg"
-      }
-    ],
-    [
       "antp-punchline-2018-9",
-      "PunchLine",
+      "Punchline",
       "9",
       "Antarctic Press",
       "2019-11-01",
       "",
       "",
-      "PunchLine #9",
+      "Punchline #9",
       3.99,
       "single",
       0.55,
@@ -2345,13 +1189,13 @@
     ],
     [
       "antp-punchline-2018-8",
-      "PunchLine",
+      "Punchline",
       "8",
       "Antarctic Press",
       "2019-10-01",
       "",
       "",
-      "PunchLine #8",
+      "Punchline #8",
       3.99,
       "single",
       0.55,
@@ -2401,33 +1245,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-4",
-      "Exciting Comics",
-      "4",
-      "Antarctic Press",
-      "2019-08-01",
-      "",
-      "",
-      "Exciting Comics #4",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2020-01-29",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/a90ab1fac70748da8c1ec998ac9bb4b5.jpg"
-      }
-    ],
-    [
       "antp-punchline-2018-7",
-      "PunchLine",
+      "Punchline",
       "7",
       "Antarctic Press",
       "2019-07-01",
       "",
       "",
-      "PunchLine #7",
+      "Punchline #7",
       3.99,
       "single",
       0.55,
@@ -2496,128 +1321,14 @@
       }
     ],
     [
-      "antp-exciting-comics-2019-3",
-      "Exciting Comics",
-      "3",
-      "Antarctic Press",
-      "2019-06-01",
-      "",
-      "",
-      "Exciting Comics #3",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2019-07-31",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/3e644ba8e47b45a9a75a1163ed3de291.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-1",
-      "Exciting Comics",
-      "1",
-      "Antarctic Press",
-      "2019-02-01",
-      "",
-      "",
-      "Exciting Comics #1",
-      3.99,
-      "single",
-      0.8,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2019-02-13",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/e8804d979d26434abae2749c5fbdd2a9.jpg"
-      }
-    ],
-    [
-      "antp-exciting-comics-2019-2",
-      "Exciting Comics",
-      "2",
-      "Antarctic Press",
-      "2019-02-01",
-      "",
-      "",
-      "Exciting Comics #2",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2019-05-29",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/23/10b189ed12b74b10b7d216867544060d.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-10",
-      "Blade Bunny V2",
-      "10",
-      "Antarctic Press",
-      "2017-11-01",
-      "",
-      "",
-      "Blade Bunny V2 #10",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2017-11-08",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_RKa4xYE.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-11",
-      "Blade Bunny V2",
-      "11",
-      "Antarctic Press",
-      "2017-11-01",
-      "",
-      "",
-      "Blade Bunny V2 #11",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2017-11-29",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_1UBl8h2.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-9",
-      "Blade Bunny V2",
-      "9",
-      "Antarctic Press",
-      "2017-08-01",
-      "",
-      "",
-      "Blade Bunny V2 #9",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2017-08-30",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_p2DqOij.jpg"
-      }
-    ],
-    [
       "antp-blade-bunny-v2-2016-7",
-      "Blade Bunny V2",
+      "Blade Bunny Volume 2",
       "7",
       "Antarctic Press",
       "2017-07-01",
       "",
       "",
-      "Blade Bunny V2 #7",
+      "Blade Bunny Volume 2 #7",
       3.99,
       "single",
       0.55,
@@ -2630,13 +1341,13 @@
     ],
     [
       "antp-blade-bunny-v2-2016-8",
-      "Blade Bunny V2",
+      "Blade Bunny Volume 2",
       "8",
       "Antarctic Press",
       "2017-07-01",
       "",
       "",
-      "Blade Bunny V2 #8",
+      "Blade Bunny Volume 2 #8",
       3.99,
       "single",
       0.55,
@@ -2645,139 +1356,6 @@
       {
         "streetDate": "2017-07-26",
         "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_5SaZqqE.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-6",
-      "Blade Bunny V2",
-      "6",
-      "Antarctic Press",
-      "2017-05-01",
-      "",
-      "",
-      "Blade Bunny V2 #6",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2017-05-17",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_utrDpkV.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-5",
-      "Blade Bunny V2",
-      "5",
-      "Antarctic Press",
-      "2017-04-01",
-      "",
-      "",
-      "Blade Bunny V2 #5",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2017-04-19",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_bJPiwvp.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-4",
-      "Blade Bunny V2",
-      "4",
-      "Antarctic Press",
-      "2017-03-01",
-      "",
-      "",
-      "Blade Bunny V2 #4",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2017-03-15",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_p2IBsZb.jpg"
-      }
-    ],
-    [
-      "antp-steam-wars-bounty-hunters-2015-3",
-      "Steam Wars: Bounty Hunters",
-      "3",
-      "Antarctic Press",
-      "2017-01-01",
-      "",
-      "",
-      "Steam Wars: Bounty Hunters #3",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2017-01-18",
-        "cover": "https://static.metron.cloud/media/issue/2025/03/31/0483fda3b8cc4efe97006e001ae8e5af.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-3",
-      "Blade Bunny V2",
-      "3",
-      "Antarctic Press",
-      "2016-12-01",
-      "",
-      "",
-      "Blade Bunny V2 #3",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2016-12-14",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_yYFRqKV.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-2",
-      "Blade Bunny V2",
-      "2",
-      "Antarctic Press",
-      "2016-11-01",
-      "",
-      "",
-      "Blade Bunny V2 #2",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2016-11-16",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_aiZIvIZ.jpg"
-      }
-    ],
-    [
-      "antp-blade-bunny-v2-2016-1",
-      "Blade Bunny V2",
-      "1",
-      "Antarctic Press",
-      "2016-10-01",
-      "",
-      "",
-      "Blade Bunny V2 #1",
-      3.99,
-      "single",
-      0.8,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "streetDate": "2016-10-05",
-        "cover": "https://static.metron.cloud/media/issue/2025/02/26/Cover-A_Pjl50JL.jpg"
       }
     ],
     [
@@ -3378,42 +1956,6 @@
       "111827,e5e7eb,f8fafc",
       {
         "cover": "https://static.metron.cloud/media/issue/2025/04/04/112914a76d2c413e9b346675a4eb1b12.jpg"
-      }
-    ],
-    [
-      "antp-twilight-x-storm-2002-2",
-      "Twilight X: Storm",
-      "2",
-      "Antarctic Press",
-      "2003-03-01",
-      "",
-      "",
-      "Twilight X: Storm #2",
-      3.99,
-      "single",
-      0.55,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "cover": "https://static.metron.cloud/media/issue/2025/04/04/0a72d60b25df4d07811754289af0f904.jpg"
-      }
-    ],
-    [
-      "antp-twilight-x-storm-2002-1",
-      "Twilight X: Storm",
-      "1",
-      "Antarctic Press",
-      "2002-12-01",
-      "",
-      "",
-      "Twilight X: Storm #1",
-      3.99,
-      "single",
-      0.8,
-      0,
-      "111827,e5e7eb,f8fafc",
-      {
-        "cover": "https://static.metron.cloud/media/issue/2025/04/04/c9ec50f501a64ceca10fbcbe787b97fe.jpg"
       }
     ],
     [
