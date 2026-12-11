@@ -1,0 +1,4307 @@
+{
+  "id": "batch-133-metron-indie-heavymetal",
+  "title": "Metron indie expansion: Heavy Metal (all years)",
+  "created": "2026-12-11",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=14; second-pass loose-name recheck dropped 5; hand-check dropped 26 HM Magazine whole-number issues whose cover month matches a catalog vol/year-numbered row, held 1; HM 2025 #6 renamed to catalog \"Heavy Metal [softcover editions]\" 6 (326)",
+  "source": "metron-api",
+  "addedCount": 237,
+  "byPublisher": {
+    "Heavy Metal": 237
+  },
+  "rows": [
+    [
+      "hvmt-heavy-metal-special-2026-1",
+      "Heavy Metal Special",
+      "1",
+      "Heavy Metal",
+      "2026-08-01",
+      "",
+      "",
+      "Heavy Metal Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-26",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/12/0626MP0952.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-2025-6",
+      "Heavy Metal [softcover editions]",
+      "6 (326)",
+      "Heavy Metal",
+      "2026-08-01",
+      "",
+      "",
+      "Heavy Metal [softcover editions] #6 (326)",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-12",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/12/0526MP1008.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-11",
+      "Savage Circus",
+      "11",
+      "Heavy Metal",
+      "2022-05-01",
+      "",
+      "",
+      "Savage Circus #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-05-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/5f91c55d1579484e9f1069d78d7f09c9.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-10",
+      "Savage Circus",
+      "10",
+      "Heavy Metal",
+      "2022-04-01",
+      "",
+      "",
+      "Savage Circus #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-03-30",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/8450ef16ff6b452fb399540b43f29f80.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-8",
+      "Savage Circus",
+      "8",
+      "Heavy Metal",
+      "2022-03-01",
+      "",
+      "",
+      "Savage Circus #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-01-26",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/51fdfc9acfcf442fbde5a3553a1a4e1e.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-9",
+      "Savage Circus",
+      "9",
+      "Heavy Metal",
+      "2022-03-01",
+      "",
+      "",
+      "Savage Circus #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-03-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/a079af84e1e149718d74ec4dee8f6e04.jpg"
+      }
+    ],
+    [
+      "hvmt-black-beacon-2021-5",
+      "Black Beacon",
+      "5",
+      "Heavy Metal",
+      "2022-01-01",
+      "",
+      "",
+      "Black Beacon #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-01-19",
+        "cover": "https://static.metron.cloud/media/issue/2022/03/22/black-beacon-5.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-7",
+      "Savage Circus",
+      "7",
+      "Heavy Metal",
+      "2021-12-01",
+      "",
+      "",
+      "Savage Circus #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-12-22",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/ba0510b3d5874722a7f9d3711a045d38.jpg"
+      }
+    ],
+    [
+      "hvmt-black-beacon-2021-3",
+      "Black Beacon",
+      "3",
+      "Heavy Metal",
+      "2021-10-01",
+      "",
+      "",
+      "Black Beacon #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-20",
+        "cover": "https://static.metron.cloud/media/issue/2022/03/22/black-beacon-3.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-6",
+      "Savage Circus",
+      "6",
+      "Heavy Metal",
+      "2021-09-01",
+      "",
+      "",
+      "Savage Circus #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-08",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/cdf63064f4d2464fabe03a2b20ea044c.jpg"
+      }
+    ],
+    [
+      "hvmt-black-beacon-2021-2",
+      "Black Beacon",
+      "2",
+      "Heavy Metal",
+      "2021-08-01",
+      "",
+      "",
+      "Black Beacon #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-08-25",
+        "cover": "https://static.metron.cloud/media/issue/2022/03/22/black-beacon-2.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-4",
+      "Savage Circus",
+      "4",
+      "Heavy Metal",
+      "2021-03-01",
+      "",
+      "",
+      "Savage Circus #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-03-17",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/3170aebf1bdf45ff85ec9551db684d10.jpg"
+      }
+    ],
+    [
+      "hvmt-dark-wing-2020-4",
+      "Dark Wing",
+      "4",
+      "Heavy Metal",
+      "2021-03-01",
+      "",
+      "",
+      "Dark Wing #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-03-17",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/28/59db31d7815a4f57aaef636be6af7ecc.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-3",
+      "Savage Circus",
+      "3",
+      "Heavy Metal",
+      "2021-02-01",
+      "",
+      "",
+      "Savage Circus #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-24",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/64ed19eacadc4b7ab6118166b7539e21.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-2",
+      "Savage Circus",
+      "2",
+      "Heavy Metal",
+      "2021-01-01",
+      "",
+      "",
+      "Savage Circus #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-01-20",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/3fb7cf5094954f09806c68acba118682.jpg"
+      }
+    ],
+    [
+      "hvmt-savage-circus-2020-1",
+      "Savage Circus",
+      "1",
+      "Heavy Metal",
+      "2020-11-01",
+      "",
+      "",
+      "Savage Circus #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/27/beb5c820cc2b4f8e8ec2489c3497b51b.jpg"
+      }
+    ],
+    [
+      "hvmt-the-four-horsemen-of-the-apocalypse-2012-3",
+      "The Four Horsemen of the Apocalypse",
+      "3",
+      "Heavy Metal",
+      "2012-11-01",
+      "",
+      "",
+      "The Four Horsemen of the Apocalypse #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/17/2772943-03.jpg"
+      }
+    ],
+    [
+      "hvmt-the-four-horsemen-of-the-apocalypse-2012-2",
+      "The Four Horsemen of the Apocalypse",
+      "2",
+      "Heavy Metal",
+      "2012-08-01",
+      "",
+      "",
+      "The Four Horsemen of the Apocalypse #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-08-15",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/17/2584291-2584290-the_four_horsemen_of_the_apocalypse_002__2012__pagecover.jpg"
+      }
+    ],
+    [
+      "hvmt-the-four-horsemen-of-the-apocalypse-2012-1",
+      "The Four Horsemen of the Apocalypse",
+      "1",
+      "Heavy Metal",
+      "2012-04-01",
+      "",
+      "",
+      "The Four Horsemen of the Apocalypse #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-04-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/17/3548650-01.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-257",
+      "Heavy Metal Magazine",
+      "257",
+      "Heavy Metal",
+      "2012-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #257",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/865806162954475398cd9e7bd700830d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-256",
+      "Heavy Metal Magazine",
+      "256",
+      "Heavy Metal",
+      "2012-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #256",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c09bac75c88e4d88994cfef681f61cd9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-255",
+      "Heavy Metal Magazine",
+      "255",
+      "Heavy Metal",
+      "2011-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #255",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/19e47add0a154951a9a9556e6f4db5be.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-253",
+      "Heavy Metal Magazine",
+      "253",
+      "Heavy Metal",
+      "2011-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #253",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/57fd03e16118479e95a2dead2bacfa82.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-252",
+      "Heavy Metal Magazine",
+      "252",
+      "Heavy Metal",
+      "2011-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #252",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/65eab4fbd38148208f1f1a63a799fed6.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-251",
+      "Heavy Metal Magazine",
+      "251",
+      "Heavy Metal",
+      "2011-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #251",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e248c16a491d4b5484080dd68780a302.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-250",
+      "Heavy Metal Magazine",
+      "250",
+      "Heavy Metal",
+      "2011-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #250",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/bcafe14cc31d46e3945a2ab3f0f9c3e5.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-246",
+      "Heavy Metal Magazine",
+      "246",
+      "Heavy Metal",
+      "2010-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #246",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-03-31",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/4009d2994f6844bfa6725576831acdcc.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-245",
+      "Heavy Metal Magazine",
+      "245",
+      "Heavy Metal",
+      "2010-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #245",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1a929e6a55604a75a8d9d6e4d450d611.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-244",
+      "Heavy Metal Magazine",
+      "244",
+      "Heavy Metal",
+      "2010-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #244",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3a4414c8a8384f398982bf9db1853153.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-243",
+      "Heavy Metal Magazine",
+      "243",
+      "Heavy Metal",
+      "2009-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #243",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9edbc2d37847459dafce862301868519.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-242",
+      "Heavy Metal Magazine",
+      "242",
+      "Heavy Metal",
+      "2009-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #242",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-08-05",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0a7fb2ac865442b095066c0e3d6ff701.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-241",
+      "Heavy Metal Magazine",
+      "241",
+      "Heavy Metal",
+      "2009-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #241",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f714f59415f44185937c7c79883e9f4a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-240",
+      "Heavy Metal Magazine",
+      "240",
+      "Heavy Metal",
+      "2009-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #240",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2677a55bfca24cc99e82aca782adc416.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-239",
+      "Heavy Metal Magazine",
+      "239",
+      "Heavy Metal",
+      "2009-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #239",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0d46121f829a4bd2be98a9d3abb117b3.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-233",
+      "Heavy Metal Magazine",
+      "233",
+      "Heavy Metal",
+      "2008-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #233",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9faccfd1fb794b5d82d9bb5806320387.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-232",
+      "Heavy Metal Magazine",
+      "232",
+      "Heavy Metal",
+      "2008-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #232",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b2687d2737d94b999913092c85688da3.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-231",
+      "Heavy Metal Magazine",
+      "231",
+      "Heavy Metal",
+      "2007-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #231",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a5523e1083db4a83b956324a28169d5d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-230",
+      "Heavy Metal Magazine",
+      "230",
+      "Heavy Metal",
+      "2007-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #230",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/fef7397a02e74029b4c84f4536d1ead9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-229",
+      "Heavy Metal Magazine",
+      "229",
+      "Heavy Metal",
+      "2007-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #229",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0b3483602f5a48bc8d2236ebbeab7704.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-228",
+      "Heavy Metal Magazine",
+      "228",
+      "Heavy Metal",
+      "2007-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #228",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3f59d3ddfe3c493fb611d61c0f6c567c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-227",
+      "Heavy Metal Magazine",
+      "227",
+      "Heavy Metal",
+      "2007-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #227",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2967d661317c407da380498e1e686dae.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-226",
+      "Heavy Metal Magazine",
+      "226",
+      "Heavy Metal",
+      "2007-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #226",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2d347d37cf824a11a4b687fe82cfc6b1.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-225",
+      "Heavy Metal Magazine",
+      "225",
+      "Heavy Metal",
+      "2006-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #225",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/afc157cf323b436d892f4865b711daeb.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-224",
+      "Heavy Metal Magazine",
+      "224",
+      "Heavy Metal",
+      "2006-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #224",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/eab2178a358244a4927fe5a8460dd168.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-223",
+      "Heavy Metal Magazine",
+      "223",
+      "Heavy Metal",
+      "2006-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #223",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/aaabf2e4289841048d40c44944eb2494.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-222",
+      "Heavy Metal Magazine",
+      "222",
+      "Heavy Metal",
+      "2006-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #222",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/8358a4c9302b41829fea6402f0cbc6e9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-221",
+      "Heavy Metal Magazine",
+      "221",
+      "Heavy Metal",
+      "2006-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #221",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/6a7af8c5c7f0453cb21fa92f0306558d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-220",
+      "Heavy Metal Magazine",
+      "220",
+      "Heavy Metal",
+      "2006-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #220",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/375be3c865c44972ae766b170854361c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-219",
+      "Heavy Metal Magazine",
+      "219",
+      "Heavy Metal",
+      "2005-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #219",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/504cfc26e2344eaeb5e52025a202afde.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-218",
+      "Heavy Metal Magazine",
+      "218",
+      "Heavy Metal",
+      "2005-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #218",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2cdcbccaaf86407dbaf299cf1305dc78.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-217",
+      "Heavy Metal Magazine",
+      "217",
+      "Heavy Metal",
+      "2005-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #217",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e94d7c2914484deb8eeb1f31f4974a31.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-216",
+      "Heavy Metal Magazine",
+      "216",
+      "Heavy Metal",
+      "2005-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #216",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f4f75fca9887421d97426668daa1a68b.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-215",
+      "Heavy Metal Magazine",
+      "215",
+      "Heavy Metal",
+      "2005-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #215",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/caafccaf7c6e4aa0bc630b466bf797c0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-214",
+      "Heavy Metal Magazine",
+      "214",
+      "Heavy Metal",
+      "2005-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #214",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/cf244232333f4b1db1e4124b45eda41f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-213",
+      "Heavy Metal Magazine",
+      "213",
+      "Heavy Metal",
+      "2004-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #213",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/bcf6708ec2b34179aa4f1a1b5507ad10.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-212",
+      "Heavy Metal Magazine",
+      "212",
+      "Heavy Metal",
+      "2004-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #212",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/85864bea5ff84efe8e2419cd52792cdd.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-211",
+      "Heavy Metal Magazine",
+      "211",
+      "Heavy Metal",
+      "2004-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #211",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7cb18087ab1948849ca21c9e73a4b767.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-210",
+      "Heavy Metal Magazine",
+      "210",
+      "Heavy Metal",
+      "2004-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #210",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/5a7c24413e344f8dad549eae0f5a9a6c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-209",
+      "Heavy Metal Magazine",
+      "209",
+      "Heavy Metal",
+      "2004-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #209",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/26bfbfba087b40d2a9c78b63fb125add.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-208",
+      "Heavy Metal Magazine",
+      "208",
+      "Heavy Metal",
+      "2004-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #208",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9b763af1c79a4fde8c501705d248add5.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-207",
+      "Heavy Metal Magazine",
+      "207",
+      "Heavy Metal",
+      "2003-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #207",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f217cd4ee1064c03ae3303b06aea388e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-206",
+      "Heavy Metal Magazine",
+      "206",
+      "Heavy Metal",
+      "2003-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #206",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/ef615c02c46f46c3a60682cf179abc0b.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-205",
+      "Heavy Metal Magazine",
+      "205",
+      "Heavy Metal",
+      "2003-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #205",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/418582da4fa7441a85af169652bf81e9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-204",
+      "Heavy Metal Magazine",
+      "204",
+      "Heavy Metal",
+      "2003-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #204",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7e18639d7b704b34891b0b87b51e95d2.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-203",
+      "Heavy Metal Magazine",
+      "203",
+      "Heavy Metal",
+      "2003-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #203",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/4874a08e63d84759a05cf706284bebe2.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-202",
+      "Heavy Metal Magazine",
+      "202",
+      "Heavy Metal",
+      "2003-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #202",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7d36f947a128429287cb7f3d0f38e457.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-201",
+      "Heavy Metal Magazine",
+      "201",
+      "Heavy Metal",
+      "2002-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #201",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/68931a9e26934c489cb8252c22026f3a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-200",
+      "Heavy Metal Magazine",
+      "200",
+      "Heavy Metal",
+      "2002-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #200",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c9e9df198f064cce8b6ba3ed239740d9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-199",
+      "Heavy Metal Magazine",
+      "199",
+      "Heavy Metal",
+      "2002-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #199",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/aa3a3a695c80482ca8c16f3bec6dbe75.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-198",
+      "Heavy Metal Magazine",
+      "198",
+      "Heavy Metal",
+      "2002-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #198",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/ba8b1275cf014846a16178f9c49e2c6a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-197",
+      "Heavy Metal Magazine",
+      "197",
+      "Heavy Metal",
+      "2002-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #197",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1a73bb4153bb4927a188f95befb47ffd.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-196",
+      "Heavy Metal Magazine",
+      "196",
+      "Heavy Metal",
+      "2002-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #196",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/eaf93832eb144da7bd3eeff586e4d45f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-195",
+      "Heavy Metal Magazine",
+      "195",
+      "Heavy Metal",
+      "2001-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #195",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/d07663e9ad6e4c8bb299e7fe606e352a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-194",
+      "Heavy Metal Magazine",
+      "194",
+      "Heavy Metal",
+      "2001-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #194",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f420dabf842f4649898c6cae139be265.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-192",
+      "Heavy Metal Magazine",
+      "192",
+      "Heavy Metal",
+      "2001-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #192",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/5142b88e14d94600b5188aebad8ad127.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-191",
+      "Heavy Metal Magazine",
+      "191",
+      "Heavy Metal",
+      "2001-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #191",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b830e52127ac420d9e0e2938a218c017.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-190",
+      "Heavy Metal Magazine",
+      "190",
+      "Heavy Metal",
+      "2001-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #190",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a96d88b7104649859d10cff14d37236f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-181",
+      "Heavy Metal Magazine",
+      "181",
+      "Heavy Metal",
+      "1999-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #181",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/00ecf87460ce4f089d612167c9aa74c5.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-180",
+      "Heavy Metal Magazine",
+      "180",
+      "Heavy Metal",
+      "1999-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #180",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e31ab1e89d8f4e07918f558fd5d871ec.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-179",
+      "Heavy Metal Magazine",
+      "179",
+      "Heavy Metal",
+      "1999-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #179",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c6a33e62beff459b8e7689f77a8af13c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-178",
+      "Heavy Metal Magazine",
+      "178",
+      "Heavy Metal",
+      "1999-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #178",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/5fc95744a7b64dd6849279eb781b0e72.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-177",
+      "Heavy Metal Magazine",
+      "177",
+      "Heavy Metal",
+      "1998-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #177",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1da18434018e4abe8ca1d9a099ff3237.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-176",
+      "Heavy Metal Magazine",
+      "176",
+      "Heavy Metal",
+      "1998-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #176",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3de44bfb7dae45ae9215c8e9ee69cbfd.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-175",
+      "Heavy Metal Magazine",
+      "175",
+      "Heavy Metal",
+      "1998-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #175",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f59c010c3a7340d2b2721dd7a6518099.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-174",
+      "Heavy Metal Magazine",
+      "174",
+      "Heavy Metal",
+      "1998-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #174",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2d5a047fab86455fa7888b7d0903056e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-173",
+      "Heavy Metal Magazine",
+      "173",
+      "Heavy Metal",
+      "1998-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #173",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/5e27f3373c0d40e1a4cca8cf14b373ef.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-172",
+      "Heavy Metal Magazine",
+      "172",
+      "Heavy Metal",
+      "1998-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #172",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/ea8f3b4e282d4ad6a771517b6bcfdc10.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-171",
+      "Heavy Metal Magazine",
+      "171",
+      "Heavy Metal",
+      "1997-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #171",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/29bf2c5bb05542fda9bbfedb075d3557.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-170",
+      "Heavy Metal Magazine",
+      "170",
+      "Heavy Metal",
+      "1997-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #170",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/29b2e672ed8448c0935d80841d0a50f2.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-169",
+      "Heavy Metal Magazine",
+      "169",
+      "Heavy Metal",
+      "1997-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #169",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/eb57c563887f49918ee0e6a0ca4bdf10.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-168",
+      "Heavy Metal Magazine",
+      "168",
+      "Heavy Metal",
+      "1997-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #168",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3418c8b249b94e5da3d614c4dfa5e615.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-167",
+      "Heavy Metal Magazine",
+      "167",
+      "Heavy Metal",
+      "1997-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #167",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9a87de887780491aa395d6bf8cc44457.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-166",
+      "Heavy Metal Magazine",
+      "166",
+      "Heavy Metal",
+      "1997-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #166",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/242550a1e7b842598cbdc013d77689c7.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-165",
+      "Heavy Metal Magazine",
+      "165",
+      "Heavy Metal",
+      "1996-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #165",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c171a6ea1a67448eae8dc9fe0b82c8bc.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-164",
+      "Heavy Metal Magazine",
+      "164",
+      "Heavy Metal",
+      "1996-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #164",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/64868f77fe824f87904d4444080e7f31.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-163",
+      "Heavy Metal Magazine",
+      "163",
+      "Heavy Metal",
+      "1996-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #163",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/36a9d729eae74ae3a42c6be54a2cecdd.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-162",
+      "Heavy Metal Magazine",
+      "162",
+      "Heavy Metal",
+      "1996-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #162",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f3736ebf144e4d83b582ceffdb1f1ffc.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-161",
+      "Heavy Metal Magazine",
+      "161",
+      "Heavy Metal",
+      "1996-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #161",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/ab65cfc1c29e4142b0213c36d55ca8c7.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-160",
+      "Heavy Metal Magazine",
+      "160",
+      "Heavy Metal",
+      "1996-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #160",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3970be7282784a219752a5f6faeb6189.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-159",
+      "Heavy Metal Magazine",
+      "159",
+      "Heavy Metal",
+      "1995-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #159",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/d47d82f2a90d47e9b21a46eb3e511e23.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-158",
+      "Heavy Metal Magazine",
+      "158",
+      "Heavy Metal",
+      "1995-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #158",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e89bb4177b17427584b4b41b90c4dc4a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-157",
+      "Heavy Metal Magazine",
+      "157",
+      "Heavy Metal",
+      "1995-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #157",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/cea9951eb14a4424844c1823d3331bfa.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-156",
+      "Heavy Metal Magazine",
+      "156",
+      "Heavy Metal",
+      "1995-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #156",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2dba623558694c2a8098c5c9a4010dec.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-155",
+      "Heavy Metal Magazine",
+      "155",
+      "Heavy Metal",
+      "1995-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #155",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/d8cf49e8db30424fbe395d0205a8d681.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-154",
+      "Heavy Metal Magazine",
+      "154",
+      "Heavy Metal",
+      "1995-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #154",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/15174338c5744730a762ef4763111d56.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-153",
+      "Heavy Metal Magazine",
+      "153",
+      "Heavy Metal",
+      "1994-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #153",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a6b3c39fbaa144a59146c7c866b1034a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-152",
+      "Heavy Metal Magazine",
+      "152",
+      "Heavy Metal",
+      "1994-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #152",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/937d4e7b762943b28d88821c54767bbf.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-151",
+      "Heavy Metal Magazine",
+      "151",
+      "Heavy Metal",
+      "1994-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #151",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/33ce4db20f0242218037b63dbfc256ed.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-150",
+      "Heavy Metal Magazine",
+      "150",
+      "Heavy Metal",
+      "1994-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #150",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a0a6496ef2fb43d28c301a4155c0252f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-149",
+      "Heavy Metal Magazine",
+      "149",
+      "Heavy Metal",
+      "1994-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #149",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a96e3190c33a4af2a46838b724ce70c7.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-148",
+      "Heavy Metal Magazine",
+      "148",
+      "Heavy Metal",
+      "1994-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #148",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/d58dc27b4ee1494fa698fbdecc60c78e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-147",
+      "Heavy Metal Magazine",
+      "147",
+      "Heavy Metal",
+      "1993-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #147",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/26b222aa45ce4f34b00319559269ec80.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-146",
+      "Heavy Metal Magazine",
+      "146",
+      "Heavy Metal",
+      "1993-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #146",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/ccb93b099d2e481a84f0ad56a1315016.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-145",
+      "Heavy Metal Magazine",
+      "145",
+      "Heavy Metal",
+      "1993-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #145",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a8790580deb2465995e1851b6aeed89d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-143",
+      "Heavy Metal Magazine",
+      "143",
+      "Heavy Metal",
+      "1993-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #143",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/510b1eb21a3d48e8b2639b8f357b2877.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-140",
+      "Heavy Metal Magazine",
+      "140",
+      "Heavy Metal",
+      "1992-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #140",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/5df2994399a3405983bfa5fafeb1ff00.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-139",
+      "Heavy Metal Magazine",
+      "139",
+      "Heavy Metal",
+      "1992-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #139",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e57fee6d8460406eb5e6f280192e888c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-136",
+      "Heavy Metal Magazine",
+      "136",
+      "Heavy Metal",
+      "1992-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #136",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/00f417c3ac674ddc948e957683ff5887.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-135",
+      "Heavy Metal Magazine",
+      "135",
+      "Heavy Metal",
+      "1991-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #135",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/760a65cd0eb74464acca14518e1d6b46.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-134",
+      "Heavy Metal Magazine",
+      "134",
+      "Heavy Metal",
+      "1991-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #134",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/49e00ea609cd4cf8b40612a4dda37d41.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-133",
+      "Heavy Metal Magazine",
+      "133",
+      "Heavy Metal",
+      "1991-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #133",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7cee6b6367a647aa9cabf55f636dc830.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-132",
+      "Heavy Metal Magazine",
+      "132",
+      "Heavy Metal",
+      "1991-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #132",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b797829bc08241b695ee5a628a511887.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-131",
+      "Heavy Metal Magazine",
+      "131",
+      "Heavy Metal",
+      "1991-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #131",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3b76d34e0139404aa899684fdb0bb00d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-130",
+      "Heavy Metal Magazine",
+      "130",
+      "Heavy Metal",
+      "1991-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #130",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1abe0e1ad27448adbd4ca182de8fd03d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-129",
+      "Heavy Metal Magazine",
+      "129",
+      "Heavy Metal",
+      "1990-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #129",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/19507d1b49a04b0a959f37e3ce08481d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-128",
+      "Heavy Metal Magazine",
+      "128",
+      "Heavy Metal",
+      "1990-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #128",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/43a460f64a78478fb44fe261ddcc4d76.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-127",
+      "Heavy Metal Magazine",
+      "127",
+      "Heavy Metal",
+      "1990-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #127",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1891ed174a9041b98817b4e1825a2b98.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-126",
+      "Heavy Metal Magazine",
+      "126",
+      "Heavy Metal",
+      "1990-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #126",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b1933147c81e474d8b843b576c8a509e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-125",
+      "Heavy Metal Magazine",
+      "125",
+      "Heavy Metal",
+      "1990-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #125",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/71b24cb2f5894cc8adfa1a221294c2a2.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-124",
+      "Heavy Metal Magazine",
+      "124",
+      "Heavy Metal",
+      "1990-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #124",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/ea2bf3bbc3384beeac893aa14a1524a3.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-123",
+      "Heavy Metal Magazine",
+      "123",
+      "Heavy Metal",
+      "1989-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #123",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e47732b422b947d1852f0102d7e89aa5.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-122",
+      "Heavy Metal Magazine",
+      "122",
+      "Heavy Metal",
+      "1989-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #122",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/bc390661c8a14007a5c1c4b37e5d1893.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-121",
+      "Heavy Metal Magazine",
+      "121",
+      "Heavy Metal",
+      "1989-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #121",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/fbb0189476544fabad1fe7a4cece8fbb.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-120",
+      "Heavy Metal Magazine",
+      "120",
+      "Heavy Metal",
+      "1989-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #120",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f9b53d3fe73b42d99fce0da7d653c07e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-119",
+      "Heavy Metal Magazine",
+      "119",
+      "Heavy Metal",
+      "1989-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #119",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f991b908771c46e398245292f2599b40.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-118",
+      "Heavy Metal Magazine",
+      "118",
+      "Heavy Metal",
+      "1989-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #118",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c782633f5f094bb9b16a782745dfed0c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-114",
+      "Heavy Metal Magazine",
+      "114",
+      "Heavy Metal",
+      "1988-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #114",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/686fcbe44bf049c09dcd825c29ced13e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-115",
+      "Heavy Metal Magazine",
+      "115",
+      "Heavy Metal",
+      "1988-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #115",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/07e82ee3d9b8471685fd0feb606662a9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-116",
+      "Heavy Metal Magazine",
+      "116",
+      "Heavy Metal",
+      "1988-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #116",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/68302d7e9ad840a8bb445a1bc542322a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-117",
+      "Heavy Metal Magazine",
+      "117",
+      "Heavy Metal",
+      "1988-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #117",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/289ab0aff1d24042aa45d467cbae6092.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-113",
+      "Heavy Metal Magazine",
+      "113",
+      "Heavy Metal",
+      "1987-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #113",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/8109d35316bf4f1a9b77d7aa1b879de9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-112",
+      "Heavy Metal Magazine",
+      "112",
+      "Heavy Metal",
+      "1987-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #112",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/fdb6dea9c8bc4e898785b3d2e03e8cd0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-111",
+      "Heavy Metal Magazine",
+      "111",
+      "Heavy Metal",
+      "1987-02-01",
+      "",
+      "",
+      "Heavy Metal Magazine #111",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7ca7ffb75f984e06826e169c2c54a223.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-110",
+      "Heavy Metal Magazine",
+      "110",
+      "Heavy Metal",
+      "1987-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #110",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/46862069ec824717b9e042c538fdc182.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-106",
+      "Heavy Metal Magazine",
+      "106",
+      "Heavy Metal",
+      "1986-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #106",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/239e7a952c4c48998273feac8ed6ee49.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-107",
+      "Heavy Metal Magazine",
+      "107",
+      "Heavy Metal",
+      "1986-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #107",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7e92c9714e204c17a055e1644209d199.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-108",
+      "Heavy Metal Magazine",
+      "108",
+      "Heavy Metal",
+      "1986-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #108",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/51339c37e3a24aa2883cda99d667f971.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-109",
+      "Heavy Metal Magazine",
+      "109",
+      "Heavy Metal",
+      "1986-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #109",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1d8041ec024a4967b6116d12ab07d99f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-105",
+      "Heavy Metal Magazine",
+      "105",
+      "Heavy Metal",
+      "1985-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #105",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/22961ff66e3644898f96078999b91159.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-104",
+      "Heavy Metal Magazine",
+      "104",
+      "Heavy Metal",
+      "1985-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #104",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/4062b6503fd34c1bbf5dfcf51f3ee9ad.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-103",
+      "Heavy Metal Magazine",
+      "103",
+      "Heavy Metal",
+      "1985-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #103",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b8ca0c66b21a49e19fdb8498731a9f48.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-102",
+      "Heavy Metal Magazine",
+      "102",
+      "Heavy Metal",
+      "1985-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #102",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2a6bf56642894f70847dc315b03bef19.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-101",
+      "Heavy Metal Magazine",
+      "101",
+      "Heavy Metal",
+      "1985-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #101",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/969cbf3fd99f4fe79bef1f1060ab4a27.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-100",
+      "Heavy Metal Magazine",
+      "100",
+      "Heavy Metal",
+      "1985-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #100",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/89d6b27549004ddfae4a05afb4e59a62.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-99",
+      "Heavy Metal Magazine",
+      "99",
+      "Heavy Metal",
+      "1985-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #99",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9cef0b77e98d42e7903b5646234d8de8.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-98",
+      "Heavy Metal Magazine",
+      "98",
+      "Heavy Metal",
+      "1985-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #98",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/55f6f96b5ca643388c079f463052f750.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-97",
+      "Heavy Metal Magazine",
+      "97",
+      "Heavy Metal",
+      "1985-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #97",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7d1085909af04d888d4e6d44641292b1.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-96",
+      "Heavy Metal Magazine",
+      "96",
+      "Heavy Metal",
+      "1985-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #96",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/d8d355519a3944d09ff21581d043ed9f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-95",
+      "Heavy Metal Magazine",
+      "95",
+      "Heavy Metal",
+      "1985-02-01",
+      "",
+      "",
+      "Heavy Metal Magazine #95",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/27b5f598e7c64bc288b06d69253bb67e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-94",
+      "Heavy Metal Magazine",
+      "94",
+      "Heavy Metal",
+      "1985-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #94",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0a5e145a9a9e4e00b1cc0be4118bfb5e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-93",
+      "Heavy Metal Magazine",
+      "93",
+      "Heavy Metal",
+      "1984-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #93",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/390b977399a8438fb03985bfb7358be0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-92",
+      "Heavy Metal Magazine",
+      "92",
+      "Heavy Metal",
+      "1984-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #92",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e551f138a21d451cb17d49abeefed3d6.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-91",
+      "Heavy Metal Magazine",
+      "91",
+      "Heavy Metal",
+      "1984-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #91",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7995f2498d5b49e8b5ff4f50f6b7aa95.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-90",
+      "Heavy Metal Magazine",
+      "90",
+      "Heavy Metal",
+      "1984-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #90",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3f5f9e7f368046d1bdc756327f05a0e0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-89",
+      "Heavy Metal Magazine",
+      "89",
+      "Heavy Metal",
+      "1984-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #89",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/be501d6863464bff80f479273ced8277.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-88",
+      "Heavy Metal Magazine",
+      "88",
+      "Heavy Metal",
+      "1984-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #88",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1f22e691879147aa882a326a6ce0f4ef.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-87",
+      "Heavy Metal Magazine",
+      "87",
+      "Heavy Metal",
+      "1984-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #87",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/d6aaab7c536f4c71a376be70a786e1be.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-86",
+      "Heavy Metal Magazine",
+      "86",
+      "Heavy Metal",
+      "1984-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #86",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/5d84d25b8a6440d0b2b9f5e15d6d2dbd.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-85",
+      "Heavy Metal Magazine",
+      "85",
+      "Heavy Metal",
+      "1984-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #85",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/4296a06dae9e425788284adb388c2e7b.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-84",
+      "Heavy Metal Magazine",
+      "84",
+      "Heavy Metal",
+      "1984-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #84",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9d056b0d24714881b79ac0716b0aec56.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-83",
+      "Heavy Metal Magazine",
+      "83",
+      "Heavy Metal",
+      "1984-02-01",
+      "",
+      "",
+      "Heavy Metal Magazine #83",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/707c9d4c361d47e09b6b45e649b701eb.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-82",
+      "Heavy Metal Magazine",
+      "82",
+      "Heavy Metal",
+      "1984-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #82",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/972b4acebf044cb2a1b8eda17692fe53.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-81",
+      "Heavy Metal Magazine",
+      "81",
+      "Heavy Metal",
+      "1983-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #81",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b90defccb95a40da8724456f58a2652f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-80",
+      "Heavy Metal Magazine",
+      "80",
+      "Heavy Metal",
+      "1983-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #80",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/dba9f450b8c844629192b8e20eaff290.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-79",
+      "Heavy Metal Magazine",
+      "79",
+      "Heavy Metal",
+      "1983-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #79",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/43dbe754443e4631ac80738623c4ee4a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-78",
+      "Heavy Metal Magazine",
+      "78",
+      "Heavy Metal",
+      "1983-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #78",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/f6732be55fc24cfeb3d7cce4511639bd.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-77",
+      "Heavy Metal Magazine",
+      "77",
+      "Heavy Metal",
+      "1983-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #77",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/adf2dfee06f24e76a7d5fe7be45423ae.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-76",
+      "Heavy Metal Magazine",
+      "76",
+      "Heavy Metal",
+      "1983-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #76",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e3d0c8562b764e3ba7c57e48b5550839.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-75",
+      "Heavy Metal Magazine",
+      "75",
+      "Heavy Metal",
+      "1983-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #75",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/76c4ef9c074b49f4a591e80fd401637c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-74",
+      "Heavy Metal Magazine",
+      "74",
+      "Heavy Metal",
+      "1983-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #74",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e5202c5390db41ddb72c15aa4d11620a.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-73",
+      "Heavy Metal Magazine",
+      "73",
+      "Heavy Metal",
+      "1983-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #73",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/81d0ce3ae0cd45adb2ae7a2630e129c0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-72",
+      "Heavy Metal Magazine",
+      "72",
+      "Heavy Metal",
+      "1983-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #72",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/ef8eeb7a6a9443a89b9ccc9f0d8356ed.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-71",
+      "Heavy Metal Magazine",
+      "71",
+      "Heavy Metal",
+      "1983-02-01",
+      "",
+      "",
+      "Heavy Metal Magazine #71",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/299714312e4a42b6a0ac7208fa4f76a3.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-70",
+      "Heavy Metal Magazine",
+      "70",
+      "Heavy Metal",
+      "1983-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #70",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0591d3a01c9a4fea926152c422590a7e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-69",
+      "Heavy Metal Magazine",
+      "69",
+      "Heavy Metal",
+      "1982-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #69",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c3c99b1d804a4d879566975bf9fda08b.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-68",
+      "Heavy Metal Magazine",
+      "68",
+      "Heavy Metal",
+      "1982-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #68",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e853da96944e48d78bee218bb4fbd194.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-67",
+      "Heavy Metal Magazine",
+      "67",
+      "Heavy Metal",
+      "1982-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #67",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/1a8e45f9c80445018ec29ec9e6b5e1cb.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-66",
+      "Heavy Metal Magazine",
+      "66",
+      "Heavy Metal",
+      "1982-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #66",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/34efde39caee45bc9a645214db0bc4a0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-65",
+      "Heavy Metal Magazine",
+      "65",
+      "Heavy Metal",
+      "1982-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #65",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2272433b5a7346beb30429cc942cd898.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-64",
+      "Heavy Metal Magazine",
+      "64",
+      "Heavy Metal",
+      "1982-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #64",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/acd2ba246f8a4b2a94a81e627aaabab9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-63",
+      "Heavy Metal Magazine",
+      "63",
+      "Heavy Metal",
+      "1982-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #63",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7bdedd9b7d7c42058c2c7c9aa4fa2d95.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-62",
+      "Heavy Metal Magazine",
+      "62",
+      "Heavy Metal",
+      "1982-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #62",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/47a868cca4a548c3b9c4653b79e4e5d5.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-61",
+      "Heavy Metal Magazine",
+      "61",
+      "Heavy Metal",
+      "1982-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #61",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/8a2f8621809d459d9a23ad0d341ce4d7.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-60",
+      "Heavy Metal Magazine",
+      "60",
+      "Heavy Metal",
+      "1982-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #60",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a0c6ceecd877432395b8f34aca32ffb5.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-59",
+      "Heavy Metal Magazine",
+      "59",
+      "Heavy Metal",
+      "1982-02-01",
+      "",
+      "",
+      "Heavy Metal Magazine #59",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a5bb51d9926643dfb30c6b028634126e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-58",
+      "Heavy Metal Magazine",
+      "58",
+      "Heavy Metal",
+      "1982-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #58",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e90ac115e0cf46b1adadeedd2b8807a8.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-57",
+      "Heavy Metal Magazine",
+      "57",
+      "Heavy Metal",
+      "1981-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #57",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a570f0dc92804eb1af67ab8d2add7ee0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-56",
+      "Heavy Metal Magazine",
+      "56",
+      "Heavy Metal",
+      "1981-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #56",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/440da694377143dea23281f1f80799ff.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-55",
+      "Heavy Metal Magazine",
+      "55",
+      "Heavy Metal",
+      "1981-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #55",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/08103efc7c304204bd66bdab34437273.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-54",
+      "Heavy Metal Magazine",
+      "54",
+      "Heavy Metal",
+      "1981-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #54",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/18d52edc11044fbfb7becb24d53cfab2.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-53",
+      "Heavy Metal Magazine",
+      "53",
+      "Heavy Metal",
+      "1981-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #53",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/47b9791b5d0a414c9d9a91cf034701f6.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-52",
+      "Heavy Metal Magazine",
+      "52",
+      "Heavy Metal",
+      "1981-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #52",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b4d6e8fd7e564542bef8bab8639b1e9f.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-51",
+      "Heavy Metal Magazine",
+      "51",
+      "Heavy Metal",
+      "1981-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #51",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a5a13ac18ca94b3fa42243b92f9bec93.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-50",
+      "Heavy Metal Magazine",
+      "50",
+      "Heavy Metal",
+      "1981-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #50",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/3778726d5cc34babb621721ae7024f7c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-49",
+      "Heavy Metal Magazine",
+      "49",
+      "Heavy Metal",
+      "1981-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #49",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/4d59f24df7b94e118f00bd603e37aa68.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-47",
+      "Heavy Metal Magazine",
+      "47",
+      "Heavy Metal",
+      "1981-02-01",
+      "",
+      "",
+      "Heavy Metal Magazine #47",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7795c146ebe34c85ba08642eab946ee4.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-46",
+      "Heavy Metal Magazine",
+      "46",
+      "Heavy Metal",
+      "1981-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #46",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9de864f7b9a2453a82e2d534adb3273b.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-45",
+      "Heavy Metal Magazine",
+      "45",
+      "Heavy Metal",
+      "1980-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #45",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/b7918a3644194e8f9cc70ef73d119ee2.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-44",
+      "Heavy Metal Magazine",
+      "44",
+      "Heavy Metal",
+      "1980-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #44",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e3f7737326264bad9859ae84d07b974e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-43",
+      "Heavy Metal Magazine",
+      "43",
+      "Heavy Metal",
+      "1980-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #43",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7ecab2e5cad94ee58f0a4f6e90a6f96d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-42",
+      "Heavy Metal Magazine",
+      "42",
+      "Heavy Metal",
+      "1980-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #42",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c885899d0d154c3b93e593e672b654e1.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-41",
+      "Heavy Metal Magazine",
+      "41",
+      "Heavy Metal",
+      "1980-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #41",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/163311e4b1c0480b9f2e5c6574c51e2e.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-40",
+      "Heavy Metal Magazine",
+      "40",
+      "Heavy Metal",
+      "1980-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #40",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/8e83c7664bf54987bed42e53bc6964f2.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-39",
+      "Heavy Metal Magazine",
+      "39",
+      "Heavy Metal",
+      "1980-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #39",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0f8fbfa340714629a91db7445baef503.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-38",
+      "Heavy Metal Magazine",
+      "38",
+      "Heavy Metal",
+      "1980-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #38",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/6c2ad0bffaa74142b44d98e98369c2e8.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-37",
+      "Heavy Metal Magazine",
+      "37",
+      "Heavy Metal",
+      "1980-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #37",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a1ad9bd909d2463bb927e4c8e4d3a573.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-34",
+      "Heavy Metal Magazine",
+      "34",
+      "Heavy Metal",
+      "1980-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #34",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/75873c06021940059467c698eacfef77.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-33",
+      "Heavy Metal Magazine",
+      "33",
+      "Heavy Metal",
+      "1979-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #33",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/6013b250f72247aa995c8d2ea5538990.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-32",
+      "Heavy Metal Magazine",
+      "32",
+      "Heavy Metal",
+      "1979-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #32",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/894465b8f09543b28c8d08ebd5ee40d0.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-31",
+      "Heavy Metal Magazine",
+      "31",
+      "Heavy Metal",
+      "1979-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #31",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9696e857f66a4f25a0d0ee9edecfbbb3.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-30",
+      "Heavy Metal Magazine",
+      "30",
+      "Heavy Metal",
+      "1979-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #30",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7b0520fec8b84b0c893a0028e063257c.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-29",
+      "Heavy Metal Magazine",
+      "29",
+      "Heavy Metal",
+      "1979-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #29",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/a98a80ed85d4469cbbc530fc747159b8.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-28",
+      "Heavy Metal Magazine",
+      "28",
+      "Heavy Metal",
+      "1979-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #28",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0e28fda800ca464db63d7c95d24a2a19.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-27",
+      "Heavy Metal Magazine",
+      "27",
+      "Heavy Metal",
+      "1979-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #27",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/c92d3b26227241bfbd7e52429b785a24.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-26",
+      "Heavy Metal Magazine",
+      "26",
+      "Heavy Metal",
+      "1979-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #26",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/78fd2800a6f545069da714d041e4f67d.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-25",
+      "Heavy Metal Magazine",
+      "25",
+      "Heavy Metal",
+      "1979-04-01",
+      "",
+      "",
+      "Heavy Metal Magazine #25",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/0bebe0097b024295a84d8c545e96113b.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-24",
+      "Heavy Metal Magazine",
+      "24",
+      "Heavy Metal",
+      "1979-03-01",
+      "",
+      "",
+      "Heavy Metal Magazine #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/10d15d66c3b04331bbe290406ffcd8de.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-23",
+      "Heavy Metal Magazine",
+      "23",
+      "Heavy Metal",
+      "1979-02-01",
+      "",
+      "",
+      "Heavy Metal Magazine #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/525a31eb981a4e96a75a19f51a009fa9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-22",
+      "Heavy Metal Magazine",
+      "22",
+      "Heavy Metal",
+      "1979-01-01",
+      "",
+      "",
+      "Heavy Metal Magazine #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2661f23a0b664994b6de89ae6ee1d0be.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-21",
+      "Heavy Metal Magazine",
+      "21",
+      "Heavy Metal",
+      "1978-12-01",
+      "",
+      "",
+      "Heavy Metal Magazine #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/cbfe9318948a4339b9e4658d54626512.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-20",
+      "Heavy Metal Magazine",
+      "20",
+      "Heavy Metal",
+      "1978-11-01",
+      "",
+      "",
+      "Heavy Metal Magazine #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/9bf85c04d75b4ab2aacfde5c5c55ef27.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-19",
+      "Heavy Metal Magazine",
+      "19",
+      "Heavy Metal",
+      "1978-10-01",
+      "",
+      "",
+      "Heavy Metal Magazine #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/heav-metal-19.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-18",
+      "Heavy Metal Magazine",
+      "18",
+      "Heavy Metal",
+      "1978-09-01",
+      "",
+      "",
+      "Heavy Metal Magazine #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/2dc656b42b8a46ac8c5b5275a3515bc6.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-17",
+      "Heavy Metal Magazine",
+      "17",
+      "Heavy Metal",
+      "1978-08-01",
+      "",
+      "",
+      "Heavy Metal Magazine #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/94efbb22fe014188afb7bfce88752839.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-16",
+      "Heavy Metal Magazine",
+      "16",
+      "Heavy Metal",
+      "1978-07-01",
+      "",
+      "",
+      "Heavy Metal Magazine #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/7c259474bc18474a9aef0eba7735b2b9.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-15",
+      "Heavy Metal Magazine",
+      "15",
+      "Heavy Metal",
+      "1978-06-01",
+      "",
+      "",
+      "Heavy Metal Magazine #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/e3f4d03d8a174a09b673a7e78259a344.jpg"
+      }
+    ],
+    [
+      "hvmt-heavy-metal-magazine-1977-14",
+      "Heavy Metal Magazine",
+      "14",
+      "Heavy Metal",
+      "1978-05-01",
+      "",
+      "",
+      "Heavy Metal Magazine #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/29/8cfcf7f54f394fcfb3cb316c7918ffad.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
