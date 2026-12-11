@@ -18,7 +18,7 @@ def keys(s):
         x = re.sub(r'\b(vol\.?|volume)\s*\d+\b', '', x)
         out.add(re.sub(r'[^a-z0-9]+', '', x))
     return out
-def ni(i): return re.sub(r'\s*\(.*?\)', '', str(i)).strip().lstrip('#').lower().lstrip('0') or '0'
+def ni(i): return re.sub(r'\s*\(.*?\)', '', str(i)).split(' / ')[0].strip().lstrip('#').lower().lstrip('0') or '0'  # 2026-12-11: 'N / legacy' numbering
 def main():
   bf, pubre = sys.argv[1], sys.argv[2]; apply = len(sys.argv) > 3
   rows = pickle.load(open('/tmp/ktvrows.pkl', 'rb'))
