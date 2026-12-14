@@ -1,0 +1,6102 @@
+{
+  "id": "batch-134-metron-indie-mixed-2",
+  "title": "Metron indie expansion: mixed small publishers (Bongo, Skybound, Fantagraphics, Red 5, DDP, Continuity, Innovation, Kitchen Sink, Malibu, Eclipse, First, CrossGen, Humanoids, Gladstone, ACG)",
+  "created": "2026-12-14",
+  "status": "queued",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=80; second-pass loose-name recheck dropped 16",
+  "source": "metron-api",
+  "addedCount": 327,
+  "byPublisher": {
+    "Fantagraphics": 28,
+    "Skybound": 62,
+    "Devil's Due": 40,
+    "Red 5 Comics, Ltd.": 40,
+    "Humanoids": 2,
+    "Bongo": 106,
+    "CrossGen": 1,
+    "Kitchen Sink Press": 11,
+    "Gladstone": 2,
+    "Malibu": 11,
+    "Innovation": 8,
+    "First Comics": 13,
+    "Eclipse": 3
+  },
+  "rows": [
+    [
+      "fan-uncle-scrooge-2025-8",
+      "Uncle Scrooge",
+      "8",
+      "Fantagraphics",
+      "2026-12-01",
+      "",
+      "",
+      "Uncle Scrooge #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/12/05/4994e6b7a0f34c4ba10a696dbbf7b03d.jpg"
+      }
+    ],
+    [
+      "sky-transformers-2023-39",
+      "Transformers (2023)",
+      "39",
+      "Skybound",
+      "2026-12-01",
+      "",
+      "",
+      "Transformers (2023) #39",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/24/a097c3d805a34b169b4ed39792377f80.jpg"
+      }
+    ],
+    [
+      "sky-the-walking-dead-deluxe-2020-150",
+      "The Walking Dead Deluxe",
+      "150",
+      "Skybound",
+      "2026-12-01",
+      "",
+      "",
+      "The Walking Dead Deluxe #150",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/05/walking-dead-deluxe-150.jpg"
+      }
+    ],
+    [
+      "sky-m-a-s-k-2026-7",
+      "M.A.S.K. (2026)",
+      "7",
+      "Skybound",
+      "2026-12-01",
+      "",
+      "",
+      "M.A.S.K. (2026) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/05/ccf4d2d222b1464083ea4762a2012604.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-tomb-raider-2026-3",
+      "G.I. Joe: A Real American Hero / Tomb Raider",
+      "3",
+      "Skybound",
+      "2026-12-01",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero / Tomb Raider #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-02",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/05/0854a1f4003a4e338a3b0936069ac05e.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-2023-335",
+      "G.I. Joe: A Real American Hero",
+      "335",
+      "Skybound",
+      "2026-12-01",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero #335",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/24/558bbb6fc49b4edb95bd4255023b0684.jpg"
+      }
+    ],
+    [
+      "fan-donald-duck-2025-4",
+      "Donald Duck",
+      "4",
+      "Fantagraphics",
+      "2026-12-01",
+      "",
+      "",
+      "Donald Duck #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/30/e19dec4a78a74da2bcaf434a4bc439a0.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-tomb-raider-2026-2",
+      "G.I. Joe: A Real American Hero / Tomb Raider",
+      "2",
+      "Skybound",
+      "2026-11-02",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero / Tomb Raider #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/23/G.I._Joe_A_Real_American_Hero_x_Tomb_Raider_2_Cover_A.jpg"
+      }
+    ],
+    [
+      "sky-void-rivals-2023-36",
+      "Void Rivals",
+      "36",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "Void Rivals #36",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/23/ce290ca008cd438eb29680312e601271.jpg"
+      }
+    ],
+    [
+      "sky-universal-monsters-the-bride-of-frankens-2026-2",
+      "Universal Monsters: The Bride of Frankenstein Lives",
+      "2",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "Universal Monsters: The Bride of Frankenstein Lives #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/03/23ac4cfe025a4f7c95340c0205e2c318.jpg"
+      }
+    ],
+    [
+      "sky-universal-monsters-frankenstein-black-wh-2026-2",
+      "Universal Monsters: Frankenstein Black & White Special",
+      "2",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "Universal Monsters: Frankenstein Black & White Special #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/08/um-frank-black-white-2.png"
+      }
+    ],
+    [
+      "sky-transformers-2023-38",
+      "Transformers (2023)",
+      "38",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "Transformers (2023) #38",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/12/transformers-38-final.jpg"
+      }
+    ],
+    [
+      "sky-terminal-2026-5",
+      "Terminal",
+      "5",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "Terminal #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/03/da213a0bc27445ccb738cd0922a6168f.jpg"
+      }
+    ],
+    [
+      "sky-m-a-s-k-2026-6",
+      "M.A.S.K. (2026)",
+      "6",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "M.A.S.K. (2026) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/d5acfdaa9648490b9dd2de13830e4e62.jpg"
+      }
+    ],
+    [
+      "sky-ghost-pepper-2025-17",
+      "Ghost Pepper",
+      "17",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "Ghost Pepper #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/03/f2b279295ad94ca0b12e2c2588eca2f4.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-2023-334",
+      "G.I. Joe: A Real American Hero",
+      "334",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero #334",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/26/a623b2024d0e4e3db36b8e5ec8ca311c.jpg"
+      }
+    ],
+    [
+      "sky-capes-2025-13",
+      "Capes",
+      "13",
+      "Skybound",
+      "2026-11-01",
+      "",
+      "",
+      "Capes #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/03/efb2403fba9946a4b92b31212444b424.jpg"
+      }
+    ],
+    [
+      "sky-void-rivals-2023-35",
+      "Void Rivals",
+      "35",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "Void Rivals #35",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/23/1a4907cdd8a94394a5bb4240eb3f8473.jpg"
+      }
+    ],
+    [
+      "sky-universal-monsters-the-bride-of-frankens-2026-1",
+      "Universal Monsters: The Bride of Frankenstein Lives",
+      "1",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "Universal Monsters: The Bride of Frankenstein Lives #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/07/1cbd5629399c4650a9b2fdc5eb88245e.jpg"
+      }
+    ],
+    [
+      "sky-universal-monsters-frankenstein-black-wh-2026-1",
+      "Universal Monsters: Frankenstein Black & White Special",
+      "1",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "Universal Monsters: Frankenstein Black & White Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-14",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/29/fe8f371446bd4700b51765d0c15346b1.jpg"
+      }
+    ],
+    [
+      "sky-transformers-2023-37",
+      "Transformers (2023)",
+      "37",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "Transformers (2023) #37",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-14",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/29/40f96831663f486880485e4aef789dbf.jpg"
+      }
+    ],
+    [
+      "sky-terminal-2026-4",
+      "Terminal",
+      "4",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "Terminal #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/07/ebc647429ca3490ea960f72e2a101699.jpg"
+      }
+    ],
+    [
+      "sky-m-a-s-k-2026-5",
+      "M.A.S.K. (2026)",
+      "5",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "M.A.S.K. (2026) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/28/bd1d72fd783943138ce8cb4fae2ff384.jpg"
+      }
+    ],
+    [
+      "sky-ghost-pepper-2025-16",
+      "Ghost Pepper",
+      "16",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "Ghost Pepper #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/05/b6e48b6861dc47f0a163cbf08afd9eac.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-tomb-raider-2026-1",
+      "G.I. Joe: A Real American Hero / Tomb Raider",
+      "1",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero / Tomb Raider #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/23/G.I._Joe_A_Real_American_Hero_x_Tomb_Raider_1_Cover_A.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-2023-333",
+      "G.I. Joe: A Real American Hero",
+      "333",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero #333",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-14",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/29/97fa102db0514ce2ade8ec5a21fd7acd.jpg"
+      }
+    ],
+    [
+      "sky-capes-2025-12",
+      "Capes",
+      "12",
+      "Skybound",
+      "2026-10-01",
+      "",
+      "",
+      "Capes #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/09/07/f16c7072542e438c9d6c687732a46348.jpg"
+      }
+    ],
+    [
+      "sky-void-rivals-2023-34",
+      "Void Rivals",
+      "34",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "Void Rivals #34",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/e6cf94160a49408894df35205f53a53a.jpg"
+      }
+    ],
+    [
+      "sky-universal-monsters-blood-of-the-wolf-man-2026-4",
+      "Universal Monsters: Blood of the Wolf Man",
+      "4",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "Universal Monsters: Blood of the Wolf Man #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/537923aca9804f6f8f0a6ad373c8910d.jpg"
+      }
+    ],
+    [
+      "sky-transformers-2023-36",
+      "Transformers (2023)",
+      "36",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "Transformers (2023) #36",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/06/28/bec9fa6269714880aa086857bf166297.jpg"
+      }
+    ],
+    [
+      "sky-terminal-2026-3",
+      "Terminal",
+      "3",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "Terminal #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/05/9d8195be73f043a4aef494a7d86d4be0.jpg"
+      }
+    ],
+    [
+      "sky-ghost-pepper-2025-15",
+      "Ghost Pepper",
+      "15",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "Ghost Pepper #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/05/6c1ee42e1acb40188383a01644b5167f.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-2023-332",
+      "G.I. Joe: A Real American Hero",
+      "332",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero #332",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/eebdcaf77d094d47a46d095f94023222.jpg"
+      }
+    ],
+    [
+      "sky-corpse-knight-2026-6",
+      "Corpse Knight",
+      "6",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "Corpse Knight #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/84961671f79b4c7ba86ff6ac75b4745d.jpg"
+      }
+    ],
+    [
+      "sky-capes-2025-11",
+      "Capes",
+      "11",
+      "Skybound",
+      "2026-09-01",
+      "",
+      "",
+      "Capes #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/10/b76b2092db49457589e7126c05cdeb88.jpg"
+      }
+    ],
+    [
+      "sky-m-a-s-k-origins-2026-1",
+      "M.A.S.K. Origins",
+      "1",
+      "Skybound",
+      "2026-08-01",
+      "",
+      "",
+      "M.A.S.K. Origins #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-26",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/08/2479bb67e89f445293191e5a65c7570b.jpg"
+      }
+    ],
+    [
+      "ddp-devil-s-due-presents-hack-slash-mercy-sp-2026-1",
+      "Devil's Due Presents Hack / Slash Mercy Sparx",
+      "1",
+      "Devil's Due",
+      "2026-08-01",
+      "",
+      "",
+      "Devil's Due Presents Hack / Slash Mercy Sparx #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-26",
+        "cover": "https://static.metron.cloud/media/issue/2026/08/27/4b8f37d91cad4a9a95b27dc69c5396af.jpg"
+      }
+    ],
+    [
+      "sky-g-i-joe-a-real-american-hero-sssilent-mi-2026-1",
+      "G.I. Joe: A Real American Hero Sssilent Missions: Crimson Guard",
+      "1",
+      "Skybound",
+      "2026-04-01",
+      "",
+      "",
+      "G.I. Joe: A Real American Hero Sssilent Missions: Crimson Guard #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-08",
+        "cover": "https://static.metron.cloud/media/issue/2026/02/24/d68d436b26a54f6d96105feeb80b404e.jpg"
+      }
+    ],
+    [
+      "fan-butch-a-hate-comic-2026-1",
+      "Butch: A Hate Comic",
+      "1",
+      "Fantagraphics",
+      "2026-03-01",
+      "",
+      "",
+      "Butch: A Hate Comic #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-03-25",
+        "cover": "https://static.metron.cloud/media/issue/2026/02/23/b66fc4014b8b4f38bb2c947894850b0e.jpg"
+      }
+    ],
+    [
+      "fan-tales-of-paranoia-2025-1",
+      "Tales of Paranoia",
+      "1",
+      "Fantagraphics",
+      "2025-11-01",
+      "",
+      "",
+      "Tales of Paranoia #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-05",
+        "cover": "https://static.metron.cloud/media/issue/2025/12/29/01daccb49ac74d65b9273b3716b5a6a2.jpg"
+      }
+    ],
+    [
+      "sky-super-creepshow-special-2025-1",
+      "Super Creepshow Special",
+      "1",
+      "Skybound",
+      "2025-10-01",
+      "",
+      "",
+      "Super Creepshow Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-08",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/06/0c3b28a608324240ba9af23a1e1fca5b.jpg"
+      }
+    ],
+    [
+      "ddp-circuits-seduction-revenge-2025-1",
+      "Circuits Seduction Revenge",
+      "1",
+      "Devil's Due",
+      "2025-07-01",
+      "",
+      "",
+      "Circuits Seduction Revenge #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/11/10/f879d18eb6cd401586f63e8c1752ed17.jpg"
+      }
+    ],
+    [
+      "sky-free-comic-book-day-2025-transformers-wo-2025-1",
+      "Free Comic Book Day 2025: Transformers \u2013 Worst Bot Ever",
+      "1",
+      "Skybound",
+      "2025-05-01",
+      "",
+      "",
+      "Free Comic Book Day 2025: Transformers \u2013 Worst Bot Ever #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-05-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/26/72219d92995a4a738e9052a1ad0c03bc.jpg"
+      }
+    ],
+    [
+      "sky-free-comic-book-day-2025-energon-univers-2025-1",
+      "Free Comic Book Day 2025: Energon Universe 2025 Special",
+      "1",
+      "Skybound",
+      "2025-05-01",
+      "",
+      "",
+      "Free Comic Book Day 2025: Energon Universe 2025 Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-05-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/26/1c28e9a7a7f04434926f15412958e44d.jpg"
+      }
+    ],
+    [
+      "sky-creepshow-in-love-2025-special-2025-1",
+      "Creepshow in Love 2025 Special",
+      "1",
+      "Skybound",
+      "2025-02-01",
+      "",
+      "",
+      "Creepshow in Love 2025 Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-02-12",
+        "cover": "https://static.metron.cloud/media/issue/2025/01/27/fc0006e4d8ec4e88a85997b2e322fa05.jpg"
+      }
+    ],
+    [
+      "fan-war-on-gaza-2024-1",
+      "War on Gaza",
+      "1",
+      "Fantagraphics",
+      "2024-12-01",
+      "",
+      "",
+      "War on Gaza #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-12-17",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/d014d1ffa6154b0b92f477daa41185e8.jpg"
+      }
+    ],
+    [
+      "sky-creepshow-holiday-special-2024-2024-1",
+      "Creepshow: Holiday Special 2024",
+      "1",
+      "Skybound",
+      "2024-12-01",
+      "",
+      "",
+      "Creepshow: Holiday Special 2024 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-12-11",
+        "cover": "https://static.metron.cloud/media/issue/2024/12/06/9673f16cf01643c6b91cf19700341e2f.jpg"
+      }
+    ],
+    [
+      "sky-transformers-40th-anniversary-reprint-2024-1",
+      "Transformers 40th Anniversary Reprint",
+      "1",
+      "Skybound",
+      "2024-08-01",
+      "",
+      "",
+      "Transformers 40th Anniversary Reprint #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-08-28",
+        "cover": "https://static.metron.cloud/media/issue/2024/08/30/b507581603db480aa00afdeac456baf8.jpg"
+      }
+    ],
+    [
+      "sky-creepshow-joe-hill-s-wolverton-station-2024-1",
+      "Creepshow: Joe Hill's Wolverton Station",
+      "1",
+      "Skybound",
+      "2024-02-01",
+      "",
+      "",
+      "Creepshow: Joe Hill's Wolverton Station #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-02-14",
+        "cover": "https://static.metron.cloud/media/issue/2024/02/06/19374b35ddba485d955f19d31df1ae1d.jpg"
+      }
+    ],
+    [
+      "sky-creepshow-holiday-special-2023-2023-1",
+      "Creepshow: Holiday Special 2023",
+      "1",
+      "Skybound",
+      "2023-12-01",
+      "",
+      "",
+      "Creepshow: Holiday Special 2023 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-06",
+        "cover": "https://static.metron.cloud/media/issue/2023/12/06/723f1aa54c144e48830fe49933ffa613.jpg"
+      }
+    ],
+    [
+      "sky-impact-winter-rook-2023-1",
+      "Impact Winter: Rook",
+      "1",
+      "Skybound",
+      "2023-07-01",
+      "",
+      "",
+      "Impact Winter: Rook #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-07-19",
+        "cover": "https://static.metron.cloud/media/issue/2023/07/15/f8a55d55739640a9a0e335d928b73afd.jpg"
+      }
+    ],
+    [
+      "sky-impact-winter-2022-1",
+      "Impact Winter",
+      "1",
+      "Skybound",
+      "2022-07-01",
+      "",
+      "",
+      "Impact Winter #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-07-13",
+        "cover": "https://static.metron.cloud/media/issue/2022/07/17/impact-winter-1.jpg"
+      }
+    ],
+    [
+      "sky-trover-saves-the-universe-2021-5",
+      "Trover Saves the Universe",
+      "5",
+      "Skybound",
+      "2021-12-01",
+      "",
+      "",
+      "Trover Saves the Universe #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-12-08",
+        "cover": "https://static.metron.cloud/media/issue/2021/11/27/trover-5.jpg"
+      }
+    ],
+    [
+      "sky-trover-saves-the-universe-2021-4",
+      "Trover Saves the Universe",
+      "4",
+      "Skybound",
+      "2021-11-01",
+      "",
+      "",
+      "Trover Saves the Universe #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-11-10",
+        "cover": "https://static.metron.cloud/media/issue/2021/11/04/trover-4.jpg"
+      }
+    ],
+    [
+      "sky-trover-saves-the-universe-2021-3",
+      "Trover Saves the Universe",
+      "3",
+      "Skybound",
+      "2021-10-01",
+      "",
+      "",
+      "Trover Saves the Universe #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-13",
+        "cover": "https://static.metron.cloud/media/issue/2021/10/07/trover-3.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-the-prequel-2021-1",
+      "Angela Della Morte: The Prequel",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2021-07-01",
+      "",
+      "",
+      "Angela Della Morte: The Prequel #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-07-28",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/0744a3af76c5476f92199f87f551c0a7.jpg"
+      }
+    ],
+    [
+      "red5-machine-girl-the-space-invaders-2020-4",
+      "Machine Girl & the Space Invaders",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2021-02-01",
+      "",
+      "",
+      "Machine Girl & the Space Invaders #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-17",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/15/f1c93acf6fe34e05959e8dd981712a69.jpg"
+      }
+    ],
+    [
+      "red5-machine-girl-the-space-invaders-2020-3",
+      "Machine Girl & the Space Invaders",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2021-01-01",
+      "",
+      "",
+      "Machine Girl & the Space Invaders #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-01-27",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/15/819020f827e74d47b329635dc928a1f0.jpg"
+      }
+    ],
+    [
+      "hum-ignited-2019-10",
+      "Ignited",
+      "10",
+      "Humanoids",
+      "2021-01-01",
+      "",
+      "",
+      "Ignited #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-01-20",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/dc58a5198741455b915b846018e1865f.jpg"
+      }
+    ],
+    [
+      "hum-ignited-2019-9",
+      "Ignited",
+      "9",
+      "Humanoids",
+      "2021-01-01",
+      "",
+      "",
+      "Ignited #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-01-20",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/3c23b01fd7e649c68c521ab5cc49d657.jpg"
+      }
+    ],
+    [
+      "red5-machine-girl-the-space-invaders-2020-2",
+      "Machine Girl & the Space Invaders",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2020-12-01",
+      "",
+      "",
+      "Machine Girl & the Space Invaders #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-12-16",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/15/43438fe2849942e5830ec8c896d3d5d2.jpg"
+      }
+    ],
+    [
+      "red5-machine-girl-the-space-invaders-2020-1",
+      "Machine Girl & the Space Invaders",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2020-11-01",
+      "",
+      "",
+      "Machine Girl & the Space Invaders #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/15/23f3831751594a72b8a2c7536305b477.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-we-can-destroy-the-so-2020-3",
+      "Angela Della Morte: We Can Destroy the Soul",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2020-11-01",
+      "",
+      "",
+      "Angela Della Morte: We Can Destroy the Soul #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-18",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/b0bff12bc09943769717435ca4452c54.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-we-can-destroy-the-so-2020-2",
+      "Angela Della Morte: We Can Destroy the Soul",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2020-10-01",
+      "",
+      "",
+      "Angela Della Morte: We Can Destroy the Soul #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-10-21",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/f1fbc46e436a44838f1c0c5366e75c88.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-we-can-destroy-the-so-2020-1",
+      "Angela Della Morte: We Can Destroy the Soul",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2020-09-01",
+      "",
+      "",
+      "Angela Della Morte: We Can Destroy the Soul #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-30",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/52bf737026ad4288bd51f2efb290a47e.jpg"
+      }
+    ],
+    [
+      "sky-hardcore-reloaded-2019-5",
+      "Hardcore: Reloaded",
+      "5",
+      "Skybound",
+      "2020-06-01",
+      "",
+      "",
+      "Hardcore: Reloaded #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-06-17",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/24/fb76baaada7d4969867c8faa3035ccc5.jpg"
+      }
+    ],
+    [
+      "red5-machine-girl-2019-4",
+      "Machine Girl",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2020-02-01",
+      "",
+      "",
+      "Machine Girl #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-19",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/15/24dbee7dbfbc4564921fc3a11111d89b.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-2019-4",
+      "Angela Della Morte",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2020-02-01",
+      "",
+      "",
+      "Angela Della Morte #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-12",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/7c5a81f7d98f4dc4bb7532926fb21ad5.jpg"
+      }
+    ],
+    [
+      "red5-machine-girl-2019-3",
+      "Machine Girl",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2020-01-01",
+      "",
+      "",
+      "Machine Girl #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-15",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/15/aafac73a18ed4fc2b1babbb83d2a4fc9.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-2019-3",
+      "Angela Della Morte",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2020-01-01",
+      "",
+      "",
+      "Angela Della Morte #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-22",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/d142d9b7ecbb4b22b1614b5ef38baee1.jpg"
+      }
+    ],
+    [
+      "red5-machine-girl-2019-2",
+      "Machine Girl",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2019-12-01",
+      "",
+      "",
+      "Machine Girl #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-18",
+        "cover": "https://static.metron.cloud/media/issue/2025/05/15/97807ce6ca15444297936a0737aaeae1.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-2019-1",
+      "Angela Della Morte",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2019-12-01",
+      "",
+      "",
+      "Angela Della Morte #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/352be477897b4256a41f5218e4f44650.jpg"
+      }
+    ],
+    [
+      "red5-angela-della-morte-2019-2",
+      "Angela Della Morte",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2019-12-01",
+      "",
+      "",
+      "Angela Della Morte #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-18",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/61f4370e63194f71941fd2c56a4c2e2e.jpg"
+      }
+    ],
+    [
+      "red5-afterburn-crossfire-2019-4",
+      "Afterburn: Crossfire",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2019-08-01",
+      "",
+      "",
+      "Afterburn: Crossfire #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-08-07",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/9a18483ef3954caf809bb5ae1af98faa.jpg"
+      }
+    ],
+    [
+      "red5-afterburn-crossfire-2019-3",
+      "Afterburn: Crossfire",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2019-07-01",
+      "",
+      "",
+      "Afterburn: Crossfire #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-07-24",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/1978644f746a49ed839be5acd8dc6f7e.jpg"
+      }
+    ],
+    [
+      "red5-afterburn-crossfire-2019-2",
+      "Afterburn: Crossfire",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2019-06-01",
+      "",
+      "",
+      "Afterburn: Crossfire #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-12",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/17ecbeb1ef9d4c84b1f7887c65735266.jpg"
+      }
+    ],
+    [
+      "red5-the-dark-age-afterburn-free-comic-book-d-2019-1",
+      "The Dark Age / Afterburn Free Comic Book Day 2019",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2019-05-01",
+      "",
+      "",
+      "The Dark Age / Afterburn Free Comic Book Day 2019 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-04",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/df5bc3777f50459a99face5c5182da99.jpg"
+      }
+    ],
+    [
+      "red5-afterburn-crossfire-2019-1",
+      "Afterburn: Crossfire",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2019-05-01",
+      "",
+      "",
+      "Afterburn: Crossfire #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-08",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/9a3bda00398040928f04bb5db9420870.jpg"
+      }
+    ],
+    [
+      "red5-after-eden-2017-4",
+      "After Eden",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2017-10-01",
+      "",
+      "",
+      "After Eden #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-10-11",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/06e7e2bc07244a60bc493de6f3577671.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-83",
+      "Futurama Comics",
+      "83",
+      "Bongo",
+      "2017-09-01",
+      "",
+      "",
+      "Futurama Comics #83",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-09-20",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/05e03dc50dd047e18344720ff67220f6.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-23",
+      "Bart Simpson's Treehouse of Horror",
+      "23",
+      "Bongo",
+      "2017-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-09-20",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/bc4748e4b6f54932952ff2a3e0b66636.jpg"
+      }
+    ],
+    [
+      "red5-after-eden-2017-3",
+      "After Eden",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2017-09-01",
+      "",
+      "",
+      "After Eden #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-09-06",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/656b42da0c1d4cf19e09e687fff9e43d.jpg"
+      }
+    ],
+    [
+      "red5-after-eden-2017-2",
+      "After Eden",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2017-08-01",
+      "",
+      "",
+      "After Eden #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-08-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/161f0ffba82d4470bbf7769b9af06d6f.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-82",
+      "Futurama Comics",
+      "82",
+      "Bongo",
+      "2017-05-01",
+      "",
+      "",
+      "Futurama Comics #82",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-05-17",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/e20972d557144fdeb4c6abebdd795b67.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-81",
+      "Futurama Comics",
+      "81",
+      "Bongo",
+      "2016-11-01",
+      "",
+      "",
+      "Futurama Comics #81",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/d12863aaf7494f45a169e22d8212addb.jpg"
+      }
+    ],
+    [
+      "red5-agent-42-2016-4",
+      "Agent 42",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2016-10-01",
+      "",
+      "",
+      "Agent 42 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-12",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/13/96b643783f934195b90559b5c149ac64.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-22",
+      "Bart Simpson's Treehouse of Horror",
+      "22",
+      "Bongo",
+      "2016-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-21",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/0b275627f25a470a92cee28c2ff565a2.jpg"
+      }
+    ],
+    [
+      "red5-agent-42-2016-3",
+      "Agent 42",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2016-09-01",
+      "",
+      "",
+      "Agent 42 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-14",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/13/e7689c8371af4839a04dda42d8c237b0.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-80",
+      "Futurama Comics",
+      "80",
+      "Bongo",
+      "2016-08-01",
+      "",
+      "",
+      "Futurama Comics #80",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/d99bc483eb3c4f5182071d839fc19ea9.jpg"
+      }
+    ],
+    [
+      "red5-agent-42-2016-2",
+      "Agent 42",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2016-08-01",
+      "",
+      "",
+      "Agent 42 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-17",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/13/9a39400d1d564bfdb1b598b25747a8b6.jpg"
+      }
+    ],
+    [
+      "red5-agent-42-2016-1",
+      "Agent 42",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2016-07-01",
+      "",
+      "",
+      "Agent 42 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-13",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/13/83439e0d2e644bb89b17e4675ef25484.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-79",
+      "Futurama Comics",
+      "79",
+      "Bongo",
+      "2016-05-01",
+      "",
+      "",
+      "Futurama Comics #79",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-18",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/f0808f7a442742b3b99be49f4ed98277.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-78",
+      "Futurama Comics",
+      "78",
+      "Bongo",
+      "2016-02-01",
+      "",
+      "",
+      "Futurama Comics #78",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-02-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/2c21b04db8c1428f956398ad0ad82ae2.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-77",
+      "Futurama Comics",
+      "77",
+      "Bongo",
+      "2015-11-01",
+      "",
+      "",
+      "Futurama Comics #77",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-11-18",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/4f99fcf863d44c1c8f4fe233de0cb704.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-76",
+      "Futurama Comics",
+      "76",
+      "Bongo",
+      "2015-09-01",
+      "",
+      "",
+      "Futurama Comics #76",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-09-02",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/5afe4ef7da2a48229b92ce2568517f5e.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-21",
+      "Bart Simpson's Treehouse of Horror",
+      "21",
+      "Bongo",
+      "2015-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-09-16",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/4381b49329a741eb8bb8f4a98b5836c3.jpg"
+      }
+    ],
+    [
+      "ddp-mercy-sparx-2013-8",
+      "Mercy Sparx",
+      "8",
+      "Devil's Due",
+      "2015-07-01",
+      "",
+      "",
+      "Mercy Sparx #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-07-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/10/01/a334a819abab4fa7a05f3b05d00013bd.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-75",
+      "Futurama Comics",
+      "75",
+      "Bongo",
+      "2015-07-01",
+      "",
+      "",
+      "Futurama Comics #75",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-07-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/9ea83df0301c4344814f9f20d7a8262e.jpg"
+      }
+    ],
+    [
+      "sky-outcast-by-kirkman-azaceta-2014-7",
+      "Outcast by Kirkman & Azaceta (2014)",
+      "7",
+      "Skybound",
+      "2015-03-01",
+      "",
+      "",
+      "Outcast by Kirkman & Azaceta (2014) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-03-18",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/23/abe8344d071d4149b6b4f4b69bf72913.jpg"
+      }
+    ],
+    [
+      "sky-tech-jacket-2014-8",
+      "Tech Jacket (2014)",
+      "8",
+      "Skybound",
+      "2015-02-28",
+      "",
+      "",
+      "Tech Jacket (2014) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-11",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/28/Tech_Jacket_008.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-74",
+      "Futurama Comics",
+      "74",
+      "Bongo",
+      "2015-02-01",
+      "",
+      "",
+      "Futurama Comics #74",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/b5c467c767d4411aaddae77f8bec92e3.jpg"
+      }
+    ],
+    [
+      "sky-tech-jacket-2014-7",
+      "Tech Jacket (2014)",
+      "7",
+      "Skybound",
+      "2015-01-31",
+      "",
+      "",
+      "Tech Jacket (2014) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-01-07",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/28/Tech_Jacket_007.jpg"
+      }
+    ],
+    [
+      "sky-tech-jacket-2014-6",
+      "Tech Jacket (2014)",
+      "6",
+      "Skybound",
+      "2014-12-31",
+      "",
+      "",
+      "Tech Jacket (2014) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/28/Tech_Jacket_006.jpg"
+      }
+    ],
+    [
+      "sky-outcast-by-kirkman-azaceta-2014-6",
+      "Outcast by Kirkman & Azaceta (2014)",
+      "6",
+      "Skybound",
+      "2014-12-01",
+      "",
+      "",
+      "Outcast by Kirkman & Azaceta (2014) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-24",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/23/c77881b4b42a41de8a378ae934babf68.jpg"
+      }
+    ],
+    [
+      "sky-outcast-by-kirkman-azaceta-2014-5",
+      "Outcast by Kirkman & Azaceta (2014)",
+      "5",
+      "Skybound",
+      "2014-11-01",
+      "",
+      "",
+      "Outcast by Kirkman & Azaceta (2014) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-12",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/23/983056b5659642dbafc5715f568526a5.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-73",
+      "Futurama Comics",
+      "73",
+      "Bongo",
+      "2014-11-01",
+      "",
+      "",
+      "Futurama Comics #73",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-19",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/9a041e34c87d4f37908542bdde8aa8e9.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-20",
+      "Bart Simpson's Treehouse of Horror",
+      "20",
+      "Bongo",
+      "2014-11-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-09-24",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/c345801546f740088216ef47d70c632f.jpg"
+      }
+    ],
+    [
+      "sky-outcast-by-kirkman-azaceta-2014-4",
+      "Outcast by Kirkman & Azaceta (2014)",
+      "4",
+      "Skybound",
+      "2014-09-01",
+      "",
+      "",
+      "Outcast by Kirkman & Azaceta (2014) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-09-24",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/23/51f4cf3af39f4040a0b7d542f6b85361.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-72",
+      "Futurama Comics",
+      "72",
+      "Bongo",
+      "2014-09-01",
+      "",
+      "",
+      "Futurama Comics #72",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-09-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/79d0c9dcd3704e2694e4009a0e4d6bd3.jpg"
+      }
+    ],
+    [
+      "sky-tech-jacket-2014-2",
+      "Tech Jacket (2014)",
+      "2",
+      "Skybound",
+      "2014-08-31",
+      "",
+      "",
+      "Tech Jacket (2014) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-08-06",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/28/Tech_Jacket_002.jpg"
+      }
+    ],
+    [
+      "sky-tech-jacket-2014-1",
+      "Tech Jacket (2014)",
+      "1",
+      "Skybound",
+      "2014-07-31",
+      "",
+      "",
+      "Tech Jacket (2014) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-07-02",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/28/Tech_Jacket_001.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-71",
+      "Futurama Comics",
+      "71",
+      "Bongo",
+      "2014-05-01",
+      "",
+      "",
+      "Futurama Comics #71",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/80ee80bfec5d4b9ca05187a8a324d9dd.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-70",
+      "Futurama Comics",
+      "70",
+      "Bongo",
+      "2014-02-01",
+      "",
+      "",
+      "Futurama Comics #70",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/2a2f94fa43e844ecb8cdf945292cbc77.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-69",
+      "Futurama Comics",
+      "69",
+      "Bongo",
+      "2013-10-01",
+      "",
+      "",
+      "Futurama Comics #69",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/fb994cf058d84b2ea158c48230039f6e.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-19",
+      "Bart Simpson's Treehouse of Horror",
+      "19",
+      "Bongo",
+      "2013-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-25",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/78600c38908941baa0c34a6f90ada38c.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-68",
+      "Futurama Comics",
+      "68",
+      "Bongo",
+      "2013-08-01",
+      "",
+      "",
+      "Futurama Comics #68",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/ff57963d8ac74716bf1efb2ae00c59ca.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-67",
+      "Futurama Comics",
+      "67",
+      "Bongo",
+      "2013-05-01",
+      "",
+      "",
+      "Futurama Comics #67",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/de4f69530dd748ce9be6cedab620627c.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-66",
+      "Futurama Comics",
+      "66",
+      "Bongo",
+      "2013-03-01",
+      "",
+      "",
+      "Futurama Comics #66",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-27",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/13a7d578bd114310b290a3ae85b320e4.jpg"
+      }
+    ],
+    [
+      "sky-guarding-the-globe-2012-6",
+      "Guarding the Globe (2012)",
+      "6",
+      "Skybound",
+      "2013-02-01",
+      "",
+      "",
+      "Guarding the Globe (2012) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-02-06",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/23/494746bbde9148bb9ec9f62479d016cb.jpeg"
+      }
+    ],
+    [
+      "sky-guarding-the-globe-2012-5",
+      "Guarding the Globe (2012)",
+      "5",
+      "Skybound",
+      "2013-01-01",
+      "",
+      "",
+      "Guarding the Globe (2012) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-09",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/23/e6be8c7cac8d4a0dad6e5559f8eb16a7.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-65",
+      "Futurama Comics",
+      "65",
+      "Bongo",
+      "2013-01-01",
+      "",
+      "",
+      "Futurama Comics #65",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/7ee8046bfcc84419b2159f3dce2074d4.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-64",
+      "Futurama Comics",
+      "64",
+      "Bongo",
+      "2012-11-01",
+      "",
+      "",
+      "Futurama Comics #64",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/6d120d5910ed46d6a7044a673b598c1d.jpg"
+      }
+    ],
+    [
+      "sky-guarding-the-globe-2012-2",
+      "Guarding the Globe (2012)",
+      "2",
+      "Skybound",
+      "2012-10-01",
+      "",
+      "",
+      "Guarding the Globe (2012) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/23/76e78b1d6c1845faa22662410d2358a6.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-63",
+      "Futurama Comics",
+      "63",
+      "Bongo",
+      "2012-10-01",
+      "",
+      "",
+      "Futurama Comics #63",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/eab0a7693e4b46aca71e16bc68b6f56c.jpg"
+      }
+    ],
+    [
+      "sky-guarding-the-globe-2012-1",
+      "Guarding the Globe (2012)",
+      "1",
+      "Skybound",
+      "2012-09-01",
+      "",
+      "",
+      "Guarding the Globe (2012) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-09-05",
+        "cover": "https://static.metron.cloud/media/issue/2025/06/23/1d7a8961d8a1494dac8e915b40676a54.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-18",
+      "Bart Simpson's Treehouse of Horror",
+      "18",
+      "Bongo",
+      "2012-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-09-26",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/8d2ef1a1b2f0470598b5c910f1038557.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-62",
+      "Futurama Comics",
+      "62",
+      "Bongo",
+      "2012-07-01",
+      "",
+      "",
+      "Futurama Comics #62",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-08-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/40bbe891e5a84c0e871fa51b10bbff12.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-61",
+      "Futurama Comics",
+      "61",
+      "Bongo",
+      "2012-05-01",
+      "",
+      "",
+      "Futurama Comics #61",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-05-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/24c7b3524e8e4076a18b302a0bdb8b1c.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-60",
+      "Futurama Comics",
+      "60",
+      "Bongo",
+      "2012-03-01",
+      "",
+      "",
+      "Futurama Comics #60",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-03-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a3d1f667cb8b4b27a7f3e12b5956a7fa.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-59",
+      "Futurama Comics",
+      "59",
+      "Bongo",
+      "2012-01-01",
+      "",
+      "",
+      "Futurama Comics #59",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-02-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/2af530cf8951412ebe2c13a145bda62a.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-58",
+      "Futurama Comics",
+      "58",
+      "Bongo",
+      "2011-11-01",
+      "",
+      "",
+      "Futurama Comics #58",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-11-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/28b930df717c40669c780fc510f89bd5.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-57",
+      "Futurama Comics",
+      "57",
+      "Bongo",
+      "2011-09-01",
+      "",
+      "",
+      "Futurama Comics #57",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-09-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/b2d7a5f0353a40a085ea1bceb56f25ed.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-17",
+      "Bart Simpson's Treehouse of Horror",
+      "17",
+      "Bongo",
+      "2011-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/66348451b7e14ce9957a3d49ffd74cf7.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-56",
+      "Futurama Comics",
+      "56",
+      "Bongo",
+      "2011-07-01",
+      "",
+      "",
+      "Futurama Comics #56",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-07-27",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/475d5c55e62f48e1883a0945168458c3.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-55",
+      "Futurama Comics",
+      "55",
+      "Bongo",
+      "2011-05-01",
+      "",
+      "",
+      "Futurama Comics #55",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/e9291fb9f1ff4487a7c2aae3eefab01c.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-54",
+      "Futurama Comics",
+      "54",
+      "Bongo",
+      "2011-03-01",
+      "",
+      "",
+      "Futurama Comics #54",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-03-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/6b71a960bd8f46a29a0d2a8ed5934cf0.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-53",
+      "Futurama Comics",
+      "53",
+      "Bongo",
+      "2011-01-01",
+      "",
+      "",
+      "Futurama Comics #53",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-01-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/84316a26b45b4469965327751b312e27.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-52",
+      "Futurama Comics",
+      "52",
+      "Bongo",
+      "2010-11-01",
+      "",
+      "",
+      "Futurama Comics #52",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-11-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/ed0ed6eabe0a43c9a07c355db7e68455.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-51",
+      "Futurama Comics",
+      "51",
+      "Bongo",
+      "2010-09-01",
+      "",
+      "",
+      "Futurama Comics #51",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/2abdf5a7349f4d6d9f89a19c1ce10486.jpeg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-16",
+      "Bart Simpson's Treehouse of Horror",
+      "16",
+      "Bongo",
+      "2010-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-22",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/f7b0ac4650624c39a404fb7a5587eb9c.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-50",
+      "Futurama Comics",
+      "50",
+      "Bongo",
+      "2010-07-01",
+      "",
+      "",
+      "Futurama Comics #50",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-07-21",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a7f917f0bfac4bae85eff4a166f46709.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-49",
+      "Futurama Comics",
+      "49",
+      "Bongo",
+      "2010-05-01",
+      "",
+      "",
+      "Futurama Comics #49",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-05-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/74ab17b621844c058ac9451b99e059ee.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-48",
+      "Futurama Comics",
+      "48",
+      "Bongo",
+      "2010-03-01",
+      "",
+      "",
+      "Futurama Comics #48",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-03-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/282e2c1640bf4bac99edcea3e5b72aa6.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-47",
+      "Futurama Comics",
+      "47",
+      "Bongo",
+      "2010-01-01",
+      "",
+      "",
+      "Futurama Comics #47",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-01-27",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a2391a26de574b13826c3bd3f3fb0b0a.png"
+      }
+    ],
+    [
+      "ddp-hack-slash-the-series-2007-28",
+      "Hack / Slash: The Series",
+      "28",
+      "Devil's Due",
+      "2009-12-01",
+      "",
+      "",
+      "Hack / Slash: The Series #28",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-12-03",
+        "cover": "https://static.metron.cloud/media/issue/2023/06/08/16e1f71f6b55420c88ab97d1da4d9573.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-46",
+      "Futurama Comics",
+      "46",
+      "Bongo",
+      "2009-11-01",
+      "",
+      "",
+      "Futurama Comics #46",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/2f4ff79d152c462ea80cdabc2f07e1ae.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-the-series-2007-27",
+      "Hack / Slash: The Series",
+      "27",
+      "Devil's Due",
+      "2009-10-01",
+      "",
+      "",
+      "Hack / Slash: The Series #27",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-10-28",
+        "cover": "https://static.metron.cloud/media/issue/2023/06/08/221d9fb6dae04692a7fc094b220e4a74.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-15",
+      "Bart Simpson's Treehouse of Horror",
+      "15",
+      "Bongo",
+      "2009-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-09-23",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/c9834bc222c54f1eacf0861eef623b52.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-shadow-from-beyond-t-2009-5",
+      "Atomic Robo and the Shadow from Beyond Time",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2009-09-01",
+      "",
+      "",
+      "Atomic Robo and the Shadow from Beyond Time #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-09-16",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/968710-atomic_robo_and_the_shadow_from_beyond_time__5___page_1.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-shadow-from-beyond-t-2009-4",
+      "Atomic Robo and the Shadow from Beyond Time",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2009-08-01",
+      "",
+      "",
+      "Atomic Robo and the Shadow from Beyond Time #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-08-19",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/923805-atomic_robo.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-44",
+      "Futurama Comics",
+      "44",
+      "Bongo",
+      "2009-07-01",
+      "",
+      "",
+      "Futurama Comics #44",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-22",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/4a4698756d854450895495fe4c0c27e7.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-one-hundred-days-2009-1",
+      "Drafted: One Hundred Days",
+      "1",
+      "Devil's Due",
+      "2009-07-01",
+      "",
+      "",
+      "Drafted: One Hundred Days #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-08",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/ed5110bc172b45269f1498b8c3c35cef.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-shadow-from-beyond-t-2009-3",
+      "Atomic Robo and the Shadow from Beyond Time",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2009-07-01",
+      "",
+      "",
+      "Atomic Robo and the Shadow from Beyond Time #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-22",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/894922-atomic_robo_and_the_shadow_from_beyond_time__3___page_1.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-shadow-from-beyond-t-2009-2",
+      "Atomic Robo and the Shadow from Beyond Time",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2009-06-01",
+      "",
+      "",
+      "Atomic Robo and the Shadow from Beyond Time #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-06-03",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/828472-robo2.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-43",
+      "Futurama Comics",
+      "43",
+      "Bongo",
+      "2009-05-01",
+      "",
+      "",
+      "Futurama Comics #43",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-05-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/fb650a50a6dc4bf38699ad4eb338a0c2.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-42",
+      "Futurama Comics",
+      "42",
+      "Bongo",
+      "2009-03-01",
+      "",
+      "",
+      "Futurama Comics #42",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-03-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/eb9d28523efa4185997ce5dfd7cbf949.jpg"
+      }
+    ],
+    [
+      "ddp-electric-frankenstein-2009-1",
+      "Electric Frankenstein",
+      "1",
+      "Devil's Due",
+      "2009-03-01",
+      "",
+      "",
+      "Electric Frankenstein #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/07/24/1457081-electric_frankenstein_1.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-the-series-2007-21",
+      "Hack / Slash: The Series",
+      "21",
+      "Devil's Due",
+      "2009-02-01",
+      "",
+      "",
+      "Hack / Slash: The Series #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-03-25",
+        "cover": "https://static.metron.cloud/media/issue/2023/06/08/7383a86542ea44a89792842fe5e31216.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-41",
+      "Futurama Comics",
+      "41",
+      "Bongo",
+      "2009-02-01",
+      "",
+      "",
+      "Futurama Comics #41",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-02-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/817a37c7d2f54a6e8f885874005a2175.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-45",
+      "Futurama Comics",
+      "45",
+      "Bongo",
+      "2009-01-01",
+      "",
+      "",
+      "Futurama Comics #45",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-09-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/6d436b15ebd4415d83b7160852a84d9d.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-dogs-of-war-2008-5",
+      "Atomic Robo and the Dogs of War",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2008-12-01",
+      "",
+      "",
+      "Atomic Robo and the Dogs of War #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-12-24",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/2321003-05.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-40",
+      "Futurama Comics",
+      "40",
+      "Bongo",
+      "2008-11-01",
+      "",
+      "",
+      "Futurama Comics #40",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-11-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a55ce96e70794be4b2af385332dc7085.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-dogs-of-war-2008-4",
+      "Atomic Robo and the Dogs of War",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2008-11-01",
+      "",
+      "",
+      "Atomic Robo and the Dogs of War #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-11-19",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/2321002-04.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-14",
+      "Bart Simpson's Treehouse of Horror",
+      "14",
+      "Bongo",
+      "2008-10-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-09-24",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/c1b64cf5cb6245dea62932b30d639614.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-dogs-of-war-2008-3",
+      "Atomic Robo and the Dogs of War",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2008-10-01",
+      "",
+      "",
+      "Atomic Robo and the Dogs of War #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-10-15",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/2321001-03.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-39",
+      "Futurama Comics",
+      "39",
+      "Bongo",
+      "2008-09-01",
+      "",
+      "",
+      "Futurama Comics #39",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-10-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/5657cec5d4de47949fe54dafffc6ee58.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-2007-11",
+      "Drafted",
+      "11",
+      "Devil's Due",
+      "2008-09-01",
+      "",
+      "",
+      "Drafted #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/10/06/f90359999cbd4a1e96cb843e1e73e53f.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-dogs-of-war-2008-2",
+      "Atomic Robo and the Dogs of War",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2008-09-01",
+      "",
+      "",
+      "Atomic Robo and the Dogs of War #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-09-17",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/2321000-02.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-2007-10",
+      "Drafted",
+      "10",
+      "Devil's Due",
+      "2008-08-01",
+      "",
+      "",
+      "Drafted #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/10/06/1eb31387ced746538ab0d929b2cedbfa.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-dogs-of-war-2008-1",
+      "Atomic Robo and the Dogs of War",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2008-08-01",
+      "",
+      "",
+      "Atomic Robo and the Dogs of War #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-08-13",
+        "cover": "https://static.metron.cloud/media/issue/2026/11/28/499708-scan0006.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-38",
+      "Futurama Comics",
+      "38",
+      "Bongo",
+      "2008-07-01",
+      "",
+      "",
+      "Futurama Comics #38",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a541ef73f3654495aeb3131a6761ed59.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-2007-12",
+      "Dragonlance: Chronicles",
+      "12",
+      "Devil's Due",
+      "2008-06-01",
+      "",
+      "",
+      "Dragonlance: Chronicles #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/30/1fbf3239097a4a8b80237be82b8ad724.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-37",
+      "Futurama Comics",
+      "37",
+      "Bongo",
+      "2008-05-01",
+      "",
+      "",
+      "Futurama Comics #37",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-05-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/aab388c0d59743f3a385d792d198cb67.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-2007-11",
+      "Dragonlance: Chronicles",
+      "11",
+      "Devil's Due",
+      "2008-05-01",
+      "",
+      "",
+      "Dragonlance: Chronicles #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/30/e08af60937934d8f99d9049616e08837.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-free-comic-book-day-edition-2008-1",
+      "Drafted Free Comic Book Day Edition",
+      "1",
+      "Devil's Due",
+      "2008-05-01",
+      "",
+      "",
+      "Drafted Free Comic Book Day Edition #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/7c59440df59242018f2e072dd1b7a159.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-2007-8",
+      "Drafted",
+      "8",
+      "Devil's Due",
+      "2008-05-01",
+      "",
+      "",
+      "Drafted #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/10/06/e9d76e5949414ad385203c49f98a5bd3.jpg"
+      }
+    ],
+    [
+      "red5-afterburn-2008-3",
+      "Afterburn",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2008-05-01",
+      "",
+      "",
+      "Afterburn #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/1c9cc1f6b3a141deb701712fd02d60b8.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-2007-10",
+      "Dragonlance: Chronicles",
+      "10",
+      "Devil's Due",
+      "2008-04-01",
+      "",
+      "",
+      "Dragonlance: Chronicles #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/30/a37ff482c4df4641b748ebc4e875cc23.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-36",
+      "Futurama Comics",
+      "36",
+      "Bongo",
+      "2008-03-01",
+      "",
+      "",
+      "Futurama Comics #36",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-03-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/c26f1bb75ce44d19945a399ae8fb78c8.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-2007-9",
+      "Dragonlance: Chronicles",
+      "9",
+      "Devil's Due",
+      "2008-03-01",
+      "",
+      "",
+      "Dragonlance: Chronicles #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/30/85c773890ebe4458a912adc1676f2af4.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-2007-6",
+      "Drafted",
+      "6",
+      "Devil's Due",
+      "2008-03-01",
+      "",
+      "",
+      "Drafted #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/10/06/38e7503d0d954641abd6be60dea08117.jpg"
+      }
+    ],
+    [
+      "red5-afterburn-2008-2",
+      "Afterburn",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2008-03-01",
+      "",
+      "",
+      "Afterburn #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/13/7fd8c539338b4085afebc39017afc4d1.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-2007-5",
+      "Drafted",
+      "5",
+      "Devil's Due",
+      "2008-02-01",
+      "",
+      "",
+      "Drafted #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/10/06/15ab9a81c11942cca8637512c2bfff9d.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-2007-5",
+      "Atomic Robo",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2008-02-01",
+      "",
+      "",
+      "Atomic Robo #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-02-13",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/14/0f6dbadb2a3a489eac68779f49794882.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-35",
+      "Futurama Comics",
+      "35",
+      "Bongo",
+      "2008-01-01",
+      "",
+      "",
+      "Futurama Comics #35",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-01-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/df54a6b0e6c648a7add0af8c3c9f4793.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-2007-4",
+      "Atomic Robo",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2008-01-01",
+      "",
+      "",
+      "Atomic Robo #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-01-09",
+        "cover": "https://static.metron.cloud/media/issue/2026/01/14/56318c957a39480bba2f12dc127d6919.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-2007-6",
+      "Dragonlance: Chronicles",
+      "6",
+      "Devil's Due",
+      "2007-12-01",
+      "",
+      "",
+      "Dragonlance: Chronicles #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/30/4d5bc4ea394a4ce9a244b80868d49fdf.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-2007-4",
+      "Drafted",
+      "4",
+      "Devil's Due",
+      "2007-12-01",
+      "",
+      "",
+      "Drafted #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/10/06/d7d7b91807b74331be9fec8c3a89fa4d.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-34",
+      "Futurama Comics",
+      "34",
+      "Bongo",
+      "2007-11-01",
+      "",
+      "",
+      "Futurama Comics #34",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-11-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/4586fb6d075c400f8afa8189d22fdb55.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-2007-3",
+      "Drafted",
+      "3",
+      "Devil's Due",
+      "2007-11-01",
+      "",
+      "",
+      "Drafted #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/10/06/dc50dcb23bc241e781c2ecc6cc7d368b.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-33",
+      "Futurama Comics",
+      "33",
+      "Bongo",
+      "2007-10-01",
+      "",
+      "",
+      "Futurama Comics #33",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-10-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a2d2020b9f9747a38be2c476d6cd37a3.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-13",
+      "Bart Simpson's Treehouse of Horror",
+      "13",
+      "Bongo",
+      "2007-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-09-26",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/90ecab7b4067492b89918279af5b70ca.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-32",
+      "Futurama Comics",
+      "32",
+      "Bongo",
+      "2007-07-01",
+      "",
+      "",
+      "Futurama Comics #32",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-07-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/c35ae783f92c4b03867645ce3a4a296a.jpg"
+      }
+    ],
+    [
+      "ddp-drafted-99-preview-2007-1",
+      "Drafted 99\u00a2 Preview",
+      "1",
+      "Devil's Due",
+      "2007-06-01",
+      "",
+      "",
+      "Drafted 99\u00a2 Preview #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/ea5fcc696456459480b203cff596e21c.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-31",
+      "Futurama Comics",
+      "31",
+      "Bongo",
+      "2007-05-01",
+      "",
+      "",
+      "Futurama Comics #31",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-05-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/71e6e121e08d4f848c833d3f5be8ba80.png"
+      }
+    ],
+    [
+      "fan-mome-2005-7",
+      "Mome",
+      "7",
+      "Fantagraphics",
+      "2007-04-01",
+      "",
+      "",
+      "Mome #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/26/83a835e6f8934de0bb15182ef8f68366.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-30",
+      "Futurama Comics",
+      "30",
+      "Bongo",
+      "2007-04-01",
+      "",
+      "",
+      "Futurama Comics #30",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-03-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/152646656c354340910868a0391e7bad.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-vs-chucky-2007-1",
+      "Hack / Slash vs. Chucky",
+      "1",
+      "Devil's Due",
+      "2007-03-01",
+      "",
+      "",
+      "Hack / Slash vs. Chucky #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/07/large-9485830.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-29",
+      "Futurama Comics",
+      "29",
+      "Bongo",
+      "2007-01-01",
+      "",
+      "",
+      "Futurama Comics #29",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a80b8f59cc3842e7890ac2b5ec26ad0f.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-dragons-of-winter-2006-4",
+      "Dragonlance Chronicles: Dragons of Winter Night",
+      "4",
+      "Devil's Due",
+      "2007-01-01",
+      "",
+      "",
+      "Dragonlance Chronicles: Dragons of Winter Night #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/ac412182df9e4578b69a41f8b8e0e167.jpg"
+      }
+    ],
+    [
+      "fan-mome-2005-3",
+      "Mome",
+      "3",
+      "Fantagraphics",
+      "2006-12-01",
+      "",
+      "",
+      "Mome #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/26/ed799c9afdcd4f298c3e6b30ec7499c3.jpg"
+      }
+    ],
+    [
+      "fan-mome-2005-6",
+      "Mome",
+      "6",
+      "Fantagraphics",
+      "2006-12-01",
+      "",
+      "",
+      "Mome #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/26/201dac85759a44adb433e049c1836104.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-slice-hard-2006-1",
+      "Hack / Slash: Slice Hard",
+      "1",
+      "Devil's Due",
+      "2006-12-01",
+      "",
+      "",
+      "Hack / Slash: Slice Hard #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/07/large-9670904.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-28",
+      "Futurama Comics",
+      "28",
+      "Bongo",
+      "2006-11-01",
+      "",
+      "",
+      "Futurama Comics #28",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/78477c352f3b4603b83a9a2bc885a3c6.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-dragons-of-winter-2006-3",
+      "Dragonlance Chronicles: Dragons of Winter Night",
+      "3",
+      "Devil's Due",
+      "2006-11-01",
+      "",
+      "",
+      "Dragonlance Chronicles: Dragons of Winter Night #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/919095a810f043cc8abed41bbd190a1d.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-27",
+      "Futurama Comics",
+      "27",
+      "Bongo",
+      "2006-10-01",
+      "",
+      "",
+      "Futurama Comics #27",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/f0aac7a196524ce5b2f9550b23d1a552.jpg"
+      }
+    ],
+    [
+      "fan-mome-2005-5",
+      "Mome",
+      "5",
+      "Fantagraphics",
+      "2006-09-01",
+      "",
+      "",
+      "Mome #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/26/ed3bf397645e47ba81d20531b5031f66.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-dragons-of-winter-2006-2",
+      "Dragonlance Chronicles: Dragons of Winter Night",
+      "2",
+      "Devil's Due",
+      "2006-09-01",
+      "",
+      "",
+      "Dragonlance Chronicles: Dragons of Winter Night #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/7bea600b59e647168363fbbcd9cabd28.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-12",
+      "Bart Simpson's Treehouse of Horror",
+      "12",
+      "Bongo",
+      "2006-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/a74bed1caf2e427c81672540d5d200c6.jpg"
+      }
+    ],
+    [
+      "ddp-eberron-eye-of-the-wolf-2006-1",
+      "Eberron: Eye Of The Wolf",
+      "1",
+      "Devil's Due",
+      "2006-08-01",
+      "",
+      "",
+      "Eberron: Eye Of The Wolf #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/03/1f1bc97934334289bfd48876d64cde95.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-26",
+      "Futurama Comics",
+      "26",
+      "Bongo",
+      "2006-07-01",
+      "",
+      "",
+      "Futurama Comics #26",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/43ef198ab9154bd4b298a077671addd3.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-dragons-of-winter-2006-1",
+      "Dragonlance Chronicles: Dragons of Winter Night",
+      "1",
+      "Devil's Due",
+      "2006-07-01",
+      "",
+      "",
+      "Dragonlance Chronicles: Dragons of Winter Night #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/5d086ca6154a464e9e99b0c67641874f.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-25",
+      "Futurama Comics",
+      "25",
+      "Bongo",
+      "2006-05-01",
+      "",
+      "",
+      "Futurama Comics #25",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/3ff51cb0fb744d93823585c34b9c0b1f.jpg"
+      }
+    ],
+    [
+      "fan-mome-2005-4",
+      "Mome",
+      "4",
+      "Fantagraphics",
+      "2006-03-01",
+      "",
+      "",
+      "Mome #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/26/d8fab8cb6c39419cbcd1f7210dfd4d37.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-24",
+      "Futurama Comics",
+      "24",
+      "Bongo",
+      "2006-03-01",
+      "",
+      "",
+      "Futurama Comics #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/094d4143a2c44a0c9da799a32d1c511b.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-slice-hard-2006-0",
+      "Hack / Slash: Slice Hard",
+      "0",
+      "Devil's Due",
+      "2006-02-01",
+      "",
+      "",
+      "Hack / Slash: Slice Hard #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/07/1097371.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-23",
+      "Futurama Comics",
+      "23",
+      "Bongo",
+      "2006-02-01",
+      "",
+      "",
+      "Futurama Comics #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/8c739f9b8b04498abdd07ff045513561.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-chronicles-2005-6",
+      "Dragonlance: Chronicles",
+      "6",
+      "Devil's Due",
+      "2006-01-01",
+      "",
+      "",
+      "Dragonlance: Chronicles #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/30/c2cd1366ee234fddb092469251498f2b.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-22",
+      "Futurama Comics",
+      "22",
+      "Bongo",
+      "2005-11-01",
+      "",
+      "",
+      "Futurama Comics #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/41ff8932646742fe80e90a420576d23e.jpg"
+      }
+    ],
+    [
+      "fan-mome-2005-2",
+      "Mome",
+      "2",
+      "Fantagraphics",
+      "2005-10-01",
+      "",
+      "",
+      "Mome #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/26/2e583274665a4e689d6b30ad9961648b.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-21",
+      "Futurama Comics",
+      "21",
+      "Bongo",
+      "2005-10-01",
+      "",
+      "",
+      "Futurama Comics #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/b30226b3edc5454b8baf9e4ef7e9cc52.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-11",
+      "Bart Simpson's Treehouse of Horror",
+      "11",
+      "Bongo",
+      "2005-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/bcba9a1f5d734b3dba4a286c966f8ebf.jpg"
+      }
+    ],
+    [
+      "fan-mome-2005-1",
+      "Mome",
+      "1",
+      "Fantagraphics",
+      "2005-07-01",
+      "",
+      "",
+      "Mome #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/26/76e18e4a4cc64617a4629d99b2a3a6e9.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-the-final-revenge-of-evil-ern-2005-1",
+      "Hack / Slash: The Final Revenge of Evil Ernie",
+      "1",
+      "Devil's Due",
+      "2005-06-01",
+      "",
+      "",
+      "Hack / Slash: The Final Revenge of Evil Ernie #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/28/dc83f1ad4b46428eb539672cf50c3af2.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-20",
+      "Futurama Comics",
+      "20",
+      "Bongo",
+      "2005-06-01",
+      "",
+      "",
+      "Futurama Comics #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/250fbf83602f43c4a1415cc2c727b732.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-comic-book-carnage-2005-1",
+      "Hack / Slash: Comic Book Carnage!",
+      "1",
+      "Devil's Due",
+      "2005-03-01",
+      "",
+      "",
+      "Hack / Slash: Comic Book Carnage! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/07/731678.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-girls-gone-dead-2004-1",
+      "Hack / Slash: Girls Gone Dead",
+      "1",
+      "Devil's Due",
+      "2004-10-01",
+      "",
+      "",
+      "Hack / Slash: Girls Gone Dead #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/07/732367.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-19",
+      "Futurama Comics",
+      "19",
+      "Bongo",
+      "2004-09-01",
+      "",
+      "",
+      "Futurama Comics #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/0ebda76d59df418bb9986ff2040bae80.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-10",
+      "Bart Simpson's Treehouse of Horror",
+      "10",
+      "Bongo",
+      "2004-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/98685af12af44e9eb61af016d3ca3fa6.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-18",
+      "Futurama Comics",
+      "18",
+      "Bongo",
+      "2004-07-01",
+      "",
+      "",
+      "Futurama Comics #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/697f57c5600c4aa0affa9c5ea1bbc4be.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-17",
+      "Futurama Comics",
+      "17",
+      "Bongo",
+      "2004-05-01",
+      "",
+      "",
+      "Futurama Comics #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/584791a029104162b132a747492d8a08.jpg"
+      }
+    ],
+    [
+      "ddp-hack-slash-euthanized-2004-1",
+      "Hack / Slash: Euthanized",
+      "1",
+      "Devil's Due",
+      "2004-04-14",
+      "",
+      "",
+      "Hack / Slash: Euthanized #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/07/732366.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-16",
+      "Futurama Comics",
+      "16",
+      "Bongo",
+      "2004-02-01",
+      "",
+      "",
+      "Futurama Comics #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/bcfea324720a4e3792ce6f5789e15cc9.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-15",
+      "Futurama Comics",
+      "15",
+      "Bongo",
+      "2003-10-01",
+      "",
+      "",
+      "Futurama Comics #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/b7356635a1d34b318db1e8cc09dc1888.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-9",
+      "Bart Simpson's Treehouse of Horror",
+      "9",
+      "Bongo",
+      "2003-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/4b700a7715654ebe9ec9e241ab45cbc0.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-14",
+      "Futurama Comics",
+      "14",
+      "Bongo",
+      "2003-07-01",
+      "",
+      "",
+      "Futurama Comics #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/7829877f638b487f97105ce9042bc23b.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-13",
+      "Futurama Comics",
+      "13",
+      "Bongo",
+      "2003-05-01",
+      "",
+      "",
+      "Futurama Comics #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/a72cdda021d6450e8aa16dd27bfcba81.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-the-legend-of-huma-2003-5",
+      "Dragonlance: The Legend of Huma",
+      "5",
+      "Devil's Due",
+      "2003-05-01",
+      "",
+      "",
+      "Dragonlance: The Legend of Huma #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/b5bf941819564bd39900491702529035.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-the-legend-of-huma-2003-4",
+      "Dragonlance: The Legend of Huma",
+      "4",
+      "Devil's Due",
+      "2003-04-01",
+      "",
+      "",
+      "Dragonlance: The Legend of Huma #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/5b854e31fc25459d938768d0096e9549.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-12",
+      "Futurama Comics",
+      "12",
+      "Bongo",
+      "2003-03-01",
+      "",
+      "",
+      "Futurama Comics #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/bf012168e10d4f3aa2ed3cfc15192c32.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-the-legend-of-huma-2003-3",
+      "Dragonlance: The Legend of Huma",
+      "3",
+      "Devil's Due",
+      "2003-03-01",
+      "",
+      "",
+      "Dragonlance: The Legend of Huma #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/4d5a8b714dbb47f0949928ff49d4438e.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-11",
+      "Futurama Comics",
+      "11",
+      "Bongo",
+      "2003-02-01",
+      "",
+      "",
+      "Futurama Comics #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/d9fadc16c14c47ee8b827e4dc140499a.jpg"
+      }
+    ],
+    [
+      "ddp-dragonlance-the-legend-of-huma-2003-2",
+      "Dragonlance: The Legend of Huma",
+      "2",
+      "Devil's Due",
+      "2003-02-01",
+      "",
+      "",
+      "Dragonlance: The Legend of Huma #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/29/99a112fe7898490aa0cb473c828ba5eb.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-10",
+      "Futurama Comics",
+      "10",
+      "Bongo",
+      "2002-12-01",
+      "",
+      "",
+      "Futurama Comics #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/b7c28194c6694b49a85ee3b69f6cb5da.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-8",
+      "Bart Simpson's Treehouse of Horror",
+      "8",
+      "Bongo",
+      "2002-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/6d4742cba8a641a890537c9bdde278fc.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-9",
+      "Futurama Comics",
+      "9",
+      "Bongo",
+      "2002-05-01",
+      "",
+      "",
+      "Futurama Comics #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/8651ede1e5e3440b9c9c52ef437d5f42.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-8",
+      "Futurama Comics",
+      "8",
+      "Bongo",
+      "2002-03-01",
+      "",
+      "",
+      "Futurama Comics #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2002-03-27",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/c58b87432b664fc68779ef2039bd6cbd.png"
+      }
+    ],
+    [
+      "ddp-lovebunny-mr-hell-2002-1",
+      "Lovebunny & Mr. Hell",
+      "1",
+      "Devil's Due",
+      "2002-01-01",
+      "",
+      "",
+      "Lovebunny & Mr. Hell #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/27/2194039-lb_mh_os.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-7",
+      "Futurama Comics",
+      "7",
+      "Bongo",
+      "2002-01-01",
+      "",
+      "",
+      "Futurama Comics #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2002-01-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/2df8615c88354c28bf2626b3afb273da.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-6",
+      "Futurama Comics",
+      "6",
+      "Bongo",
+      "2001-10-01",
+      "",
+      "",
+      "Futurama Comics #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2001-10-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/6fbf2fe9643c4e8ea1a7d43a150e1e15.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-7",
+      "Bart Simpson's Treehouse of Horror",
+      "7",
+      "Bongo",
+      "2001-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/6a2bf83978f341738f17f0ea08bcbc06.jpg"
+      }
+    ],
+    [
+      "cg-sojourn-2001-0",
+      "Sojourn",
+      "0",
+      "CrossGen",
+      "2001-07-01",
+      "",
+      "",
+      "Sojourn #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2021/09/06/sojourn-0.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-5",
+      "Futurama Comics",
+      "5",
+      "Bongo",
+      "2001-07-01",
+      "",
+      "",
+      "Futurama Comics #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2001-07-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/d31f70b8cb4643c683dd4fb98b3fe8cd.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-4",
+      "Futurama Comics",
+      "4",
+      "Bongo",
+      "2001-05-01",
+      "",
+      "",
+      "Futurama Comics #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2001-05-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/9d67f07c564a4e41a4a6c834ab051a96.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-3",
+      "Futurama Comics",
+      "3",
+      "Bongo",
+      "2001-03-01",
+      "",
+      "",
+      "Futurama Comics #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2001-03-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/48fcc352fef24dfeac942c623220a6a2.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-2",
+      "Futurama Comics",
+      "2",
+      "Bongo",
+      "2001-01-01",
+      "",
+      "",
+      "Futurama Comics #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2001-01-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/e3bb03eb095344ed8e0915d43302bc59.jpg"
+      }
+    ],
+    [
+      "bng-futurama-comics-2000-1",
+      "Futurama Comics",
+      "1",
+      "Bongo",
+      "2000-11-01",
+      "",
+      "",
+      "Futurama Comics #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2000-11-22",
+        "cover": "https://static.metron.cloud/media/issue/2025/09/12/2bb25476273242d2bcb43cfe00858e3e.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-6",
+      "Bart Simpson's Treehouse of Horror",
+      "6",
+      "Bongo",
+      "2000-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/54fc3988caf346ffaabf9d61e85ef48c.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-5",
+      "Bart Simpson's Treehouse of Horror",
+      "5",
+      "Bongo",
+      "1999-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/3b4ba6da25ba4dac9d0548f606166aa4.jpg"
+      }
+    ],
+    [
+      "ksp-j-o-barr-s-the-crow-1998-0",
+      "J. O'Barr's The Crow",
+      "0",
+      "Kitchen Sink Press",
+      "1998-12-01",
+      "",
+      "",
+      "J. O'Barr's The Crow #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/3c8c28f7204249d59f563e5656bc8c37.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-4",
+      "Bart Simpson's Treehouse of Horror",
+      "4",
+      "Bongo",
+      "1998-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/e7a41b741f4f45a28efcc79ea3abf521.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-waking-nightmares-1997-4",
+      "The Crow: Waking Nightmares",
+      "4",
+      "Kitchen Sink Press",
+      "1998-05-01",
+      "",
+      "",
+      "The Crow: Waking Nightmares #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/815f586e37e64978815f79c6b4af425b.gif"
+      }
+    ],
+    [
+      "ksp-the-crow-waking-nightmares-1997-3",
+      "The Crow: Waking Nightmares",
+      "3",
+      "Kitchen Sink Press",
+      "1998-02-01",
+      "",
+      "",
+      "The Crow: Waking Nightmares #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/1c058c179f884111a5284f3fd453e21d.gif"
+      }
+    ],
+    [
+      "ksp-the-crow-waking-nightmares-1997-2",
+      "The Crow: Waking Nightmares",
+      "2",
+      "Kitchen Sink Press",
+      "1998-01-01",
+      "",
+      "",
+      "The Crow: Waking Nightmares #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/408fa4c8530e4111b200ced42f1cf46f.gif"
+      }
+    ],
+    [
+      "fan-the-acme-novelty-library-1993-9",
+      "The Acme Novelty Library",
+      "9",
+      "Fantagraphics",
+      "1997-12-01",
+      "",
+      "",
+      "The Acme Novelty Library #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/08/18/RCO001_1582609912.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-3",
+      "Bart Simpson's Treehouse of Horror",
+      "3",
+      "Bongo",
+      "1997-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/bea468a3980f4430b1b01027df3f7396.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-waking-nightmares-1997-1",
+      "The Crow: Waking Nightmares",
+      "1",
+      "Kitchen Sink Press",
+      "1997-01-01",
+      "",
+      "",
+      "The Crow: Waking Nightmares #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/3d968f4fa1d5440c98cc00efe05d150b.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-wild-justice-1996-3",
+      "The Crow: Wild Justice",
+      "3",
+      "Kitchen Sink Press",
+      "1996-12-01",
+      "",
+      "",
+      "The Crow: Wild Justice #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/8e4a54f25bbe4075894f35c14f119b6e.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-wild-justice-1996-2",
+      "The Crow: Wild Justice",
+      "2",
+      "Kitchen Sink Press",
+      "1996-11-01",
+      "",
+      "",
+      "The Crow: Wild Justice #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/0cb6e4b3adc14323909b5c5698917ddb.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-wild-justice-1996-1",
+      "The Crow: Wild Justice",
+      "1",
+      "Kitchen Sink Press",
+      "1996-10-01",
+      "",
+      "",
+      "The Crow: Wild Justice #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/3b0cdca05170439488c795ce0eb27c10.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-2",
+      "Bart Simpson's Treehouse of Horror",
+      "2",
+      "Bongo",
+      "1996-09-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/278815c8a56642e9b47b63f704c600fb.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-flesh-blood-1996-3",
+      "The Crow: Flesh & Blood",
+      "3",
+      "Kitchen Sink Press",
+      "1996-07-01",
+      "",
+      "",
+      "The Crow: Flesh & Blood #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/74355ea6387a4950b0c1108d5bd1584c.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-flesh-blood-1996-2",
+      "The Crow: Flesh & Blood",
+      "2",
+      "Kitchen Sink Press",
+      "1996-06-01",
+      "",
+      "",
+      "The Crow: Flesh & Blood #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/6bd71244e7674203b72d76ba9be718cc.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-9",
+      "Zero Zero",
+      "9",
+      "Fantagraphics",
+      "1996-05-01",
+      "",
+      "",
+      "Zero Zero #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/8a40c65caa2b48fda6954e3b6b290f0e.jpg"
+      }
+    ],
+    [
+      "ksp-the-crow-flesh-blood-1996-1",
+      "The Crow: Flesh & Blood",
+      "1",
+      "Kitchen Sink Press",
+      "1996-05-01",
+      "",
+      "",
+      "The Crow: Flesh & Blood #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/22/a3da0981f044480f943c5d2f3dd012fc.jpg"
+      }
+    ],
+    [
+      "gla-walt-disney-s-comics-and-stories-1993-602",
+      "Walt Disney's Comics and Stories",
+      "602",
+      "Gladstone",
+      "1996-04-01",
+      "",
+      "",
+      "Walt Disney's Comics and Stories #602",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/18/a1f845eac23b4659a07f7daca8f2922d.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-8",
+      "Zero Zero",
+      "8",
+      "Fantagraphics",
+      "1996-03-01",
+      "",
+      "",
+      "Zero Zero #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/9c29133e1b2f4012b7bcc6cf2e7a852f.jpg"
+      }
+    ],
+    [
+      "gla-walt-disney-s-comics-and-stories-1993-601",
+      "Walt Disney's Comics and Stories",
+      "601",
+      "Gladstone",
+      "1996-02-01",
+      "",
+      "",
+      "Walt Disney's Comics and Stories #601",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/18/05c1ada2989e4394b394189a044ee2b9.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-7",
+      "Zero Zero",
+      "7",
+      "Fantagraphics",
+      "1996-01-01",
+      "",
+      "",
+      "Zero Zero #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/17b0d65203754f69acc3fa05b9c5d4b9.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-6",
+      "Zero Zero",
+      "6",
+      "Fantagraphics",
+      "1995-11-01",
+      "",
+      "",
+      "Zero Zero #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/c61b716917274273aaee457879f9ff6b.jpg"
+      }
+    ],
+    [
+      "bng-bart-simpson-s-treehouse-of-horror-1995-1",
+      "Bart Simpson's Treehouse of Horror",
+      "1",
+      "Bongo",
+      "1995-10-01",
+      "",
+      "",
+      "Bart Simpson's Treehouse of Horror #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/10/31/e1fed9e0b43e4feb992726c9d171d220.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-5",
+      "Zero Zero",
+      "5",
+      "Fantagraphics",
+      "1995-09-01",
+      "",
+      "",
+      "Zero Zero #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/25e5833fd3164290aa0b824a46bbaa8a.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-3",
+      "Zero Zero",
+      "3",
+      "Fantagraphics",
+      "1995-07-01",
+      "",
+      "",
+      "Zero Zero #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/740005a9c3544af0a58373d322392c6c.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-2",
+      "Zero Zero",
+      "2",
+      "Fantagraphics",
+      "1995-05-01",
+      "",
+      "",
+      "Zero Zero #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/cbd6449141f24dd8ba5e89910a8a6cee.jpg"
+      }
+    ],
+    [
+      "fan-zero-zero-1995-1",
+      "Zero Zero",
+      "1",
+      "Fantagraphics",
+      "1995-03-01",
+      "",
+      "",
+      "Zero Zero #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/25/85e7ad40b734418aa1bc6fb32aadd074.jpg"
+      }
+    ],
+    [
+      "mal-prime-1993--",
+      "Prime",
+      "\u00bd",
+      "Malibu",
+      "1994-05-01",
+      "",
+      "",
+      "Prime #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/08/13/prime-half-fixed.jpg"
+      }
+    ],
+    [
+      "fan-amazing-heroes-swimsuit-special-1990-5",
+      "Amazing Heroes Swimsuit Special",
+      "5",
+      "Fantagraphics",
+      "1993-06-01",
+      "",
+      "",
+      "Amazing Heroes Swimsuit Special #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/11/03/0a52a89045bf440180fbb4a73834f830.jpg"
+      }
+    ],
+    [
+      "fan-amazing-heroes-swimsuit-special-1990-4",
+      "Amazing Heroes Swimsuit Special",
+      "4",
+      "Fantagraphics",
+      "1993-03-01",
+      "",
+      "",
+      "Amazing Heroes Swimsuit Special #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/11/03/9e48827b222d49c3b16dc6bb791aa71e.jpg"
+      }
+    ],
+    [
+      "mal-debbie-does-dallas-1991-17",
+      "Debbie Does Dallas",
+      "17",
+      "Malibu",
+      "1993-01-01",
+      "",
+      "",
+      "Debbie Does Dallas #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/08/07/440749887f9f4c0484082dd63a5366d9.jpg"
+      }
+    ],
+    [
+      "mal-debbie-does-dallas-1991-14",
+      "Debbie Does Dallas",
+      "14",
+      "Malibu",
+      "1992-10-01",
+      "",
+      "",
+      "Debbie Does Dallas #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/08/07/64fb344ebf1543828904c0a60d0fea6c.jpg"
+      }
+    ],
+    [
+      "mal-debbie-does-dallas-1991-13",
+      "Debbie Does Dallas",
+      "13",
+      "Malibu",
+      "1992-09-01",
+      "",
+      "",
+      "Debbie Does Dallas #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/08/07/fe6a4aefc44a48e7a462393ab49fe3d4.jpg"
+      }
+    ],
+    [
+      "mal-two-thousand-maniacs-1991-3",
+      "Two Thousand Maniacs",
+      "3",
+      "Malibu",
+      "1991-11-01",
+      "",
+      "",
+      "Two Thousand Maniacs #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/a51e91c061dc40b48f1b4ed4a0507f88.jpg"
+      }
+    ],
+    [
+      "mal-two-thousand-maniacs-1991-2",
+      "Two Thousand Maniacs",
+      "2",
+      "Malibu",
+      "1991-10-01",
+      "",
+      "",
+      "Two Thousand Maniacs #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/63b13621e4614a65bea80c24c978d6b4.jpg"
+      }
+    ],
+    [
+      "mal-two-thousand-maniacs-1991-1",
+      "Two Thousand Maniacs",
+      "1",
+      "Malibu",
+      "1991-09-01",
+      "",
+      "",
+      "Two Thousand Maniacs #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/d654864ec2574f63a9a28f3adb9efcf9.jpg"
+      }
+    ],
+    [
+      "inn-anne-rice-s-the-vampire-lestat-1990-12",
+      "Anne Rice's The Vampire Lestat",
+      "12",
+      "Innovation",
+      "1991-09-01",
+      "",
+      "",
+      "Anne Rice's The Vampire Lestat #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/08/c4291b959e68431a938f34b2f4ad84cd.jpg"
+      }
+    ],
+    [
+      "mal-subspecies-1991-4",
+      "Subspecies",
+      "4",
+      "Malibu",
+      "1991-08-01",
+      "",
+      "",
+      "Subspecies #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/f3914fdcd4644301af37bbc5bf7bfa46.jpg"
+      }
+    ],
+    [
+      "inn-anne-rice-s-the-vampire-lestat-1990-11",
+      "Anne Rice's The Vampire Lestat",
+      "11",
+      "Innovation",
+      "1991-08-01",
+      "",
+      "",
+      "Anne Rice's The Vampire Lestat #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/08/b5ae97860efb4974ba21b79295ada42e.jpg"
+      }
+    ],
+    [
+      "mal-subspecies-1991-3",
+      "Subspecies (1991)",
+      "3",
+      "Malibu",
+      "1991-07-01",
+      "",
+      "",
+      "Subspecies (1991) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/6a2d2cfaf21d42649cd03d8d1c5b5686.jpg"
+      }
+    ],
+    [
+      "mal-subspecies-1991-2",
+      "Subspecies (1991)",
+      "2",
+      "Malibu",
+      "1991-06-01",
+      "",
+      "",
+      "Subspecies (1991) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/d6057a323ac64b149748d8947c9cbb62.jpg"
+      }
+    ],
+    [
+      "inn-anne-rice-s-the-vampire-lestat-1990-10",
+      "Anne Rice's The Vampire Lestat",
+      "10",
+      "Innovation",
+      "1991-06-01",
+      "",
+      "",
+      "Anne Rice's The Vampire Lestat #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/08/dc9ec1b1a40e4a4da4d1c2705a353fe9.jpg"
+      }
+    ],
+    [
+      "mal-subspecies-1991-1",
+      "Subspecies (1991)",
+      "1",
+      "Malibu",
+      "1991-05-01",
+      "",
+      "",
+      "Subspecies (1991) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/06/01/37997e0b3bb7465eb5088d3de1661dca.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-45",
+      "Lone Wolf and Cub",
+      "45",
+      "First Comics",
+      "1991-04-01",
+      "",
+      "",
+      "Lone Wolf and Cub #45",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/964ae1d22eae4a468ce001962caca23b.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-44",
+      "Lone Wolf and Cub",
+      "44",
+      "First Comics",
+      "1991-03-01",
+      "",
+      "",
+      "Lone Wolf and Cub #44",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/5ff8847d8a2d4785824d7c496c4e264e.jpg"
+      }
+    ],
+    [
+      "fst-grimjack-special-1991-1",
+      "Grimjack Special",
+      "1",
+      "First Comics",
+      "1991-03-01",
+      "",
+      "",
+      "Grimjack Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1991-03-01",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/04/grimjack_special.png"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-43",
+      "Lone Wolf and Cub",
+      "43",
+      "First Comics",
+      "1991-02-01",
+      "",
+      "",
+      "Lone Wolf and Cub #43",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/1a6a7058daeb4b448e2cd55088053970.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-42",
+      "Lone Wolf and Cub",
+      "42",
+      "First Comics",
+      "1991-01-01",
+      "",
+      "",
+      "Lone Wolf and Cub #42",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/f360363b296f456b8a7a0958c6cb5448.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-41",
+      "Lone Wolf and Cub",
+      "41",
+      "First Comics",
+      "1990-12-01",
+      "",
+      "",
+      "Lone Wolf and Cub #41",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/c65e2b5b939d417ca0d44fcf16bd03fd.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-40",
+      "Lone Wolf and Cub",
+      "40",
+      "First Comics",
+      "1990-11-01",
+      "",
+      "",
+      "Lone Wolf and Cub #40",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/59afeba604714171a4303b4119201c6f.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-39",
+      "Lone Wolf and Cub",
+      "39",
+      "First Comics",
+      "1990-10-01",
+      "",
+      "",
+      "Lone Wolf and Cub #39",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/bcae90705dbb4117aecb0759daf5dfb1.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-38",
+      "Lone Wolf and Cub",
+      "38",
+      "First Comics",
+      "1990-09-01",
+      "",
+      "",
+      "Lone Wolf and Cub #38",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/8e1a563b2c68430da5f0763f768b7def.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-37",
+      "Lone Wolf and Cub",
+      "37",
+      "First Comics",
+      "1990-08-01",
+      "",
+      "",
+      "Lone Wolf and Cub #37",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/1e72811b442349de9a7444310cf293f2.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-36",
+      "Lone Wolf and Cub",
+      "36",
+      "First Comics",
+      "1990-07-01",
+      "",
+      "",
+      "Lone Wolf and Cub #36",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/e90f501efca94deb8de3bda2214a659e.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-34",
+      "Lone Wolf and Cub",
+      "34",
+      "First Comics",
+      "1990-06-01",
+      "",
+      "",
+      "Lone Wolf and Cub #34",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/c090797bd6a448918a5d496e2a9aab6b.jpg"
+      }
+    ],
+    [
+      "fst-lone-wolf-and-cub-1987-35",
+      "Lone Wolf and Cub",
+      "35",
+      "First Comics",
+      "1990-06-01",
+      "",
+      "",
+      "Lone Wolf and Cub #35",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/04/8b71c33e24a54ef5984683a25fe27c2b.jpg"
+      }
+    ],
+    [
+      "inn-straw-men-1989-7",
+      "Straw Men",
+      "7",
+      "Innovation",
+      "1990-04-01",
+      "",
+      "",
+      "Straw Men #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/06/ada79d4bb9714cefa514e4aac67860d2.jpg"
+      }
+    ],
+    [
+      "inn-straw-men-1989-6",
+      "Straw Men",
+      "6",
+      "Innovation",
+      "1990-03-01",
+      "",
+      "",
+      "Straw Men #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/06/4aa1817b103f4d93aa3340032fd66bc6.jpg"
+      }
+    ],
+    [
+      "inn-straw-men-1989-5",
+      "Straw Men",
+      "5",
+      "Innovation",
+      "1990-02-01",
+      "",
+      "",
+      "Straw Men #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/06/77470c4a054645ec91539760f8ae839c.jpg"
+      }
+    ],
+    [
+      "inn-straw-men-1989-4",
+      "Straw Men",
+      "4",
+      "Innovation",
+      "1990-01-01",
+      "",
+      "",
+      "Straw Men #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/06/96c443ff7a9e421d99f4c175bdf13d9d.jpg"
+      }
+    ],
+    [
+      "fan-it-s-only-a-matter-of-life-and-death-1990-1",
+      "It's Only a Matter of Life and Death",
+      "1",
+      "Fantagraphics",
+      "1990-01-01",
+      "",
+      "",
+      "It's Only a Matter of Life and Death #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/04/15/3bff588239744d91b50f49416dee187b.jpg"
+      }
+    ],
+    [
+      "inn-straw-men-1989-3",
+      "Straw Men",
+      "3",
+      "Innovation",
+      "1989-12-01",
+      "",
+      "",
+      "Straw Men #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/06/668a9ebd71024811bd16a028a618e658.jpg"
+      }
+    ],
+    [
+      "fan-dog-boy-1987-9",
+      "Dog Boy",
+      "9",
+      "Fantagraphics",
+      "1987-11-01",
+      "",
+      "",
+      "Dog Boy #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/23/fc088b1ebd054f4db178f4d1012d9869.jpg"
+      }
+    ],
+    [
+      "fan-dog-boy-1987-8",
+      "Dog Boy",
+      "8",
+      "Fantagraphics",
+      "1987-10-01",
+      "",
+      "",
+      "Dog Boy #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/23/332bb582a7924508847678029344b9eb.jpg"
+      }
+    ],
+    [
+      "ecl-zot-1984-14-",
+      "Zot!",
+      "14\u00bd",
+      "Eclipse",
+      "1987-09-01",
+      "",
+      "",
+      "Zot! #14\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/06/03/7adc14a056014aa69114a3e8961ebbb6.jpg"
+      }
+    ],
+    [
+      "fan-dog-boy-1987-7",
+      "Dog Boy",
+      "7",
+      "Fantagraphics",
+      "1987-09-01",
+      "",
+      "",
+      "Dog Boy #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/23/11307f40901a4e78afe61bd0b44e2356.jpg"
+      }
+    ],
+    [
+      "fan-dog-boy-1987-5",
+      "Dog Boy",
+      "5",
+      "Fantagraphics",
+      "1987-07-01",
+      "",
+      "",
+      "Dog Boy #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/23/0d93967474074ee9ad8864d515595b73.jpg"
+      }
+    ],
+    [
+      "ecl-the-legend-of-kamui-1987-1",
+      "The Legend of Kamui (1987)",
+      "1",
+      "Eclipse",
+      "1987-05-01",
+      "",
+      "",
+      "The Legend of Kamui (1987) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/06/03/d37c5a147881433a94223c675641003b.jpg"
+      }
+    ],
+    [
+      "ecl-zot-1984-10-",
+      "Zot!",
+      "10\u00bd",
+      "Eclipse",
+      "1986-06-01",
+      "",
+      "",
+      "Zot! #10\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/06/03/b97df981ac7a47d4b0ce70c650f28599.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
