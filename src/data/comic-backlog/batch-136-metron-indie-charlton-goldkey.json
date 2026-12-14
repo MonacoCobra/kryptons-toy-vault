@@ -1,0 +1,185 @@
+{
+  "id": "batch-136-metron-indie-charlton-goldkey",
+  "title": "Metron indie expansion: Charlton (all years) + Gold Key Entertainment (2023-24)",
+  "created": "2026-12-14",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog. Charlton: Metron 4615 issues -> 4602 dups -> 13 cands, hand-checked: kept Atomic Mouse (1985) #10-12, Timmy the Timid Ghost (1967) #24-26 (1985-86 continuation; catalog has #1-23), Wyatt Earp, Frontier Marshal #57 (catalog gap between #56/#58); dropped as dupes w/ Metron date drift: Attack (1962) #1 (= catalog [1]), Sweethearts #22 (= catalog \"122 [22]\"), Hot Rods and Racing Cars #120, Love Diary #73, Romantic Story #60, Timmy (1956) #24 (Metron date 1920). Gold Key Entertainment (Metron 71, only 2 issues): Boris Karloff's Gold Key Mysteries #1-2 (2023-24).",
+  "source": "metron-api",
+  "addedCount": 9,
+  "byPublisher": {
+    "Gold Key Entertainment": 2,
+    "Charlton": 7
+  },
+  "rows": [
+    [
+      "gldk-boris-karloff-s-gold-key-mysteries-2023-2",
+      "Boris Karloff's Gold Key Mysteries",
+      "2",
+      "Gold Key Entertainment",
+      "2024-02-01",
+      "",
+      "",
+      "Boris Karloff's Gold Key Mysteries #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-02-14",
+        "cover": "https://static.metron.cloud/media/issue/2024/02/05/defe7a1e0b6e44efb331e8eed67b31ee.jpg"
+      }
+    ],
+    [
+      "gldk-boris-karloff-s-gold-key-mysteries-2023-1",
+      "Boris Karloff's Gold Key Mysteries",
+      "1",
+      "Gold Key Entertainment",
+      "2023-10-01",
+      "",
+      "",
+      "Boris Karloff's Gold Key Mysteries #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-10-11",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/20/69242900db6648659dbc11b9a44f12be.jpg"
+      }
+    ],
+    [
+      "chrl-timmy-the-timid-ghost-1967-26",
+      "Timmy the Timid Ghost (1967)",
+      "26",
+      "Charlton",
+      "1986-01-01",
+      "",
+      "",
+      "Timmy the Timid Ghost (1967) #26",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/08/fce27b22ea2d40b0b3de6c84bb4f4c52.jpg"
+      }
+    ],
+    [
+      "chrl-atomic-mouse-1985-12",
+      "Atomic Mouse (1985)",
+      "12",
+      "Charlton",
+      "1986-01-01",
+      "",
+      "",
+      "Atomic Mouse (1985) #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/12/14/14029a9813f3479ab9dbee9bfc259a10.jpg"
+      }
+    ],
+    [
+      "chrl-timmy-the-timid-ghost-1967-25",
+      "Timmy the Timid Ghost (1967)",
+      "25",
+      "Charlton",
+      "1985-11-01",
+      "",
+      "",
+      "Timmy the Timid Ghost (1967) #25",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/08/240bfc3b83b24067a2d25f4ea6622401.jpg"
+      }
+    ],
+    [
+      "chrl-atomic-mouse-1985-11",
+      "Atomic Mouse (1985)",
+      "11",
+      "Charlton",
+      "1985-11-01",
+      "",
+      "",
+      "Atomic Mouse (1985) #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/12/14/5ec9f7da1d6f462881f574e69a75d6c5.jpg"
+      }
+    ],
+    [
+      "chrl-timmy-the-timid-ghost-1967-24",
+      "Timmy the Timid Ghost (1967)",
+      "24",
+      "Charlton",
+      "1985-09-01",
+      "",
+      "",
+      "Timmy the Timid Ghost (1967) #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/02/08/f81e015a42c444dda897ddb145d47cba.jpg"
+      }
+    ],
+    [
+      "chrl-atomic-mouse-1985-10",
+      "Atomic Mouse (1985)",
+      "10",
+      "Charlton",
+      "1985-09-01",
+      "",
+      "",
+      "Atomic Mouse (1985) #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/12/14/ae2396915aaa4d2e86de7a9167d72c90.jpg"
+      }
+    ],
+    [
+      "chrl-wyatt-earp-frontier-marshal-1956-57",
+      "Wyatt Earp, Frontier Marshal",
+      "57",
+      "Charlton",
+      "1965-03-01",
+      "",
+      "",
+      "Wyatt Earp, Frontier Marshal #57",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/12/15/3396217b16934e718a24a823c4b3eacb.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
