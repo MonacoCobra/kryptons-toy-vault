@@ -1,0 +1,237 @@
+{
+  "id": "batch-137-metron-indie-harvey",
+  "title": "Metron indie expansion: Harvey (all years)",
+  "created": "2026-12-14",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=13; second-pass loose-name recheck dropped 1; [nn] one-shot/manual recheck dropped 0; hand-check 2026-12-14 dropped 61: TV Casper & Company 1-46 (= catalog \"TV Casper & Co.\"), Hello Buddies 21-29 (= catalog Hello Buddies 1-9, same cover months), Chamber of Chills Magazine 1-4 [21-24] (= catalog \"21 [1]\"..\"24 [4]\"), Baby Huey (1991) #1 (= catalog Big Baby Huey #1 1991-10), Playful Little Audrey Clubhouse #1 (= Little Audrey Clubhouse #1); newspaper-strip series skipped (Blondie Comics Monthly, Dotty Dripple, Horace & Dotty Dripple). Kept Hello Buddies 11-20 (1943-44) + 82, Sad Sack Comics #292 (2005)",
+  "source": "metron-api",
+  "addedCount": 12,
+  "byPublisher": {
+    "Harvey": 12
+  },
+  "rows": [
+    [
+      "harv-sad-sack-comics-1992-292",
+      "Sad Sack Comics",
+      "292",
+      "Harvey",
+      "2005-07-01",
+      "",
+      "",
+      "Sad Sack Comics #292",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2005-08-24",
+        "cover": "https://static.metron.cloud/media/issue/2023/12/25/81a1bcb831c34c51948c30163b0be9bb.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-82",
+      "Hello Buddies",
+      "82",
+      "Harvey",
+      "1957-09-01",
+      "",
+      "",
+      "Hello Buddies #82",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/cd175e8167b34e578382df6be6f1e4b4.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-20",
+      "Hello Buddies",
+      "20",
+      "Harvey",
+      "1944-11-01",
+      "",
+      "",
+      "Hello Buddies #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/c290900ad5f1403ead5ef1ed534f3410.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-19",
+      "Hello Buddies",
+      "19",
+      "Harvey",
+      "1944-09-01",
+      "",
+      "",
+      "Hello Buddies #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/d5c18e322882456c83344528409069e3.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-18",
+      "Hello Buddies",
+      "18",
+      "Harvey",
+      "1944-07-01",
+      "",
+      "",
+      "Hello Buddies #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/0b0f68c47857428ea15b4ee27308299b.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-17",
+      "Hello Buddies",
+      "17",
+      "Harvey",
+      "1944-05-01",
+      "",
+      "",
+      "Hello Buddies #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/531132fc28fd4afeafe24ee5db58aa58.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-16",
+      "Hello Buddies",
+      "16",
+      "Harvey",
+      "1944-03-01",
+      "",
+      "",
+      "Hello Buddies #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/8554a87dc7934cfba7f007bea5601d42.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-15",
+      "Hello Buddies",
+      "15",
+      "Harvey",
+      "1944-02-01",
+      "",
+      "",
+      "Hello Buddies #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/d62c75fac8ec4ece8584bd8f4f88f450.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-14",
+      "Hello Buddies",
+      "14",
+      "Harvey",
+      "1943-11-01",
+      "",
+      "",
+      "Hello Buddies #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/7b4025d438ec44da8b713feaff7e5b0f.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-13",
+      "Hello Buddies",
+      "13",
+      "Harvey",
+      "1943-09-01",
+      "",
+      "",
+      "Hello Buddies #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/93578d43630342db8d9e7d26639cc0d9.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-12",
+      "Hello Buddies",
+      "12",
+      "Harvey",
+      "1943-08-01",
+      "",
+      "",
+      "Hello Buddies #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/f9ebfa9ebdc64ec1a98bcf925fdf79b1.jpg"
+      }
+    ],
+    [
+      "harv-hello-buddies-1942-11",
+      "Hello Buddies",
+      "11",
+      "Harvey",
+      "1943-06-01",
+      "",
+      "",
+      "Hello Buddies #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2024/01/04/5db069ecdd1c4f08b92d916bede23334.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
