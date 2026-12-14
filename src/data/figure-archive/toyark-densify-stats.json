@@ -1,17 +1,17 @@
 {
   "source": "toyark-densify",
-  "finishedAt": "2026-12-10T06:28:07Z",
+  "finishedAt": "2026-12-14T06:38:08Z",
   "mode": "apply",
   "cap": 50,
-  "acceptedCandidates": 6,
+  "acceptedCandidates": 10,
   "applied": 6,
-  "skippedApply": 0,
-  "rejectedRows": 10,
+  "skippedApply": 4,
+  "rejectedRows": 7,
   "withImage": 6,
   "aliasAdded": 8,
   "byCompany": {
     "hasbro": {
-      "accepted": 0,
+      "accepted": 4,
       "rejected": 0
     },
     "mcfarlane": {
@@ -28,7 +28,7 @@
     },
     "super7": {
       "accepted": 0,
-      "rejected": 1
+      "rejected": 0
     },
     "hottoys": {
       "accepted": 5,
@@ -60,12 +60,11 @@
     }
   },
   "byRejectReason": {
-    "company-not-allowlisted": 5,
+    "sponsor-newsletter": 1,
+    "company-not-allowlisted": 3,
     "news-event-post": 1,
     "company-unknown": 1,
-    "already-in-oneshot": 1,
-    "no-new-product-identity": 1,
-    "vehicles-props-only": 1
+    "already-in-oneshot": 1
   },
   "appliedIds": [
     "ta-f53bfd3eb154afc1",
@@ -161,8 +160,33 @@
       "toyarkPostId": 603486
     }
   ],
-  "skippedSample": [],
-  "archiveSize": 37112,
+  "skippedSample": [
+    {
+      "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    },
+    {
+      "name": "Ghost Rider (Sal Romero) & Motorcycle 6-Inch with Vehicle",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    },
+    {
+      "name": "Cyclops & Jean Grey",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    },
+    {
+      "name": "Black Panther 6-Inch",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    }
+  ],
+  "archiveSize": 37142,
   "fetchBlocker": null,
   "wroteOneshot": true,
   "comics": "untouched"

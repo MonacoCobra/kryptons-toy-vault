@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:28:07Z",
+  "generatedAt": "2026-12-14T06:38:07Z",
   "mode": "apply",
   "applyWired": true,
   "source": "https://www.toyark.com/wp-json/wp/v2/posts",
@@ -26,7 +26,7 @@
   },
   "window": {
     "days": 7,
-    "after": "2026-12-03T06:28:06.367062+00:00",
+    "after": "2026-12-07T06:38:06.400532+00:00",
     "before": null
   },
   "fetch": {
@@ -45,21 +45,21 @@
     "blocker": null,
     "notes": [],
     "perPage": 20,
-    "fetchedPostCount": 13,
+    "fetchedPostCount": 11,
     "userAgent": "KryptonsToyVault-ToyarkDensify/1.1 (+https://github.com/MonacoCobra/kryptons-toy-vault; figure-archive densify bot; polite; never invent GTIN)"
   },
   "oneshot": {
     "path": "src/data/figure-archive/oneshot.json",
-    "indexedRows": 14097,
+    "indexedRows": 14119,
     "mode": "apply"
   },
   "summary": {
-    "fetchedPosts": 13,
-    "acceptedCandidates": 6,
-    "rejectedRows": 10,
+    "fetchedPosts": 11,
+    "acceptedCandidates": 10,
+    "rejectedRows": 7,
     "byCompany": {
       "hasbro": {
-        "accepted": 0,
+        "accepted": 4,
         "rejected": 0
       },
       "mcfarlane": {
@@ -76,7 +76,7 @@
       },
       "super7": {
         "accepted": 0,
-        "rejected": 1
+        "rejected": 0
       },
       "hottoys": {
         "accepted": 5,
@@ -108,17 +108,92 @@
       }
     },
     "byRejectReason": {
-      "company-not-allowlisted": 5,
+      "sponsor-newsletter": 1,
+      "company-not-allowlisted": 3,
       "news-event-post": 1,
       "company-unknown": 1,
-      "already-in-oneshot": 1,
-      "no-new-product-identity": 1,
-      "vehicles-props-only": 1
+      "already-in-oneshot": 1
     },
     "applied": 6,
-    "skippedApply": 0
+    "skippedApply": 4
   },
   "candidates": [
+    {
+      "decision": "accept",
+      "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch",
+      "company": "hasbro",
+      "line": "Marvel Legends",
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603742,
+      "postYear": 2026,
+      "pack": null,
+      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
+      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+    },
+    {
+      "decision": "accept",
+      "name": "Ghost Rider (Sal Romero) & Motorcycle 6-Inch with Vehicle",
+      "company": "hasbro",
+      "line": "Marvel Legends",
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603742,
+      "postYear": 2026,
+      "pack": null,
+      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
+      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+    },
+    {
+      "decision": "accept",
+      "name": "Cyclops & Jean Grey",
+      "company": "hasbro",
+      "line": "Marvel Legends",
+      "year": null,
+      "releaseWindow": null,
+      "variant": "X-Factor 6-Inch Action Figures",
+      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603742,
+      "postYear": 2026,
+      "pack": null,
+      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
+      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; variant=X-Factor 6-Inch Action Figures; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+    },
+    {
+      "decision": "accept",
+      "name": "Black Panther 6-Inch",
+      "company": "hasbro",
+      "line": "Marvel Legends",
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603742,
+      "postYear": 2026,
+      "pack": null,
+      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
+      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+    },
     {
       "decision": "accept",
       "name": "Spider-Man",
@@ -237,6 +312,42 @@
   "rejects": [
     {
       "decision": "reject",
+      "reason": "sponsor-newsletter",
+      "name": null,
+      "company": null,
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/10/bbts-news-marvel-legends-transformers-motu-tmnt-g-i-joe-tamashii-nations-and-more-603784",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603784,
+      "title": "BBTS News – Marvel Legends, Transformers, MOTU, TMNT, G.I. Joe, Tamashii Nations and More!",
+      "rationale": "Sponsor newsletter / retailer roundup — not a single-figure identity."
+    },
+    {
+      "decision": "reject",
+      "reason": "company-not-allowlisted",
+      "name": null,
+      "company": "mezco",
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/10/dc-comics-one12-collective-gotham-by-gaslight-joker-603720",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603720,
+      "title": "DC Comics – One:12 Collective Gotham by Gaslight Joker",
+      "rationale": "Recognized mezco via class:companies-mezco; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
+    },
+    {
+      "decision": "reject",
       "reason": "company-not-allowlisted",
       "name": null,
       "company": "kaiyodo",
@@ -331,96 +442,6 @@
       "toyarkPostId": 603506,
       "title": "Masters of the Universe: Origins – Shadow Beast BAF Assortment",
       "rationale": "Recognized mattel via class:companies-mattel; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-not-allowlisted",
-      "name": null,
-      "company": "kaiyodo",
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/04/dc-comics-revoltech-cyborg-superman-preview-603479",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603479,
-      "title": "DC Comics – Revoltech Cyborg Superman Preview",
-      "rationale": "Recognized kaiyodo via class:companies-kaiyodo; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-not-allowlisted",
-      "name": null,
-      "company": "hiya",
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/04/evil-dead-hiya-toys-ash-williams-figure-603466",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603466,
-      "title": "Evil Dead – Hiya Toys Ash Williams Figure",
-      "rationale": "Recognized hiya via class:companies-hiya-toys; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
-    },
-    {
-      "decision": "reject",
-      "reason": "no-new-product-identity",
-      "name": null,
-      "company": "super7",
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/04/godzilla-epic-battles-reaction-figures-ross-exclusive-godzilla-vs-king-ghidorah-2-pack-603460",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603460,
-      "title": "Godzilla Epic Battles ReAction Figures – Ross Exclusive Godzilla vs King Ghidorah 2-Pack",
-      "rationale": "Allowlisted company but no new/reveal/pre-order/official-image signal."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-not-allowlisted",
-      "name": null,
-      "company": "shfiguarts",
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/04/terror-of-mechagodzilla-s-h-monsterarts-mechagodzilla-figure-603449",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603449,
-      "title": "Terror of Mechagodzilla – S.H. MonsterArts Mechagodzilla Figure",
-      "rationale": "Recognized shfiguarts via class:companies-tamashii; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
-    },
-    {
-      "decision": "reject",
-      "reason": "vehicles-props-only",
-      "name": null,
-      "company": null,
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/03/silent-hill-f-shimizu-hinako-statue-from-gecco-603396",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603396,
-      "title": "Silent Hill F – Shimizu Hinako Statue from Gecco",
-      "rationale": "Title is a prop/vehicle/replica, not a figure."
     }
   ],
   "applied": [
@@ -509,11 +530,36 @@
       "toyarkPostId": 603486
     }
   ],
-  "applySkipped": [],
+  "applySkipped": [
+    {
+      "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    },
+    {
+      "name": "Ghost Rider (Sal Romero) & Motorcycle 6-Inch with Vehicle",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    },
+    {
+      "name": "Cyclops & Jean Grey",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    },
+    {
+      "name": "Black Panther 6-Inch",
+      "company": "hasbro",
+      "reason": "multipack",
+      "toyarkPostId": 603742
+    }
+  ],
   "applyStats": {
-    "accepted": 6,
+    "accepted": 10,
     "applied": 6,
-    "skippedApply": 0,
+    "skippedApply": 4,
     "aliasAdded": 8,
     "withImage": 6,
     "cap": 50,

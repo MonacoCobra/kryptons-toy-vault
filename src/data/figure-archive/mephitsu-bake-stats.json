@@ -1,11 +1,11 @@
 {
-  "bakedAt": "2026-11-25T06:39:01.284086+00:00",
-  "dryRun": false,
+  "bakedAt": "2026-12-14T06:38:06.170177+00:00",
+  "dryRun": true,
   "lines": [
     {
-      "bakedAt": "2026-11-25T06:36:45.247101+00:00",
+      "bakedAt": "2026-12-14T06:34:50.795414+00:00",
       "line": "black-series",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 1007,
       "mephitsuWithGtin": 490,
       "enrichStats": {
@@ -14,28 +14,28 @@
         "already": 490
       },
       "before": {
-        "total": 679,
-        "withSku": 487,
-        "withGtin": 324,
-        "withListingPrimary": 163,
-        "withImage": 527,
-        "emptySku": 192,
-        "emptyImage": 152
+        "total": 684,
+        "withSku": 497,
+        "withGtin": 329,
+        "withListingPrimary": 168,
+        "withImage": 545,
+        "emptySku": 187,
+        "emptyImage": 139
       },
       "after": {
-        "total": 679,
-        "withSku": 492,
+        "total": 684,
+        "withSku": 497,
         "withGtin": 329,
-        "withListingPrimary": 163,
-        "withImage": 540,
+        "withListingPrimary": 168,
+        "withImage": 545,
         "emptySku": 187,
         "emptyImage": 139
       },
       "apply": {
         "matched": 331,
-        "gtinAssigned": 5,
+        "gtinAssigned": 0,
         "gtinUpgraded": 0,
-        "imagesFilled": 13,
+        "imagesFilled": 0,
         "imagesSkipped": 7,
         "aliasesAttached": 0,
         "skippedGtinConflict": 29,
@@ -130,9 +130,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:36:57.805980+00:00",
+      "bakedAt": "2026-12-14T06:35:11.376648+00:00",
       "line": "gi-joe-classified",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 318,
       "mephitsuWithGtin": 164,
       "enrichStats": {
@@ -141,31 +141,31 @@
         "already": 164
       },
       "before": {
-        "total": 1095,
-        "withSku": 329,
-        "withGtin": 165,
-        "withListingPrimary": 164,
-        "withImage": 415,
-        "emptySku": 766,
-        "emptyImage": 680
+        "total": 1122,
+        "withSku": 334,
+        "withGtin": 166,
+        "withListingPrimary": 168,
+        "withImage": 421,
+        "emptySku": 788,
+        "emptyImage": 701
       },
       "after": {
-        "total": 1095,
-        "withSku": 329,
-        "withGtin": 165,
-        "withListingPrimary": 164,
-        "withImage": 417,
-        "emptySku": 766,
-        "emptyImage": 678
+        "total": 1122,
+        "withSku": 334,
+        "withGtin": 166,
+        "withListingPrimary": 168,
+        "withImage": 421,
+        "emptySku": 788,
+        "emptyImage": 701
       },
       "apply": {
-        "matched": 207,
+        "matched": 217,
         "gtinAssigned": 0,
         "gtinUpgraded": 0,
-        "imagesFilled": 2,
-        "imagesSkipped": 12,
+        "imagesFilled": 7,
+        "imagesSkipped": 17,
         "aliasesAttached": 0,
-        "skippedGtinConflict": 46,
+        "skippedGtinConflict": 49,
         "blockedByAudit": 0,
         "reattachedAfterEnforce": 0,
         "samples": [
@@ -249,14 +249,19 @@
             "reason": "listing_gtin_owned_by:d14joe-snakeeyes-desert"
           },
           {
+            "figureId": "hasbro-gijcl-w79-snow-serpent-retro-2024",
+            "mephitsu": "Snow Serpent — Retro · 2024 · GI Joe",
+            "reason": "listing_gtin_owned_by:joe2-snow-serpent"
+          },
+          {
             "figureId": "hasbro-gijcl-w48-crimson-b-a-t-2023",
             "mephitsu": "Crimson B.A.T. — Wave 11 · 2023 · GI Joe",
             "reason": "listing_gtin_owned_by:joec-classified-crimson-guard"
           },
           {
-            "figureId": "hasbro-gij-25th-w45-snow-serpent-2008",
-            "mephitsu": "Snow Serpent — Retro · 2024 · GI Joe",
-            "reason": "listing_gtin_owned_by:joe2-snow-serpent"
+            "figureId": "hasbro-gijcl-w79-barbecue-2021",
+            "mephitsu": "Gabriel \"Barbecue\" Kelly — Target (US) · 2021 · GI Joe",
+            "reason": "listing_gtin_owned_by:cls4-cobra-island-destro"
           },
           {
             "figureId": "hasbro-gijcl-w48-cobra-viper-officer-and-vipers-3-pack-2023",
@@ -269,6 +274,16 @@
             "reason": "listing_gtin_owned_by:joec-iron-grenadier"
           },
           {
+            "figureId": "hasbro-gijcl-w79-night-force-beach-head-and-quick-kick-2025",
+            "mephitsu": "Quick Kick 'Night Force' — Walmart (US) · 2025 · GI Joe",
+            "reason": "listing_gtin_owned_by:joec-classified-quickkick"
+          },
+          {
+            "figureId": "hasbro-gijcl-w79-snake-eyes-and-timber-alpha-commandos-2021",
+            "mephitsu": "Snake Eyes with Timber — Special · 2021 · GI Joe",
+            "reason": "listing_gtin_owned_by:joec-snake-eyes-v2"
+          },
+          {
             "figureId": "hasbro-gijcl-w48-trench-viper-and-cobra-modular-fortification-2025",
             "mephitsu": "Cobra Bunker & Trench Viper — Hasbro Pulse · 2025 · GI Joe",
             "reason": "listing_gtin_owned_by:joec-techno-viper"
@@ -277,9 +292,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:37:04.658377+00:00",
+      "bakedAt": "2026-12-14T06:35:21.977212+00:00",
       "line": "transformers",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 280,
       "mephitsuWithGtin": 248,
       "enrichStats": {
@@ -288,28 +303,28 @@
         "already": 248
       },
       "before": {
-        "total": 1476,
-        "withSku": 704,
+        "total": 1503,
+        "withSku": 708,
         "withGtin": 539,
-        "withListingPrimary": 165,
-        "withImage": 693,
-        "emptySku": 772,
-        "emptyImage": 783
+        "withListingPrimary": 169,
+        "withImage": 702,
+        "emptySku": 795,
+        "emptyImage": 801
       },
       "after": {
-        "total": 1476,
-        "withSku": 704,
+        "total": 1503,
+        "withSku": 708,
         "withGtin": 539,
-        "withListingPrimary": 165,
-        "withImage": 698,
-        "emptySku": 772,
-        "emptyImage": 778
+        "withListingPrimary": 169,
+        "withImage": 702,
+        "emptySku": 795,
+        "emptyImage": 801
       },
       "apply": {
         "matched": 90,
         "gtinAssigned": 0,
         "gtinUpgraded": 0,
-        "imagesFilled": 5,
+        "imagesFilled": 0,
         "imagesSkipped": 38,
         "aliasesAttached": 0,
         "skippedGtinConflict": 38,
@@ -554,9 +569,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:38:03.015988+00:00",
+      "bakedAt": "2026-12-14T06:36:41.244573+00:00",
       "line": "mcfarlane",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 2220,
       "mephitsuWithGtin": 969,
       "enrichStats": {
@@ -565,31 +580,31 @@
         "already": 969
       },
       "before": {
-        "total": 1811,
-        "withSku": 882,
-        "withGtin": 631,
-        "withListingPrimary": 251,
-        "withImage": 974,
-        "emptySku": 929,
-        "emptyImage": 837
+        "total": 1829,
+        "withSku": 889,
+        "withGtin": 633,
+        "withListingPrimary": 256,
+        "withImage": 979,
+        "emptySku": 940,
+        "emptyImage": 850
       },
       "after": {
-        "total": 1811,
-        "withSku": 882,
-        "withGtin": 631,
-        "withListingPrimary": 251,
-        "withImage": 974,
-        "emptySku": 929,
-        "emptyImage": 837
+        "total": 1829,
+        "withSku": 889,
+        "withGtin": 633,
+        "withListingPrimary": 256,
+        "withImage": 979,
+        "emptySku": 940,
+        "emptyImage": 850
       },
       "apply": {
-        "matched": 628,
+        "matched": 637,
         "gtinAssigned": 0,
         "gtinUpgraded": 0,
-        "imagesFilled": 0,
-        "imagesSkipped": 61,
+        "imagesFilled": 5,
+        "imagesSkipped": 64,
         "aliasesAttached": 0,
-        "skippedGtinConflict": 86,
+        "skippedGtinConflict": 88,
         "blockedByAudit": 34,
         "reattachedAfterEnforce": 0,
         "samples": [
@@ -818,6 +833,11 @@
             "reason": "listing_gtin_owned_by:d14mcf-superman-ce41"
           },
           {
+            "figureId": "mcf-btas-w106-batman-animated-series-4-pack-7780",
+            "mephitsu": "Batman — Batman the Animated Series Target Exclusive Lock-Up Wave · 2024 · DC Direct",
+            "reason": "listing_code_owned_by:mat-mmv-w4-bat-creature-batman-v-superman"
+          },
+          {
             "figureId": "mcf-mp-w20-superman-vs-doomsday-gold-label-6863",
             "mephitsu": "Superman 'New 52' — Gold Label Target · 2025 · DC Multiverse",
             "reason": "listing_gtin_owned_by:mcf6-mcf-superman-gold"
@@ -843,6 +863,16 @@
             "reason": "listing_gtin_owned_by:mcfdc-batman-collector-edition"
           },
           {
+            "figureId": "mcf-pp-w97-jay-garrick-red-platinum-the-flash-123-12911",
+            "mephitsu": "The Flash, Jay Garrick — Red Platinum Gamestop Page Punchers · 2026 · DC Direct",
+            "reason": "listing_gtin_owned_by:mcf2-pp-flash"
+          },
+          {
+            "figureId": "mcf-pp-w97-jessica-cruz-red-platinum-green-lantern-48-12859",
+            "mephitsu": "Green Lantern, Jessica Cruz — Red Platinum Gamestop, Walmart and Target Page Punchers · 2026 · DC Direct",
+            "reason": "listing_gtin_owned_by:mcf2-pp-gl"
+          },
+          {
             "figureId": "mcf-btas-w26-manbat-gold-label-12153",
             "mephitsu": "Man-Bat — Gold Label Walmart · 2025 · DC Direct",
             "reason": "listing_gtin_owned_by:mcf-veh-w24-batman-with-bat-glider-gold-label-the-thirteenth-hour-8905"
@@ -851,9 +881,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:38:33.889689+00:00",
+      "bakedAt": "2026-12-14T06:37:28.140779+00:00",
       "line": "neca",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 1502,
       "mephitsuWithGtin": 442,
       "enrichStats": {
@@ -862,28 +892,28 @@
         "already": 442
       },
       "before": {
-        "total": 959,
-        "withSku": 732,
-        "withGtin": 341,
-        "withListingPrimary": 391,
-        "withImage": 774,
-        "emptySku": 227,
-        "emptyImage": 185
+        "total": 1021,
+        "withSku": 738,
+        "withGtin": 342,
+        "withListingPrimary": 396,
+        "withImage": 778,
+        "emptySku": 283,
+        "emptyImage": 243
       },
       "after": {
-        "total": 959,
-        "withSku": 732,
-        "withGtin": 341,
-        "withListingPrimary": 391,
-        "withImage": 774,
-        "emptySku": 227,
-        "emptyImage": 185
+        "total": 1021,
+        "withSku": 738,
+        "withGtin": 342,
+        "withListingPrimary": 396,
+        "withImage": 778,
+        "emptySku": 283,
+        "emptyImage": 243
       },
       "apply": {
-        "matched": 247,
+        "matched": 253,
         "gtinAssigned": 0,
         "gtinUpgraded": 0,
-        "imagesFilled": 0,
+        "imagesFilled": 9,
         "imagesSkipped": 7,
         "aliasesAttached": 0,
         "skippedGtinConflict": 23,
@@ -973,9 +1003,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:38:51.289409+00:00",
+      "bakedAt": "2026-12-14T06:37:50.888276+00:00",
       "line": "super7",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 520,
       "mephitsuWithGtin": 68,
       "enrichStats": {
@@ -984,22 +1014,22 @@
         "already": 68
       },
       "before": {
-        "total": 2869,
-        "withSku": 2443,
+        "total": 2927,
+        "withSku": 2454,
         "withGtin": 130,
-        "withListingPrimary": 2313,
-        "withImage": 2585,
-        "emptySku": 426,
-        "emptyImage": 284
+        "withListingPrimary": 2324,
+        "withImage": 2596,
+        "emptySku": 473,
+        "emptyImage": 331
       },
       "after": {
-        "total": 2869,
-        "withSku": 2443,
+        "total": 2927,
+        "withSku": 2454,
         "withGtin": 130,
-        "withListingPrimary": 2313,
-        "withImage": 2585,
-        "emptySku": 426,
-        "emptyImage": 284
+        "withListingPrimary": 2324,
+        "withImage": 2596,
+        "emptySku": 473,
+        "emptyImage": 331
       },
       "apply": {
         "matched": 119,
@@ -1088,9 +1118,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:38:52.720066+00:00",
+      "bakedAt": "2026-12-14T06:37:52.196216+00:00",
       "line": "diamond-select",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 597,
       "mephitsuWithGtin": 2,
       "enrichStats": {
@@ -1203,9 +1233,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:38:58.271827+00:00",
+      "bakedAt": "2026-12-14T06:38:01.555171+00:00",
       "line": "power-rangers",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 188,
       "mephitsuWithGtin": 89,
       "enrichStats": {
@@ -1214,28 +1244,28 @@
         "already": 89
       },
       "before": {
-        "total": 252,
+        "total": 257,
         "withSku": 91,
         "withGtin": 82,
         "withListingPrimary": 9,
         "withImage": 168,
-        "emptySku": 161,
-        "emptyImage": 84
+        "emptySku": 166,
+        "emptyImage": 89
       },
       "after": {
-        "total": 252,
+        "total": 257,
         "withSku": 91,
         "withGtin": 82,
         "withListingPrimary": 9,
         "withImage": 168,
-        "emptySku": 161,
-        "emptyImage": 84
+        "emptySku": 166,
+        "emptyImage": 89
       },
       "apply": {
-        "matched": 124,
+        "matched": 125,
         "gtinAssigned": 0,
         "gtinUpgraded": 0,
-        "imagesFilled": 0,
+        "imagesFilled": 1,
         "imagesSkipped": 6,
         "aliasesAttached": 0,
         "skippedGtinConflict": 24,
@@ -1325,9 +1355,9 @@
       }
     },
     {
-      "bakedAt": "2026-11-25T06:39:01.276694+00:00",
+      "bakedAt": "2026-12-14T06:38:06.162397+00:00",
       "line": "indiana-jones",
-      "dryRun": false,
+      "dryRun": true,
       "mephitsuCount": 28,
       "mephitsuWithGtin": 0,
       "enrichStats": {
