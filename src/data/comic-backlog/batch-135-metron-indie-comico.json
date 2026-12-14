@@ -1,0 +1,652 @@
+{
+  "id": "batch-135-metron-indie-comico",
+  "title": "Metron indie expansion: Comico (all years)",
+  "created": "2026-12-14",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=34; second-pass loose-name recheck dropped 0; [nn] one-shot/manual recheck dropped 0; hand-check 2026-12-14: restored Elementals (1984) #1-26 (catalog has only 1984 #27-29; unlabeled catalog Elementals #1-26 are the 1989 v2 #4-26 + 1995 v3 #1-3), Elementals (1989) #1-3, Elementals Sex Special (1991) #1-2 (catalog 1997 #1-2 = later series), Grendel (1983) #2-3 (catalog has v1 #1 only, under Dark Horse), Primer (1982) #1 (catalog comi-primer-1 = 1996 one-shot)",
+  "source": "metron-api",
+  "addedCount": 35,
+  "byPublisher": {
+    "Comico": 35
+  },
+  "rows": [
+    [
+      "comi-elementals-sex-special-1991-2",
+      "Elementals Sex Special (1991)",
+      "2",
+      "Comico",
+      "1992-06-01",
+      "",
+      "",
+      "Elementals Sex Special (1991) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/f50f8671e1074b82b9c3dcf4011a07b3.jpg"
+      }
+    ],
+    [
+      "comi-elementals-sex-special-1991-1",
+      "Elementals Sex Special (1991)",
+      "1",
+      "Comico",
+      "1991-10-01",
+      "",
+      "",
+      "Elementals Sex Special (1991) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/504ad8fe2e0f44eaba42927fc5e2ac9d.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1989-3",
+      "Elementals (1989)",
+      "3",
+      "Comico",
+      "1989-05-01",
+      "",
+      "",
+      "Elementals (1989) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/a8a8eed6c9f5406989d6901b7cb0702e.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1989-2",
+      "Elementals (1989)",
+      "2",
+      "Comico",
+      "1989-04-01",
+      "",
+      "",
+      "Elementals (1989) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/1021733485c94b44835df030239a0562.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1989-1",
+      "Elementals (1989)",
+      "1",
+      "Comico",
+      "1989-03-01",
+      "",
+      "",
+      "Elementals (1989) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/d80b77432fae4971aff16768ea2c3d3d.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-26",
+      "Elementals (1984)",
+      "26",
+      "Comico",
+      "1988-06-01",
+      "",
+      "",
+      "Elementals (1984) #26",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/bf97ac716c8848f784a713380aa8742f.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-25",
+      "Elementals (1984)",
+      "25",
+      "Comico",
+      "1988-05-01",
+      "",
+      "",
+      "Elementals (1984) #25",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/ea720eea8be449729e46aa8b04422db0.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-24",
+      "Elementals (1984)",
+      "24",
+      "Comico",
+      "1988-04-01",
+      "",
+      "",
+      "Elementals (1984) #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/25ba341e59924afe8c9718b406bd94f0.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-23",
+      "Elementals (1984)",
+      "23",
+      "Comico",
+      "1988-03-01",
+      "",
+      "",
+      "Elementals (1984) #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/e41d140ade964201aba1c8ce7dbbe19e.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-22",
+      "Elementals (1984)",
+      "22",
+      "Comico",
+      "1988-02-01",
+      "",
+      "",
+      "Elementals (1984) #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/de8913acf9374eb7b33a666341a7a91e.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-21",
+      "Elementals (1984)",
+      "21",
+      "Comico",
+      "1988-01-01",
+      "",
+      "",
+      "Elementals (1984) #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/69e8405639454981b1fa3f097a21c517.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-20",
+      "Elementals (1984)",
+      "20",
+      "Comico",
+      "1987-12-01",
+      "",
+      "",
+      "Elementals (1984) #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/215d1b690db642acb5ff300b59294742.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-19",
+      "Elementals (1984)",
+      "19",
+      "Comico",
+      "1987-11-01",
+      "",
+      "",
+      "Elementals (1984) #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/f39f240fc14144f7bdf560f9f8780c74.jpg"
+      }
+    ],
+    [
+      "comi-grendel-devil-s-vagary-1987-1",
+      "Grendel: Devil's Vagary",
+      "1",
+      "Comico",
+      "1987-10-01",
+      "",
+      "",
+      "Grendel: Devil's Vagary #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/15/Grendel_00_Devils_Vagary_01-16.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-18",
+      "Elementals (1984)",
+      "18",
+      "Comico",
+      "1987-10-01",
+      "",
+      "",
+      "Elementals (1984) #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1987-10-16",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/6c92bc108a1a4510ade08f3c21f5389c.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-17",
+      "Elementals (1984)",
+      "17",
+      "Comico",
+      "1987-09-01",
+      "",
+      "",
+      "Elementals (1984) #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1987-09-18",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/b94c639d7ad8415b97027609931908c3.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-16",
+      "Elementals (1984)",
+      "16",
+      "Comico",
+      "1987-08-01",
+      "",
+      "",
+      "Elementals (1984) #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/bef06877734341bf982137eb936f61c1.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-15",
+      "Elementals (1984)",
+      "15",
+      "Comico",
+      "1987-07-01",
+      "",
+      "",
+      "Elementals (1984) #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/8bae76ce3c084f409272e81f508afdac.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-14",
+      "Elementals (1984)",
+      "14",
+      "Comico",
+      "1987-06-01",
+      "",
+      "",
+      "Elementals (1984) #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/df86a02763a34f20b4858189560c96e4.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-13",
+      "Elementals (1984)",
+      "13",
+      "Comico",
+      "1987-04-01",
+      "",
+      "",
+      "Elementals (1984) #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/55cb7817544f463eabd332568d12cae1.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-12",
+      "Elementals (1984)",
+      "12",
+      "Comico",
+      "1987-02-01",
+      "",
+      "",
+      "Elementals (1984) #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/e73a7dfe71b841439950b8f5e0447a95.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-11",
+      "Elementals (1984)",
+      "11",
+      "Comico",
+      "1986-12-01",
+      "",
+      "",
+      "Elementals (1984) #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/25c67c8e4eb848a4929b2106ddd0f409.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-10",
+      "Elementals (1984)",
+      "10",
+      "Comico",
+      "1986-10-01",
+      "",
+      "",
+      "Elementals (1984) #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/aad0c0b187254b9881200ae9da0d0d51.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-9",
+      "Elementals (1984)",
+      "9",
+      "Comico",
+      "1986-08-01",
+      "",
+      "",
+      "Elementals (1984) #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/405a03ba8dfd41d79ad75702bfed0ae3.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-8",
+      "Elementals (1984)",
+      "8",
+      "Comico",
+      "1986-06-01",
+      "",
+      "",
+      "Elementals (1984) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/7f1615f3204c4602b53d9e5440efadaf.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-7",
+      "Elementals (1984)",
+      "7",
+      "Comico",
+      "1986-04-01",
+      "",
+      "",
+      "Elementals (1984) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/bb9f805cdad24a88aa9059529f8d413f.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-6",
+      "Elementals (1984)",
+      "6",
+      "Comico",
+      "1986-02-01",
+      "",
+      "",
+      "Elementals (1984) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/e389aa0f01aa4ae2a952baad6c9cf5bb.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-5",
+      "Elementals (1984)",
+      "5",
+      "Comico",
+      "1985-12-01",
+      "",
+      "",
+      "Elementals (1984) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/72208532d5f24eecb9a4a27f15114349.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-4",
+      "Elementals (1984)",
+      "4",
+      "Comico",
+      "1985-06-01",
+      "",
+      "",
+      "Elementals (1984) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/661a294d28da425981b2dbace446e29e.jpg"
+      }
+    ],
+    [
+      "comi-grendel-1983-3",
+      "Grendel (1983)",
+      "3",
+      "Comico",
+      "1984-02-01",
+      "",
+      "",
+      "Grendel (1983) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/eacfa17055f840db9a5c4b1fb13d8cc1.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-1",
+      "Elementals (1984)",
+      "1",
+      "Comico",
+      "1984-01-01",
+      "",
+      "",
+      "Elementals (1984) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/439016b0e33f401d978ef735f52ba832.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-2",
+      "Elementals (1984)",
+      "2",
+      "Comico",
+      "1984-01-01",
+      "",
+      "",
+      "Elementals (1984) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/08ee8312369d4a63bcb0f043eb2fba9f.jpg"
+      }
+    ],
+    [
+      "comi-elementals-1984-3",
+      "Elementals (1984)",
+      "3",
+      "Comico",
+      "1984-01-01",
+      "",
+      "",
+      "Elementals (1984) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/cd9a15947a1c49379e2b81c87bcc7970.jpg"
+      }
+    ],
+    [
+      "comi-grendel-1983-2",
+      "Grendel (1983)",
+      "2",
+      "Comico",
+      "1983-09-01",
+      "",
+      "",
+      "Grendel (1983) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/b8ef0c0d59f7470fb71320e98aeaf852.jpg"
+      }
+    ],
+    [
+      "comi-primer-1982-1",
+      "Primer (1982)",
+      "1",
+      "Comico",
+      "1982-01-01",
+      "",
+      "",
+      "Primer (1982) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/11/Comico_Primer_01_00.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
