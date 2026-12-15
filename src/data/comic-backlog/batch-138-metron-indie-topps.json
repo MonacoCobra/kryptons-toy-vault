@@ -1,0 +1,218 @@
+{
+  "id": "batch-138-metron-indie-topps",
+  "title": "Metron indie expansion: Topps Comics (1993-1996)",
+  "created": "2026-12-15",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only; trades/GNs skipped); deduped vs whole catalog by normalized series+issue (+/-1yr cross-publisher, any year same publisher); unreleased solicitations held. held=5; hand-check: restored Mars Attacks (1994) #1-5 (5-issue 1994 mini; catalog only has the 1995 ongoing #1-7), dropped Mars Attacks Baseball #1 (= catalog Mars Attacks Baseball Special #1)",
+  "source": "metron-api",
+  "addedCount": 11,
+  "byPublisher": {
+    "Topps": 11
+  },
+  "rows": [
+    [
+      "topp-the-x-files-1996-minus-1",
+      "The X-Files",
+      "-1",
+      "Topps",
+      "1996-09-01",
+      "",
+      "",
+      "The X-Files #-1",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/06/08/180eba42e4474d6bb46123186b22c583.jpg"
+      }
+    ],
+    [
+      "topp-the-x-files-1996-minus-2",
+      "The X-Files",
+      "-2",
+      "Topps",
+      "1996-09-01",
+      "",
+      "",
+      "The X-Files #-2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/06/08/3238117bae9c4c9c88654e047b4dd86d.jpg"
+      }
+    ],
+    [
+      "topp-the-x-files-1995-half",
+      "The X-Files",
+      "\u00bd",
+      "Topps",
+      "1996-01-01",
+      "",
+      "",
+      "The X-Files #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/06/08/f51f4c2b53214a08af38c32f6b0f503f.jpg"
+      }
+    ],
+    [
+      "topp-mars-attacks-1994-5",
+      "Mars Attacks (1994)",
+      "5",
+      "Topps",
+      "1994-10-01",
+      "",
+      "",
+      "Mars Attacks (1994) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/08/11/b5e55af373804e8586a236ed1c1a20b9.jpg"
+      }
+    ],
+    [
+      "topp-mars-attacks-1994-4",
+      "Mars Attacks (1994)",
+      "4",
+      "Topps",
+      "1994-09-01",
+      "",
+      "",
+      "Mars Attacks (1994) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/08/11/38c3d7d9a67a4e258d9a2e9a471601cd.jpg"
+      }
+    ],
+    [
+      "topp-mars-attacks-1994-3",
+      "Mars Attacks (1994)",
+      "3",
+      "Topps",
+      "1994-07-01",
+      "",
+      "",
+      "Mars Attacks (1994) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/08/11/2a1741ca072841e48ec04f6310dc5bac.jpg"
+      }
+    ],
+    [
+      "topp-mars-attacks-1994-2",
+      "Mars Attacks (1994)",
+      "2",
+      "Topps",
+      "1994-06-01",
+      "",
+      "",
+      "Mars Attacks (1994) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/08/11/b103b01ef90a40ae954a19d237ae3a18.jpg"
+      }
+    ],
+    [
+      "topp-mars-attacks-1994-1",
+      "Mars Attacks (1994)",
+      "1",
+      "Topps",
+      "1994-05-01",
+      "",
+      "",
+      "Mars Attacks (1994) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/08/11/c9b1b7bcbefa4e419b6c47a92d421320.jpg"
+      }
+    ],
+    [
+      "topp-satan-s-six-hellspawn-1994-2",
+      "Satan's Six: Hellspawn",
+      "2",
+      "Topps",
+      "1994-01-01",
+      "",
+      "",
+      "Satan's Six: Hellspawn #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/01/17/23efb059a5f14135a2f63f9925bc357a.jpg"
+      }
+    ],
+    [
+      "topp-jurassic-park-1993-0",
+      "Jurassic Park",
+      "0",
+      "Topps",
+      "1993-11-01",
+      "",
+      "",
+      "Jurassic Park #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/04/9201112e3c40490b9a1f8f61e68ea0a1.jpg"
+      }
+    ],
+    [
+      "topp-jack-kirby-s-secret-city-saga-1993-0",
+      "Jack Kirby's Secret City Saga",
+      "0",
+      "Topps",
+      "1993-04-01",
+      "",
+      "",
+      "Jack Kirby's Secret City Saga #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/01/18/98471afeed664975bb9b93e9097ce57b.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
