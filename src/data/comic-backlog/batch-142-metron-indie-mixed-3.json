@@ -1,0 +1,130 @@
+{
+  "id": "batch-142-metron-indie-mixed-3",
+  "title": "Metron indie expansion: Fiction House + Archaia gaps",
+  "created": "2026-12-15",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Fiction House (Metron 151: 761 issues, 758 in catalog) -> Fight Comics #84, Jumbo Comics #35, Jungle Comics #25 (catalog has neighbors on both sides). Archaia (Metron 214) -> The Killer #7-9 (catalog has 1,2,5,6,10 + '(2007)' 3-4). Dropped The Killer 3-4 (= catalog (2007) rows). Warren (Metron 95): 21 cands = Help! 1960-64 (Kurtzman humor magazine, skipped per rule) + Comix International 4 (= catalog 4 [a]/[b]). Top Shelf: Essex County 3 = GN, skipped.",
+  "source": "metron-api",
+  "addedCount": 6,
+  "byPublisher": {
+    "Archaia Studios Press": 3,
+    "Fiction House": 3
+  },
+  "rows": [
+    [
+      "arch-the-killer-2006-9",
+      "The Killer",
+      "9",
+      "Archaia Studios Press",
+      "2009-06-01",
+      "",
+      "",
+      "The Killer #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-15",
+        "cover": "https://static.metron.cloud/media/issue/2026/07/04/879100-9.jpg"
+      }
+    ],
+    [
+      "arch-the-killer-2006-8",
+      "The Killer",
+      "8",
+      "Archaia Studios Press",
+      "2008-02-01",
+      "",
+      "",
+      "The Killer #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/07/04/545181-tk_08.jpg"
+      }
+    ],
+    [
+      "arch-the-killer-2006-7",
+      "The Killer",
+      "7",
+      "Archaia Studios Press",
+      "2007-12-01",
+      "",
+      "",
+      "The Killer #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/07/04/519099-tk_07.jpg"
+      }
+    ],
+    [
+      "fict-fight-comics-1940-84",
+      "Fight Comics",
+      "84",
+      "Fiction House",
+      "1952-10-01",
+      "",
+      "",
+      "Fight Comics #84",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/13/522f42a3eb6645e8a132d04e674d8e37.jpg"
+      }
+    ],
+    [
+      "fict-jungle-comics-1940-25",
+      "Jungle Comics",
+      "25",
+      "Fiction House",
+      "1942-01-01",
+      "",
+      "",
+      "Jungle Comics #25",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/13/b077a5165d98475d9430707d3e08b20d.jpg"
+      }
+    ],
+    [
+      "fict-jumbo-comics-1938-35",
+      "Jumbo Comics",
+      "35",
+      "Fiction House",
+      "1942-01-01",
+      "",
+      "",
+      "Jumbo Comics #35",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/13/2483052dd3424b0f8fc47b096ebc3ff2.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
