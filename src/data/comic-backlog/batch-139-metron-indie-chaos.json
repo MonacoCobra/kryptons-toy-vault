@@ -1,0 +1,363 @@
+{
+  "id": "batch-139-metron-indie-chaos",
+  "title": "Metron indie expansion: Chaos! Comics gaps",
+  "created": "2026-12-15",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Hand-check dropped 21: Chastity 1/2, Evil Ernie vs. the Superheroes (1998) (= catalog #2), Evil Ernie: Straight to Hell -1 (= Ashcan Preview), Halloween II/III one-shots ([nn]), Jade 1-4 / Jade: Redemption 1-4 (= Chaos! Presents), Purgatori 1/2, Purgatori vs Chastity 1-2 / vs Vampirella ([nn]), Stone Cold Steve Austin 2-4 (= Stone Cold: Tougher Than the Rest), Undertaker 0 (= Undertaker Preview). Held: Evil Ernie (1998) #0 (vs catalog Evil Ernie 0 1993-12), Lady Death III: The Odyssey #0 (Metron date 1994-04 suspect).",
+  "source": "metron-api",
+  "addedCount": 19,
+  "byPublisher": {
+    "Chaos! Comics": 19
+  },
+  "rows": [
+    [
+      "chao-chastity-crazytown-2002-1",
+      "Chastity: Crazytown",
+      "1",
+      "Chaos! Comics",
+      "2002-04-01",
+      "",
+      "",
+      "Chastity: Crazytown #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/27/a28e6b2cd66447359fc05a2ebb1ebede.jpg"
+      }
+    ],
+    [
+      "chao-chastity-heartbreaker-2002-1",
+      "Chastity: Heartbreaker",
+      "1",
+      "Chaos! Comics",
+      "2002-03-01",
+      "",
+      "",
+      "Chastity: Heartbreaker #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/27/0801037aa6204e2888332e60973ad51e.jpg"
+      }
+    ],
+    [
+      "chao-chastity-shattered-2001-2",
+      "Chastity: Shattered",
+      "2",
+      "Chaos! Comics",
+      "2001-07-01",
+      "",
+      "",
+      "Chastity: Shattered #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/26/809b74f7e3d34f41af5bb1090373ee68.jpg"
+      }
+    ],
+    [
+      "chao-smiley-movie-special-2001-1",
+      "Smiley: Movie Special",
+      "1",
+      "Chaos! Comics",
+      "2001-05-01",
+      "",
+      "",
+      "Smiley: Movie Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/26/4eb3996123cd454b8854d848283249e3.jpg"
+      }
+    ],
+    [
+      "chao-bedlam-2000-1",
+      "Bedlam (2000)",
+      "1",
+      "Chaos! Comics",
+      "2000-09-01",
+      "",
+      "",
+      "Bedlam (2000) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/24/8b171c916ffd43b4b847a91f284160f7.jpg"
+      }
+    ],
+    [
+      "chao-lady-death-vs-purgatori-1999-1",
+      "Lady Death vs. Purgatori",
+      "1",
+      "Chaos! Comics",
+      "1999-12-01",
+      "",
+      "",
+      "Lady Death vs. Purgatori #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/19/ld_vs_purgatori_shaw001_00fc.jpg"
+      }
+    ],
+    [
+      "chao-armageddon-1999-0",
+      "Armageddon",
+      "0",
+      "Chaos! Comics",
+      "1999-09-01",
+      "",
+      "",
+      "Armageddon #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/20/a152f843773e40dfb6e7351b9e62bec8.jpg"
+      }
+    ],
+    [
+      "chao-smiley-whacky-wrestling-special-1999-1",
+      "Smiley: Whacky Wrestling Special",
+      "1",
+      "Chaos! Comics",
+      "1999-05-01",
+      "",
+      "",
+      "Smiley: Whacky Wrestling Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/20/63cb897a40444983b92be57b8a94fe66.jpg"
+      }
+    ],
+    [
+      "chao-chastity-lust-for-life-1999-0",
+      "Chastity: Lust for Life",
+      "0",
+      "Chaos! Comics",
+      "1999-05-01",
+      "",
+      "",
+      "Chastity: Lust for Life #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/19/c75127c5c69e481c925c60b8d1c2a070.jpg"
+      }
+    ],
+    [
+      "chao-smiley-s-spring-break-1999-1",
+      "Smiley's Spring Break",
+      "1",
+      "Chaos! Comics",
+      "1999-04-01",
+      "",
+      "",
+      "Smiley's Spring Break #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/04/07/0389de4f633e4495b573b0857f136259.jpg"
+      }
+    ],
+    [
+      "chao-undertaker-1999-half",
+      "Undertaker",
+      "\u00bd",
+      "Chaos! Comics",
+      "1999-01-01",
+      "",
+      "",
+      "Undertaker #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/04/03/e56d505e18324253931338bb28d4f4ab.jpg"
+      }
+    ],
+    [
+      "chao-chastity-rocked-1998-0",
+      "Chastity: Rocked",
+      "0",
+      "Chaos! Comics",
+      "1998-11-01",
+      "",
+      "",
+      "Chastity: Rocked #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/19/e7328110685440efa2f516e52dce05bf.jpg"
+      }
+    ],
+    [
+      "chao-evil-ernie-1998-half",
+      "Evil Ernie",
+      "\u00bd",
+      "Chaos! Comics",
+      "1997-09-01",
+      "",
+      "",
+      "Evil Ernie #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/03/17/fed89fa83864412299abfc30b7786bd7.jpg"
+      }
+    ],
+    [
+      "chao-lady-death-fan-edition-all-hallow-s-evil-1997-1",
+      "Lady Death FAN Edition: All Hallow's Evil",
+      "1",
+      "Chaos! Comics",
+      "1997-01-01",
+      "",
+      "",
+      "Lady Death FAN Edition: All Hallow's Evil #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1996-10-23",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/27/Lady_Death_Fan_Edition_FC.jpg"
+      }
+    ],
+    [
+      "chao-lady-death-iv-the-crucible-1996-half",
+      "Lady Death IV: The Crucible",
+      "\u00bd",
+      "Chaos! Comics",
+      "1996-07-01",
+      "",
+      "",
+      "Lady Death IV: The Crucible #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/22/decd5611b1da4f619ed6b7d3a73a42b2.jpg"
+      }
+    ],
+    [
+      "chao-lady-death-1994-half",
+      "Lady Death",
+      "\u00bd",
+      "Chaos! Comics",
+      "1994-12-01",
+      "",
+      "",
+      "Lady Death #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/22/3aa979aeacf442709789c9fd882edfbb.jpg"
+      }
+    ],
+    [
+      "chao-lady-death-1994-3",
+      "Lady Death (1994)",
+      "3",
+      "Chaos! Comics",
+      "1994-03-01",
+      "",
+      "",
+      "Lady Death (1994) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/22/64ef6b1a3f8d4663b7b3e88967f3ff2b.jpg"
+      }
+    ],
+    [
+      "chao-lady-death-1994-2",
+      "Lady Death (1994)",
+      "2",
+      "Chaos! Comics",
+      "1994-02-01",
+      "",
+      "",
+      "Lady Death (1994) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/22/58a2ca09622544a9b59f3c5eca052836.jpg"
+      }
+    ],
+    [
+      "chao-lady-death-1994-1",
+      "Lady Death (1994)",
+      "1",
+      "Chaos! Comics",
+      "1994-01-01",
+      "",
+      "",
+      "Lady Death (1994) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/09/22/1029d12d8cc34441bbcd6e6338153cc7.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
