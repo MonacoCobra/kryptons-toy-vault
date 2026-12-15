@@ -1,0 +1,134 @@
+{
+  "source": "lyra-weekday-af-monitor",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T15:46:50Z",
+  "added": 14,
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "notes": "BBTS New AF p1-p2 (100+100) and EE newly-added p1-p4 + EE Hot Off The Truck p1-p3 (60 each, 405 unique) rendered with headless Chrome via CDP (chrome --dump-dom hung without exiting today; headless UA got Cloudflare 'Just a moment', normal Chrome UA rendered listings). Direct curl Cloudflare-challenged. Shopify Super7/Boss Fight/Good Smile US products.json via curl (250 each; Super7 0 new, Boss Fight 0 new, Good Smile 13 new). Compared with 2026-12-14 snapshots: BBTS 12 new tiles, EE 92 new SKUs (21 in Action Figures category). Nendoroids treated as figures, following prevailing catalog practice (67 Nendoroid rows, company figma, incl. 9 added 2026-12-14). DC Premier Superman (BBTS 202600 = EE MTJPT50 Nanosuit Superman) and Metallo (BBTS 202601 = EE MTJPT51) added once under EE SKU (UPC + Wave 4 shown on EE). Skipped unmapped boutiques (no company id): Beautiful Chemistry Futureliners Trinode/Orange Conical Headset (BBTS 205222/205209), Shohoriku Frieren 1/9 (BBTS 205129). NC56092 Zombo UPC 634482542590 is mis-baked on neca5-neca-tmnt-don (TMNT Ultimate Donatello) - treated as not a dupe. Live overlay skipped (DATABASE_URL unset); no Build Publish.",
+  "oneshotBefore": 37171,
+  "oneshotAfter": 37185,
+  "bbts_added": 6,
+  "ee_added": 7,
+  "shopify_added": 1,
+  "tiles": {
+    "bbts": 200,
+    "ee": 420,
+    "ee_unique": 405,
+    "shopify_super7": 250,
+    "shopify_bossfight": 250,
+    "shopify_goodsmileus": 250
+  },
+  "newVsPrev": {
+    "bbts": 12,
+    "ee": 92
+  },
+  "samples": [
+    {
+      "sku": "BBTS-205269",
+      "name": "NieR: Automata 2B 1/6 Scale Action Figure",
+      "id": "afmon-blitzway-nier-automata-2b-1-6-scale-action-figure-bbts-205269",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202599",
+      "name": "DC Comics DC Premier Series Blue Beetle Action Figure",
+      "id": "afmon-mattel-dc-comics-dc-premier-series-blue-beetle-action-figure-bbts-202599",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-202598",
+      "name": "DC Comics DC Premier Series Batman (EMP Suit) Action Figure",
+      "id": "afmon-mattel-dc-comics-dc-premier-series-batman-emp-suit-action-figure-bbts-202598",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205215",
+      "name": "Godzilla 2000: Millennium (1999) Godzilla (Final Battle Ver.) Limited Edition NYCC Exclusive Action Figure",
+      "id": "afmon-hiya-godzilla-2000-millennium-1999-godzilla-final-battle-ver-limited-edition-nyc-bbts-205215",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205009",
+      "name": "Warhammer 40,000: Space Marine 2 Imperial Fists Champion (Game Edition) 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-40-000-space-marine-2-imperial-fists-champion-game-edition-1-18-bbts-205009",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205010",
+      "name": "Warhammer 40,000: Space Marine 2 Blood Angels Assault Intercessor (Game Edition) 1/18 Scale Action Figure",
+      "id": "afmon-joytoy-warhammer-40-000-space-marine-2-blood-angels-assault-intercessor-game-edi-bbts-205010",
+      "source": "bbts"
+    },
+    {
+      "sku": "MTJPT50",
+      "name": "DC Premier Series Wave 4 Nanosuit Superman Action Figure",
+      "id": "afmon-mattel-dc-premier-series-wave-4-nanosuit-superman-action-figure-mtjpt50",
+      "source": "ee"
+    },
+    {
+      "sku": "MTJPT51",
+      "name": "DC Premier Series Wave 4 Metallo Action Figure",
+      "id": "afmon-mattel-dc-premier-series-wave-4-metallo-action-figure-mtjpt51",
+      "source": "ee"
+    },
+    {
+      "sku": "NC56092",
+      "name": "Rob Zombie's The Munsters Zombo 8-Inch Scale Cloth Action Figure",
+      "id": "afmon-neca-rob-zombie-s-the-munsters-zombo-8-inch-scale-cloth-action-figure-nc56092",
+      "source": "ee"
+    },
+    {
+      "sku": "DC401758",
+      "name": "Joy Toy Warhammer The Horus Heresy Iron Warrior Tactical Sergeant with Sword 1:18 Scale Action Figure",
+      "id": "afmon-joytoy-joy-toy-warhammer-the-horus-heresy-iron-warrior-tactical-sergeant-with-sword-dc401758",
+      "source": "ee"
+    },
+    {
+      "sku": "PL68120",
+      "name": "Mighty Morphin Power Rangers: Re-Ignition Auto Morphin Blue Ranger Action Figure",
+      "id": "afmon-playmates-mighty-morphin-power-rangers-re-ignition-auto-morphin-blue-ranger-action-f-pl68120",
+      "source": "ee"
+    },
+    {
+      "sku": "MST59982",
+      "name": "Dandadan Momo Ayase Nendoroid Action Figure",
+      "id": "afmon-figma-dandadan-momo-ayase-nendoroid-action-figure-mst59982",
+      "source": "ee"
+    },
+    {
+      "sku": "MST59981",
+      "name": "Dandadan Okarun Nendoroid Action Figure",
+      "id": "afmon-figma-dandadan-okarun-nendoroid-action-figure-mst59981",
+      "source": "ee"
+    },
+    {
+      "sku": "4545784070635",
+      "name": "Good Smile Racing - figma Racing Miku 2026 ver. Figure",
+      "id": "afmon-figma-good-smile-racing-figma-racing-miku-2026-ver-figure-4545784070635",
+      "source": "shopify"
+    }
+  ],
+  "skippedEquivalent": [
+    "BBTS 202600 DC Premier Series Superman = EE MTJPT50 DC Premier Series Wave 4 Nanosuit Superman (added once as MTJPT50)",
+    "BBTS 202601 DC Premier Series Metallo = EE MTJPT51 DC Premier Series Wave 4 Metallo (added once as MTJPT51)",
+    "EE MST59988/MST59987 LoL Evelynn/Kai'Sa K/DA Nendoroids = BBTS-204998/BBTS-204999 (12-14)",
+    "EE MST59992/MST59993 Kirby/Waddle Dee Nendoroids = BBTS-205003/BBTS-205002 (12-14)",
+    "EE MST59986 Asahina Mafuyu Nendoroid = BBTS-205001 (12-14)",
+    "EE MST85043/MST85044 Apothecary Diaries Maomao/Jinshi Basic Nendoroids = BBTS-205118/BBTS-205119 (12-14)",
+    "EE NC60546 Harry Potter Legacy Collection 7-Inch (= Harry Potter w/ Hedwig per product page) = sf-neca-store-harry-potter-legacy-collection-harry-potter-7-inch-scale-action-fi (UPC 634482600153)",
+    "EE Hot Off The Truck already cataloged: HSG2408 ML Comics-Inspired Hawkeye, PL67930AA Godzilla vs MMPR set, NC51911 T-800 Tech Noir (= NE51911-01), HSG2118 Iron Man vs Spiral, HSG5305 Smythe retro",
+    "BBTS 202686 Freddy the Helpful Elf (reappeared on p2) = BBTS-202686 already cataloged",
+    "Older BBTS/EE listings without retailer SKU in catalog were previously reviewed (equivalents under other SKUs, unmapped boutiques, Nendoroids) and not re-added"
+  ],
+  "skippedNonAF": [
+    "EE MTJMD94D DC Premier Wave 4 Core Action Figure Case of 8 (case pack)",
+    "EE ThrillJoy Pix!/PIXL vinyl & blind-box mini figures, Funko Pop!, Kidrobot plush, Jada die-cast/RC vehicles, Monogram bag clips, statues (Taito, Furyu, Iron Studios), Blokees model kit, Play-Doh, roleplay masks",
+    "Good Smile US new: Hatsune Miku 1/8 scale figure, Huggy Good Smile x2, NIKKE soft vinyl coin bank, CHILLfigg boxset, POP UP PARADE x2, Nendoroids (Danganronpa Ibuki Mioda x2, Uta no Prince-sama Masato/Otoya, Azur Promilia Abby) - not counted as new AF; Nendoroids listed on EE instead"
+  ],
+  "skippedUnmapped": [
+    "BBTS 205222 Beautiful Chemistry Futureliners Trinode 1/12",
+    "BBTS 205209 Beautiful Chemistry Futureliners Orange Conical Headset 1/12",
+    "BBTS 205129 Shohoriku Frieren: Beyond Journey's End Frieren 1/9"
+  ]
+}
