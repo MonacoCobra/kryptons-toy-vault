@@ -1,0 +1,146 @@
+{
+  "id": "batch-141-metron-indie-abstract",
+  "title": "Metron indie expansion: Abstract Studio Paradise Too",
+  "created": "2026-12-15",
+  "status": "queued",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Paradise Too #2-8 (catalog had #1, #11-14). Held: Strangers in Paradise (1994) #12-14 (catalog labels SiP vol 2 issues as '(1997)' and mixes vol 3 #9-11; vol 2 #9-14 need a volume-level hand-check), Trigger Warning #1 (= catalog [nn] 2025).",
+  "source": "metron-api",
+  "addedCount": 7,
+  "byPublisher": {
+    "Abstract Studio": 7
+  },
+  "rows": [
+    [
+      "abst-paradise-too-2000-8",
+      "Paradise Too",
+      "8",
+      "Abstract Studio",
+      "2002-06-01",
+      "",
+      "",
+      "Paradise Too #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/28/bdfb9dbc8ff843fea1dad3766ac2240e.jpg"
+      }
+    ],
+    [
+      "abst-paradise-too-2000-7",
+      "Paradise Too",
+      "7",
+      "Abstract Studio",
+      "2002-05-01",
+      "",
+      "",
+      "Paradise Too #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/28/27f2a667f3304493b77848e5d3fe36e0.jpg"
+      }
+    ],
+    [
+      "abst-paradise-too-2000-6",
+      "Paradise Too",
+      "6",
+      "Abstract Studio",
+      "2002-03-01",
+      "",
+      "",
+      "Paradise Too #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/28/5d1d84c64b4b4dae8b346a1c59b1965c.jpg"
+      }
+    ],
+    [
+      "abst-paradise-too-2000-5",
+      "Paradise Too",
+      "5",
+      "Abstract Studio",
+      "2002-01-01",
+      "",
+      "",
+      "Paradise Too #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/28/685d00e345fc4e5395acc7afd8a08cf1.jpg"
+      }
+    ],
+    [
+      "abst-paradise-too-2000-4",
+      "Paradise Too",
+      "4",
+      "Abstract Studio",
+      "2001-11-01",
+      "",
+      "",
+      "Paradise Too #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/28/1e796b0eb0af40c892945460dab00b89.jpg"
+      }
+    ],
+    [
+      "abst-paradise-too-2000-3",
+      "Paradise Too",
+      "3",
+      "Abstract Studio",
+      "2001-09-01",
+      "",
+      "",
+      "Paradise Too #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/28/28413aecbb6d4c0fad7b22f850750262.jpg"
+      }
+    ],
+    [
+      "abst-paradise-too-2000-2",
+      "Paradise Too",
+      "2",
+      "Abstract Studio",
+      "2000-07-01",
+      "",
+      "",
+      "Paradise Too #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/05/28/602f94c9349b43c8aea87a07beaddd43.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}

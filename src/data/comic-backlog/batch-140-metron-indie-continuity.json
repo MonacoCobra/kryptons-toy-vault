@@ -1,0 +1,399 @@
+{
+  "id": "batch-140-metron-indie-continuity",
+  "title": "Metron indie expansion: Continuity Comics original series",
+  "created": "2026-12-15",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Hand-check: catalog Armor/Megalith/Ms. Mystic/Samuree #1-n rows are the 1993 Deathwatch 2000 relaunch issues (plus original-series #5+/#7+/#8+), so the original 1985-89 series' early issues were missing: Armor (1985) #1-6, Megalith (1989) #1-7, Ms. Mystic (1987) #1-4, Samuree (1987) #1-4 (Acclaim Samuree 1995 is separate). Named with (year) to stay distinct from the 1993 rows.",
+  "source": "metron-api",
+  "addedCount": 21,
+  "byPublisher": {
+    "Continuity": 21
+  },
+  "rows": [
+    [
+      "cont-megalith-1989-7",
+      "Megalith (1989)",
+      "7",
+      "Continuity",
+      "1991-07-01",
+      "",
+      "",
+      "Megalith (1989) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/f2a47e74b73749349f94f213454406f6.jpg"
+      }
+    ],
+    [
+      "cont-megalith-1989-6",
+      "Megalith (1989)",
+      "6",
+      "Continuity",
+      "1991-06-01",
+      "",
+      "",
+      "Megalith (1989) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/832ea0de73314159bf4f2406aba3eefb.jpg"
+      }
+    ],
+    [
+      "cont-megalith-1989-5",
+      "Megalith (1989)",
+      "5",
+      "Continuity",
+      "1991-01-01",
+      "",
+      "",
+      "Megalith (1989) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/24db4cb64b534a15aab6e589447764e5.jpg"
+      }
+    ],
+    [
+      "cont-megalith-1989-4",
+      "Megalith (1989)",
+      "4",
+      "Continuity",
+      "1990-11-01",
+      "",
+      "",
+      "Megalith (1989) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/f649223ab8fa4dc7841e4eea2f0be955.jpg"
+      }
+    ],
+    [
+      "cont-megalith-1989-3",
+      "Megalith (1989)",
+      "3",
+      "Continuity",
+      "1989-06-01",
+      "",
+      "",
+      "Megalith (1989) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/aa21883665794a5b99c7dfc581001589.jpg"
+      }
+    ],
+    [
+      "cont-ms-mystic-1987-4",
+      "Ms. Mystic (1987)",
+      "4",
+      "Continuity",
+      "1989-05-01",
+      "",
+      "",
+      "Ms. Mystic (1987) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/bc8f46f8118f4912a7e200d0c5c74e98.jpg"
+      }
+    ],
+    [
+      "cont-armor-1985-6",
+      "Armor (1985)",
+      "6",
+      "Continuity",
+      "1989-04-01",
+      "",
+      "",
+      "Armor (1985) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/21/4619ab2c5eb0401dad433ce73d5d3392.jpg"
+      }
+    ],
+    [
+      "cont-megalith-1989-2",
+      "Megalith (1989)",
+      "2",
+      "Continuity",
+      "1989-03-01",
+      "",
+      "",
+      "Megalith (1989) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/f59752bfac9f44aa938da370cd50cc3d.jpg"
+      }
+    ],
+    [
+      "cont-samuree-1987-4",
+      "Samuree (1987)",
+      "4",
+      "Continuity",
+      "1989-01-01",
+      "",
+      "",
+      "Samuree (1987) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/16cae9d808ac41fe9a4f07b3d0e9939c.jpg"
+      }
+    ],
+    [
+      "cont-ms-mystic-1987-3",
+      "Ms. Mystic (1987)",
+      "3",
+      "Continuity",
+      "1989-01-01",
+      "",
+      "",
+      "Ms. Mystic (1987) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/3a3cf6fb882f439ca985ae35fb4e8a00.jpg"
+      }
+    ],
+    [
+      "cont-megalith-1989-1",
+      "Megalith (1989)",
+      "1",
+      "Continuity",
+      "1989-01-01",
+      "",
+      "",
+      "Megalith (1989) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/315535fef6ad4c7887fb8aa00b2878f0.jpg"
+      }
+    ],
+    [
+      "cont-armor-1985-5",
+      "Armor (1985)",
+      "5",
+      "Continuity",
+      "1988-12-01",
+      "",
+      "",
+      "Armor (1985) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/21/0a8636573ee746ec9bc1b7f917cce643.jpg"
+      }
+    ],
+    [
+      "cont-armor-1985-4",
+      "Armor (1985)",
+      "4",
+      "Continuity",
+      "1988-07-01",
+      "",
+      "",
+      "Armor (1985) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/21/cede00267dba4666a6be7c041babb45c.jpg"
+      }
+    ],
+    [
+      "cont-ms-mystic-1987-2",
+      "Ms. Mystic (1987)",
+      "2",
+      "Continuity",
+      "1988-06-01",
+      "",
+      "",
+      "Ms. Mystic (1987) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/04e29d42523c40a28d38daf439ba7f42.jpg"
+      }
+    ],
+    [
+      "cont-samuree-1987-3",
+      "Samuree (1987)",
+      "3",
+      "Continuity",
+      "1988-05-01",
+      "",
+      "",
+      "Samuree (1987) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/0c12f72b88754190bc5cffc3a78f6757.jpg"
+      }
+    ],
+    [
+      "cont-ms-mystic-1987-1",
+      "Ms. Mystic (1987)",
+      "1",
+      "Continuity",
+      "1987-10-01",
+      "",
+      "",
+      "Ms. Mystic (1987) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1987-10-01",
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/694a85931ebe416cac9cde762a344d73.jpg"
+      }
+    ],
+    [
+      "cont-samuree-1987-2",
+      "Samuree (1987)",
+      "2",
+      "Continuity",
+      "1987-08-01",
+      "",
+      "",
+      "Samuree (1987) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/e516a002c71547c8996c748301a0f434.jpg"
+      }
+    ],
+    [
+      "cont-samuree-1987-1",
+      "Samuree (1987)",
+      "1",
+      "Continuity",
+      "1987-05-01",
+      "",
+      "",
+      "Samuree (1987) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/12/11/2ea0f2b42a7d4016b8fcbeae9447f063.jpg"
+      }
+    ],
+    [
+      "cont-armor-1985-3",
+      "Armor (1985)",
+      "3",
+      "Continuity",
+      "1987-02-01",
+      "",
+      "",
+      "Armor (1985) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/21/1f8bacaea2654caa8d490e80614eb849.jpg"
+      }
+    ],
+    [
+      "cont-armor-1985-2",
+      "Armor (1985)",
+      "2",
+      "Continuity",
+      "1986-06-01",
+      "",
+      "",
+      "Armor (1985) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/21/31c72aa76d9948d382ad0cbb3067898c.jpg"
+      }
+    ],
+    [
+      "cont-armor-1985-1",
+      "Armor (1985)",
+      "1",
+      "Continuity",
+      "1985-09-01",
+      "",
+      "",
+      "Armor (1985) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/05/21/8b1d9b59335e4c96b81b70503777e770.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
