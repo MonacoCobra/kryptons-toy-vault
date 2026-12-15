@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:38:07Z",
+  "generatedAt": "2026-12-15T19:00:26Z",
   "mode": "apply",
   "applyWired": true,
   "source": "https://www.toyark.com/wp-json/wp/v2/posts",
@@ -26,7 +26,7 @@
   },
   "window": {
     "days": 7,
-    "after": "2026-12-07T06:38:06.400532+00:00",
+    "after": "2026-12-08T19:00:25.815884+00:00",
     "before": null
   },
   "fetch": {
@@ -45,18 +45,18 @@
     "blocker": null,
     "notes": [],
     "perPage": 20,
-    "fetchedPostCount": 11,
+    "fetchedPostCount": 5,
     "userAgent": "KryptonsToyVault-ToyarkDensify/1.1 (+https://github.com/MonacoCobra/kryptons-toy-vault; figure-archive densify bot; polite; never invent GTIN)"
   },
   "oneshot": {
     "path": "src/data/figure-archive/oneshot.json",
-    "indexedRows": 14119,
+    "indexedRows": 14128,
     "mode": "apply"
   },
   "summary": {
-    "fetchedPosts": 11,
-    "acceptedCandidates": 10,
-    "rejectedRows": 7,
+    "fetchedPosts": 5,
+    "acceptedCandidates": 5,
+    "rejectedRows": 3,
     "byCompany": {
       "hasbro": {
         "accepted": 4,
@@ -79,15 +79,15 @@
         "rejected": 0
       },
       "hottoys": {
-        "accepted": 5,
-        "rejected": 1
+        "accepted": 1,
+        "rejected": 0
       },
       "mondo": {
         "accepted": 0,
         "rejected": 0
       },
       "threezero": {
-        "accepted": 1,
+        "accepted": 0,
         "rejected": 0
       },
       "enterbay": {
@@ -109,15 +109,31 @@
     },
     "byRejectReason": {
       "sponsor-newsletter": 1,
-      "company-not-allowlisted": 3,
-      "news-event-post": 1,
-      "company-unknown": 1,
-      "already-in-oneshot": 1
+      "company-not-allowlisted": 2
     },
-    "applied": 6,
+    "applied": 1,
     "skippedApply": 4
   },
   "candidates": [
+    {
+      "decision": "accept",
+      "name": "Captain America",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": null,
+      "releaseWindow": null,
+      "variant": "Avengers: Endgame Battling Version",
+      "sourceUrl": "https://www.toyark.com/2026/12/15/avengers-endgame-captain-america-battling-version-603789",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Endgame-Captain-America-Battling-Version-001.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603789,
+      "postYear": 2026,
+      "pack": null,
+      "title": "Avengers: Endgame – Captain America Battling Version",
+      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; variant=Avengers: Endgame Battling Version; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+    },
     {
       "decision": "accept",
       "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch",
@@ -193,120 +209,6 @@
       "pack": null,
       "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
       "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Spider-Man",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": null,
-      "releaseWindow": null,
-      "variant": "3 – Venomized",
-      "sourceUrl": "https://www.toyark.com/2026/12/08/spider-man-3-hot-toys-venomized-spider-man-603613",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Vemonized-Spider-Man-002.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603613,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Spider-Man 3 – Hot Toys Venomized Spider-Man",
-      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; variant=3 – Venomized; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Avengers: Doomsday – 1/6th Scale The Thing Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603542,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Avengers: Doomsday – Hot Toys Mister Fantastic, Thing, Mystique, and Haazareth Emerald",
-      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Avengers: Doomsday – 1/6th scale Mister Fantastic Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603542,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Avengers: Doomsday – Hot Toys Mister Fantastic, Thing, Mystique, and Haazareth Emerald",
-      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Avengers: Doomsday – 1/6th Scale Haazareth Emerald Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603542,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Avengers: Doomsday – Hot Toys Mister Fantastic, Thing, Mystique, and Haazareth Emerald",
-      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Avengers: Doomsday – 1/6th Scale Mystique Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603542,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Avengers: Doomsday – Hot Toys Mister Fantastic, Thing, Mystique, and Haazareth Emerald",
-      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Iron Spider",
-      "company": "threezero",
-      "line": "threezero DLX",
-      "year": 2027,
-      "releaseWindow": "January 2027",
-      "variant": "Marvel DLX – BBTS Exclusive Black and Gold",
-      "sourceUrl": "https://www.toyark.com/2026/12/07/marvel-dlx-bbts-exclusive-black-and-gold-iron-spider-figure-603486",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/ThreeZero-BBTS-Iron-Spider-008.webp",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603486,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Marvel DLX – BBTS Exclusive Black and Gold Iron Spider Figure",
-      "rationale": "threezero via class:companies-threezero; line=threezero DLX; variant=Marvel DLX – BBTS Exclusive Black and Gold; year=2027; new/reveal/pre-order/official-image signal"
     }
   ],
   "rejects": [
@@ -363,171 +265,22 @@
       "toyarkPostId": 603704,
       "title": "DC Comics – Revoltech Cyborg Superman Photos and Details",
       "rationale": "Recognized kaiyodo via class:companies-kaiyodo; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
-    },
-    {
-      "decision": "reject",
-      "reason": "news-event-post",
-      "name": null,
-      "company": null,
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/08/marvel-legends-fanstream-reveals-x-men-97-sabretooth-spider-man-black-cat-and-more-603647",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603647,
-      "title": "Marvel Legends Fanstream Reveals X-Men ’97 Sabretooth, Spider-Man & Black Cat, and More",
-      "rationale": "Stream / panel / reveals / roundup / news / event post ('Reveals') — not a single product."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-unknown",
-      "name": null,
-      "company": null,
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/08/dc-comics-dah-blackest-night-batman-603637",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603637,
-      "title": "DC Comics – DAH Blackest Night Batman",
-      "rationale": "No allowlisted companies-* class or unique body-text company."
-    },
-    {
-      "decision": "reject",
-      "reason": "already-in-oneshot",
-      "name": "Clone Commander Doom",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": 2027,
-      "releaseWindow": null,
-      "variant": "Star Wars: The Clone Wars",
-      "sourceUrl": "https://www.toyark.com/2026/12/08/star-wars-the-clone-wars-hot-toys-clone-commander-doom-603521",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Clone-Commander-Doom-001.jpg",
-      "aliases": [
-        "TMS194"
-      ],
-      "codes": [
-        "TMS194"
-      ],
-      "gtin": null,
-      "toyarkPostId": 603521,
-      "title": "Star Wars: The Clone Wars – Hot Toys Clone Commander Doom",
-      "oneshotIds": [
-        "ta-4131934fea92"
-      ],
-      "rationale": "Identity key already in oneshot (ta-4131934fea92)."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-not-allowlisted",
-      "name": null,
-      "company": "mattel",
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/07/masters-of-the-universe-origins-shadow-beast-baf-assortment-603506",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603506,
-      "title": "Masters of the Universe: Origins – Shadow Beast BAF Assortment",
-      "rationale": "Recognized mattel via class:companies-mattel; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
     }
   ],
   "applied": [
     {
-      "id": "ta-f53bfd3eb154afc1",
-      "name": "Spider-Man",
+      "id": "ta-45eaf2aca455",
+      "name": "Captain America",
       "company": "hottoys",
       "line": "Hot Toys",
       "year": 2026,
-      "variant": "3 – Venomized",
+      "variant": "Avengers: Endgame Battling Version",
       "sku": null,
       "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Vemonized-Spider-Man-002.jpg",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Endgame-Captain-America-Battling-Version-001.jpg",
       "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/08/spider-man-3-hot-toys-venomized-spider-man-603613",
-      "toyarkPostId": 603613
-    },
-    {
-      "id": "ta-103b21fa1f2f7063",
-      "name": "Avengers: Doomsday – 1/6th Scale The Thing Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": 2026,
-      "variant": null,
-      "sku": null,
-      "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "toyarkPostId": 603542
-    },
-    {
-      "id": "ta-7c7e24717c44ba90",
-      "name": "Avengers: Doomsday – 1/6th scale Mister Fantastic Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": 2026,
-      "variant": null,
-      "sku": null,
-      "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "toyarkPostId": 603542
-    },
-    {
-      "id": "ta-e624ec9d176b729d",
-      "name": "Avengers: Doomsday – 1/6th Scale Haazareth Emerald Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": 2026,
-      "variant": null,
-      "sku": null,
-      "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "toyarkPostId": 603542
-    },
-    {
-      "id": "ta-69489c2bb2409615",
-      "name": "Avengers: Doomsday – 1/6th Scale Mystique Collectible",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": 2026,
-      "variant": null,
-      "sku": null,
-      "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Hot-Toys-Avengers-Doomsday-12.8.26.jpg",
-      "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/08/avengers-doomsday-hot-toys-mister-fantastic-thing-mystique-and-haazareth-emerald-603542",
-      "toyarkPostId": 603542
-    },
-    {
-      "id": "ta-6a91b3be0ce7",
-      "name": "Iron Spider",
-      "company": "threezero",
-      "line": "threezero DLX",
-      "year": 2027,
-      "variant": "Marvel DLX – BBTS Exclusive Black and Gold",
-      "sku": null,
-      "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/ThreeZero-BBTS-Iron-Spider-008.webp",
-      "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/07/marvel-dlx-bbts-exclusive-black-and-gold-iron-spider-figure-603486",
-      "toyarkPostId": 603486
+      "sourceUrl": "https://www.toyark.com/2026/12/15/avengers-endgame-captain-america-battling-version-603789",
+      "toyarkPostId": 603789
     }
   ],
   "applySkipped": [
@@ -557,11 +310,11 @@
     }
   ],
   "applyStats": {
-    "accepted": 10,
-    "applied": 6,
+    "accepted": 5,
+    "applied": 1,
     "skippedApply": 4,
-    "aliasAdded": 8,
-    "withImage": 6,
+    "aliasAdded": 3,
+    "withImage": 1,
     "cap": 50,
     "blocker": null
   }
