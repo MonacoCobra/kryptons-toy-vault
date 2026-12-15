@@ -1,0 +1,146 @@
+{
+  "id": "batch-145-metron-indie-harris",
+  "title": "Metron indie expansion: Harris Comics Vampirella gaps",
+  "created": "2026-12-15",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Harris (Metron 68: 139 issues, 131 dups). Adds Vampirella (1992) #1-5 (first Harris series; catalog has none - Dynamite hits are 2010s), Wizard 1/2 issues Vengeance of Vampirella and Vampirella's Vampi. Dropped Vampirella: 25th Anniversary Special #1 (= catalog [nn] 1996-10).",
+  "source": "metron-api",
+  "addedCount": 7,
+  "byPublisher": {
+    "Harris Comics": 7
+  },
+  "rows": [
+    [
+      "harr-vampirella-s-vampi-2000-half",
+      "Vampirella's Vampi",
+      "\u00bd",
+      "Harris Comics",
+      "2002-01-01",
+      "",
+      "",
+      "Vampirella's Vampi #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/11/12/0dbf8c403bec4a6aa024386acda7d286.jpg"
+      }
+    ],
+    [
+      "harr-vengeance-of-vampirella-1994-half",
+      "Vengeance of Vampirella",
+      "\u00bd",
+      "Harris Comics",
+      "1996-02-01",
+      "",
+      "",
+      "Vengeance of Vampirella #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/11/12/44d57e5fa5fd49f6b09ec51d038ee0d2.jpg"
+      }
+    ],
+    [
+      "harr-vampirella-1992-5",
+      "Vampirella (1992)",
+      "5",
+      "Harris Comics",
+      "1993-11-01",
+      "",
+      "",
+      "Vampirella (1992) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/04/19/187a875a230a47fa8a2050676fd6e8cc.jpg"
+      }
+    ],
+    [
+      "harr-vampirella-1992-4",
+      "Vampirella (1992)",
+      "4",
+      "Harris Comics",
+      "1993-07-01",
+      "",
+      "",
+      "Vampirella (1992) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/04/19/480d149dcf3d4a3cbd62782618f555b8.jpg"
+      }
+    ],
+    [
+      "harr-vampirella-1992-3",
+      "Vampirella (1992)",
+      "3",
+      "Harris Comics",
+      "1993-03-01",
+      "",
+      "",
+      "Vampirella (1992) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/04/19/331c0d364fb440fe987ce1a67eb4f855.jpg"
+      }
+    ],
+    [
+      "harr-vampirella-1992-2",
+      "Vampirella (1992)",
+      "2",
+      "Harris Comics",
+      "1993-02-01",
+      "",
+      "",
+      "Vampirella (1992) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/04/19/bcdc6e98912a42aa9c217ce99a03e8aa.jpg"
+      }
+    ],
+    [
+      "harr-vampirella-1992-1",
+      "Vampirella (1992)",
+      "1",
+      "Harris Comics",
+      "1992-11-01",
+      "",
+      "",
+      "Vampirella (1992) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2025/04/19/be17ed71f46f48fa98eabaa9ebbeadfd.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
