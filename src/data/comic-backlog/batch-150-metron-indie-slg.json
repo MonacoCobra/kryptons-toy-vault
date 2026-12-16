@@ -1,0 +1,434 @@
+{
+  "id": "batch-150-metron-indie-slg",
+  "title": "Metron indie expansion: SLG Publishing",
+  "created": "2026-12-16",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. SLG (Metron pub 225): GloomCookie (1999-2006) single-issue gaps (catalog 'GloomCookie (2001)' #1/3/4 dated 2001/2004/2005 look like TPB volumes; 1999 series rows unlabeled), Samurai Penguin #7-8. Dropped TRON: Ghost in the Machine 1-6 (= catalog 'Tron' 1-6 same dates).; second-pass loose-name recheck dropped 2",
+  "source": "metron-api",
+  "addedCount": 23,
+  "byPublisher": {
+    "Slave Labor": 23
+  },
+  "rows": [
+    [
+      "slgp-gloomcookie-1999-28",
+      "GloomCookie",
+      "28",
+      "Slave Labor",
+      "2006-07-01",
+      "",
+      "",
+      "GloomCookie #28",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/005ed8c91d1942c69dab13ed5c8e4f50.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-27",
+      "GloomCookie",
+      "27",
+      "Slave Labor",
+      "2006-06-01",
+      "",
+      "",
+      "GloomCookie #27",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/4f721f16638b41fd9648f9196edfae57.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-26",
+      "GloomCookie",
+      "26",
+      "Slave Labor",
+      "2006-02-01",
+      "",
+      "",
+      "GloomCookie #26",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/823f5fb2c7384250828f5d58e59b530c.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-25",
+      "GloomCookie",
+      "25",
+      "Slave Labor",
+      "2005-10-01",
+      "",
+      "",
+      "GloomCookie #25",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/061529381e3d4964868e2a9fea9c31ec.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-24",
+      "GloomCookie",
+      "24",
+      "Slave Labor",
+      "2005-08-01",
+      "",
+      "",
+      "GloomCookie #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/c08b6d19bd8d4cccae792d55b35e47bc.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-23",
+      "GloomCookie",
+      "23",
+      "Slave Labor",
+      "2005-03-01",
+      "",
+      "",
+      "GloomCookie #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/4bea0f95853c4ca6bb85ed492a122e98.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-21",
+      "GloomCookie",
+      "21",
+      "Slave Labor",
+      "2004-09-01",
+      "",
+      "",
+      "GloomCookie #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/38f429fc1b5f4b478e8fa77f540cf61e.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-20",
+      "GloomCookie",
+      "20",
+      "Slave Labor",
+      "2004-06-01",
+      "",
+      "",
+      "GloomCookie #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/8deed5c96689439d942ca5814e04a063.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-19",
+      "GloomCookie",
+      "19",
+      "Slave Labor",
+      "2004-03-01",
+      "",
+      "",
+      "GloomCookie #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/e6885faa9cfe4a4b9743b32820a3b12c.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-17",
+      "GloomCookie",
+      "17",
+      "Slave Labor",
+      "2003-09-01",
+      "",
+      "",
+      "GloomCookie #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/354a19e14a764e8b859989b4f3a65900.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-15",
+      "GloomCookie",
+      "15",
+      "Slave Labor",
+      "2003-03-01",
+      "",
+      "",
+      "GloomCookie #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/6f28fbcee31f44c980263309e9ac99f0.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-14",
+      "GloomCookie",
+      "14",
+      "Slave Labor",
+      "2002-10-01",
+      "",
+      "",
+      "GloomCookie #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/ff1e62c31d0442d09e38b5c2e1e67f5a.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-13",
+      "GloomCookie",
+      "13",
+      "Slave Labor",
+      "2002-07-01",
+      "",
+      "",
+      "GloomCookie #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/16a257aad1c048158ac87d2606bdbfb5.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-12",
+      "GloomCookie",
+      "12",
+      "Slave Labor",
+      "2002-04-01",
+      "",
+      "",
+      "GloomCookie #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/d1a6de7d20eb441583c2958a5e12b61c.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-11",
+      "GloomCookie",
+      "11",
+      "Slave Labor",
+      "2002-02-01",
+      "",
+      "",
+      "GloomCookie #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/58e2abc942cb42428619e58510470007.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-10",
+      "GloomCookie",
+      "10",
+      "Slave Labor",
+      "2001-12-01",
+      "",
+      "",
+      "GloomCookie #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/4d6fc408e50f4bdab94767d889e1c0b1.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-9",
+      "GloomCookie",
+      "9",
+      "Slave Labor",
+      "2001-09-01",
+      "",
+      "",
+      "GloomCookie #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/2a5df315e2d94d0abf1ca2914de6541d.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-8",
+      "GloomCookie",
+      "8",
+      "Slave Labor",
+      "2001-06-01",
+      "",
+      "",
+      "GloomCookie #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/310113315f0e443da4d85c913d90d879.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-7",
+      "GloomCookie",
+      "7",
+      "Slave Labor",
+      "2001-04-01",
+      "",
+      "",
+      "GloomCookie #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/609be7ec256d4417ae3a06d7ae4ae49d.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-6",
+      "GloomCookie",
+      "6",
+      "Slave Labor",
+      "2000-10-01",
+      "",
+      "",
+      "GloomCookie #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/9d104f6b52cf4eec8d27aa5746ef7b5e.jpg"
+      }
+    ],
+    [
+      "slgp-gloomcookie-1999-2",
+      "GloomCookie",
+      "2",
+      "Slave Labor",
+      "1999-09-01",
+      "",
+      "",
+      "GloomCookie #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/09/10/fb97c6c8b74e4bf4a8f11e3db1d71177.jpg"
+      }
+    ],
+    [
+      "slgp-samurai-penguin-1986-8",
+      "Samurai Penguin",
+      "8",
+      "Slave Labor",
+      "1989-05-01",
+      "",
+      "",
+      "Samurai Penguin #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/28/e4dfcaee37804685a76bad840c8a63a4.jpg"
+      }
+    ],
+    [
+      "slgp-samurai-penguin-1986-7",
+      "Samurai Penguin",
+      "7",
+      "Slave Labor",
+      "1989-01-01",
+      "",
+      "",
+      "Samurai Penguin #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/10/28/62a5607377274198906380e9e9735801.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "batch-149-metron-indie-londonnight",
+  "title": "Metron indie expansion: London Night Studios",
+  "created": "2026-12-16",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. London Night (Metron pub 164): Razor (1996) vol 2 #1-3/5-7, Razor #1/2 (1995), Ultimate Strike #1. Dropped Torture 0-6 (= Razor: Torture), Razor/Shi Special and Crow/Razor Lost Chapter (= [nn]), Lethal Strike 1/2; held Razor (1991) #4 (catalog single Razor #4 dated 1997-02 is ambiguous between vol 1 and vol 2).",
+  "source": "metron-api",
+  "addedCount": 8,
+  "byPublisher": {
+    "London Night Studios": 8
+  },
+  "rows": [
+    [
+      "lond-razor-1996-7",
+      "Razor (1996)",
+      "7",
+      "London Night Studios",
+      "1997-06-01",
+      "",
+      "",
+      "Razor (1996) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/02/f139dc186fad4b9fb461d361897bff27.jpg"
+      }
+    ],
+    [
+      "lond-razor-1996-6",
+      "Razor (1996)",
+      "6",
+      "London Night Studios",
+      "1997-05-01",
+      "",
+      "",
+      "Razor (1996) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/02/701108c69311479e949947971521fa46.jpg"
+      }
+    ],
+    [
+      "lond-razor-1996-5",
+      "Razor (1996)",
+      "5",
+      "London Night Studios",
+      "1997-03-01",
+      "",
+      "",
+      "Razor (1996) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/02/4f3f101e178940ba9195122a82e6e996.jpg"
+      }
+    ],
+    [
+      "lond-ultimate-strike-1997-1",
+      "Ultimate Strike",
+      "1",
+      "London Night Studios",
+      "1997-01-01",
+      "",
+      "",
+      "Ultimate Strike #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/02/8f74f750922d496f97c5a5a193d4169c.jpg"
+      }
+    ],
+    [
+      "lond-razor-1996-3",
+      "Razor (1996)",
+      "3",
+      "London Night Studios",
+      "1997-01-01",
+      "",
+      "",
+      "Razor (1996) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/02/d3f4eb83e9624dc0a2f8f93e4cf4916e.jpg"
+      }
+    ],
+    [
+      "lond-razor-1996-2",
+      "Razor (1996)",
+      "2",
+      "London Night Studios",
+      "1996-11-01",
+      "",
+      "",
+      "Razor (1996) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/02/b132423ed90f4f94bf982333f97f92e6.jpg"
+      }
+    ],
+    [
+      "lond-razor-1996-1",
+      "Razor (1996)",
+      "1",
+      "London Night Studios",
+      "1996-10-01",
+      "",
+      "",
+      "Razor (1996) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/02/02/c83a8c93159c44ec81157bec7a55b480.jpg"
+      }
+    ],
+    [
+      "lond-razor-1991-1-2",
+      "Razor",
+      "1/2",
+      "London Night Studios",
+      "1995-04-01",
+      "",
+      "",
+      "Razor #1/2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2026/01/30/a46a9d88805540d8904e16f079310877.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
