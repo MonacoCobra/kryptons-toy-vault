@@ -1,0 +1,188 @@
+{
+  "source": "af-monitor weekday (executor)",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T15:45:48Z",
+  "added": 23,
+  "ingestPath": "oneshot-fallback",
+  "databaseUrl": false,
+  "notes": "BBTS New AF p1-p2 (100+100) and EE newly-added p1-p4 + EE Hot Off The Truck p1-p3 (60 each, 420 unique) rendered with headless Chrome via CDP using a normal (non-Headless) Chrome UA; chrome --dump-dom hung again; default headless UA got Cloudflare 'Just a moment'. EE product detail pages stayed on the Cloudflare challenge (listing pages fine), so EE mfr UPC/specs were not captured from detail pages; EE imageUrl uses the listing tile <img> md URL because the lg data-image URLs did not return image data when checked. Shopify Super7/Boss Fight/Good Smile US products.json via curl on the brand domains (250 each; Super7 0 new, Boss Fight 0 new, Good Smile US 7 new = 4 plush + 3 Monster Hunter model kits, no new AF). Compared with 2026-12-15 snapshots. Nendoroids treated as figures (company figma), as on 2026-12-15. Items listed on both BBTS and EE added once under the BBTS SKU. NC54039 Donatello 1/4 UPC 634482540398 is baked on sf-neca-store-...-leon (1990 Movie Leonardo & Donatello 7\" 2-Pack) - judged mis-baked, not a dupe; UPC not stored. Live overlay skipped (DATABASE_URL unset); no Build Publish.",
+  "oneshotBefore": 37188,
+  "oneshotAfter": 37211,
+  "bbts_added": 16,
+  "ee_added": 7,
+  "shopify_added": 0,
+  "tiles": {
+    "bbts": 200,
+    "ee": 420,
+    "ee_unique": 420,
+    "shopify_super7": 250,
+    "shopify_bossfight": 250,
+    "shopify_goodsmileus": 250
+  },
+  "newVsPrev": {
+    "bbts": 19,
+    "ee": 171
+  },
+  "samples": [
+    {
+      "sku": "BBTS-205344",
+      "name": "Jurassic World Hammond Collection Monolophosaurus Action Figure",
+      "id": "afmon-mattel-jurassic-world-hammond-collection-monolophosaurus-action-figure-bbts-205344",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205343",
+      "name": "Jurassic World Hammond Collection Archaeornithomimus Action Figure",
+      "id": "afmon-mattel-jurassic-world-hammond-collection-archaeornithomimus-action-figure-bbts-205343",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205335",
+      "name": "Godzilla Godziburst Cosmo Little Godzilla and Cosmo Mothra Larva Figure Two-Pack",
+      "id": "afmon-bandai-godzilla-godziburst-cosmo-little-godzilla-and-cosmo-mothra-larva-figure-t-bbts-205335",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205333",
+      "name": "Godzilla Godziburst Woodland Anguirus Action Figure",
+      "id": "afmon-bandai-godzilla-godziburst-woodland-anguirus-action-figure-bbts-205333",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205336",
+      "name": "Godzilla Godziburst Godzilla (2016) Action Figure",
+      "id": "afmon-bandai-godzilla-godziburst-godzilla-2016-action-figure-bbts-205336",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205332",
+      "name": "Godzilla Godziburst Terra Mechagodzilla Action Figure",
+      "id": "afmon-bandai-godzilla-godziburst-terra-mechagodzilla-action-figure-bbts-205332",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205334",
+      "name": "Godzilla Godziburst Dark Cinder Rodan Action Figure",
+      "id": "afmon-bandai-godzilla-godziburst-dark-cinder-rodan-action-figure-bbts-205334",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205331",
+      "name": "Godzilla Godziburst Poisonized Godzilla Action Figure",
+      "id": "afmon-bandai-godzilla-godziburst-poisonized-godzilla-action-figure-bbts-205331",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205282",
+      "name": "The King of Fighters XIV Luong 1/6 Scale Action Figure",
+      "id": "afmon-verycool-the-king-of-fighters-xiv-luong-1-6-scale-action-figure-bbts-205282",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205183",
+      "name": "Mega Man Guts Man Deluxe 1/12 Scale Action Figure",
+      "id": "afmon-jada-mega-man-guts-man-deluxe-1-12-scale-action-figure-bbts-205183",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205184",
+      "name": "Mega Man Bomb Man Deluxe 1/12 Scale Action Figure",
+      "id": "afmon-jada-mega-man-bomb-man-deluxe-1-12-scale-action-figure-bbts-205184",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205182",
+      "name": "Mega Man Rush Deluxe 1/12 Scale Action Figure",
+      "id": "afmon-jada-mega-man-rush-deluxe-1-12-scale-action-figure-bbts-205182",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205254",
+      "name": "Uta no Prince-sama Maji Love Starish Tours Nendoroid No.2958 Masato Hijirikawa",
+      "id": "afmon-figma-uta-no-prince-sama-maji-love-starish-tours-nendoroid-no-2958-masato-hijiri-bbts-205254",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205253",
+      "name": "Uta no Prince-sama Maji Love Starish Tours Nendoroid No.2957 Otoya Ittoki",
+      "id": "afmon-figma-uta-no-prince-sama-maji-love-starish-tours-nendoroid-no-2957-otoya-ittoki-bbts-205253",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205255",
+      "name": "Azur Promilia Nendoroid No.3227 Abby",
+      "id": "afmon-figma-azur-promilia-nendoroid-no-3227-abby-bbts-205255",
+      "source": "bbts"
+    },
+    {
+      "sku": "BBTS-205252",
+      "name": "Danganronpa 2x2 Nendoroid No.3225 Ibuki Mioda",
+      "id": "afmon-figma-danganronpa-2x2-nendoroid-no-3225-ibuki-mioda-bbts-205252",
+      "source": "bbts"
+    },
+    {
+      "sku": "JD35174",
+      "name": "Mega Man Wave 4 Mega Man Gemini Laser 1:12 Scale Action Figure",
+      "id": "afmon-jada-mega-man-wave-4-mega-man-gemini-laser-1-12-scale-action-figure-jd35174",
+      "source": "ee"
+    },
+    {
+      "sku": "DC3037457",
+      "name": "Joy Toy Warhammer 40,000 Raven Guard Intercessors Sergeant Rychas 1:18 Scale Action Figure",
+      "id": "afmon-joytoy-joy-toy-warhammer-40-000-raven-guard-intercessors-sergeant-rychas-1-18-scal-dc3037457",
+      "source": "ee"
+    },
+    {
+      "sku": "MZ15210AA",
+      "name": "Harry Potter Series 1 5 Points Action Figure Set of 4",
+      "id": "afmon-mezco-harry-potter-series-1-5-points-action-figure-set-of-4-mz15210aa",
+      "source": "ee"
+    },
+    {
+      "sku": "NC19070",
+      "name": "Murder She Wrote Jessica Fletcher Toony Classics 6-Inch Scale Action Figure",
+      "id": "afmon-neca-murder-she-wrote-jessica-fletcher-toony-classics-6-inch-scale-action-figure-nc19070",
+      "source": "ee"
+    },
+    {
+      "sku": "JD35980",
+      "name": "Cocoa Pebbles Barney Rubble 1:12 Action Figure",
+      "id": "afmon-jada-cocoa-pebbles-barney-rubble-1-12-action-figure-jd35980",
+      "source": "ee"
+    },
+    {
+      "sku": "PL68722",
+      "name": "Mighty Morphin Power Rangers: Re-Ignition Pterodactly Dinozord Action Figure",
+      "id": "afmon-playmates-mighty-morphin-power-rangers-re-ignition-pterodactly-dinozord-action-figur-pl68722",
+      "source": "ee"
+    },
+    {
+      "sku": "NC54039",
+      "name": "Teenage Mutant Ninja Turtles Movie 1990 Donatello 1:4 Scale Action Figure",
+      "id": "afmon-neca-teenage-mutant-ninja-turtles-movie-1990-donatello-1-4-scale-action-figure-nc54039",
+      "source": "ee"
+    }
+  ],
+  "skippedEquivalent": [
+    "EE JD36942 / JD36943 / JD36941 Jada Mega Man Guts Man / Bomb Man / Rush Deluxe = BBTS-205183 / 205184 / 205182 (added under BBTS SKU)",
+    "EE MTJPK08 Hammond Collection Archaeornithomimus = BBTS-205343 (added under BBTS SKU)",
+    "EE BA92561/BA92558/BA92559/BA92562/BA92560/BA92557 Godziburst Wave 2 = BBTS-205335/205332/205333/205336/205334/205331 (added under BBTS SKU)",
+    "BBTS-205256 and EE MST07063 figma Racing Miku 2026 = 4545784070635 added 2026-12-15",
+    "EE MTJMD70 DC Premier Wave 1 The Flash 12-Inch = Mattel JMD70 (12-inch Flash) already cataloged",
+    "EE NC50019 Pee-wee's Playhouse Toony Classics Pee-wee Herman = NECA 50019 Pee-wee and Pterri (NE50019-01)",
+    "EE NC61241 Batman 1989 1/4 Michael Keaton = NECA 61241 (cataloged as NE61241-01)",
+    "EE BKDAH108 Superman Black Suit DAH-108 = catalog bk9-bk-30 (DAH-108)",
+    "EE NC42142 RoboCop Ultimate Battle-Damaged with Chair = catalog nc9-nc-21 (image filename battle-damaged-robocop-with-chair, UPC 634482421420)",
+    "Other EE hot items already cataloged via NECA store / other SKUs (Ghost Face Returns, Footbots, Thia & Bud, Warrior Xenomorph, Penguin/Catwoman clothed, Robo Tokka & Rahzar, Art the Clown Blood Splattered, Phantom Masque B&W, Fortnite Leatherface/Michael Myers/Billy, Krang/Shredder, John Carver, Dumbledore, X-Men 97 Jean Grey, Dek Training Armor, Art & Little Pale Girl 2-pack, Gundam Cross, Zangief, Tony the Tiger, Mera)",
+    "Older BBTS/EE listings not keyed by retailer SKU were previously reviewed equivalents (e.g. Super7 ReAction+, Boss Fight Lucha Libre, Kirby/K-DA/Apothecary Nendoroids under BBTS SKUs)"
+  ],
+  "skippedNonAF": [
+    "EE Youtooz vinyl/key chains/plush, Funko Pop!, Kidrobot plush, Jada die-cast vehicles/MetalFigs, Monogram bag clips/banks, statues, playsets, cases (MTJKT68A Jurassic World 12-Inch Dinosaur Figure Case of 8, HSF9225J G.I. Joe case), NECA Dracula Accessory Pack NC04826, masks/props",
+    "Good Smile US new: Resident Evil/PRAGMATA Tapinui plush x4, Monster Hunter Figure Builder model kits x3"
+  ],
+  "skippedUnmapped": [
+    "BBTS 205247 Gridiron Warfare Arctic Skull Crushers 1/12 BBTS Exclusive (BigBadWorkShop / Gridiron Studios - unmapped boutique)",
+    "BBTS 205248 Gridiron Warfare Skull Crushers 1/12 BBTS Exclusive Reissue (BigBadWorkShop / Gridiron Studios - unmapped boutique)",
+    "Carryover: BBTS 205222/205209 Beautiful Chemistry Futureliners; BBTS 205129 Shohoriku Frieren 1/9"
+  ]
+}
