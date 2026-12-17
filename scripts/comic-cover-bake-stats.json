@@ -1,125 +1,45 @@
 {
-  "coversAfter": 10155,
-  "coversBefore": 10137,
+  "coversAfter": 10157,
+  "coversBefore": 10155,
   "cvHourlyCap": 150,
   "cvMinInterval": 24.0,
   "cvRequestInterval": 36.0,
   "details": [
     {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6790067-303.jpg",
-      "id": "fant-comics-journal-303",
+      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/7388699-p000.jpg",
+      "id": "idw-avengers-3",
       "source": "cv"
     },
     {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7085958-304.jpg",
-      "id": "fant-comics-journal-304",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/0/3125/8328276-gwa2378.jpg",
-      "id": "gwan-gwandanaland-comics-2016-2378",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/0/3125/8341128-gwa2395.jpg",
-      "id": "gwan-gwandanaland-comics-2016-2395",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7517568-5370907713-87421.jpg",
-      "id": "harp-estranged-2",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7108414-02.jpg",
-      "id": "herm-frank-thorne-s-ghita-erotic-treasury-2",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6967632-10a.jpg",
-      "id": "hero-apama-the-undiscovered-animal-2018-10",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7026151-0938035604-57440.jpg",
-      "id": "hero-apama-the-undiscovered-animal-2018-11",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6762131-07.jpg",
-      "id": "hero-apama-the-undiscovered-animal-2018-7",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6851784-08.jpg",
-      "id": "hero-apama-the-undiscovered-animal-2018-8",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6904645-04a.jpg",
-      "id": "hero-tap-dance-killer-2018-4",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7099598-05a.jpg",
-      "id": "hero-tap-dance-killer-2018-5",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7814983-02.jpg",
-      "id": "huma-omni-2",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7115370-03.jpg",
-      "id": "huma-omni-3",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/7170028-04.jpg",
-      "id": "huma-omni-4",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6902835-02.jpg",
-      "id": "idw-amber-blake-2",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6946701-03.jpg",
-      "id": "idw-amber-blake-3",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6964192-04.jpg",
-      "id": "idw-amber-blake-4",
+      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/11112/111121983/6967781-9316839181-Aveng.jpg",
+      "id": "idw-avengers-5",
       "source": "cv"
     }
   ],
-  "errors": 2,
-  "filled": 18,
-  "filledCv": 18,
+  "errors": 11,
+  "filled": 2,
+  "filledCv": 2,
   "filledMetron": 0,
   "metronDailyCap": 2500,
-  "metronDailyUsed": 35,
+  "metronDailyUsed": 0,
   "metronRpm": 10,
   "missTtlDays": 14.0,
-  "misses": 360,
+  "misses": 41,
   "recentMissSkips": {
-    "cv": 319,
-    "metron": 524
+    "cv": 386,
+    "metron": 739
   },
   "requests": {
-    "cv": 47,
-    "metron": 555
+    "cv": 17,
+    "metron": 1
   },
   "skipped": 0,
   "source": "both",
   "sourceMinutes": {
-    "cv": 25.89,
-    "metron": 61.77
+    "cv": 15.43,
+    "metron": 0.5
   },
-  "stoppedReason": "Comic Vine 502 \u2014 pulled back; metron max-minutes 60 reached",
-  "updatedAt": "2026-12-16T19:16:17Z",
+  "stoppedReason": "cv too many errors; metron too many errors",
+  "updatedAt": "2026-12-17T07:35:54Z",
   "yearBand": "2010-2019 singles"
 }
