@@ -1,0 +1,56 @@
+{
+  "id": "batch-153-metron-indie-fawcett",
+  "title": "Metron indie expansion: Fawcett gaps",
+  "created": "2026-12-17",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (single-issue series types only); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Metron pub 63: 1397 issues, 1390 dups; dropped Whiz Comics 1[2]/2[3]/4 (catalog Whiz numbering 2/3/4 (3)/5 (4) = same issues), Good Humor Man #0 (= [nn]), 64 Pages #1 (= [1]).",
+  "source": "metron-api",
+  "addedCount": 2,
+  "byPublisher": {
+    "Fawcett": 2
+  },
+  "rows": [
+    [
+      "fawc-bulletman-1941-15",
+      "Bulletman",
+      "15",
+      "Fawcett",
+      "1946-06-01",
+      "",
+      "",
+      "Bulletman #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/07/10/8859dc848436482ba2a1be786be9b7de.jpg"
+      }
+    ],
+    [
+      "fawc-captain-marvel-jr-1942-35",
+      "Captain Marvel Jr.",
+      "35",
+      "Fawcett",
+      "1946-02-01",
+      "",
+      "",
+      "Captain Marvel Jr. #35",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://static.metron.cloud/media/issue/2023/07/09/5d8d1413b9de450487d1cead37c11b1f.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder (Metron list has no price)",
+    "covers": "Metron cover image URL"
+  }
+}
