@@ -1,17 +1,17 @@
 {
   "source": "toyark-densify",
-  "finishedAt": "2026-12-15T19:00:27Z",
+  "finishedAt": "2026-12-18T06:38:30Z",
   "mode": "apply",
   "cap": 50,
-  "acceptedCandidates": 5,
+  "acceptedCandidates": 2,
   "applied": 1,
-  "skippedApply": 4,
-  "rejectedRows": 3,
+  "skippedApply": 1,
+  "rejectedRows": 5,
   "withImage": 1,
   "aliasAdded": 3,
   "byCompany": {
     "hasbro": {
-      "accepted": 4,
+      "accepted": 0,
       "rejected": 0
     },
     "mcfarlane": {
@@ -19,7 +19,7 @@
       "rejected": 0
     },
     "neca": {
-      "accepted": 0,
+      "accepted": 1,
       "rejected": 0
     },
     "jazwares": {
@@ -60,55 +60,41 @@
     }
   },
   "byRejectReason": {
-    "sponsor-newsletter": 1,
-    "company-not-allowlisted": 2
+    "company-unknown": 3,
+    "news-event-post": 1,
+    "company-not-allowlisted": 1
   },
   "appliedIds": [
-    "ta-45eaf2aca455"
+    "ta-3ce83dc7ba10"
   ],
   "appliedSample": [
     {
-      "id": "ta-45eaf2aca455",
-      "name": "Captain America",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": 2026,
-      "variant": "Avengers: Endgame Battling Version",
+      "id": "ta-3ce83dc7ba10",
+      "name": "Buddy Ultimate by NECA",
+      "company": "neca",
+      "line": "Horror Ultimate",
+      "year": 2027,
+      "variant": null,
       "sku": null,
       "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Endgame-Captain-America-Battling-Version-001.jpg",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Buddy_Ultimate_Figure_solo_1.jpg",
       "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/15/avengers-endgame-captain-america-battling-version-603789",
-      "toyarkPostId": 603789
+      "sourceUrl": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
+      "toyarkPostId": 603987
     }
   ],
   "skippedSample": [
     {
-      "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
-    },
-    {
-      "name": "Ghost Rider (Sal Romero) & Motorcycle 6-Inch with Vehicle",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
-    },
-    {
-      "name": "Cyclops & Jean Grey",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
-    },
-    {
-      "name": "Black Panther 6-Inch",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
+      "name": "Captain America",
+      "company": "hottoys",
+      "reason": "already-in-oneshot",
+      "oneshotIds": [
+        "ta-45eaf2aca455"
+      ],
+      "toyarkPostId": 603789
     }
   ],
-  "archiveSize": 37186,
+  "archiveSize": 37242,
   "fetchBlocker": null,
   "wroteOneshot": true,
   "comics": "untouched"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:00:26Z",
+  "generatedAt": "2026-12-18T06:38:30Z",
   "mode": "apply",
   "applyWired": true,
   "source": "https://www.toyark.com/wp-json/wp/v2/posts",
@@ -26,7 +26,7 @@
   },
   "window": {
     "days": 7,
-    "after": "2026-12-08T19:00:25.815884+00:00",
+    "after": "2026-12-11T06:38:06.310593+00:00",
     "before": null
   },
   "fetch": {
@@ -45,21 +45,21 @@
     "blocker": null,
     "notes": [],
     "perPage": 20,
-    "fetchedPostCount": 5,
+    "fetchedPostCount": 7,
     "userAgent": "KryptonsToyVault-ToyarkDensify/1.1 (+https://github.com/MonacoCobra/kryptons-toy-vault; figure-archive densify bot; polite; never invent GTIN)"
   },
   "oneshot": {
     "path": "src/data/figure-archive/oneshot.json",
-    "indexedRows": 14128,
+    "indexedRows": 14144,
     "mode": "apply"
   },
   "summary": {
-    "fetchedPosts": 5,
-    "acceptedCandidates": 5,
-    "rejectedRows": 3,
+    "fetchedPosts": 7,
+    "acceptedCandidates": 2,
+    "rejectedRows": 5,
     "byCompany": {
       "hasbro": {
-        "accepted": 4,
+        "accepted": 0,
         "rejected": 0
       },
       "mcfarlane": {
@@ -67,7 +67,7 @@
         "rejected": 0
       },
       "neca": {
-        "accepted": 0,
+        "accepted": 1,
         "rejected": 0
       },
       "jazwares": {
@@ -108,13 +108,33 @@
       }
     },
     "byRejectReason": {
-      "sponsor-newsletter": 1,
-      "company-not-allowlisted": 2
+      "company-unknown": 3,
+      "news-event-post": 1,
+      "company-not-allowlisted": 1
     },
     "applied": 1,
-    "skippedApply": 4
+    "skippedApply": 1
   },
   "candidates": [
+    {
+      "decision": "accept",
+      "name": "Buddy Ultimate by NECA",
+      "company": "neca",
+      "line": "Horror Ultimate",
+      "year": 2027,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Buddy_Ultimate_Figure_solo_1.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603987,
+      "postYear": 2026,
+      "pack": null,
+      "title": "Buddy Ultimate Figure by NECA",
+      "rationale": "neca via class:companies-neca; line=Horror Ultimate; year=2027; new/reveal/pre-order/official-image signal"
+    },
     {
       "decision": "accept",
       "name": "Captain America",
@@ -133,186 +153,131 @@
       "pack": null,
       "title": "Avengers: Endgame – Captain America Battling Version",
       "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; variant=Avengers: Endgame Battling Version; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch",
-      "company": "hasbro",
-      "line": "Marvel Legends",
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603742,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
-      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Ghost Rider (Sal Romero) & Motorcycle 6-Inch with Vehicle",
-      "company": "hasbro",
-      "line": "Marvel Legends",
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603742,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
-      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Cyclops & Jean Grey",
-      "company": "hasbro",
-      "line": "Marvel Legends",
-      "year": null,
-      "releaseWindow": null,
-      "variant": "X-Factor 6-Inch Action Figures",
-      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603742,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
-      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; variant=X-Factor 6-Inch Action Figures; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
-    },
-    {
-      "decision": "accept",
-      "name": "Black Panther 6-Inch",
-      "company": "hasbro",
-      "line": "Marvel Legends",
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/10/marvel-legends-x-factor-cyclops-and-jean-grey-2-pack-mtg-black-panther-and-hellhunters-ghost-rider-603742",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/z-Marvel-Legends-12.10.26.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603742,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Marvel Legends – X-Factor Cyclops and Jean Grey 2-Pack, MTG Black Panther, and Hellhunters Ghost Rider",
-      "rationale": "hasbro via class:companies-hasbro; line=Marvel Legends; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
     }
   ],
   "rejects": [
     {
       "decision": "reject",
-      "reason": "sponsor-newsletter",
+      "reason": "company-unknown",
       "name": null,
       "company": null,
       "line": null,
       "year": null,
       "releaseWindow": null,
       "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/10/bbts-news-marvel-legends-transformers-motu-tmnt-g-i-joe-tamashii-nations-and-more-603784",
+      "sourceUrl": "https://www.toyark.com/2026/12/17/king-of-fighters-98-kim-team-by-joy-toy-603990",
       "imageUrl": null,
       "aliases": [],
       "codes": [],
       "gtin": null,
-      "toyarkPostId": 603784,
-      "title": "BBTS News – Marvel Legends, Transformers, MOTU, TMNT, G.I. Joe, Tamashii Nations and More!",
-      "rationale": "Sponsor newsletter / retailer roundup — not a single-figure identity."
+      "toyarkPostId": 603990,
+      "title": "King of Fighters ’98 – Kim Team by Joy Toy",
+      "rationale": "No allowlisted companies-* class or unique body-text company."
+    },
+    {
+      "decision": "reject",
+      "reason": "company-unknown",
+      "name": null,
+      "company": null,
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/17/street-fighter-alpha-3-jada-toys-chun-li-charlie-and-ryu-603945",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603945,
+      "title": "Street Fighter Alpha 3 – Jada Toys Chun-Li, Charlie, and Ryu",
+      "rationale": "No allowlisted companies-* class or unique body-text company."
+    },
+    {
+      "decision": "reject",
+      "reason": "news-event-post",
+      "name": null,
+      "company": null,
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/17/hasbro-star-wars-fanstream-reveals-death-star-duel-george-lucas-and-more-603866",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603866,
+      "title": "Hasbro Star Wars Fanstream Reveals Death Star Duel, George Lucas and More",
+      "rationale": "Stream / panel / reveals / roundup / news / event post ('Reveals') — not a single product."
+    },
+    {
+      "decision": "reject",
+      "reason": "company-unknown",
+      "name": null,
+      "company": null,
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/16/mega-man-jada-toys-rush-guts-man-and-bomb-man-pre-orders-603837",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603837,
+      "title": "Mega Man – Jada Toys Rush, Guts Man, and Bomb Man Pre-Orders",
+      "rationale": "No allowlisted companies-* class or unique body-text company."
     },
     {
       "decision": "reject",
       "reason": "company-not-allowlisted",
       "name": null,
-      "company": "mezco",
+      "company": "mattel",
       "line": null,
       "year": null,
       "releaseWindow": null,
       "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/10/dc-comics-one12-collective-gotham-by-gaslight-joker-603720",
+      "sourceUrl": "https://www.toyark.com/2026/12/16/motu-origins-snake-mountain-pre-order-603831",
       "imageUrl": null,
       "aliases": [],
       "codes": [],
       "gtin": null,
-      "toyarkPostId": 603720,
-      "title": "DC Comics – One:12 Collective Gotham by Gaslight Joker",
-      "rationale": "Recognized mezco via class:companies-mezco; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-not-allowlisted",
-      "name": null,
-      "company": "kaiyodo",
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/09/dc-comics-revoltech-cyborg-superman-photos-and-details-603704",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603704,
-      "title": "DC Comics – Revoltech Cyborg Superman Photos and Details",
-      "rationale": "Recognized kaiyodo via class:companies-kaiyodo; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
+      "toyarkPostId": 603831,
+      "title": "MOTU: Origins Snake Mountain Pre-Order",
+      "rationale": "Recognized mattel via class:companies-mattel; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
     }
   ],
   "applied": [
     {
-      "id": "ta-45eaf2aca455",
-      "name": "Captain America",
-      "company": "hottoys",
-      "line": "Hot Toys",
-      "year": 2026,
-      "variant": "Avengers: Endgame Battling Version",
+      "id": "ta-3ce83dc7ba10",
+      "name": "Buddy Ultimate by NECA",
+      "company": "neca",
+      "line": "Horror Ultimate",
+      "year": 2027,
+      "variant": null,
       "sku": null,
       "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Endgame-Captain-America-Battling-Version-001.jpg",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Buddy_Ultimate_Figure_solo_1.jpg",
       "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/15/avengers-endgame-captain-america-battling-version-603789",
-      "toyarkPostId": 603789
+      "sourceUrl": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
+      "toyarkPostId": 603987
     }
   ],
   "applySkipped": [
     {
-      "name": "Magic: The Gathering Marvel Legends Black Panther 6-Inch",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
-    },
-    {
-      "name": "Ghost Rider (Sal Romero) & Motorcycle 6-Inch with Vehicle",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
-    },
-    {
-      "name": "Cyclops & Jean Grey",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
-    },
-    {
-      "name": "Black Panther 6-Inch",
-      "company": "hasbro",
-      "reason": "multipack",
-      "toyarkPostId": 603742
+      "name": "Captain America",
+      "company": "hottoys",
+      "reason": "already-in-oneshot",
+      "oneshotIds": [
+        "ta-45eaf2aca455"
+      ],
+      "toyarkPostId": 603789
     }
   ],
   "applyStats": {
-    "accepted": 5,
+    "accepted": 2,
     "applied": 1,
-    "skippedApply": 4,
+    "skippedApply": 1,
     "aliasAdded": 3,
     "withImage": 1,
     "cap": 50,
