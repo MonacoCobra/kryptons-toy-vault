@@ -1,7 +1,7 @@
 {
-  "contentHash": "46901eeffc287c506b835d8337284543966c8683e3c9a2618ac22cd0627bc993",
+  "contentHash": "d6946bc21da3569a44b40c5902654fd75fe83991e31b938a1895d7a7a72cd8f9",
   "dataset": "comics",
-  "lastNote": "GCD dump wave: +863 Bad Bug Media 2020+ (dropped duplicate Periwinkle (2022) series)",
+  "lastNote": "GCD series ingest (196173; gcd-gated; floor 1980-01-01)",
   "shardCount": 64,
   "shards": [
     {
@@ -229,7 +229,7 @@
       "id": "37"
     },
     {
-      "count": 7647,
+      "count": 7648,
       "id": "38"
     },
     {
@@ -237,7 +237,7 @@
       "id": "39"
     },
     {
-      "count": 7660,
+      "count": 7661,
       "id": "3a"
     },
     {
@@ -261,5 +261,5 @@
       "id": "3f"
     }
   ],
-  "total": 491929
+  "total": 491931
 }
