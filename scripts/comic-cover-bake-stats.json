@@ -1,45 +1,34 @@
 {
   "coversAfter": 10157,
-  "coversBefore": 10155,
+  "coversBefore": 10157,
   "cvHourlyCap": 150,
   "cvMinInterval": 24.0,
   "cvRequestInterval": 36.0,
-  "details": [
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/7388699-p000.jpg",
-      "id": "idw-avengers-3",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/11112/111121983/6967781-9316839181-Aveng.jpg",
-      "id": "idw-avengers-5",
-      "source": "cv"
-    }
-  ],
+  "details": [],
   "errors": 11,
-  "filled": 2,
-  "filledCv": 2,
+  "filled": 0,
+  "filledCv": 0,
   "filledMetron": 0,
   "metronDailyCap": 2500,
-  "metronDailyUsed": 0,
+  "metronDailyUsed": 2,
   "metronRpm": 10,
   "missTtlDays": 14.0,
-  "misses": 41,
+  "misses": 4,
   "recentMissSkips": {
-    "cv": 386,
-    "metron": 739
+    "cv": 424,
+    "metron": 650
   },
   "requests": {
-    "cv": 17,
-    "metron": 1
+    "cv": 13,
+    "metron": 3
   },
   "skipped": 0,
   "source": "both",
   "sourceMinutes": {
-    "cv": 15.43,
-    "metron": 0.5
+    "cv": 35.07,
+    "metron": 0.7
   },
   "stoppedReason": "cv too many errors; metron too many errors",
-  "updatedAt": "2026-12-17T07:35:54Z",
+  "updatedAt": "2026-12-18T07:26:27Z",
   "yearBand": "2010-2019 singles"
 }
