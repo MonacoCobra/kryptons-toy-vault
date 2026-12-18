@@ -1,0 +1,1120 @@
+{
+  "id": "batch-158-cv-indie-ac-acclaim",
+  "title": "Indie Comics Expansion: AC Comics / Acclaim-Valiant via Comic Vine",
+  "created": "2026-12-18",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists; deduped vs whole catalog and hand-checked series-by-series. AC Comics (CV 335, 29, catalog pub 'AC': FemForce 13 missing issues, Golden-Age Greats #3-6/11-14, 21st Centurions #2, Nightveil #4, Americomics #0, Captain Paragon & Sentinels #6, Fem Fantastique #3, Green Lama #2, Paragon Illustrated #6, Bizarre Thrills #1; skipped Superbabes, Retro Comics, Men of Mystery Spotlight, Good Girl Art Quarterly [1]-[5] dups). Acclaim / Valiant (CV 485, 32: X-O Manowar (1997) #2-21, Shadowman (1999) #1-6, Mutant Chronicles #2-4 + Sourcebook #1, Power Rangers Turbo #1-2; skipped Rai/Future Force, Deathmate, Starslayer, MTG, Sliders, WWF Battlemania, Acclaim Adventure Zone, Armed & Dangerous, Chaos Effect, Samuree, Deadside, Classics Illustrated, Magnus/Nexus, Eternal Warriors 1997 dups).",
+  "source": "comicvine-api",
+  "addedCount": 61,
+  "byPublisher": {
+    "AC": 29,
+    "Acclaim / Valiant": 32
+  },
+  "rows": [
+    [
+      "accm-21st-centurions-2020-2",
+      "21st Centurions",
+      "2",
+      "AC",
+      "2020-05-28",
+      "",
+      "",
+      "21st Centurions #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-05-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7396646-02.jpg"
+      }
+    ],
+    [
+      "accm-green-lama-2007-2",
+      "Green Lama",
+      "2",
+      "AC",
+      "2009-06-01",
+      "",
+      "",
+      "Green Lama #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/9/97640/1728724-green_lama_part_2_cover.jpg"
+      }
+    ],
+    [
+      "accl-shadowman-1999-6",
+      "Shadowman (1999)",
+      "6",
+      "Acclaim / Valiant",
+      "1999-12-01",
+      "",
+      "",
+      "Shadowman (1999) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/757963-shadow06.jpg"
+      }
+    ],
+    [
+      "accl-shadowman-1999-5",
+      "Shadowman (1999)",
+      "5",
+      "Acclaim / Valiant",
+      "1999-11-01",
+      "",
+      "",
+      "Shadowman (1999) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/757953-shadow05.jpg"
+      }
+    ],
+    [
+      "accl-shadowman-1999-4",
+      "Shadowman (1999)",
+      "4",
+      "Acclaim / Valiant",
+      "1999-10-01",
+      "",
+      "",
+      "Shadowman (1999) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/757948-shadow04.jpg"
+      }
+    ],
+    [
+      "accl-shadowman-1999-3",
+      "Shadowman (1999)",
+      "3",
+      "Acclaim / Valiant",
+      "1999-09-01",
+      "",
+      "",
+      "Shadowman (1999) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/757939-shadow03.jpg"
+      }
+    ],
+    [
+      "accl-shadowman-1999-2",
+      "Shadowman (1999)",
+      "2",
+      "Acclaim / Valiant",
+      "1999-08-01",
+      "",
+      "",
+      "Shadowman (1999) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/757938-shadow02.jpg"
+      }
+    ],
+    [
+      "accl-shadowman-1999-1",
+      "Shadowman (1999)",
+      "1",
+      "Acclaim / Valiant",
+      "1999-07-01",
+      "",
+      "",
+      "Shadowman (1999) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/757932-shadow01.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-14",
+      "Golden-Age Greats",
+      "14",
+      "AC",
+      "1999-01-01",
+      "",
+      "",
+      "Golden-Age Greats #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948361-17.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-21",
+      "X-O Manowar (1997)",
+      "21",
+      "Acclaim / Valiant",
+      "1998-06-01",
+      "",
+      "",
+      "X-O Manowar (1997) #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63264-6036-96260-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-13",
+      "Golden-Age Greats",
+      "13",
+      "AC",
+      "1998-06-01",
+      "",
+      "",
+      "Golden-Age Greats #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948360-13.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-20",
+      "X-O Manowar (1997)",
+      "20",
+      "Acclaim / Valiant",
+      "1998-05-01",
+      "",
+      "",
+      "X-O Manowar (1997) #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63263-6036-96259-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-15",
+      "X-O Manowar (1997)",
+      "15",
+      "Acclaim / Valiant",
+      "1998-04-01",
+      "",
+      "",
+      "X-O Manowar (1997) #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63258-6036-96254-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-19",
+      "X-O Manowar (1997)",
+      "19",
+      "Acclaim / Valiant",
+      "1998-04-01",
+      "",
+      "",
+      "X-O Manowar (1997) #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63262-6036-96258-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-14",
+      "X-O Manowar (1997)",
+      "14",
+      "Acclaim / Valiant",
+      "1998-03-01",
+      "",
+      "",
+      "X-O Manowar (1997) #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63257-6036-96253-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-18",
+      "X-O Manowar (1997)",
+      "18",
+      "Acclaim / Valiant",
+      "1998-03-01",
+      "",
+      "",
+      "X-O Manowar (1997) #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63261-6036-96257-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-13",
+      "X-O Manowar (1997)",
+      "13",
+      "Acclaim / Valiant",
+      "1998-02-01",
+      "",
+      "",
+      "X-O Manowar (1997) #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/39657-6036-44635-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-17",
+      "X-O Manowar (1997)",
+      "17",
+      "Acclaim / Valiant",
+      "1998-02-01",
+      "",
+      "",
+      "X-O Manowar (1997) #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63260-6036-96256-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-12",
+      "X-O Manowar (1997)",
+      "12",
+      "Acclaim / Valiant",
+      "1998-01-01",
+      "",
+      "",
+      "X-O Manowar (1997) #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/39562-6036-44530-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-16",
+      "X-O Manowar (1997)",
+      "16",
+      "Acclaim / Valiant",
+      "1998-01-01",
+      "",
+      "",
+      "X-O Manowar (1997) #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63259-6036-96255-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-12",
+      "Golden-Age Greats",
+      "12",
+      "AC",
+      "1998-01-01",
+      "",
+      "",
+      "Golden-Age Greats #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948357-12.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-11",
+      "X-O Manowar (1997)",
+      "11",
+      "Acclaim / Valiant",
+      "1997-12-01",
+      "",
+      "",
+      "X-O Manowar (1997) #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/39428-6036-44362-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-10",
+      "X-O Manowar (1997)",
+      "10",
+      "Acclaim / Valiant",
+      "1997-11-01",
+      "",
+      "",
+      "X-O Manowar (1997) #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/39341-6036-44261-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-9",
+      "X-O Manowar (1997)",
+      "9",
+      "Acclaim / Valiant",
+      "1997-10-01",
+      "",
+      "",
+      "X-O Manowar (1997) #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/39253-6036-44154-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-8",
+      "X-O Manowar (1997)",
+      "8",
+      "Acclaim / Valiant",
+      "1997-09-01",
+      "",
+      "",
+      "X-O Manowar (1997) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63256-6036-96252-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-7",
+      "X-O Manowar (1997)",
+      "7",
+      "Acclaim / Valiant",
+      "1997-08-01",
+      "",
+      "",
+      "X-O Manowar (1997) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63255-6036-96251-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-power-rangers-turbo-1997-1",
+      "Power Rangers Turbo",
+      "1",
+      "Acclaim / Valiant",
+      "1997-07-30",
+      "",
+      "",
+      "Power Rangers Turbo #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9411535-prturbo1.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-6",
+      "X-O Manowar (1997)",
+      "6",
+      "Acclaim / Valiant",
+      "1997-07-01",
+      "",
+      "",
+      "X-O Manowar (1997) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/63254-6036-96250-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-5",
+      "X-O Manowar (1997)",
+      "5",
+      "Acclaim / Valiant",
+      "1997-06-01",
+      "",
+      "",
+      "X-O Manowar (1997) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/38906-6036-43733-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-4",
+      "X-O Manowar (1997)",
+      "4",
+      "Acclaim / Valiant",
+      "1997-05-01",
+      "",
+      "",
+      "X-O Manowar (1997) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/38830-6036-43645-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-3",
+      "X-O Manowar (1997)",
+      "3",
+      "Acclaim / Valiant",
+      "1997-04-01",
+      "",
+      "",
+      "X-O Manowar (1997) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/38743-6036-43543-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-x-o-manowar-1997-2",
+      "X-O Manowar (1997)",
+      "2",
+      "Acclaim / Valiant",
+      "1997-03-01",
+      "",
+      "",
+      "X-O Manowar (1997) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/38665-6036-43448-1-x-o-manowar.jpg"
+      }
+    ],
+    [
+      "accl-power-rangers-turbo-1997-2",
+      "Power Rangers Turbo",
+      "2",
+      "Acclaim / Valiant",
+      "1997-01-01",
+      "",
+      "",
+      "Power Rangers Turbo #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9411547-prturbo2.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-11",
+      "Golden-Age Greats",
+      "11",
+      "AC",
+      "1997-01-01",
+      "",
+      "",
+      "Golden-Age Greats #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948355-11.jpg"
+      }
+    ],
+    [
+      "accl-mutant-chronicles-sourcebook-1996-1",
+      "Mutant Chronicles Sourcebook",
+      "1",
+      "Acclaim / Valiant",
+      "1996-09-01",
+      "",
+      "",
+      "Mutant Chronicles Sourcebook #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8501789-mutantchroniclessourcebook.jpg"
+      }
+    ],
+    [
+      "accl-mutant-chronicles-1996-4",
+      "Mutant Chronicles",
+      "4",
+      "Acclaim / Valiant",
+      "1996-08-01",
+      "",
+      "",
+      "Mutant Chronicles #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8501754-mutantchronicles4a.jpg"
+      }
+    ],
+    [
+      "accl-mutant-chronicles-1996-3",
+      "Mutant Chronicles",
+      "3",
+      "Acclaim / Valiant",
+      "1996-07-01",
+      "",
+      "",
+      "Mutant Chronicles #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8501753-mutantchronicles3a.jpg"
+      }
+    ],
+    [
+      "accl-mutant-chronicles-1996-2",
+      "Mutant Chronicles",
+      "2",
+      "Acclaim / Valiant",
+      "1996-06-01",
+      "",
+      "",
+      "Mutant Chronicles #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8501751-mutantchronicles2a.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-92",
+      "FemForce",
+      "92",
+      "AC",
+      "1996-01-01",
+      "",
+      "",
+      "FemForce #92",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/37424-3552-41928-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-98",
+      "FemForce",
+      "98",
+      "AC",
+      "1996-01-01",
+      "",
+      "",
+      "FemForce #98",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64224-3552-97221-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-6",
+      "Golden-Age Greats",
+      "6",
+      "AC",
+      "1995-10-01",
+      "",
+      "",
+      "Golden-Age Greats #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948345-6.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-5",
+      "Golden-Age Greats",
+      "5",
+      "AC",
+      "1995-07-01",
+      "",
+      "",
+      "Golden-Age Greats #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948343-5.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-4",
+      "Golden-Age Greats",
+      "4",
+      "AC",
+      "1995-04-01",
+      "",
+      "",
+      "Golden-Age Greats #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948342-4.jpg"
+      }
+    ],
+    [
+      "accm-golden-age-greats-1994-3",
+      "Golden-Age Greats",
+      "3",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "Golden-Age Greats #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/948339-3.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-81",
+      "FemForce",
+      "81",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #81",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/36026-3552-40234-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-82",
+      "FemForce",
+      "82",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #82",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/36027-3552-40235-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-80",
+      "FemForce",
+      "80",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #80",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64209-3552-97206-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-84",
+      "FemForce",
+      "84",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #84",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64211-3552-97208-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-85",
+      "FemForce",
+      "85",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #85",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64212-3552-97209-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-86",
+      "FemForce",
+      "86",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #86",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64213-3552-97210-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-88",
+      "FemForce",
+      "88",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #88",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64215-3552-97212-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-89",
+      "FemForce",
+      "89",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #89",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64216-3552-97213-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-90",
+      "FemForce",
+      "90",
+      "AC",
+      "1995-01-01",
+      "",
+      "",
+      "FemForce #90",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64217-3552-97214-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-69",
+      "FemForce",
+      "69",
+      "AC",
+      "1994-01-01",
+      "",
+      "",
+      "FemForce #69",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64199-3552-97196-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-femforce-1985-79",
+      "FemForce",
+      "79",
+      "AC",
+      "1994-01-01",
+      "",
+      "",
+      "FemForce #79",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/64208-3552-97205-1-femforce.jpg"
+      }
+    ],
+    [
+      "accm-captain-paragon-and-the-sentinels-of-jus-1985-6",
+      "Captain Paragon and the Sentinels of Justice",
+      "6",
+      "AC",
+      "1986-01-01",
+      "",
+      "",
+      "Captain Paragon and the Sentinels of Justice #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3664/799901-d.jpg"
+      }
+    ],
+    [
+      "accm-nightveil-1984-4",
+      "Nightveil",
+      "4",
+      "AC",
+      "1985-01-01",
+      "",
+      "",
+      "Nightveil #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/22483-3417-25085-1-nightveil.jpg"
+      }
+    ],
+    [
+      "accm-americomics-1983-0",
+      "Americomics",
+      "0",
+      "AC",
+      "1982-12-01",
+      "",
+      "",
+      "Americomics #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/3648468-americomics%20%230%20%281982%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "accm-fem-fantastique-1971-3",
+      "Fem Fantastique",
+      "3",
+      "AC",
+      "1978-01-01",
+      "",
+      "",
+      "Fem Fantastique #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50638/1150279-cover.jpg"
+      }
+    ],
+    [
+      "accm-bizarre-thrills-1977-1",
+      "Bizarre Thrills",
+      "1",
+      "AC",
+      "1977-01-01",
+      "",
+      "",
+      "Bizarre Thrills #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/621755-001.jpg"
+      }
+    ],
+    [
+      "accm-paragon-illustrated-1975-6",
+      "Paragon Illustrated",
+      "6",
+      "AC",
+      "1975-01-13",
+      "",
+      "",
+      "Paragon Illustrated #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3040902-paragon%20illustrated%20v1%20006%20%281975%29%20pagecover.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder",
+    "covers": "Comic Vine cover image URL"
+  }
+}
