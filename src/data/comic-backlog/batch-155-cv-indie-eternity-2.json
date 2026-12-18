@@ -1,0 +1,488 @@
+{
+  "id": "batch-155-cv-indie-eternity-2",
+  "title": "Indie Comics Expansion: Eternity (Malibu) Follow-up via Comic Vine",
+  "created": "2026-12-18",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Follow-up from batch-152 Eternity (CV 367) held review: Fifties Terror 1-6 (50s horror comic reprints), Classic Girls! 1-4 (Golden Age comic reprints), Rio Kid 1-3, Sherlock Holmes Missing Martian 1-4, Subspecies (1991) 1-4, Howl (1988) 1-2, Werewolf at Large 1/3, Spicy Detective Stories 1. Dropped Dan Turner one-shots, Case of Blind Fear 1/3, Shadow Slayer 1 (catalog name-variant dups), The Futurians Volume Two (TPB).",
+  "source": "comicvine-api",
+  "addedCount": 26,
+  "byPublisher": {
+    "Malibu": 26
+  },
+  "rows": [
+    [
+      "eter-rio-kid-1991-3",
+      "Rio Kid",
+      "3",
+      "Malibu",
+      "1991-11-01",
+      "",
+      "",
+      "Rio Kid #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4341612-rio3.jpg"
+      }
+    ],
+    [
+      "eter-rio-kid-1991-2",
+      "Rio Kid",
+      "2",
+      "Malibu",
+      "1991-10-01",
+      "",
+      "",
+      "Rio Kid #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4339714-rio2.jpg"
+      }
+    ],
+    [
+      "eter-rio-kid-1991-1",
+      "Rio Kid",
+      "1",
+      "Malibu",
+      "1991-09-01",
+      "",
+      "",
+      "Rio Kid #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/3034472-rio.jpg"
+      }
+    ],
+    [
+      "eter-subspecies-1991-4",
+      "Subspecies (1991)",
+      "4",
+      "Malibu",
+      "1991-08-01",
+      "",
+      "",
+      "Subspecies (1991) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4697020-sub4.jpg"
+      }
+    ],
+    [
+      "eter-subspecies-1991-3",
+      "Subspecies (1991)",
+      "3",
+      "Malibu",
+      "1991-07-01",
+      "",
+      "",
+      "Subspecies (1991) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4695477-sub3.jpg"
+      }
+    ],
+    [
+      "eter-subspecies-1991-2",
+      "Subspecies (1991)",
+      "2",
+      "Malibu",
+      "1991-06-01",
+      "",
+      "",
+      "Subspecies (1991) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4694225-sub2.jpg"
+      }
+    ],
+    [
+      "eter-subspecies-1991-1",
+      "Subspecies (1991)",
+      "1",
+      "Malibu",
+      "1991-05-31",
+      "",
+      "",
+      "Subspecies (1991) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4689044-sub1.jpg"
+      }
+    ],
+    [
+      "eter-classic-girls-1990-4",
+      "Classic Girls!",
+      "4",
+      "Malibu",
+      "1991-03-01",
+      "",
+      "",
+      "Classic Girls! #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1980357-04.jpg"
+      }
+    ],
+    [
+      "eter-classic-girls-1990-3",
+      "Classic Girls!",
+      "3",
+      "Malibu",
+      "1991-02-01",
+      "",
+      "",
+      "Classic Girls! #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1980356-03.jpg"
+      }
+    ],
+    [
+      "eter-classic-girls-1990-2",
+      "Classic Girls!",
+      "2",
+      "Malibu",
+      "1991-01-01",
+      "",
+      "",
+      "Classic Girls! #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1980355-02.jpg"
+      }
+    ],
+    [
+      "eter-classic-girls-1990-1",
+      "Classic Girls!",
+      "1",
+      "Malibu",
+      "1990-12-01",
+      "",
+      "",
+      "Classic Girls! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1980354-01.jpg"
+      }
+    ],
+    [
+      "eter-sherlock-holmes-in-the-case-of-the-missi-1990-4",
+      "Sherlock Holmes in the Case of the Missing Martian",
+      "4",
+      "Malibu",
+      "1990-10-31",
+      "",
+      "",
+      "Sherlock Holmes in the Case of the Missing Martian #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3123193-sherlock%20holmes%20in%20the%20case%20of%20the%20missing%20martian%20v1990%20004%20%281990%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "eter-sherlock-holmes-in-the-case-of-the-missi-1990-3",
+      "Sherlock Holmes in the Case of the Missing Martian",
+      "3",
+      "Malibu",
+      "1990-09-30",
+      "",
+      "",
+      "Sherlock Holmes in the Case of the Missing Martian #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3123192-sherlock%20holmes%20in%20the%20case%20of%20the%20missing%20martian%20v1990%20003%20%281990%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "eter-sherlock-holmes-in-the-case-of-the-missi-1990-2",
+      "Sherlock Holmes in the Case of the Missing Martian",
+      "2",
+      "Malibu",
+      "1990-08-31",
+      "",
+      "",
+      "Sherlock Holmes in the Case of the Missing Martian #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3123189-sherlock%20holmes%20in%20the%20case%20of%20the%20missing%20martian%20v1990%20002%20%281990%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "eter-sherlock-holmes-in-the-case-of-the-missi-1990-1",
+      "Sherlock Holmes in the Case of the Missing Martian",
+      "1",
+      "Malibu",
+      "1990-07-31",
+      "",
+      "",
+      "Sherlock Holmes in the Case of the Missing Martian #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3123186-sherlock%20holmes%20in%20the%20case%20of%20the%20missing%20martian%20v1990%20001%20%281990%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "eter-spicy-detective-stories-1989-1",
+      "Spicy Detective Stories",
+      "1",
+      "Malibu",
+      "1990-01-01",
+      "",
+      "",
+      "Spicy Detective Stories #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8650929-959163.jpg"
+      }
+    ],
+    [
+      "eter-werewolf-at-large-1989-1",
+      "Werewolf at Large",
+      "1",
+      "Malibu",
+      "1989-12-31",
+      "",
+      "",
+      "Werewolf at Large #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4929926-wer1.jpg"
+      }
+    ],
+    [
+      "eter-werewolf-at-large-1989-3",
+      "Werewolf at Large",
+      "3",
+      "Malibu",
+      "1989-12-31",
+      "",
+      "",
+      "Werewolf at Large #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4934300-wer3.jpg"
+      }
+    ],
+    [
+      "eter-fifties-terror-1988-6",
+      "Fifties Terror",
+      "6",
+      "Malibu",
+      "1989-04-30",
+      "",
+      "",
+      "Fifties Terror #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3891126-fif6.jpg"
+      }
+    ],
+    [
+      "eter-fifties-terror-1988-5",
+      "Fifties Terror",
+      "5",
+      "Malibu",
+      "1989-03-01",
+      "",
+      "",
+      "Fifties Terror #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3889103-fif5.jpg"
+      }
+    ],
+    [
+      "eter-fifties-terror-1988-4",
+      "Fifties Terror",
+      "4",
+      "Malibu",
+      "1989-02-01",
+      "",
+      "",
+      "Fifties Terror #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3886787-fif4.jpg"
+      }
+    ],
+    [
+      "eter-fifties-terror-1988-3",
+      "Fifties Terror",
+      "3",
+      "Malibu",
+      "1988-12-01",
+      "",
+      "",
+      "Fifties Terror #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1155820-fi2.jpg"
+      }
+    ],
+    [
+      "eter-fifties-terror-1988-2",
+      "Fifties Terror",
+      "2",
+      "Malibu",
+      "1988-11-01",
+      "",
+      "",
+      "Fifties Terror #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3884706-fif2.jpg"
+      }
+    ],
+    [
+      "eter-fifties-terror-1988-1",
+      "Fifties Terror",
+      "1",
+      "Malibu",
+      "1988-10-01",
+      "",
+      "",
+      "Fifties Terror #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1155818-fi1.jpg"
+      }
+    ],
+    [
+      "eter-howl-1988-1",
+      "Howl (1988)",
+      "1",
+      "Malibu",
+      "1988-01-06",
+      "",
+      "",
+      "Howl (1988) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3091274-howl%20v1988%20001%20%281988%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "eter-howl-1988-2",
+      "Howl (1988)",
+      "2",
+      "Malibu",
+      "1988-01-06",
+      "",
+      "",
+      "Howl (1988) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3091276-2.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
