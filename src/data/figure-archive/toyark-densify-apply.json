@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:38:30Z",
+  "generatedAt": "2026-12-19T18:53:52Z",
   "mode": "apply",
   "applyWired": true,
   "source": "https://www.toyark.com/wp-json/wp/v2/posts",
@@ -26,7 +26,7 @@
   },
   "window": {
     "days": 7,
-    "after": "2026-12-11T06:38:06.310593+00:00",
+    "after": "2026-12-12T18:53:51.489805+00:00",
     "before": null
   },
   "fetch": {
@@ -45,18 +45,18 @@
     "blocker": null,
     "notes": [],
     "perPage": 20,
-    "fetchedPostCount": 7,
+    "fetchedPostCount": 8,
     "userAgent": "KryptonsToyVault-ToyarkDensify/1.1 (+https://github.com/MonacoCobra/kryptons-toy-vault; figure-archive densify bot; polite; never invent GTIN)"
   },
   "oneshot": {
     "path": "src/data/figure-archive/oneshot.json",
-    "indexedRows": 14144,
+    "indexedRows": 14147,
     "mode": "apply"
   },
   "summary": {
-    "fetchedPosts": 7,
-    "acceptedCandidates": 2,
-    "rejectedRows": 5,
+    "fetchedPosts": 8,
+    "acceptedCandidates": 1,
+    "rejectedRows": 7,
     "byCompany": {
       "hasbro": {
         "accepted": 0,
@@ -67,8 +67,8 @@
         "rejected": 0
       },
       "neca": {
-        "accepted": 1,
-        "rejected": 0
+        "accepted": 0,
+        "rejected": 2
       },
       "jazwares": {
         "accepted": 0,
@@ -108,33 +108,15 @@
       }
     },
     "byRejectReason": {
+      "already-in-oneshot": 2,
       "company-unknown": 3,
       "news-event-post": 1,
       "company-not-allowlisted": 1
     },
-    "applied": 1,
+    "applied": 0,
     "skippedApply": 1
   },
   "candidates": [
-    {
-      "decision": "accept",
-      "name": "Buddy Ultimate by NECA",
-      "company": "neca",
-      "line": "Horror Ultimate",
-      "year": 2027,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Buddy_Ultimate_Figure_solo_1.jpg",
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603987,
-      "postYear": 2026,
-      "pack": null,
-      "title": "Buddy Ultimate Figure by NECA",
-      "rationale": "neca via class:companies-neca; line=Horror Ultimate; year=2027; new/reveal/pre-order/official-image signal"
-    },
     {
       "decision": "accept",
       "name": "Captain America",
@@ -158,6 +140,27 @@
   "rejects": [
     {
       "decision": "reject",
+      "reason": "already-in-oneshot",
+      "name": "Hamburglar",
+      "company": "neca",
+      "line": "NECA Ultimate",
+      "year": 2027,
+      "releaseWindow": "August 2027",
+      "variant": "McDonald’s",
+      "sourceUrl": "https://www.toyark.com/2026/12/19/mcdonalds-neca-hamburglar-figure-604015",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/NECA-Hamburglar-007.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 604015,
+      "title": "McDonald’s – NECA Hamburglar Figure",
+      "oneshotIds": [
+        "ta-ac07c4677c13"
+      ],
+      "rationale": "Identity key already in oneshot (ta-ac07c4677c13)."
+    },
+    {
+      "decision": "reject",
       "reason": "company-unknown",
       "name": null,
       "company": null,
@@ -173,6 +176,27 @@
       "toyarkPostId": 603990,
       "title": "King of Fighters ’98 – Kim Team by Joy Toy",
       "rationale": "No allowlisted companies-* class or unique body-text company."
+    },
+    {
+      "decision": "reject",
+      "reason": "already-in-oneshot",
+      "name": "Buddy Ultimate by NECA",
+      "company": "neca",
+      "line": "Horror Ultimate",
+      "year": 2027,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Buddy_Ultimate_Figure_solo_1.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 603987,
+      "title": "Buddy Ultimate Figure by NECA",
+      "oneshotIds": [
+        "ta-3ce83dc7ba10"
+      ],
+      "rationale": "Identity key already in oneshot (ta-3ce83dc7ba10)."
     },
     {
       "decision": "reject",
@@ -247,22 +271,7 @@
       "rationale": "Recognized mattel via class:companies-mattel; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
     }
   ],
-  "applied": [
-    {
-      "id": "ta-3ce83dc7ba10",
-      "name": "Buddy Ultimate by NECA",
-      "company": "neca",
-      "line": "Horror Ultimate",
-      "year": 2027,
-      "variant": null,
-      "sku": null,
-      "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Buddy_Ultimate_Figure_solo_1.jpg",
-      "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
-      "toyarkPostId": 603987
-    }
-  ],
+  "applied": [],
   "applySkipped": [
     {
       "name": "Captain America",
@@ -275,11 +284,11 @@
     }
   ],
   "applyStats": {
-    "accepted": 2,
-    "applied": 1,
+    "accepted": 1,
+    "applied": 0,
     "skippedApply": 1,
-    "aliasAdded": 3,
-    "withImage": 1,
+    "aliasAdded": 0,
+    "withImage": 0,
     "cap": 50,
     "blocker": null
   }

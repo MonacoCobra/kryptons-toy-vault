@@ -1,14 +1,14 @@
 {
   "source": "toyark-densify",
-  "finishedAt": "2026-12-18T06:38:30Z",
+  "finishedAt": "2026-12-19T18:53:52Z",
   "mode": "apply",
   "cap": 50,
-  "acceptedCandidates": 2,
-  "applied": 1,
+  "acceptedCandidates": 1,
+  "applied": 0,
   "skippedApply": 1,
-  "rejectedRows": 5,
-  "withImage": 1,
-  "aliasAdded": 3,
+  "rejectedRows": 7,
+  "withImage": 0,
+  "aliasAdded": 0,
   "byCompany": {
     "hasbro": {
       "accepted": 0,
@@ -19,8 +19,8 @@
       "rejected": 0
     },
     "neca": {
-      "accepted": 1,
-      "rejected": 0
+      "accepted": 0,
+      "rejected": 2
     },
     "jazwares": {
       "accepted": 0,
@@ -60,29 +60,13 @@
     }
   },
   "byRejectReason": {
+    "already-in-oneshot": 2,
     "company-unknown": 3,
     "news-event-post": 1,
     "company-not-allowlisted": 1
   },
-  "appliedIds": [
-    "ta-3ce83dc7ba10"
-  ],
-  "appliedSample": [
-    {
-      "id": "ta-3ce83dc7ba10",
-      "name": "Buddy Ultimate by NECA",
-      "company": "neca",
-      "line": "Horror Ultimate",
-      "year": 2027,
-      "variant": null,
-      "sku": null,
-      "image": true,
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Buddy_Ultimate_Figure_solo_1.jpg",
-      "aliases": [],
-      "sourceUrl": "https://www.toyark.com/2026/12/17/buddy-ultimate-figure-by-neca-603987",
-      "toyarkPostId": 603987
-    }
-  ],
+  "appliedIds": [],
+  "appliedSample": [],
   "skippedSample": [
     {
       "name": "Captain America",
@@ -94,8 +78,8 @@
       "toyarkPostId": 603789
     }
   ],
-  "archiveSize": 37242,
+  "archiveSize": 37265,
   "fetchBlocker": null,
-  "wroteOneshot": true,
+  "wroteOneshot": false,
   "comics": "untouched"
 }
