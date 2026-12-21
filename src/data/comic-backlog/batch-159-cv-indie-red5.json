@@ -1,0 +1,1834 @@
+{
+  "id": "batch-159-cv-indie-red5",
+  "title": "Red 5 Comics US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-21",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Excluded 1-issue TPB volumes, FCBD [nn] dups, Atomic Robo Flying She-Devils / Knights of the Golden Circle title-variant dups, queued batch-134 rows, White Lily #1 dup, and held Seven Percent (2013 vs catalog 2015-16).",
+  "source": "comicvine-api",
+  "addedCount": 97,
+  "byPublisher": {
+    "Red 5 Comics, Ltd.": 97
+  },
+  "rows": [
+    [
+      "red5-snow-monkey-2025-4",
+      "Snow Monkey",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2025-09-03",
+      "",
+      "",
+      "Snow Monkey #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-09-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10067837-cover.jpg"
+      }
+    ],
+    [
+      "red5-snow-monkey-2025-3",
+      "Snow Monkey",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2025-07-16",
+      "",
+      "",
+      "Snow Monkey #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-07-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10067839-cover.jpg"
+      }
+    ],
+    [
+      "red5-snow-monkey-2025-1",
+      "Snow Monkey",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2025-05-25",
+      "",
+      "",
+      "Snow Monkey #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-05-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9731606-cover.jpg"
+      }
+    ],
+    [
+      "red5-prometheus-in-chains-2023-2",
+      "Prometheus in Chains",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2023-07-01",
+      "",
+      "",
+      "Prometheus in Chains #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-08-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9881934-prometheusinchains2.jpg"
+      }
+    ],
+    [
+      "red5-prometheus-in-chains-2023-1",
+      "Prometheus in Chains",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2023-06-01",
+      "",
+      "",
+      "Prometheus in Chains #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9881930-prometheusinchains1.jpg"
+      }
+    ],
+    [
+      "red5-fallen-2023-6",
+      "Fallen (2023)",
+      "6",
+      "Red 5 Comics, Ltd.",
+      "2023-06-01",
+      "",
+      "",
+      "Fallen (2023) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11185/111851028/9527067-stl277091.jpeg"
+      }
+    ],
+    [
+      "red5-fallen-2023-5",
+      "Fallen (2023)",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2023-05-01",
+      "",
+      "",
+      "Fallen (2023) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/35620/9533773-000.jpg"
+      }
+    ],
+    [
+      "red5-fallen-2023-4",
+      "Fallen (2023)",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2023-04-01",
+      "",
+      "",
+      "Fallen (2023) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11185/111851028/9527064-stl265109.jpeg"
+      }
+    ],
+    [
+      "red5-fallen-2023-3",
+      "Fallen (2023)",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2023-03-01",
+      "",
+      "",
+      "Fallen (2023) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11185/111851028/9527063-stl261383.jpeg"
+      }
+    ],
+    [
+      "red5-fallen-2023-2",
+      "Fallen (2023)",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2023-02-01",
+      "",
+      "",
+      "Fallen (2023) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11185/111851028/9527062-stl258065.jpeg"
+      }
+    ],
+    [
+      "red5-fallen-2023-1",
+      "Fallen (2023)",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2023-01-01",
+      "",
+      "",
+      "Fallen (2023) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11185/111851028/9527061-page-001.jpg"
+      }
+    ],
+    [
+      "red5-dead-kingdom-2022-3",
+      "Dead Kingdom",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2022-11-01",
+      "",
+      "",
+      "Dead Kingdom #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-12-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/10/107965/9135119-dead_kingdom_3.jpeg"
+      }
+    ],
+    [
+      "red5-mega-rise-of-the-black-swan-2022-1",
+      "Mega: Rise of the Black Swan",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2022-09-01",
+      "",
+      "",
+      "Mega: Rise of the Black Swan #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11181/111817329/9276880-stl238019.jpeg"
+      }
+    ],
+    [
+      "red5-dead-kingdom-2022-1",
+      "Dead Kingdom",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2022-09-01",
+      "",
+      "",
+      "Dead Kingdom #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-10-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/10/107965/9135114-dead_kingdom_1.jpeg"
+      }
+    ],
+    [
+      "red5-mystery-brothers-2022-1",
+      "Mystery Brothers",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2022-07-01",
+      "",
+      "",
+      "Mystery Brothers #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11185/111851028/9526956-page-001.jpg"
+      }
+    ],
+    [
+      "red5-lead-city-2022-4",
+      "Lead City",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2022-06-01",
+      "",
+      "",
+      "Lead City #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9563901-leadcity4.jpg"
+      }
+    ],
+    [
+      "red5-lead-city-2022-3",
+      "Lead City",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2022-05-01",
+      "",
+      "",
+      "Lead City #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9563900-leadcity3.jpg"
+      }
+    ],
+    [
+      "red5-lead-city-2022-2",
+      "Lead City",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2022-04-01",
+      "",
+      "",
+      "Lead City #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9563898-leadcity2.jpg"
+      }
+    ],
+    [
+      "red5-lead-city-2022-1",
+      "Lead City",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2022-03-01",
+      "",
+      "",
+      "Lead City #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9563897-leadcity1.jpg"
+      }
+    ],
+    [
+      "red5-carriers-2021-5",
+      "Carriers",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2022-03-01",
+      "",
+      "",
+      "Carriers #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-03-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11137/111370804/9185137-carriers005-0000.jpg"
+      }
+    ],
+    [
+      "red5-carriers-2021-4",
+      "Carriers",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2022-02-01",
+      "",
+      "",
+      "Carriers #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-02-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11137/111370804/9185135-carriers004-0000.jpg"
+      }
+    ],
+    [
+      "red5-mega-2021-2",
+      "Mega",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2022-01-22",
+      "",
+      "",
+      "Mega #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-01-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11119/111199710/8341749-2410087947-Mega-.jpg"
+      }
+    ],
+    [
+      "red5-carriers-2021-3",
+      "Carriers",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2022-01-01",
+      "",
+      "",
+      "Carriers #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-01-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11137/111370804/9185134-carriers003-0000.jpg"
+      }
+    ],
+    [
+      "red5-mega-2021-1",
+      "Mega",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2021-12-01",
+      "",
+      "",
+      "Mega #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-12-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11119/111199710/8341741-9688913131-Mega-.jpg"
+      }
+    ],
+    [
+      "red5-carriers-2021-2",
+      "Carriers",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2021-12-01",
+      "",
+      "",
+      "Carriers #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-12-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11137/111370804/9185191-carriers002-0000.jpg"
+      }
+    ],
+    [
+      "red5-verge-2021-4",
+      "Verge",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2021-11-01",
+      "",
+      "",
+      "Verge #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-12-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11160/111600871/9035442-3064839166-Verge.jpg"
+      }
+    ],
+    [
+      "red5-verge-2021-3",
+      "Verge",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2021-11-01",
+      "",
+      "",
+      "Verge #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-11-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11160/111600871/9035441-6000163387-Verge.jpg"
+      }
+    ],
+    [
+      "red5-verge-2021-2",
+      "Verge",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2021-10-31",
+      "",
+      "",
+      "Verge #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8224206-02.jpg"
+      }
+    ],
+    [
+      "red5-the-box-2021-3",
+      "The Box (2021)",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2021-10-23",
+      "",
+      "",
+      "The Box (2021) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8211799-03.jpg"
+      }
+    ],
+    [
+      "red5-the-box-2021-2",
+      "The Box (2021)",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2021-09-23",
+      "",
+      "",
+      "The Box (2021) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8166464-02.jpg"
+      }
+    ],
+    [
+      "red5-verge-2021-1",
+      "Verge",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2021-09-01",
+      "",
+      "",
+      "Verge #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8178541-01.jpg"
+      }
+    ],
+    [
+      "red5-the-box-2021-1",
+      "The Box (2021)",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2021-08-22",
+      "",
+      "",
+      "The Box (2021) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-08-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8114321-01.jpg"
+      }
+    ],
+    [
+      "red5-the-dark-age-2019-7",
+      "The Dark Age",
+      "7",
+      "Red 5 Comics, Ltd.",
+      "2021-07-27",
+      "",
+      "",
+      "The Dark Age #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-07-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8073636-07.jpg"
+      }
+    ],
+    [
+      "red5-the-dark-age-2019-6",
+      "The Dark Age",
+      "6",
+      "Red 5 Comics, Ltd.",
+      "2021-06-27",
+      "",
+      "",
+      "The Dark Age #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-06-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8070612-8442262278-79797.jpg"
+      }
+    ],
+    [
+      "red5-butcher-queen-planet-of-the-dead-2020-4",
+      "Butcher Queen: Planet of the Dead",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2021-01-28",
+      "",
+      "",
+      "Butcher Queen: Planet of the Dead #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-01-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7783943-04.jpg"
+      }
+    ],
+    [
+      "red5-butcher-queen-planet-of-the-dead-2020-3",
+      "Butcher Queen: Planet of the Dead",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2020-12-23",
+      "",
+      "",
+      "Butcher Queen: Planet of the Dead #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-12-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7729844-03.jpg"
+      }
+    ],
+    [
+      "red5-riptide-draken-2020-4",
+      "Riptide: Draken",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2020-12-18",
+      "",
+      "",
+      "Riptide: Draken #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-12-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7720739-04.jpg"
+      }
+    ],
+    [
+      "red5-butcher-queen-planet-of-the-dead-2020-2",
+      "Butcher Queen: Planet of the Dead",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2020-11-28",
+      "",
+      "",
+      "Butcher Queen: Planet of the Dead #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7729127-0328825313-90746.jpg"
+      }
+    ],
+    [
+      "red5-white-lily-2017-5",
+      "White Lily",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2020-11-23",
+      "",
+      "",
+      "White Lily #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7680541-05.jpg"
+      }
+    ],
+    [
+      "red5-riptide-draken-2020-3",
+      "Riptide: Draken",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2020-11-10",
+      "",
+      "",
+      "Riptide: Draken #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7660530-03.jpg"
+      }
+    ],
+    [
+      "red5-butcher-queen-planet-of-the-dead-2020-1",
+      "Butcher Queen: Planet of the Dead",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2020-10-24",
+      "",
+      "",
+      "Butcher Queen: Planet of the Dead #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-10-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7729126-1384897900-90746.jpg"
+      }
+    ],
+    [
+      "red5-riptide-draken-2020-2",
+      "Riptide: Draken",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2020-10-15",
+      "",
+      "",
+      "Riptide: Draken #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-10-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7617395-02.jpg"
+      }
+    ],
+    [
+      "red5-zero-day-threat-2020-5",
+      "Zero Day Threat",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2020-10-08",
+      "",
+      "",
+      "Zero Day Threat #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-10-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7605933-05.jpg"
+      }
+    ],
+    [
+      "red5-riptide-draken-2020-1",
+      "Riptide: Draken",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2020-09-18",
+      "",
+      "",
+      "Riptide: Draken #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7572474-01.jpg"
+      }
+    ],
+    [
+      "red5-zero-day-threat-2020-4",
+      "Zero Day Threat",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2020-09-10",
+      "",
+      "",
+      "Zero Day Threat #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7560255-04.jpg"
+      }
+    ],
+    [
+      "red5-legacy-of-mandrake-the-magician-2020-0",
+      "Legacy of Mandrake the Magician",
+      "0",
+      "Red 5 Comics, Ltd.",
+      "2020-09-01",
+      "",
+      "",
+      "Legacy of Mandrake the Magician #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7596352-00.jpg"
+      }
+    ],
+    [
+      "red5-dragon-whisperer-2020-4",
+      "Dragon Whisperer",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2020-08-07",
+      "",
+      "",
+      "Dragon Whisperer #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7506706-04.jpg"
+      }
+    ],
+    [
+      "red5-dragon-whisperer-2020-3",
+      "Dragon Whisperer",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2020-07-09",
+      "",
+      "",
+      "Dragon Whisperer #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7457997-03.jpg"
+      }
+    ],
+    [
+      "red5-zero-day-threat-2020-1",
+      "Zero Day Threat",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2020-06-15",
+      "",
+      "",
+      "Zero Day Threat #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-06-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7431323-1510933073-86611.jpg"
+      }
+    ],
+    [
+      "red5-dragon-whisperer-2020-2",
+      "Dragon Whisperer",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2020-06-04",
+      "",
+      "",
+      "Dragon Whisperer #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-06-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7434094-4857725476-86614.jpg"
+      }
+    ],
+    [
+      "red5-the-dark-age-2019-4",
+      "The Dark Age",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2019-12-13",
+      "",
+      "",
+      "The Dark Age #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7177023-04.jpg"
+      }
+    ],
+    [
+      "red5-the-dark-age-2019-3",
+      "The Dark Age",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2019-10-15",
+      "",
+      "",
+      "The Dark Age #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7118319-9296679777-79796.jpg"
+      }
+    ],
+    [
+      "red5-butcher-queen-2019-1",
+      "Butcher Queen",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2019-09-19",
+      "",
+      "",
+      "Butcher Queen #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7076016-01.jpg"
+      }
+    ],
+    [
+      "red5-the-dark-age-2019-2",
+      "The Dark Age",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2019-09-07",
+      "",
+      "",
+      "The Dark Age #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7063301-02.jpg"
+      }
+    ],
+    [
+      "red5-bonnie-lass-the-committed-2019-5",
+      "Bonnie Lass: The Committed",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2019-06-20",
+      "",
+      "",
+      "Bonnie Lass: The Committed #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6976777-05.jpg"
+      }
+    ],
+    [
+      "red5-bonnie-lass-the-committed-2019-4",
+      "Bonnie Lass: The Committed",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2019-05-15",
+      "",
+      "",
+      "Bonnie Lass: The Committed #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6931759-04.jpg"
+      }
+    ],
+    [
+      "red5-bonnie-lass-the-committed-2019-3",
+      "Bonnie Lass: The Committed",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2019-04-17",
+      "",
+      "",
+      "Bonnie Lass: The Committed #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-04-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6894308-03.jpg"
+      }
+    ],
+    [
+      "red5-bonnie-lass-the-committed-2019-2",
+      "Bonnie Lass: The Committed",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2019-03-18",
+      "",
+      "",
+      "Bonnie Lass: The Committed #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-03-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6847969-02.jpg"
+      }
+    ],
+    [
+      "red5-bonnie-lass-the-committed-2019-1",
+      "Bonnie Lass: The Committed",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2019-02-15",
+      "",
+      "",
+      "Bonnie Lass: The Committed #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-02-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6801686-01.jpg"
+      }
+    ],
+    [
+      "red5-white-lily-2017-2",
+      "White Lily",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2019-01-10",
+      "",
+      "",
+      "White Lily #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-01-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6755486-02.jpg"
+      }
+    ],
+    [
+      "red5-riptide-2018-4",
+      "Riptide (2018)",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2018-11-06",
+      "",
+      "",
+      "Riptide (2018) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-12-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6713228-5749080164-STL098388"
+      }
+    ],
+    [
+      "red5-riptide-2018-3",
+      "Riptide (2018)",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2018-10-09",
+      "",
+      "",
+      "Riptide (2018) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-10-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6668073-7003491015-STL094044"
+      }
+    ],
+    [
+      "red5-riptide-2018-2",
+      "Riptide (2018)",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2018-09-07",
+      "",
+      "",
+      "Riptide (2018) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-09-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6606686-3787166114-STL090846"
+      }
+    ],
+    [
+      "red5-riptide-2018-1",
+      "Riptide (2018)",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2018-08-07",
+      "",
+      "",
+      "Riptide (2018) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-08-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6548915-01.jpg"
+      }
+    ],
+    [
+      "red5-keyser-soze-scorched-earth-2017-3",
+      "Keyser Soze: Scorched Earth",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2017-11-30",
+      "",
+      "",
+      "Keyser Soze: Scorched Earth #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-11-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6135319-03.jpg"
+      }
+    ],
+    [
+      "red5-a-fractured-mind-2017-4",
+      "A Fractured Mind",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2017-09-30",
+      "",
+      "",
+      "A Fractured Mind #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-09-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6517170-3344420265-STL084815"
+      }
+    ],
+    [
+      "red5-a-fractured-mind-2017-3",
+      "A Fractured Mind",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2017-08-31",
+      "",
+      "",
+      "A Fractured Mind #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-06-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6007418-03.jpg"
+      }
+    ],
+    [
+      "red5-keyser-soze-scorched-earth-2017-2",
+      "Keyser Soze: Scorched Earth",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2017-07-31",
+      "",
+      "",
+      "Keyser Soze: Scorched Earth #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-08-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6012334-02.jpg"
+      }
+    ],
+    [
+      "red5-a-fractured-mind-2017-2",
+      "A Fractured Mind",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2017-07-31",
+      "",
+      "",
+      "A Fractured Mind #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-07-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6432757-02.jpg"
+      }
+    ],
+    [
+      "red5-a-fractured-mind-2017-1",
+      "A Fractured Mind",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2017-06-30",
+      "",
+      "",
+      "A Fractured Mind #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-04-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6383521-01.jpg"
+      }
+    ],
+    [
+      "red5-keyser-soze-scorched-earth-2017-1",
+      "Keyser Soze: Scorched Earth",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2017-05-31",
+      "",
+      "",
+      "Keyser Soze: Scorched Earth #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-06-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5903148-01.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-presents-real-science-advent-2012-5",
+      "Atomic Robo Presents Real Science Adventures",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2012-07-19",
+      "",
+      "",
+      "Atomic Robo Presents Real Science Adventures #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-08-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3186747-05.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-presents-real-science-advent-2012-4",
+      "Atomic Robo Presents Real Science Adventures",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2012-07-01",
+      "",
+      "",
+      "Atomic Robo Presents Real Science Adventures #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-07-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/127495/2461059-ar_rsa_04_01.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-presents-real-science-advent-2012-3",
+      "Atomic Robo Presents Real Science Adventures",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2012-06-01",
+      "",
+      "",
+      "Atomic Robo Presents Real Science Adventures #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-06-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/57023/2427736-prv12800_cov.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-1",
+      "The Voyages of She-Buccaneer",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2642992-01.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-2",
+      "The Voyages of She-Buccaneer",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2642994-02.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-3",
+      "The Voyages of She-Buccaneer",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2642995-03.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-4",
+      "The Voyages of She-Buccaneer",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2642996-04.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-5",
+      "The Voyages of She-Buccaneer",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2642997-05.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-6",
+      "The Voyages of She-Buccaneer",
+      "6",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2642998-06.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-7",
+      "The Voyages of She-Buccaneer",
+      "7",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2642999-07.jpg"
+      }
+    ],
+    [
+      "red5-the-voyages-of-she-buccaneer-2012-1",
+      "The Voyages of She-Buccaneer",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2012-05-09",
+      "",
+      "",
+      "The Voyages of She-Buccaneer #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2643038-tpb.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-and-the-ghost-of-station-x-2011-1",
+      "Atomic Robo and the Ghost of Station X",
+      "1",
+      "Red 5 Comics, Ltd.",
+      "2011-09-07",
+      "",
+      "",
+      "Atomic Robo and the Ghost of Station X #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-09-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2033076-01.jpg"
+      }
+    ],
+    [
+      "red5-we-kill-monsters-2009-5",
+      "We Kill Monsters",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2009-11-01",
+      "",
+      "",
+      "We Kill Monsters #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-11-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9294309-wekillmonsters5.jpg"
+      }
+    ],
+    [
+      "red5-we-kill-monsters-2009-4",
+      "We Kill Monsters",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2009-10-01",
+      "",
+      "",
+      "We Kill Monsters #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9294308-wekillmonsters4.jpg"
+      }
+    ],
+    [
+      "red5-beautiful-creatures-2009-2",
+      "Beautiful Creatures",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2009-10-01",
+      "",
+      "",
+      "Beautiful Creatures #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-10-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/4/48717/1000255-beautifulcreatures.jpg"
+      }
+    ],
+    [
+      "red5-we-kill-monsters-2009-3",
+      "We Kill Monsters",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2009-09-01",
+      "",
+      "",
+      "We Kill Monsters #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9294307-wekillmonsters3.jpg"
+      }
+    ],
+    [
+      "red5-zmd-zombies-of-mass-destruction-2008-5",
+      "ZMD: Zombies of Mass Destruction",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2009-08-01",
+      "",
+      "",
+      "ZMD: Zombies of Mass Destruction #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1132807-zmd_5.jpg"
+      }
+    ],
+    [
+      "red5-we-kill-monsters-2009-2",
+      "We Kill Monsters",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2009-08-01",
+      "",
+      "",
+      "We Kill Monsters #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-08-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9294306-wekillmonsters2.jpg"
+      }
+    ],
+    [
+      "red5-zmd-zombies-of-mass-destruction-2008-4",
+      "ZMD: Zombies of Mass Destruction",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2009-04-01",
+      "",
+      "",
+      "ZMD: Zombies of Mass Destruction #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/574/826622-zmd_04.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-dogs-of-war-2008-5",
+      "Atomic Robo: Dogs of War",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2008-12-01",
+      "",
+      "",
+      "Atomic Robo: Dogs of War #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/10/108980/2321003-05.jpg"
+      }
+    ],
+    [
+      "red5-zmd-zombies-of-mass-destruction-2008-3",
+      "ZMD: Zombies of Mass Destruction",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2008-11-01",
+      "",
+      "",
+      "ZMD: Zombies of Mass Destruction #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/574/652403-zmd_03.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-dogs-of-war-2008-4",
+      "Atomic Robo: Dogs of War",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2008-11-01",
+      "",
+      "",
+      "Atomic Robo: Dogs of War #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-11-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/10/108980/2321002-04.jpg"
+      }
+    ],
+    [
+      "red5-atomic-robo-dogs-of-war-2008-3",
+      "Atomic Robo: Dogs of War",
+      "3",
+      "Red 5 Comics, Ltd.",
+      "2008-10-01",
+      "",
+      "",
+      "Atomic Robo: Dogs of War #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/10/108980/2321001-03.jpg"
+      }
+    ],
+    [
+      "red5-zmd-zombies-of-mass-destruction-2008-2",
+      "ZMD: Zombies of Mass Destruction",
+      "2",
+      "Red 5 Comics, Ltd.",
+      "2008-09-01",
+      "",
+      "",
+      "ZMD: Zombies of Mass Destruction #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/574/583838-zmd_02.jpg"
+      }
+    ],
+    [
+      "red5-neozoic-2007-5",
+      "Neozoic",
+      "5",
+      "Red 5 Comics, Ltd.",
+      "2008-06-01",
+      "",
+      "",
+      "Neozoic #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4366819-05.jpg"
+      }
+    ],
+    [
+      "red5-neozoic-2007-4",
+      "Neozoic",
+      "4",
+      "Red 5 Comics, Ltd.",
+      "2008-04-01",
+      "",
+      "",
+      "Neozoic #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/710760-neozoic4.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
