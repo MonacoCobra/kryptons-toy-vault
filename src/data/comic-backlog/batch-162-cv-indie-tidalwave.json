@@ -1,0 +1,2868 @@
+{
+  "id": "batch-162-cv-indie-tidalwave",
+  "title": "Bluewater / TidalWave Productions US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-21",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Hand-checked multi-issue runs vs catalog; excluded Ray Harryhausen/Roger Corman/Julie Kagawa/John Saul/Steve Harvey/William F. Nolan title-prefix dups, Vincent Price Presents (2009) TPBs, Legend of Isis/Tek War/Wrath of the Titans/Atlas/Judo Girl/Tom Corbett dups, and held The Bold and the Brave (two overlapping CV volumes).",
+  "source": "comicvine-api",
+  "addedCount": 153,
+  "byPublisher": {
+    "Bluewater / StormFront / Storm / TidalWave": 153
+  },
+  "rows": [
+    [
+      "tdwv-10th-muse-the-odyssey-2023-4",
+      "10th Muse: The Odyssey",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2024-02-01",
+      "",
+      "",
+      "10th Muse: The Odyssey #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9728088-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-the-odyssey-2023-3",
+      "10th Muse: The Odyssey",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2024-01-01",
+      "",
+      "",
+      "10th Muse: The Odyssey #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9728087-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-14",
+      "TidalWave Comics Presents",
+      "14",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-11-01",
+      "",
+      "",
+      "TidalWave Comics Presents #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-11-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/9204927-tidalwavecomicspresents14.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-the-odyssey-2023-2",
+      "10th Muse: The Odyssey",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-11-01",
+      "",
+      "",
+      "10th Muse: The Odyssey #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9728086-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-13",
+      "TidalWave Comics Presents",
+      "13",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-10-31",
+      "",
+      "",
+      "TidalWave Comics Presents #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-10-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/9150397-tidalwavecomicspresents13.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-12",
+      "TidalWave Comics Presents",
+      "12",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-09-01",
+      "",
+      "",
+      "TidalWave Comics Presents #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-09-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/9150370-tidalwavecomicspresents12.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-11",
+      "TidalWave Comics Presents",
+      "11",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-08-16",
+      "",
+      "",
+      "TidalWave Comics Presents #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-08-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/9063526-untitled.jpeg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-the-odyssey-2023-1",
+      "10th Muse: The Odyssey",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-08-01",
+      "",
+      "",
+      "10th Muse: The Odyssey #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9726497-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-new-beginnings-2023-4",
+      "10th Muse: New Beginnings",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-07-01",
+      "",
+      "",
+      "10th Muse: New Beginnings #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9728085-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-midnight-witch-2022-4",
+      "Midnight Witch",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-06-25",
+      "",
+      "",
+      "Midnight Witch #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-06-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993193-midnightwitch4.jpg"
+      }
+    ],
+    [
+      "tdwv-midnight-witch-2022-3",
+      "Midnight Witch",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-04-01",
+      "",
+      "",
+      "Midnight Witch #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-04-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993191-midnightwitch3.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-new-beginnings-2023-3",
+      "10th Muse: New Beginnings",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-04-01",
+      "",
+      "",
+      "10th Muse: New Beginnings #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9728083-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-10",
+      "TidalWave Comics Presents",
+      "10",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-03-01",
+      "",
+      "",
+      "TidalWave Comics Presents #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993169-tidalwavecomicspresents10.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-new-beginnings-2023-2",
+      "10th Muse: New Beginnings",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-03-01",
+      "",
+      "",
+      "10th Muse: New Beginnings #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9728082-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-9",
+      "TidalWave Comics Presents",
+      "9",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-02-01",
+      "",
+      "",
+      "TidalWave Comics Presents #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/8795353-dcb9e329-89a0-4c71-a04e-55162ce202b4.jpeg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-11",
+      "Space Force: Stormy Daniels",
+      "11",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-02-01",
+      "",
+      "",
+      "Space Force: Stormy Daniels #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993232-spaceforce11.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-new-beginnings-2023-1",
+      "10th Muse: New Beginnings",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-02-01",
+      "",
+      "",
+      "10th Muse: New Beginnings #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11192/111922970/9726489-page-001.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-8",
+      "TidalWave Comics Presents",
+      "8",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-01-01",
+      "",
+      "",
+      "TidalWave Comics Presents #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993168-tidalwavecomicspresents8.jpg"
+      }
+    ],
+    [
+      "tdwv-midnight-witch-2022-2",
+      "Midnight Witch",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2023-01-01",
+      "",
+      "",
+      "Midnight Witch #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-01-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993180-midnightwitch2.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-7",
+      "TidalWave Comics Presents",
+      "7",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-12-01",
+      "",
+      "",
+      "TidalWave Comics Presents #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/8795349-e68693af-39d4-4bbc-b773-11d591013338.jpeg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-6",
+      "TidalWave Comics Presents",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-11-01",
+      "",
+      "",
+      "TidalWave Comics Presents #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993165-tidalwavecomicspresents6.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-5",
+      "TidalWave Comics Presents",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-10-30",
+      "",
+      "",
+      "TidalWave Comics Presents #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/70215/8701650-twcp5.jpg"
+      }
+    ],
+    [
+      "tdwv-midnight-witch-2022-1",
+      "Midnight Witch",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-10-01",
+      "",
+      "",
+      "Midnight Witch #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-10-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993178-midnightwitch1.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-4",
+      "TidalWave Comics Presents",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-09-01",
+      "",
+      "",
+      "TidalWave Comics Presents #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/70215/8701644-twcp4.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-10",
+      "Space Force: Stormy Daniels",
+      "10",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-09-01",
+      "",
+      "",
+      "Space Force: Stormy Daniels #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51585/8993228-spaceforce10.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-3",
+      "TidalWave Comics Presents",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-08-01",
+      "",
+      "",
+      "TidalWave Comics Presents #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/70215/8701642-twcp3.jpg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-2",
+      "TidalWave Comics Presents",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-07-01",
+      "",
+      "",
+      "TidalWave Comics Presents #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/70215/8701639-twcp2.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-9",
+      "Space Force: Stormy Daniels",
+      "9",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-07-01",
+      "",
+      "",
+      "Space Force: Stormy Daniels #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/8795300-03e98aad-dd87-4d0f-bd84-0295af459801.jpeg"
+      }
+    ],
+    [
+      "tdwv-tidalwave-comics-presents-2022-1",
+      "TidalWave Comics Presents",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-06-01",
+      "",
+      "",
+      "TidalWave Comics Presents #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/70215/8701627-twcp1.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-8",
+      "Space Force: Stormy Daniels",
+      "8",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-06-01",
+      "",
+      "",
+      "Space Force: Stormy Daniels #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/8795305-73a769ef-59d0-411b-92b1-7890127a6086.jpeg"
+      }
+    ],
+    [
+      "tdwv-juliet-romeo-2021-4",
+      "Juliet & Romeo",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-05-04",
+      "",
+      "",
+      "Juliet & Romeo #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-05-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11144/111442876/8477803-t%C3%A9l%C3%A9chargement%288%29.jfif.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-7",
+      "Space Force: Stormy Daniels",
+      "7",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-04-01",
+      "",
+      "",
+      "Space Force: Stormy Daniels #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/8795301-d2384db3-a863-416b-81d4-e8df70646b1a.jpeg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-6",
+      "Space Force: Stormy Daniels",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2022-02-01",
+      "",
+      "",
+      "Space Force: Stormy Daniels #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/8795302-5cf25936-db2f-40de-880e-6d88effdd385.jpeg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-5",
+      "Space Force: Stormy Daniels",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-12-01",
+      "",
+      "",
+      "Space Force: Stormy Daniels #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11139/111391600/8795297-ebbce185-a2eb-4a88-9e78-edc403c8ed98.jpeg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-4",
+      "Space Force: Stormy Daniels",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-10-18",
+      "",
+      "",
+      "Space Force: Stormy Daniels #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8203520-04.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-3",
+      "Space Force: Stormy Daniels",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-10-11",
+      "",
+      "",
+      "Space Force: Stormy Daniels #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8192911-03.jpg"
+      }
+    ],
+    [
+      "tdwv-juliet-romeo-2021-2",
+      "Juliet & Romeo",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-09-27",
+      "",
+      "",
+      "Juliet & Romeo #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8171068-02.jpg"
+      }
+    ],
+    [
+      "tdwv-juliet-romeo-2021-0",
+      "Juliet & Romeo",
+      "0",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-08-31",
+      "",
+      "",
+      "Juliet & Romeo #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-08-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8127173-00.jpg"
+      }
+    ],
+    [
+      "tdwv-vss-russian-roulette-2017-4",
+      "VSS: Russian Roulette",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-07-27",
+      "",
+      "",
+      "VSS: Russian Roulette #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-07-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8074419-04.jpg"
+      }
+    ],
+    [
+      "tdwv-juliet-romeo-2021-1",
+      "Juliet & Romeo",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-07-27",
+      "",
+      "",
+      "Juliet & Romeo #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-07-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8074492-01.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-2",
+      "Space Force: Stormy Daniels",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2021-01-17",
+      "",
+      "",
+      "Space Force: Stormy Daniels #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-01-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7765321-02.jpg"
+      }
+    ],
+    [
+      "tdwv-gearz-superficial-2019-4",
+      "Gearz: Superficial",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-12-01",
+      "",
+      "",
+      "Gearz: Superficial #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-12-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7741965-04.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-0",
+      "Space Force: Stormy Daniels",
+      "0",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-11-23",
+      "",
+      "",
+      "Space Force: Stormy Daniels #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7680539-00.jpg"
+      }
+    ],
+    [
+      "tdwv-space-force-stormy-daniels-2020-1",
+      "Space Force: Stormy Daniels",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-10-20",
+      "",
+      "",
+      "Space Force: Stormy Daniels #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-10-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7625204-01.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-8",
+      "The World of Aluna",
+      "8",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-09-12",
+      "",
+      "",
+      "The World of Aluna #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7564314-08.jpg"
+      }
+    ],
+    [
+      "tdwv-gearz-superficial-2019-3",
+      "Gearz: Superficial",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-07-25",
+      "",
+      "",
+      "Gearz: Superficial #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7485033-03.jpg"
+      }
+    ],
+    [
+      "tdwv-soldier-of-fortune-2018-4",
+      "Soldier of Fortune",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-02-25",
+      "",
+      "",
+      "Soldier of Fortune #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7256990-04.jpg"
+      }
+    ],
+    [
+      "tdwv-soldier-of-fortune-2018-3",
+      "Soldier of Fortune",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-01-29",
+      "",
+      "",
+      "Soldier of Fortune #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7225763-03.jpg"
+      }
+    ],
+    [
+      "tdwv-last-day-2019-5",
+      "Last Day",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-01-25",
+      "",
+      "",
+      "Last Day #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7222123-05.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-7",
+      "The World of Aluna",
+      "7",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2020-01-11",
+      "",
+      "",
+      "The World of Aluna #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7207599-07.jpg"
+      }
+    ],
+    [
+      "tdwv-last-day-2019-4",
+      "Last Day",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-11-01",
+      "",
+      "",
+      "Last Day #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7164512-04.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-6",
+      "The World of Aluna",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-09-28",
+      "",
+      "",
+      "The World of Aluna #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7087498-06.jpg"
+      }
+    ],
+    [
+      "tdwv-last-day-2019-3",
+      "Last Day",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-09-19",
+      "",
+      "",
+      "Last Day #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7076058-03.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-5",
+      "The World of Aluna",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-07-01",
+      "",
+      "",
+      "The World of Aluna #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-07-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7027430-05.jpg"
+      }
+    ],
+    [
+      "tdwv-gearz-superficial-2019-2",
+      "Gearz: Superficial",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-06-26",
+      "",
+      "",
+      "Gearz: Superficial #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6983415-02.jpg"
+      }
+    ],
+    [
+      "tdwv-last-day-2019-2",
+      "Last Day",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-06-20",
+      "",
+      "",
+      "Last Day #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6976780-02.jpg"
+      }
+    ],
+    [
+      "tdwv-last-day-2019-1",
+      "Last Day",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-04-17",
+      "",
+      "",
+      "Last Day #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-04-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6894298-01.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-4",
+      "The World of Aluna",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-04-10",
+      "",
+      "",
+      "The World of Aluna #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-04-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6884513-04.jpg"
+      }
+    ],
+    [
+      "tdwv-soldier-of-fortune-2018-2",
+      "Soldier of Fortune",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-04-05",
+      "",
+      "",
+      "Soldier of Fortune #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-04-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6877834-02.jpg"
+      }
+    ],
+    [
+      "tdwv-gearz-superficial-2019-1",
+      "Gearz: Superficial",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-03-21",
+      "",
+      "",
+      "Gearz: Superficial #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-03-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6850863-01.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-black-flower-2017-4",
+      "Logan's Run: Black Flower",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-02-13",
+      "",
+      "",
+      "Logan's Run: Black Flower #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-02-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6799345-04.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-3",
+      "The World of Aluna",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2019-01-19",
+      "",
+      "",
+      "The World of Aluna #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-01-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6766331-03.jpg"
+      }
+    ],
+    [
+      "tdwv-fantasy-world-of-bettie-page-2016-4",
+      "Fantasy World of Bettie Page",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2018-11-21",
+      "",
+      "",
+      "Fantasy World of Bettie Page #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-11-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6695453-04.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-2",
+      "The World of Aluna",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2018-11-09",
+      "",
+      "",
+      "The World of Aluna #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-11-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6680658-02.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-black-flower-2017-3",
+      "Logan's Run: Black Flower",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2018-10-24",
+      "",
+      "",
+      "Logan's Run: Black Flower #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-10-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6659546-03.jpg"
+      }
+    ],
+    [
+      "tdwv-the-world-of-aluna-2018-1",
+      "The World of Aluna",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2018-10-16",
+      "",
+      "",
+      "The World of Aluna #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-10-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6649600-01.jpg"
+      }
+    ],
+    [
+      "tdwv-fantasy-world-of-bettie-page-2016-3",
+      "Fantasy World of Bettie Page",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2018-07-25",
+      "",
+      "",
+      "Fantasy World of Bettie Page #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-07-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6531180-03.jpg"
+      }
+    ],
+    [
+      "tdwv-soldier-of-fortune-2018-1",
+      "Soldier of Fortune",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2018-01-31",
+      "",
+      "",
+      "Soldier of Fortune #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-01-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6260443-01.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-black-flower-2017-2",
+      "Logan's Run: Black Flower",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2017-05-31",
+      "",
+      "",
+      "Logan's Run: Black Flower #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-05-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5835376-02.jpg"
+      }
+    ],
+    [
+      "tdwv-vss-russian-roulette-2017-3",
+      "VSS: Russian Roulette",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2017-03-31",
+      "",
+      "",
+      "VSS: Russian Roulette #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-03-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8203526-03.jpg"
+      }
+    ],
+    [
+      "tdwv-vss-russian-roulette-2017-2",
+      "VSS: Russian Roulette",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2017-02-28",
+      "",
+      "",
+      "VSS: Russian Roulette #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-02-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5714321-02.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-black-flower-2017-1",
+      "Logan's Run: Black Flower",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2017-02-28",
+      "",
+      "",
+      "Logan's Run: Black Flower #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-02-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5677330-01.jpg"
+      }
+    ],
+    [
+      "tdwv-fantasy-world-of-bettie-page-2016-2",
+      "Fantasy World of Bettie Page",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2017-02-28",
+      "",
+      "",
+      "Fantasy World of Bettie Page #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-02-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5689635-02.jpg"
+      }
+    ],
+    [
+      "tdwv-vss-russian-roulette-2017-1",
+      "VSS: Russian Roulette",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2017-01-31",
+      "",
+      "",
+      "VSS: Russian Roulette #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-01-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5668580-01.jpg"
+      }
+    ],
+    [
+      "tdwv-fantasy-world-of-bettie-page-2016-1",
+      "Fantasy World of Bettie Page",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2016-10-31",
+      "",
+      "",
+      "Fantasy World of Bettie Page #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5483358-01.jpg"
+      }
+    ],
+    [
+      "tdwv-icons-of-rock-and-roll-2014-4",
+      "Icons of Rock and Roll",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2016-06-30",
+      "",
+      "",
+      "Icons of Rock and Roll #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5274777-04.jpg"
+      }
+    ],
+    [
+      "tdwv-icons-of-rock-and-roll-2014-3",
+      "Icons of Rock and Roll",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2016-04-30",
+      "",
+      "",
+      "Icons of Rock and Roll #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-04-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5406705-03.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-0",
+      "The Mis-Adventures of Adam West",
+      "0",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2015-01-01",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/85273/2575867-adamwest_issue_zero.jpg"
+      }
+    ],
+    [
+      "tdwv-icons-of-rock-and-roll-2014-2",
+      "Icons of Rock and Roll",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-12-31",
+      "",
+      "",
+      "Icons of Rock and Roll #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4257382-02.jpg"
+      }
+    ],
+    [
+      "tdwv-icons-of-rock-and-roll-2014-1",
+      "Icons of Rock and Roll",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-06-30",
+      "",
+      "",
+      "Icons of Rock and Roll #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3887870-01.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-black-and-white-2013-4",
+      "Vincent Price Presents Black and White",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-04-30",
+      "",
+      "",
+      "Vincent Price Presents Black and White #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3766645-04.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-12",
+      "The Mis-Adventures of Adam West",
+      "12",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-04-30",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3779732-12.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-10",
+      "The Mis-Adventures of Adam West",
+      "10",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-03-31",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3681225-10.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-black-and-white-2013-3",
+      "Vincent Price Presents Black and White",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-03-01",
+      "",
+      "",
+      "Vincent Price Presents Black and White #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3724855-03.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-11",
+      "The Mis-Adventures of Adam West",
+      "11",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-03-01",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3722288-11.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-black-and-white-2013-2",
+      "Vincent Price Presents Black and White",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-02-01",
+      "",
+      "",
+      "Vincent Price Presents Black and White #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3639307-02.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-16",
+      "10th Muse (2005)",
+      "16",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2014-01-01",
+      "",
+      "",
+      "10th Muse (2005) #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3595493-16.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-black-and-white-2013-1",
+      "Vincent Price Presents Black and White",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-12-01",
+      "",
+      "",
+      "Vincent Price Presents Black and White #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3642128-01.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-8",
+      "The Mis-Adventures of Adam West",
+      "8",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-05-29",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3074899-08.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-7",
+      "The Mis-Adventures of Adam West",
+      "7",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-04-24",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-04-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3003800-07.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-11",
+      "10th Muse (2013)",
+      "11",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-04-17",
+      "",
+      "",
+      "10th Muse (2013) #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-04-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2989454-11.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-7",
+      "10th Muse (2013)",
+      "7",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-02-27",
+      "",
+      "",
+      "10th Muse (2013) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2895025-07.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-8",
+      "10th Muse (2013)",
+      "8",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-02-27",
+      "",
+      "",
+      "10th Muse (2013) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2895026-08.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-6",
+      "10th Muse (2013)",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-02-20",
+      "",
+      "",
+      "10th Muse (2013) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2884589-06.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-4",
+      "10th Muse (2013)",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-02-13",
+      "",
+      "",
+      "10th Muse (2013) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2869100-04.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-5",
+      "10th Muse (2013)",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-02-13",
+      "",
+      "",
+      "10th Muse (2013) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2869099-05.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-3",
+      "10th Muse (2013)",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-02-06",
+      "",
+      "",
+      "10th Muse (2013) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-02-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2857309-03.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-0",
+      "10th Muse (2013)",
+      "0",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-01-30",
+      "",
+      "",
+      "10th Muse (2013) #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842484-00.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-1",
+      "10th Muse (2013)",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-01-30",
+      "",
+      "",
+      "10th Muse (2013) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842485-01.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2013-2",
+      "10th Muse (2013)",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2013-01-30",
+      "",
+      "",
+      "10th Muse (2013) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842486-02.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-9",
+      "The Mis-Adventures of Adam West",
+      "9",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2012-08-31",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3210103-09.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-6",
+      "The Mis-Adventures of Adam West",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2012-05-01",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2690297-06.jpg"
+      }
+    ],
+    [
+      "tdwv-the-mis-adventures-of-adam-west-2012-5",
+      "The Mis-Adventures of Adam West",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2012-04-01",
+      "",
+      "",
+      "The Mis-Adventures of Adam West #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/85273/2575885-adamwest5_2.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-aftermath-2011-6",
+      "Logan's Run: Aftermath",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-10-01",
+      "",
+      "",
+      "Logan's Run: Aftermath #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-10-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/6433036-logan%27s%20run%20-%20aftermath%20%236%20%28of%206%29%20%282011%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-aftermath-2011-4",
+      "Logan's Run: Aftermath",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-08-01",
+      "",
+      "",
+      "Logan's Run: Aftermath #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/57023/2099842-prv10558_cov.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-aftermath-2011-5",
+      "Logan's Run: Aftermath",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-08-01",
+      "",
+      "",
+      "Logan's Run: Aftermath #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-08-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/6433034-logan%27s%20run%20-%20aftermath%20%235%20%28of%206%29%20%282011%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-aftermath-2011-3",
+      "Logan's Run: Aftermath",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-07-01",
+      "",
+      "",
+      "Logan's Run: Aftermath #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-07-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1947171-03.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-aftermath-2011-1",
+      "Logan's Run: Aftermath",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-06-01",
+      "",
+      "",
+      "Logan's Run: Aftermath #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-06-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1853275-logan_s_run___aftermath__1___page_1.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-aftermath-2011-2",
+      "Logan's Run: Aftermath",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-06-01",
+      "",
+      "",
+      "Logan's Run: Aftermath #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-06-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/80654/1873607-lr_01.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-last-day-2010-6",
+      "Logan's Run: Last Day",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-03-01",
+      "",
+      "",
+      "Logan's Run: Last Day #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-03-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1980361-06a.jpg"
+      }
+    ],
+    [
+      "tdwv-insane-jane-avenging-star-2010-4",
+      "Insane Jane: Avenging Star",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2011-03-01",
+      "",
+      "",
+      "Insane Jane: Avenging Star #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-03-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/87073/1748519-insanejaneavengingstar.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-24",
+      "Vincent Price Presents",
+      "24",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-11-01",
+      "",
+      "",
+      "Vincent Price Presents #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/65423/1591145-vpp24.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-the-lost-issues-2010-4",
+      "10th Muse: The Lost Issues",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-10-17",
+      "",
+      "",
+      "10th Muse: The Lost Issues #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-11-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2989689-04.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-23",
+      "Vincent Price Presents",
+      "23",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-10-01",
+      "",
+      "",
+      "Vincent Price Presents #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-11-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1506204-vincent_price_presents_23.jpg"
+      }
+    ],
+    [
+      "tdwv-insane-jane-avenging-star-2010-3",
+      "Insane Jane: Avenging Star",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-10-01",
+      "",
+      "",
+      "Insane Jane: Avenging Star #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-11-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1508580-insane_jane_avenging_star_3.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-the-lost-issues-2010-3",
+      "10th Muse: The Lost Issues",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-09-17",
+      "",
+      "",
+      "10th Muse: The Lost Issues #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-10-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2989688-03.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-22",
+      "Vincent Price Presents",
+      "22",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-09-01",
+      "",
+      "",
+      "Vincent Price Presents #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-10-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1469948-vincent_price_presents_22.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-the-lost-issues-2010-2",
+      "10th Muse: The Lost Issues",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-08-17",
+      "",
+      "",
+      "10th Muse: The Lost Issues #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-10-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2989687-02.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-21",
+      "Vincent Price Presents",
+      "21",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-08-01",
+      "",
+      "",
+      "Vincent Price Presents #21",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-08-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1463575-vincent_price_presents_21.jpg"
+      }
+    ],
+    [
+      "tdwv-insane-jane-avenging-star-2010-1",
+      "Insane Jane: Avenging Star",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-08-01",
+      "",
+      "",
+      "Insane Jane: Avenging Star #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1508576-insane_jane_avenging_star_1.jpg"
+      }
+    ],
+    [
+      "tdwv-insane-jane-avenging-star-2010-2",
+      "Insane Jane: Avenging Star",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-08-01",
+      "",
+      "",
+      "Insane Jane: Avenging Star #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-11-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1508581-insane_jane_avenging_star_2.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-the-lost-issues-2010-1",
+      "10th Muse: The Lost Issues",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-07-17",
+      "",
+      "",
+      "10th Muse: The Lost Issues #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-08-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2989436-01.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-19",
+      "Vincent Price Presents",
+      "19",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-06-01",
+      "",
+      "",
+      "Vincent Price Presents #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-08-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1359682-vincent_price_presents_19.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-18",
+      "Vincent Price Presents",
+      "18",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-05-01",
+      "",
+      "",
+      "Vincent Price Presents #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-06-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1270480-vincent_price_presents_18.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-last-day-2010-5",
+      "Logan's Run: Last Day",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-05-01",
+      "",
+      "",
+      "Logan's Run: Last Day #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1593411-05.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-17",
+      "Vincent Price Presents",
+      "17",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-04-01",
+      "",
+      "",
+      "Vincent Price Presents #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-05-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1267103-vincent_price_presents_17.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-last-day-2010-4",
+      "Logan's Run: Last Day",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-04-01",
+      "",
+      "",
+      "Logan's Run: Last Day #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73350/1475435-logan_s_run___last_day__4__of_6___2010____page_1.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-last-day-2010-3",
+      "Logan's Run: Last Day",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-03-01",
+      "",
+      "",
+      "Logan's Run: Last Day #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-06-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/1260577-3.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-last-day-2010-2",
+      "Logan's Run: Last Day",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-02-01",
+      "",
+      "",
+      "Logan's Run: Last Day #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-03-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1174085-logans_run_last_day_2_v.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-last-day-2010-0",
+      "Logan's Run: Last Day",
+      "0",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-01-20",
+      "",
+      "",
+      "Logan's Run: Last Day #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/2981750-logan%27s%20run%20-%20last%20day%20000%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-15",
+      "Vincent Price Presents",
+      "15",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-01-01",
+      "",
+      "",
+      "Vincent Price Presents #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-02-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1174047-vincent_price_presents_15.jpg"
+      }
+    ],
+    [
+      "tdwv-logan-s-run-last-day-2010-1",
+      "Logan's Run: Last Day",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2010-01-01",
+      "",
+      "",
+      "Logan's Run: Last Day #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1980359-01a.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-14",
+      "Vincent Price Presents",
+      "14",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2009-12-01",
+      "",
+      "",
+      "Vincent Price Presents #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-01-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1105201-vincent_price_presents_14.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-13",
+      "Vincent Price Presents",
+      "13",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2009-11-01",
+      "",
+      "",
+      "Vincent Price Presents #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1105198-vincent_price_presents_13.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-12",
+      "Vincent Price Presents",
+      "12",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2009-08-01",
+      "",
+      "",
+      "Vincent Price Presents #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/962370-12.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-11",
+      "Vincent Price Presents",
+      "11",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2009-07-01",
+      "",
+      "",
+      "Vincent Price Presents #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-08-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/907480-11.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-10",
+      "Vincent Price Presents",
+      "10",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2009-06-01",
+      "",
+      "",
+      "Vincent Price Presents #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/907479-10.jpg"
+      }
+    ],
+    [
+      "tdwv-vincent-price-presents-2008-9",
+      "Vincent Price Presents",
+      "9",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2009-05-01",
+      "",
+      "",
+      "Vincent Price Presents #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-06-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/32578/826364-vpp_9_00.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-15",
+      "10th Muse (2005)",
+      "15",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2006-11-28",
+      "",
+      "",
+      "10th Muse (2005) #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11111/111117900/3065020-229089_20110615232317_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-14",
+      "10th Muse (2005)",
+      "14",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2006-10-25",
+      "",
+      "",
+      "10th Muse (2005) #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/85273/2574247-10thmuse14volume2.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-13",
+      "10th Muse (2005)",
+      "13",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2006-09-01",
+      "",
+      "",
+      "10th Muse (2005) #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/449891-83352_20070323150817_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-12",
+      "10th Muse (2005)",
+      "12",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2006-08-01",
+      "",
+      "",
+      "10th Muse (2005) #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/449890-83351_20070323150705_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-11",
+      "10th Muse (2005)",
+      "11",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2006-06-01",
+      "",
+      "",
+      "10th Muse (2005) #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/449887-64549_20060929091716_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-10",
+      "10th Muse (2005)",
+      "10",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2006-03-01",
+      "",
+      "",
+      "10th Muse (2005) #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/449884-64548_20060929091709_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-9",
+      "10th Muse (2005)",
+      "9",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-12-01",
+      "",
+      "",
+      "10th Muse (2005) #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/449878-64547_20060929091700_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-8",
+      "10th Muse (2005)",
+      "8",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-11-01",
+      "",
+      "",
+      "10th Muse (2005) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/449873-48367_20060702192534_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-7",
+      "10th Muse (2005)",
+      "7",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-10-01",
+      "",
+      "",
+      "10th Muse (2005) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/449869-57470_20060929091651_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-6",
+      "10th Muse (2005)",
+      "6",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-09-01",
+      "",
+      "",
+      "10th Muse (2005) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/447537-54602_20060729163714_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-5",
+      "10th Muse (2005)",
+      "5",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-08-01",
+      "",
+      "",
+      "10th Muse (2005) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/447534-28459_20060210192132_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-4",
+      "10th Muse (2005)",
+      "4",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-07-01",
+      "",
+      "",
+      "10th Muse (2005) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/446349-64543_20060929091643_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-3",
+      "10th Muse (2005)",
+      "3",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-06-01",
+      "",
+      "",
+      "10th Muse (2005) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/446346-114331_20071206135037_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-2",
+      "10th Muse (2005)",
+      "2",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-05-01",
+      "",
+      "",
+      "10th Muse (2005) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/446339-64545_20060929091625_large.jpg"
+      }
+    ],
+    [
+      "tdwv-10th-muse-2005-1",
+      "10th Muse (2005)",
+      "1",
+      "Bluewater / StormFront / Storm / TidalWave",
+      "2005-04-01",
+      "",
+      "",
+      "10th Muse (2005) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/371926-21338-128932-1-10th-muse-vol-3.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
