@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "priorSeedAndInjected": 426,
   "shopifyRaw": {
     "reused": 3924
@@ -10,16 +10,16 @@
   "shopifyAdded": 3924,
   "curatedRaw": 17387,
   "curatedAdded": 15562,
-  "archiveTotal": 37281,
+  "archiveTotal": 37297,
   "projectedFIGURES": 19963,
   "byCompany": {
     "super7": 2801,
-    "hasbro": 2307,
+    "hasbro": 2313,
     "mattel": 1494,
     "neca": 940,
     "dcdirect": 907,
     "mcfarlane": 771,
-    "mezco": 686,
+    "mezco": 688,
     "bossfight": 447,
     "shfiguarts": 409,
     "hiya": 410,
@@ -30,12 +30,12 @@
     "kaiyodo": 272,
     "loyalsubjects": 266,
     "mafex": 228,
-    "figma": 252,
+    "figma": 253,
     "storm": 219,
     "jada": 231,
     "blokees": 206,
-    "bandai": 213,
-    "threezero": 196,
+    "bandai": 217,
+    "threezero": 198,
     "toybiz": 185,
     "valaverse": 183,
     "beastkingdom": 180,
@@ -131,14 +131,15 @@
     "formo": 3,
     "aegisart": 1,
     "digaction": 1,
-    "dreamstartoys": 1
+    "dreamstartoys": 1,
+    "unbranded": 1
   },
-  "withImageUrl": 18127,
+  "withImageUrl": 18143,
   "dedupeRemoved": 401,
   "dedupedAt": "2026-09-06T03:01:42.441814+00:00",
   "imageCoveragePct": 34.93,
   "uniqueImageUrls": 6667,
-  "withSku": 8757,
+  "withSku": 8773,
   "skuCoveragePct": 43.16,
   "skuBakedAt": "2026-09-08T01:45:17.691847+00:00",
   "identityCollapsed": 6,
@@ -228,5 +229,7 @@
   "afMonitor20261218": 22,
   "afMonitor20261218At": "2026-12-18T15:42:23Z",
   "afMonitor20261221": 16,
-  "afMonitor20261221At": "2026-12-21T15:37:19Z"
+  "afMonitor20261221At": "2026-12-21T15:37:19Z",
+  "afMonitor20261222": 16,
+  "afMonitor20261222At": "2026-12-22T15:49:51Z"
 }
