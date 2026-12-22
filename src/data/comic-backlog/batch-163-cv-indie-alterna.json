@@ -1,0 +1,3594 @@
+{
+  "id": "batch-163-cv-indie-alterna",
+  "title": "Alterna Comics US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-22",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comic Vine publisher 2305 (Alterna Comics). Skipped TPB/GN/collected volumes, coloring books, Cyko KO Giants (catalog 'You Can Color' variant), Blood Realm (2020) Iron Hide (vs Alterna Giants: Blood Realm), CHARGE vc1, Satanic Hell 2016, Spring-Heeled Jack 2015 vc1, I Holmes 2017 vc1, Wolves of Summer 2014 vc1, Fear Diaries (vs catalog [nn]), IF anthologies (= catalog IF 1-3/[nn]), FUBAR dups. Held same-publisher later-dated catalog matches: Doppelganger 2017 1-4, Lilith Dark (2014) 1-6, Mother Russia (2015) 1-3, Unit 44 (2015) 1-4, The Actual Roger (2013) 1-4, Go West (2016) #1, The Chair (2008) #1, The Last West (2013) #2.",
+  "source": "comicvine-api",
+  "addedCount": 189,
+  "byPublisher": {
+    "Alterna": 189
+  },
+  "rows": [
+    [
+      "altrna-it-came-out-on-a-wednesday-2018-20",
+      "It Came Out On A Wednesday",
+      "20",
+      "Alterna",
+      "2023-04-01",
+      "",
+      "",
+      "It Came Out On A Wednesday #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11170/111707565/9130832-wed20.png"
+      }
+    ],
+    [
+      "altrna-alterna-giants-t-bird-throttle-2021-2",
+      "Alterna GIANTS: T-Bird & Throttle",
+      "2",
+      "Alterna",
+      "2021-04-01",
+      "",
+      "",
+      "Alterna GIANTS: T-Bird & Throttle #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8194474-02.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-giants-cyko-ko-2020-1",
+      "Alterna GIANTS: Cyko KO!",
+      "1",
+      "Alterna",
+      "2020-05-01",
+      "",
+      "",
+      "Alterna GIANTS: Cyko KO! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7436971-01.jpg"
+      }
+    ],
+    [
+      "altrna-make-mine-indie-2016-5",
+      "Make Mine INDIE",
+      "5",
+      "Alterna",
+      "2017-06-30",
+      "",
+      "",
+      "Make Mine INDIE #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-06-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5915028-05.jpg"
+      }
+    ],
+    [
+      "altrna-the-creators-2016-6",
+      "The Creators",
+      "6",
+      "Alterna",
+      "2017-04-30",
+      "",
+      "",
+      "The Creators #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-04-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5824091-06.jpg"
+      }
+    ],
+    [
+      "altrna-i-holmes-2016-3",
+      "I, Holmes",
+      "3",
+      "Alterna",
+      "2017-04-30",
+      "",
+      "",
+      "I, Holmes #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-04-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5790655-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-creators-2016-5",
+      "The Creators",
+      "5",
+      "Alterna",
+      "2017-03-31",
+      "",
+      "",
+      "The Creators #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-03-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5777514-05.jpg"
+      }
+    ],
+    [
+      "altrna-make-mine-indie-2016-4",
+      "Make Mine INDIE",
+      "4",
+      "Alterna",
+      "2017-03-31",
+      "",
+      "",
+      "Make Mine INDIE #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-03-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5915027-04.jpg"
+      }
+    ],
+    [
+      "altrna-the-creators-2016-4",
+      "The Creators",
+      "4",
+      "Alterna",
+      "2017-02-28",
+      "",
+      "",
+      "The Creators #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-02-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5714129-04.jpg"
+      }
+    ],
+    [
+      "altrna-the-motorcycle-samurai-the-all-star-hanu-2017-1",
+      "The Motorcycle Samurai: The All-Star Hanukkah Special",
+      "1",
+      "Alterna",
+      "2017-01-31",
+      "",
+      "",
+      "The Motorcycle Samurai: The All-Star Hanukkah Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-01-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5631894-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-creators-2016-3",
+      "The Creators",
+      "3",
+      "Alterna",
+      "2017-01-31",
+      "",
+      "",
+      "The Creators #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-01-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5673759-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-creators-2016-2",
+      "The Creators",
+      "2",
+      "Alterna",
+      "2016-12-31",
+      "",
+      "",
+      "The Creators #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-12-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5566064-02.jpg"
+      }
+    ],
+    [
+      "altrna-make-mine-indie-2016-3",
+      "Make Mine INDIE",
+      "3",
+      "Alterna",
+      "2016-12-31",
+      "",
+      "",
+      "Make Mine INDIE #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-12-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5602005-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-creators-2016-1",
+      "The Creators",
+      "1",
+      "Alterna",
+      "2016-11-30",
+      "",
+      "",
+      "The Creators #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5519583-01.jpg"
+      }
+    ],
+    [
+      "altrna-go-home-2016-1",
+      "Go Home",
+      "1",
+      "Alterna",
+      "2016-11-30",
+      "",
+      "",
+      "Go Home #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5547414-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-dark-2016-2",
+      "The Dark",
+      "2",
+      "Alterna",
+      "2016-10-31",
+      "",
+      "",
+      "The Dark #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5511207-02.jpg"
+      }
+    ],
+    [
+      "altrna-terror-2016-1",
+      "TERROR!",
+      "1",
+      "Alterna",
+      "2016-10-31",
+      "",
+      "",
+      "TERROR! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5511232-01.jpg"
+      }
+    ],
+    [
+      "altrna-i-holmes-2016-2",
+      "I, Holmes",
+      "2",
+      "Alterna",
+      "2016-10-31",
+      "",
+      "",
+      "I, Holmes #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5503940-02.jpg"
+      }
+    ],
+    [
+      "altrna-charge-2016-5",
+      "CHARGE",
+      "5",
+      "Alterna",
+      "2016-10-31",
+      "",
+      "",
+      "CHARGE #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5493374-05.jpg"
+      }
+    ],
+    [
+      "altrna-the-re-creation-project-2016-1",
+      "The Re-Creation Project",
+      "1",
+      "Alterna",
+      "2016-09-30",
+      "",
+      "",
+      "The Re-Creation Project #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5478912-01.jpg"
+      }
+    ],
+    [
+      "altrna-raygun-2016-4",
+      "Raygun",
+      "4",
+      "Alterna",
+      "2016-09-30",
+      "",
+      "",
+      "Raygun #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5448268-04.jpg"
+      }
+    ],
+    [
+      "altrna-make-mine-indie-2016-2",
+      "Make Mine INDIE",
+      "2",
+      "Alterna",
+      "2016-09-30",
+      "",
+      "",
+      "Make Mine INDIE #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5448264-02.jpg"
+      }
+    ],
+    [
+      "altrna-charge-2016-4",
+      "CHARGE",
+      "4",
+      "Alterna",
+      "2016-09-30",
+      "",
+      "",
+      "CHARGE #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5435817-04.jpg"
+      }
+    ],
+    [
+      "altrna-trespasser-epilogue-2016-1",
+      "Trespasser: Epilogue",
+      "1",
+      "Alterna",
+      "2016-08-31",
+      "",
+      "",
+      "Trespasser: Epilogue #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5373383-01.jpg"
+      }
+    ],
+    [
+      "altrna-i-holmes-2016-1",
+      "I, Holmes",
+      "1",
+      "Alterna",
+      "2016-08-31",
+      "",
+      "",
+      "I, Holmes #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5408285-01.jpg"
+      }
+    ],
+    [
+      "altrna-corktown-2016-2",
+      "Corktown",
+      "2",
+      "Alterna",
+      "2016-08-31",
+      "",
+      "",
+      "Corktown #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5408970-02.jpg"
+      }
+    ],
+    [
+      "altrna-charge-2016-3",
+      "CHARGE",
+      "3",
+      "Alterna",
+      "2016-08-31",
+      "",
+      "",
+      "CHARGE #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5406534-03.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-the-last-west-2016-1",
+      "Alterna AnniverSERIES: The Last West",
+      "1",
+      "Alterna",
+      "2016-08-31",
+      "",
+      "",
+      "Alterna AnniverSERIES: The Last West #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5360512-01.jpg"
+      }
+    ],
+    [
+      "altrna-raygun-2016-3",
+      "Raygun",
+      "3",
+      "Alterna",
+      "2016-07-31",
+      "",
+      "",
+      "Raygun #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5332797-03.jpg"
+      }
+    ],
+    [
+      "altrna-freelance-blues-2016-6",
+      "Freelance Blues",
+      "6",
+      "Alterna",
+      "2016-07-31",
+      "",
+      "",
+      "Freelance Blues #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5345816-06.jpg"
+      }
+    ],
+    [
+      "altrna-charge-2016-2",
+      "CHARGE",
+      "2",
+      "Alterna",
+      "2016-07-31",
+      "",
+      "",
+      "CHARGE #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5320683-02.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-lilith-dark-2016-1",
+      "Alterna AnniverSERIES: Lilith Dark",
+      "1",
+      "Alterna",
+      "2016-07-31",
+      "",
+      "",
+      "Alterna AnniverSERIES: Lilith Dark #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5307538-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-dark-2016-1",
+      "The Dark",
+      "1",
+      "Alterna",
+      "2016-06-30",
+      "",
+      "",
+      "The Dark #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5286385-01.jpg"
+      }
+    ],
+    [
+      "altrna-make-mine-indie-2016-1",
+      "Make Mine INDIE",
+      "1",
+      "Alterna",
+      "2016-06-30",
+      "",
+      "",
+      "Make Mine INDIE #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5278497-01.jpg"
+      }
+    ],
+    [
+      "altrna-freelance-blues-2016-5",
+      "Freelance Blues",
+      "5",
+      "Alterna",
+      "2016-06-30",
+      "",
+      "",
+      "Freelance Blues #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5302125-05.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-character-guide-2016-1",
+      "Alterna AnniverSERIES: Character Guide",
+      "1",
+      "Alterna",
+      "2016-06-30",
+      "",
+      "",
+      "Alterna AnniverSERIES: Character Guide #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5261717-01.jpg"
+      }
+    ],
+    [
+      "altrna-charge-2016-1",
+      "CHARGE",
+      "1",
+      "Alterna",
+      "2016-06-01",
+      "",
+      "",
+      "CHARGE #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11112/111121457/5248791-charge%20%231%20%282016%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "altrna-raygun-2016-2",
+      "Raygun",
+      "2",
+      "Alterna",
+      "2016-05-31",
+      "",
+      "",
+      "Raygun #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5200256-02.jpg"
+      }
+    ],
+    [
+      "altrna-freelance-blues-2016-4",
+      "Freelance Blues",
+      "4",
+      "Alterna",
+      "2016-05-31",
+      "",
+      "",
+      "Freelance Blues #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5226468-04.jpg"
+      }
+    ],
+    [
+      "altrna-corktown-2016-1",
+      "Corktown",
+      "1",
+      "Alterna",
+      "2016-05-31",
+      "",
+      "",
+      "Corktown #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5215455-01.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-fubar-2016-1",
+      "Alterna AnniverSERIES: FUBAR",
+      "1",
+      "Alterna",
+      "2016-05-31",
+      "",
+      "",
+      "Alterna AnniverSERIES: FUBAR #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5193921-01.jpg"
+      }
+    ],
+    [
+      "altrna-freelance-blues-2016-3",
+      "Freelance Blues",
+      "3",
+      "Alterna",
+      "2016-04-30",
+      "",
+      "",
+      "Freelance Blues #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-04-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5174110-03.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-the-big-bad-book-2016-1",
+      "Alterna Anniverseries: The Big Bad Book",
+      "1",
+      "Alterna",
+      "2016-04-30",
+      "",
+      "",
+      "Alterna Anniverseries: The Big Bad Book #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-04-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5137189-01.jpg"
+      }
+    ],
+    [
+      "altrna-raygun-2016-1",
+      "Raygun",
+      "1",
+      "Alterna",
+      "2016-03-31",
+      "",
+      "",
+      "Raygun #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5092445-01.jpg"
+      }
+    ],
+    [
+      "altrna-freelance-blues-2016-2",
+      "Freelance Blues",
+      "2",
+      "Alterna",
+      "2016-03-31",
+      "",
+      "",
+      "Freelance Blues #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5141231-02.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-adam-wreck-2016-1",
+      "Alterna AnniverSERIES: Adam Wreck",
+      "1",
+      "Alterna",
+      "2016-03-31",
+      "",
+      "",
+      "Alterna AnniverSERIES: Adam Wreck #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5078601-01.jpg"
+      }
+    ],
+    [
+      "altrna-freelance-blues-2016-1",
+      "Freelance Blues",
+      "1",
+      "Alterna",
+      "2016-02-29",
+      "",
+      "",
+      "Freelance Blues #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-02-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5056045-01.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-diary-of-the-black-2016-1",
+      "Alterna Anniverseries: Diary of the Black Widow",
+      "1",
+      "Alterna",
+      "2016-02-29",
+      "",
+      "",
+      "Alterna Anniverseries: Diary of the Black Widow #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-02-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5033319-01.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-american-terror-2016-1",
+      "Alterna Anniverseries: American Terror",
+      "1",
+      "Alterna",
+      "2016-01-31",
+      "",
+      "",
+      "Alterna Anniverseries: American Terror #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-01-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5028061-01.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-the-deadbeat-2015-1",
+      "Alterna AnniverSERIES: The Deadbeat",
+      "1",
+      "Alterna",
+      "2015-12-31",
+      "",
+      "",
+      "Alterna AnniverSERIES: The Deadbeat #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-12-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4980469-01.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-novo-2015-1",
+      "Alterna Anniverseries: Novo",
+      "1",
+      "Alterna",
+      "2015-11-30",
+      "",
+      "",
+      "Alterna Anniverseries: Novo #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-11-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4909287-01.jpg"
+      }
+    ],
+    [
+      "altrna-spring-heeled-jack-2014-4",
+      "Spring-Heeled Jack",
+      "4",
+      "Alterna",
+      "2015-10-31",
+      "",
+      "",
+      "Spring-Heeled Jack #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-10-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4878204-04.jpg"
+      }
+    ],
+    [
+      "altrna-bleen-2014-4",
+      "Bleen",
+      "4",
+      "Alterna",
+      "2015-10-31",
+      "",
+      "",
+      "Bleen #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-10-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4867717-04.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-anniverseries-the-chair-2015-1",
+      "Alterna Anniverseries: The Chair",
+      "1",
+      "Alterna",
+      "2015-10-31",
+      "",
+      "",
+      "Alterna Anniverseries: The Chair #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-10-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4845216-01.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-8",
+      "Complex",
+      "8",
+      "Alterna",
+      "2015-08-31",
+      "",
+      "",
+      "Complex #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-08-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4727983-08.jpg"
+      }
+    ],
+    [
+      "altrna-satanic-hell-2014-5",
+      "Satanic Hell",
+      "5",
+      "Alterna",
+      "2015-07-31",
+      "",
+      "",
+      "Satanic Hell #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-07-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4706302-05.jpg"
+      }
+    ],
+    [
+      "altrna-j-rund-2015-1",
+      "J\u00f8rund",
+      "1",
+      "Alterna",
+      "2015-07-31",
+      "",
+      "",
+      "J\u00f8rund #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-07-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4721781-01.jpg"
+      }
+    ],
+    [
+      "altrna-dead-future-king-2013-4",
+      "Dead Future King",
+      "4",
+      "Alterna",
+      "2015-07-31",
+      "",
+      "",
+      "Dead Future King #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-07-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4659798-04.jpg"
+      }
+    ],
+    [
+      "altrna-clusterf-k-2014-6",
+      "CLUSTERF@#K!",
+      "6",
+      "Alterna",
+      "2015-06-30",
+      "",
+      "",
+      "CLUSTERF@#K! #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-06-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4635311-06.jpg"
+      }
+    ],
+    [
+      "altrna-the-black-hand-2012-4",
+      "The Black Hand",
+      "4",
+      "Alterna",
+      "2015-05-31",
+      "",
+      "",
+      "The Black Hand #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-05-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4580772-04.jpg"
+      }
+    ],
+    [
+      "altrna-snarl-2015-1",
+      "Snarl (2015)",
+      "1",
+      "Alterna",
+      "2015-05-31",
+      "",
+      "",
+      "Snarl (2015) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-05-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4563178-01.jpg"
+      }
+    ],
+    [
+      "altrna-satanic-hell-2014-4",
+      "Satanic Hell",
+      "4",
+      "Alterna",
+      "2015-05-31",
+      "",
+      "",
+      "Satanic Hell #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-05-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4550286-04.jpg"
+      }
+    ],
+    [
+      "altrna-cannons-in-the-clouds-2014-5",
+      "Cannons In the Clouds",
+      "5",
+      "Alterna",
+      "2015-04-30",
+      "",
+      "",
+      "Cannons In the Clouds #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4508422-05.jpg"
+      }
+    ],
+    [
+      "altrna-clusterf-k-2014-5",
+      "CLUSTERF@#K!",
+      "5",
+      "Alterna",
+      "2015-04-30",
+      "",
+      "",
+      "CLUSTERF@#K! #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4500693-05.jpg"
+      }
+    ],
+    [
+      "altrna-all-my-ghosts-2013-4",
+      "All My Ghosts",
+      "4",
+      "Alterna",
+      "2015-04-30",
+      "",
+      "",
+      "All My Ghosts #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-04-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4483761-04.jpg"
+      }
+    ],
+    [
+      "altrna-spring-heeled-jack-2014-3",
+      "Spring-Heeled Jack",
+      "3",
+      "Alterna",
+      "2015-03-31",
+      "",
+      "",
+      "Spring-Heeled Jack #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4443489-03.jpg"
+      }
+    ],
+    [
+      "altrna-satanic-hell-2014-3",
+      "Satanic Hell",
+      "3",
+      "Alterna",
+      "2015-03-31",
+      "",
+      "",
+      "Satanic Hell #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-03-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4432789-03.jpg"
+      }
+    ],
+    [
+      "altrna-cannons-in-the-clouds-2014-4",
+      "Cannons In the Clouds",
+      "4",
+      "Alterna",
+      "2015-02-28",
+      "",
+      "",
+      "Cannons In the Clouds #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4402600-04.jpg"
+      }
+    ],
+    [
+      "altrna-clusterf-k-2014-4",
+      "CLUSTERF@#K!",
+      "4",
+      "Alterna",
+      "2015-02-28",
+      "",
+      "",
+      "CLUSTERF@#K! #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4385653-04.jpg"
+      }
+    ],
+    [
+      "altrna-bleen-2014-3",
+      "Bleen",
+      "3",
+      "Alterna",
+      "2015-02-28",
+      "",
+      "",
+      "Bleen #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4418554-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-10",
+      "The Last West",
+      "10",
+      "Alterna",
+      "2015-01-31",
+      "",
+      "",
+      "The Last West #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-01-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4341371-10.jpg"
+      }
+    ],
+    [
+      "altrna-spring-heeled-jack-2014-2",
+      "Spring-Heeled Jack",
+      "2",
+      "Alterna",
+      "2015-01-31",
+      "",
+      "",
+      "Spring-Heeled Jack #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-01-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4315100-02.jpg"
+      }
+    ],
+    [
+      "altrna-satanic-hell-2014-2",
+      "Satanic Hell",
+      "2",
+      "Alterna",
+      "2015-01-31",
+      "",
+      "",
+      "Satanic Hell #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-01-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4328466-02.jpg"
+      }
+    ],
+    [
+      "altrna-billy-the-pyro-2014-4",
+      "Billy the Pyro",
+      "4",
+      "Alterna",
+      "2015-01-28",
+      "",
+      "",
+      "Billy the Pyro #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-01-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4359295-04.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-9",
+      "The Last West",
+      "9",
+      "Alterna",
+      "2014-12-31",
+      "",
+      "",
+      "The Last West #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4282945-09.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-7",
+      "Complex",
+      "7",
+      "Alterna",
+      "2014-12-31",
+      "",
+      "",
+      "Complex #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4291646-07.jpg"
+      }
+    ],
+    [
+      "altrna-cannons-in-the-clouds-2014-3",
+      "Cannons In the Clouds",
+      "3",
+      "Alterna",
+      "2014-12-31",
+      "",
+      "",
+      "Cannons In the Clouds #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4257364-03.jpg"
+      }
+    ],
+    [
+      "altrna-clusterf-k-2014-3",
+      "CLUSTERF@#K!",
+      "3",
+      "Alterna",
+      "2014-12-31",
+      "",
+      "",
+      "CLUSTERF@#K! #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4270010-03.jpg"
+      }
+    ],
+    [
+      "altrna-all-my-ghosts-2013-3",
+      "All My Ghosts",
+      "3",
+      "Alterna",
+      "2014-12-31",
+      "",
+      "",
+      "All My Ghosts #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4300923-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-8",
+      "The Last West",
+      "8",
+      "Alterna",
+      "2014-11-30",
+      "",
+      "",
+      "The Last West #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4202396-08.jpg"
+      }
+    ],
+    [
+      "altrna-satanic-hell-2014-1",
+      "Satanic Hell",
+      "1",
+      "Alterna",
+      "2014-11-30",
+      "",
+      "",
+      "Satanic Hell #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4226688-01.jpg"
+      }
+    ],
+    [
+      "altrna-spring-heeled-jack-2014-1",
+      "Spring-Heeled Jack",
+      "1",
+      "Alterna",
+      "2014-11-12",
+      "",
+      "",
+      "Spring-Heeled Jack #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4218341-01.jpg"
+      }
+    ],
+    [
+      "altrna-cannons-in-the-clouds-2014-2",
+      "Cannons In the Clouds",
+      "2",
+      "Alterna",
+      "2014-10-31",
+      "",
+      "",
+      "Cannons In the Clouds #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4131580-02.jpg"
+      }
+    ],
+    [
+      "altrna-clusterf-k-2014-2",
+      "CLUSTERF@#K!",
+      "2",
+      "Alterna",
+      "2014-10-31",
+      "",
+      "",
+      "CLUSTERF@#K! #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4145991-02.jpg"
+      }
+    ],
+    [
+      "altrna-bleen-2014-2",
+      "Bleen",
+      "2",
+      "Alterna",
+      "2014-10-31",
+      "",
+      "",
+      "Bleen #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4157039-02.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-7",
+      "The Last West",
+      "7",
+      "Alterna",
+      "2014-09-30",
+      "",
+      "",
+      "The Last West #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-09-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4116564-07.jpg"
+      }
+    ],
+    [
+      "altrna-billy-the-pyro-2014-3",
+      "Billy the Pyro",
+      "3",
+      "Alterna",
+      "2014-09-30",
+      "",
+      "",
+      "Billy the Pyro #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-09-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4073528-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-6",
+      "The Last West",
+      "6",
+      "Alterna",
+      "2014-08-31",
+      "",
+      "",
+      "The Last West #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-08-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4041079-06.jpg"
+      }
+    ],
+    [
+      "altrna-cannons-in-the-clouds-2014-1",
+      "Cannons In the Clouds",
+      "1",
+      "Alterna",
+      "2014-08-31",
+      "",
+      "",
+      "Cannons In the Clouds #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-08-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4026610-01.jpg"
+      }
+    ],
+    [
+      "altrna-clusterf-k-2014-1",
+      "CLUSTERF@#K!",
+      "1",
+      "Alterna",
+      "2014-08-31",
+      "",
+      "",
+      "CLUSTERF@#K! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-08-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4013001-01.jpg"
+      }
+    ],
+    [
+      "altrna-gwendolyn-2014-5",
+      "Gwendolyn",
+      "5",
+      "Alterna",
+      "2014-07-31",
+      "",
+      "",
+      "Gwendolyn #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-07-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3980826-05.jpg"
+      }
+    ],
+    [
+      "altrna-dead-future-king-2013-3",
+      "Dead Future King",
+      "3",
+      "Alterna",
+      "2014-07-31",
+      "",
+      "",
+      "Dead Future King #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-07-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3934670-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-dolridge-sacrament-2013-4",
+      "The Dolridge Sacrament",
+      "4",
+      "Alterna",
+      "2014-06-30",
+      "",
+      "",
+      "The Dolridge Sacrament #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3898577-04.jpg"
+      }
+    ],
+    [
+      "altrna-gwendolyn-2014-4",
+      "Gwendolyn",
+      "4",
+      "Alterna",
+      "2014-06-30",
+      "",
+      "",
+      "Gwendolyn #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3918453-04.jpg"
+      }
+    ],
+    [
+      "altrna-billy-the-pyro-2014-2",
+      "Billy the Pyro",
+      "2",
+      "Alterna",
+      "2014-06-30",
+      "",
+      "",
+      "Billy the Pyro #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3882963-02.jpg"
+      }
+    ],
+    [
+      "altrna-the-secret-adventures-of-houdini-the-gol-2014-1",
+      "The Secret Adventures of Houdini: The Golem of Prague",
+      "1",
+      "Alterna",
+      "2014-05-31",
+      "",
+      "",
+      "The Secret Adventures of Houdini: The Golem of Prague #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3804305-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-machine-stops-2014-3",
+      "The Machine Stops",
+      "3",
+      "Alterna",
+      "2014-05-31",
+      "",
+      "",
+      "The Machine Stops #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3817659-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-5",
+      "The Last West",
+      "5",
+      "Alterna",
+      "2014-05-31",
+      "",
+      "",
+      "The Last West #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3805451-05.jpg"
+      }
+    ],
+    [
+      "altrna-the-boy-who-wanted-war-2014-1",
+      "The Boy Who Wanted War",
+      "1",
+      "Alterna",
+      "2014-05-31",
+      "",
+      "",
+      "The Boy Who Wanted War #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3852576-01.jpg"
+      }
+    ],
+    [
+      "altrna-gwendolyn-2014-3",
+      "Gwendolyn",
+      "3",
+      "Alterna",
+      "2014-05-31",
+      "",
+      "",
+      "Gwendolyn #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3805449-03.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-the-ace-of-spades-2014-1",
+      "Fubar: The Ace of Spades",
+      "1",
+      "Alterna",
+      "2014-05-31",
+      "",
+      "",
+      "Fubar: The Ace of Spades #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3797192-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-machine-stops-2014-2",
+      "The Machine Stops",
+      "2",
+      "Alterna",
+      "2014-04-30",
+      "",
+      "",
+      "The Machine Stops #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3762763-02.jpg"
+      }
+    ],
+    [
+      "altrna-the-dolridge-sacrament-2013-3",
+      "The Dolridge Sacrament",
+      "3",
+      "Alterna",
+      "2014-04-30",
+      "",
+      "",
+      "The Dolridge Sacrament #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3779721-03.jpg"
+      }
+    ],
+    [
+      "altrna-bleen-2014-1",
+      "Bleen",
+      "1",
+      "Alterna",
+      "2014-04-30",
+      "",
+      "",
+      "Bleen #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3794948-01.jpg"
+      }
+    ],
+    [
+      "altrna-billy-the-pyro-2014-1",
+      "Billy the Pyro",
+      "1",
+      "Alterna",
+      "2014-04-30",
+      "",
+      "",
+      "Billy the Pyro #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3762734-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-black-hand-2012-3",
+      "The Black Hand",
+      "3",
+      "Alterna",
+      "2014-04-01",
+      "",
+      "",
+      "The Black Hand #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3750218-03.jpg"
+      }
+    ],
+    [
+      "altrna-gwendolyn-2014-2",
+      "Gwendolyn",
+      "2",
+      "Alterna",
+      "2014-04-01",
+      "",
+      "",
+      "Gwendolyn #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3750219-02.jpg"
+      }
+    ],
+    [
+      "altrna-empire-of-the-wolf-2013-4",
+      "Empire of the Wolf",
+      "4",
+      "Alterna",
+      "2014-03-31",
+      "",
+      "",
+      "Empire of the Wolf #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3694357-04.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-4",
+      "The Last West",
+      "4",
+      "Alterna",
+      "2014-03-01",
+      "",
+      "",
+      "The Last West #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3690677-04.jpg"
+      }
+    ],
+    [
+      "altrna-the-dolridge-sacrament-2013-2",
+      "The Dolridge Sacrament",
+      "2",
+      "Alterna",
+      "2014-03-01",
+      "",
+      "",
+      "The Dolridge Sacrament #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3676981-02.jpg"
+      }
+    ],
+    [
+      "altrna-the-carrier-2013-5",
+      "The Carrier",
+      "5",
+      "Alterna",
+      "2014-03-01",
+      "",
+      "",
+      "The Carrier #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3705226-05.jpg"
+      }
+    ],
+    [
+      "altrna-gwendolyn-2014-1",
+      "Gwendolyn",
+      "1",
+      "Alterna",
+      "2014-03-01",
+      "",
+      "",
+      "Gwendolyn #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3676984-01.jpg"
+      }
+    ],
+    [
+      "altrna-all-my-ghosts-2013-2",
+      "All My Ghosts",
+      "2",
+      "Alterna",
+      "2014-03-01",
+      "",
+      "",
+      "All My Ghosts #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3705222-02.jpg"
+      }
+    ],
+    [
+      "altrna-empire-of-the-wolf-2013-3",
+      "Empire of the Wolf",
+      "3",
+      "Alterna",
+      "2014-02-28",
+      "",
+      "",
+      "Empire of the Wolf #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3650597-03.jpg"
+      }
+    ],
+    [
+      "altrna-wolves-of-summer-2013-6",
+      "Wolves of Summer",
+      "6",
+      "Alterna",
+      "2014-02-01",
+      "",
+      "",
+      "Wolves of Summer #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3667471-06.jpg"
+      }
+    ],
+    [
+      "altrna-the-machine-stops-2014-1",
+      "The Machine Stops",
+      "1",
+      "Alterna",
+      "2014-02-01",
+      "",
+      "",
+      "The Machine Stops #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3667821-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-carrier-2013-4",
+      "The Carrier",
+      "4",
+      "Alterna",
+      "2014-02-01",
+      "",
+      "",
+      "The Carrier #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3650840-04.jpg"
+      }
+    ],
+    [
+      "altrna-myth-2013-3",
+      "Myth",
+      "3",
+      "Alterna",
+      "2014-02-01",
+      "",
+      "",
+      "Myth #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3650846-03.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-guts-and-glory-2014-1",
+      "Fubar: Guts and Glory",
+      "1",
+      "Alterna",
+      "2014-02-01",
+      "",
+      "",
+      "Fubar: Guts and Glory #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3651605-01.jpg"
+      }
+    ],
+    [
+      "altrna-empire-of-the-wolf-2013-2",
+      "Empire of the Wolf",
+      "2",
+      "Alterna",
+      "2014-01-31",
+      "",
+      "",
+      "Empire of the Wolf #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3556636-02.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-3",
+      "The Last West",
+      "3",
+      "Alterna",
+      "2014-01-01",
+      "",
+      "",
+      "The Last West #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3592889-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-carrier-2013-3",
+      "The Carrier",
+      "3",
+      "Alterna",
+      "2014-01-01",
+      "",
+      "",
+      "The Carrier #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3573078-03.jpg"
+      }
+    ],
+    [
+      "altrna-dead-future-king-2013-2",
+      "Dead Future King",
+      "2",
+      "Alterna",
+      "2014-01-01",
+      "",
+      "",
+      "Dead Future King #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3604337-02.jpg"
+      }
+    ],
+    [
+      "altrna-empire-of-the-wolf-2013-1",
+      "Empire of the Wolf",
+      "1",
+      "Alterna",
+      "2013-12-31",
+      "",
+      "",
+      "Empire of the Wolf #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3485481-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-nosferati-2013-1",
+      "The Nosferati",
+      "1",
+      "Alterna",
+      "2013-12-01",
+      "",
+      "",
+      "The Nosferati #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3497687-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-dolridge-sacrament-2013-1",
+      "The Dolridge Sacrament",
+      "1",
+      "Alterna",
+      "2013-12-01",
+      "",
+      "",
+      "The Dolridge Sacrament #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3566142-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-carrier-2013-2",
+      "The Carrier",
+      "2",
+      "Alterna",
+      "2013-12-01",
+      "",
+      "",
+      "The Carrier #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3508061-02.jpg"
+      }
+    ],
+    [
+      "altrna-wolves-of-summer-2013-5",
+      "Wolves of Summer",
+      "5",
+      "Alterna",
+      "2013-11-01",
+      "",
+      "",
+      "Wolves of Summer #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3469988-05.jpg"
+      }
+    ],
+    [
+      "altrna-the-last-west-2013-1",
+      "The Last West",
+      "1",
+      "Alterna",
+      "2013-11-01",
+      "",
+      "",
+      "The Last West #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3427802-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-carrier-2013-1",
+      "The Carrier",
+      "1",
+      "Alterna",
+      "2013-11-01",
+      "",
+      "",
+      "The Carrier #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3453968-01.jpg"
+      }
+    ],
+    [
+      "altrna-huck-finn-s-adventures-in-underland-2013-4",
+      "Huck Finn's Adventures in Underland",
+      "4",
+      "Alterna",
+      "2013-11-01",
+      "",
+      "",
+      "Huck Finn's Adventures in Underland #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3439192-04.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-6",
+      "Complex",
+      "6",
+      "Alterna",
+      "2013-11-01",
+      "",
+      "",
+      "Complex #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3427343-06.jpg"
+      }
+    ],
+    [
+      "altrna-red-run-2013-1",
+      "Red Run",
+      "1",
+      "Alterna",
+      "2013-10-01",
+      "",
+      "",
+      "Red Run #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3398166-01.jpg"
+      }
+    ],
+    [
+      "altrna-noctua-2013-2",
+      "Noctua",
+      "2",
+      "Alterna",
+      "2013-10-01",
+      "",
+      "",
+      "Noctua #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3349013-02.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-by-the-sword-2013-2",
+      "FUBAR: By the Sword",
+      "2",
+      "Alterna",
+      "2013-10-01",
+      "",
+      "",
+      "FUBAR: By the Sword #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3888950-02.jpg"
+      }
+    ],
+    [
+      "altrna-deadless-2013-0",
+      "Deadless",
+      "0",
+      "Alterna",
+      "2013-10-01",
+      "",
+      "",
+      "Deadless #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3365591-00.jpg"
+      }
+    ],
+    [
+      "altrna-dead-future-king-2013-1",
+      "Dead Future King",
+      "1",
+      "Alterna",
+      "2013-10-01",
+      "",
+      "",
+      "Dead Future King #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3380800-01.jpg"
+      }
+    ],
+    [
+      "altrna-all-my-ghosts-2013-1",
+      "All My Ghosts",
+      "1",
+      "Alterna",
+      "2013-10-01",
+      "",
+      "",
+      "All My Ghosts #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3365580-01.jpg"
+      }
+    ],
+    [
+      "altrna-wolves-of-summer-2013-4",
+      "Wolves of Summer",
+      "4",
+      "Alterna",
+      "2013-09-01",
+      "",
+      "",
+      "Wolves of Summer #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3334566-04.jpg"
+      }
+    ],
+    [
+      "altrna-huck-finn-s-adventures-in-underland-2013-3",
+      "Huck Finn's Adventures in Underland",
+      "3",
+      "Alterna",
+      "2013-09-01",
+      "",
+      "",
+      "Huck Finn's Adventures in Underland #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3290233-03.jpg"
+      }
+    ],
+    [
+      "altrna-sock-it-to-me-2013-1",
+      "Sock It To Me",
+      "1",
+      "Alterna",
+      "2013-08-31",
+      "",
+      "",
+      "Sock It To Me #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3226468-01.jpg"
+      }
+    ],
+    [
+      "altrna-hoodlum-2013-4",
+      "Hoodlum",
+      "4",
+      "Alterna",
+      "2013-08-01",
+      "",
+      "",
+      "Hoodlum #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3241056-04.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-by-the-sword-2013-1",
+      "FUBAR: By the Sword",
+      "1",
+      "Alterna",
+      "2013-08-01",
+      "",
+      "",
+      "FUBAR: By the Sword #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3740174-01.jpg"
+      }
+    ],
+    [
+      "altrna-golem-2013-4",
+      "Golem",
+      "4",
+      "Alterna",
+      "2013-07-31",
+      "",
+      "",
+      "Golem #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3211376-04.jpg"
+      }
+    ],
+    [
+      "altrna-wolves-of-summer-2013-3",
+      "Wolves of Summer",
+      "3",
+      "Alterna",
+      "2013-07-24",
+      "",
+      "",
+      "Wolves of Summer #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3196891-03.jpg"
+      }
+    ],
+    [
+      "altrna-metaphase-2013-0",
+      "Metaphase",
+      "0",
+      "Alterna",
+      "2013-07-10",
+      "",
+      "",
+      "Metaphase #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3164938-00.jpg"
+      }
+    ],
+    [
+      "altrna-huck-finn-s-adventures-in-underland-2013-2",
+      "Huck Finn's Adventures in Underland",
+      "2",
+      "Alterna",
+      "2013-07-01",
+      "",
+      "",
+      "Huck Finn's Adventures in Underland #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3149806-02.jpg"
+      }
+    ],
+    [
+      "altrna-golem-2013-3",
+      "Golem",
+      "3",
+      "Alterna",
+      "2013-06-26",
+      "",
+      "",
+      "Golem #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-06-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3134448-03.jpg"
+      }
+    ],
+    [
+      "altrna-wilson-puck-2013-1",
+      "Wilson Puck",
+      "1",
+      "Alterna",
+      "2013-06-19",
+      "",
+      "",
+      "Wilson Puck #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-06-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3118387-01.jpg"
+      }
+    ],
+    [
+      "altrna-hoodlum-2013-3",
+      "Hoodlum",
+      "3",
+      "Alterna",
+      "2013-06-12",
+      "",
+      "",
+      "Hoodlum #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-06-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3104669-03.jpg"
+      }
+    ],
+    [
+      "altrna-golem-2013-2",
+      "Golem",
+      "2",
+      "Alterna",
+      "2013-05-29",
+      "",
+      "",
+      "Golem #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3074896-02.jpg"
+      }
+    ],
+    [
+      "altrna-wolves-of-summer-2013-2",
+      "Wolves of Summer",
+      "2",
+      "Alterna",
+      "2013-05-15",
+      "",
+      "",
+      "Wolves of Summer #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3045421-02.jpg"
+      }
+    ],
+    [
+      "altrna-noctua-2013-1",
+      "Noctua",
+      "1",
+      "Alterna",
+      "2013-05-08",
+      "",
+      "",
+      "Noctua #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3032907-01.jpg"
+      }
+    ],
+    [
+      "altrna-myth-2013-2",
+      "Myth",
+      "2",
+      "Alterna",
+      "2013-05-01",
+      "",
+      "",
+      "Myth #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3061538-02.jpg"
+      }
+    ],
+    [
+      "altrna-huck-finn-s-adventures-in-underland-2013-1",
+      "Huck Finn's Adventures in Underland",
+      "1",
+      "Alterna",
+      "2013-05-01",
+      "",
+      "",
+      "Huck Finn's Adventures in Underland #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3018720-01.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-free-comic-book-day-mmxiii-2013-1",
+      "FUBAR Free Comic Book Day MMXIII",
+      "1",
+      "Alterna",
+      "2013-05-01",
+      "",
+      "",
+      "FUBAR Free Comic Book Day MMXIII #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3045931-01.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-2010-3",
+      "FUBAR",
+      "3",
+      "Alterna",
+      "2013-05-01",
+      "",
+      "",
+      "FUBAR #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3630850-03.jpg"
+      }
+    ],
+    [
+      "altrna-the-end-is-totally-nigh-2012-3",
+      "The End Is Totally Nigh",
+      "3",
+      "Alterna",
+      "2013-04-30",
+      "",
+      "",
+      "The End Is Totally Nigh #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-04-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4133644-03.jpg"
+      }
+    ],
+    [
+      "altrna-golem-2013-1",
+      "Golem",
+      "1",
+      "Alterna",
+      "2013-04-24",
+      "",
+      "",
+      "Golem #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-04-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3003841-01.jpg"
+      }
+    ],
+    [
+      "altrna-hoodlum-2013-2",
+      "Hoodlum",
+      "2",
+      "Alterna",
+      "2013-04-23",
+      "",
+      "",
+      "Hoodlum #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-04-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2988989-02.jpg"
+      }
+    ],
+    [
+      "altrna-wolves-of-summer-2013-1",
+      "Wolves of Summer",
+      "1",
+      "Alterna",
+      "2013-03-15",
+      "",
+      "",
+      "Wolves of Summer #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2941002-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-black-hand-2012-2",
+      "The Black Hand",
+      "2",
+      "Alterna",
+      "2013-03-01",
+      "",
+      "",
+      "The Black Hand #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2951914-02.jpg"
+      }
+    ],
+    [
+      "altrna-myth-2013-1",
+      "Myth",
+      "1",
+      "Alterna",
+      "2013-03-01",
+      "",
+      "",
+      "Myth #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2926382-01.jpg"
+      }
+    ],
+    [
+      "altrna-hoodlum-2013-1",
+      "Hoodlum",
+      "1",
+      "Alterna",
+      "2013-02-01",
+      "",
+      "",
+      "Hoodlum #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-02-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2898275-01.jpg"
+      }
+    ],
+    [
+      "altrna-tooth-and-nail-2013-1",
+      "Tooth and Nail",
+      "1",
+      "Alterna",
+      "2013-01-01",
+      "",
+      "",
+      "Tooth and Nail #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829258-01.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-winter-special-2013-1",
+      "FUBAR Winter Special",
+      "1",
+      "Alterna",
+      "2013-01-01",
+      "",
+      "",
+      "FUBAR Winter Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2839833-01.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-5",
+      "Complex",
+      "5",
+      "Alterna",
+      "2013-01-01",
+      "",
+      "",
+      "Complex #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2815219-05.jpg"
+      }
+    ],
+    [
+      "altrna-the-black-hand-2012-1",
+      "The Black Hand",
+      "1",
+      "Alterna",
+      "2012-12-01",
+      "",
+      "",
+      "The Black Hand #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-12-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2763190-01.jpg"
+      }
+    ],
+    [
+      "altrna-the-end-is-totally-nigh-2012-2",
+      "The End Is Totally Nigh",
+      "2",
+      "Alterna",
+      "2012-11-01",
+      "",
+      "",
+      "The End Is Totally Nigh #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2773236-02.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-4",
+      "Complex",
+      "4",
+      "Alterna",
+      "2012-11-01",
+      "",
+      "",
+      "Complex #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2815281-04.jpg"
+      }
+    ],
+    [
+      "altrna-the-end-is-totally-nigh-2012-1",
+      "The End Is Totally Nigh",
+      "1",
+      "Alterna",
+      "2012-09-30",
+      "",
+      "",
+      "The End Is Totally Nigh #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-09-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4108714-01.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-3",
+      "Complex",
+      "3",
+      "Alterna",
+      "2012-09-01",
+      "",
+      "",
+      "Complex #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-09-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2815280-03.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-summer-special-2012-1",
+      "Fubar Summer Special",
+      "1",
+      "Alterna",
+      "2012-08-01",
+      "",
+      "",
+      "Fubar Summer Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2556989-01.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-2",
+      "Complex",
+      "2",
+      "Alterna",
+      "2012-08-01",
+      "",
+      "",
+      "Complex #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-08-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2815279-02.jpg"
+      }
+    ],
+    [
+      "altrna-complex-2012-1",
+      "Complex",
+      "1",
+      "Alterna",
+      "2012-07-01",
+      "",
+      "",
+      "Complex #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-07-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/13/135331/2660079-complex__1.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-2010-2",
+      "FUBAR",
+      "2",
+      "Alterna",
+      "2011-12-31",
+      "",
+      "",
+      "FUBAR #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-12-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3413388-02.jpg"
+      }
+    ],
+    [
+      "altrna-fubar-2010-1",
+      "FUBAR",
+      "1",
+      "Alterna",
+      "2010-12-01",
+      "",
+      "",
+      "FUBAR #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3438772-01.jpg"
+      }
+    ],
+    [
+      "altrna-adam-wreck-and-the-kalosian-space-pirate-2009-1",
+      "Adam Wreck and the Kalosian Space Pirates",
+      "1",
+      "Alterna",
+      "2009-08-25",
+      "",
+      "",
+      "Adam Wreck and the Kalosian Space Pirates #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2399570-screenshot_12.jpg"
+      }
+    ],
+    [
+      "altrna-american-terror-2008-2",
+      "American Terror",
+      "2",
+      "Alterna",
+      "2009-03-15",
+      "",
+      "",
+      "American Terror #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2399139-screenshot_07.jpg"
+      }
+    ],
+    [
+      "altrna-sherlock-holmes-the-painful-predicament--2009-1",
+      "Sherlock Holmes: The Painful Predicament of Alice Faulkner",
+      "1",
+      "Alterna",
+      "2009-01-01",
+      "",
+      "",
+      "Sherlock Holmes: The Painful Predicament of Alice Faulkner #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2399422-screenshot_09.jpg"
+      }
+    ],
+    [
+      "altrna-risers-2008-1",
+      "Risers",
+      "1",
+      "Alterna",
+      "2008-12-01",
+      "",
+      "",
+      "Risers #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2397529-2397525-16537361_1.jpg"
+      }
+    ],
+    [
+      "altrna-scootles-2008-1",
+      "Scootles",
+      "1",
+      "Alterna",
+      "2008-11-01",
+      "",
+      "",
+      "Scootles #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2399428-2399427-16469681_1.jpg"
+      }
+    ],
+    [
+      "altrna-american-terror-2008-1",
+      "American Terror",
+      "1",
+      "Alterna",
+      "2008-06-01",
+      "",
+      "",
+      "American Terror #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2399123-screenshot_06.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-tales-anthology-2007-4",
+      "Alterna Tales Anthology",
+      "4",
+      "Alterna",
+      "2008-01-01",
+      "",
+      "",
+      "Alterna Tales Anthology #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/14/149950/2939978-alterna_tales__4__2008____page_1.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-tales-anthology-2007-1",
+      "Alterna Tales Anthology",
+      "1",
+      "Alterna",
+      "2007-07-01",
+      "",
+      "",
+      "Alterna Tales Anthology #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/2818603-alterna_tales_anthology_001__2007__pagecover.jpg"
+      }
+    ],
+    [
+      "altrna-ruin-2007-1",
+      "Ruin",
+      "1",
+      "Alterna",
+      "2007-06-01",
+      "",
+      "",
+      "Ruin #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/980534-ruin_1.jpg"
+      }
+    ],
+    [
+      "altrna-ruin-2007-2",
+      "Ruin",
+      "2",
+      "Alterna",
+      "2007-01-01",
+      "",
+      "",
+      "Ruin #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/52086/995311-ruin02.jpg"
+      }
+    ],
+    [
+      "altrna-ruin-2007-3",
+      "Ruin",
+      "3",
+      "Alterna",
+      "2007-01-01",
+      "",
+      "",
+      "Ruin #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/52086/995328-ruin3.jpg"
+      }
+    ],
+    [
+      "altrna-alterna-tales-anthology-2007-2",
+      "Alterna Tales Anthology",
+      "2",
+      "Alterna",
+      "2007-01-01",
+      "",
+      "",
+      "Alterna Tales Anthology #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/2818604-alterna_tales_anthology_002__2007__pagecover.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
