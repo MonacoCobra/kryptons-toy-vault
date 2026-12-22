@@ -1,0 +1,3058 @@
+{
+  "id": "batch-164-cv-indie-actionlab",
+  "title": "Action Lab US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-22",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comic Vine publisher 3183 (Action Lab). Skipped collected volumes (TPB/GN/HC/Volume/Book titles), title-variant dups (Hero Cats = Hero Cats of Stellar City, Ghoul Scouts = Night of the Unliving Undead, Aero-Girl = Adventures of Aero-Girl, Zoe Dare Versus = Zoe Dare vs., Vamplets, Seafoam, Ruin of Thieves = Brigands, Actionverse 2017-18 = Actionverse, Princeless books/parts, Pirate Eye subtitles, one-shot [nn] matches). Held: Double Jumpers 2012 1-4, Misbegotten 1-3, Actionverse Featuring one-shots, Adventure Finders 2019/2020, Fracture 2013-14 vols, Crimson Society 5-6, Bo Plushy Gangsta 5-7, Scum of the Earth 4-6, NorthStars, NEW MEN (2020), Miraculous Season Two 14-23, Princeless Raven Year Two/Three numbering, Pantheon Project duplicate #2.",
+  "source": "comicvine-api",
+  "addedCount": 160,
+  "byPublisher": {
+    "Action Lab Comics": 160
+  },
+  "rows": [
+    [
+      "actlab-vampblade-2021-50",
+      "Vampblade",
+      "50",
+      "Action Lab Comics",
+      "2021-03-01",
+      "",
+      "",
+      "Vampblade #50",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-04-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7939554-50a.jpg"
+      }
+    ],
+    [
+      "actlab-carmine-2020-5",
+      "Carmine",
+      "5",
+      "Action Lab Comics",
+      "2020-12-01",
+      "",
+      "",
+      "Carmine #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7335622-05.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-6",
+      "Villains Seeking Hero",
+      "6",
+      "Action Lab Comics",
+      "2020-11-01",
+      "",
+      "",
+      "Villains Seeking Hero #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7323065-06.jpg"
+      }
+    ],
+    [
+      "actlab-carmine-2020-4",
+      "Carmine",
+      "4",
+      "Action Lab Comics",
+      "2020-11-01",
+      "",
+      "",
+      "Carmine #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7335621-04.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-5",
+      "Villains Seeking Hero",
+      "5",
+      "Action Lab Comics",
+      "2020-10-01",
+      "",
+      "",
+      "Villains Seeking Hero #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312522-05.jpg"
+      }
+    ],
+    [
+      "actlab-the-s-factor-2020-1",
+      "The S Factor",
+      "1",
+      "Action Lab Comics",
+      "2020-09-09",
+      "",
+      "",
+      "The S Factor #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7559989-01.jpg"
+      }
+    ],
+    [
+      "actlab-the-s-factor-2020-2",
+      "The S Factor",
+      "2",
+      "Action Lab Comics",
+      "2020-09-09",
+      "",
+      "",
+      "The S Factor #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7559991-02.jpg"
+      }
+    ],
+    [
+      "actlab-the-s-factor-2020-3",
+      "The S Factor",
+      "3",
+      "Action Lab Comics",
+      "2020-09-09",
+      "",
+      "",
+      "The S Factor #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7559992-03.jpg"
+      }
+    ],
+    [
+      "actlab-the-s-factor-2020-4",
+      "The S Factor",
+      "4",
+      "Action Lab Comics",
+      "2020-09-09",
+      "",
+      "",
+      "The S Factor #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7559993-04.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-4",
+      "Villains Seeking Hero",
+      "4",
+      "Action Lab Comics",
+      "2020-09-01",
+      "",
+      "",
+      "Villains Seeking Hero #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312521-04.jpg"
+      }
+    ],
+    [
+      "actlab-carmine-2020-2",
+      "Carmine",
+      "2",
+      "Action Lab Comics",
+      "2020-09-01",
+      "",
+      "",
+      "Carmine #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7680251-02a.jpg"
+      }
+    ],
+    [
+      "actlab-leap-m-2020-1",
+      "Leap M",
+      "1",
+      "Action Lab Comics",
+      "2020-08-27",
+      "",
+      "",
+      "Leap M #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7539980-01.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-3",
+      "Villains Seeking Hero",
+      "3",
+      "Action Lab Comics",
+      "2020-08-01",
+      "",
+      "",
+      "Villains Seeking Hero #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312520-03.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-1",
+      "Villains Seeking Hero",
+      "1",
+      "Action Lab Comics",
+      "2020-06-01",
+      "",
+      "",
+      "Villains Seeking Hero #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312517-01.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-2",
+      "Villains Seeking Hero",
+      "2",
+      "Action Lab Comics",
+      "2020-06-01",
+      "",
+      "",
+      "Villains Seeking Hero #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312519-02.jpg"
+      }
+    ],
+    [
+      "actlab-sweet-heart-2020-4",
+      "Sweet Heart",
+      "4",
+      "Action Lab Comics",
+      "2020-06-01",
+      "",
+      "",
+      "Sweet Heart #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7335629-04.jpg"
+      }
+    ],
+    [
+      "actlab-cut-man-2020-3",
+      "Cut Man",
+      "3",
+      "Action Lab Comics",
+      "2020-06-01",
+      "",
+      "",
+      "Cut Man #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7517845-03.jpg"
+      }
+    ],
+    [
+      "actlab-the-argus-2020-4",
+      "The Argus (2020)",
+      "4",
+      "Action Lab Comics",
+      "2020-05-01",
+      "",
+      "",
+      "The Argus (2020) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7335613-04.jpg"
+      }
+    ],
+    [
+      "actlab-sweet-heart-2020-3",
+      "Sweet Heart",
+      "3",
+      "Action Lab Comics",
+      "2020-05-01",
+      "",
+      "",
+      "Sweet Heart #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7323062-03.jpg"
+      }
+    ],
+    [
+      "actlab-cut-man-2020-2",
+      "Cut Man",
+      "2",
+      "Action Lab Comics",
+      "2020-05-01",
+      "",
+      "",
+      "Cut Man #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7491194-02.jpg"
+      }
+    ],
+    [
+      "actlab-twin-worlds-2020-4",
+      "Twin Worlds",
+      "4",
+      "Action Lab Comics",
+      "2020-04-22",
+      "",
+      "",
+      "Twin Worlds #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7335630-04.jpg"
+      }
+    ],
+    [
+      "actlab-the-wolf-and-the-crow-2020-1",
+      "The Wolf and the Crow",
+      "1",
+      "Action Lab Comics",
+      "2020-04-22",
+      "",
+      "",
+      "The Wolf and the Crow #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7335634-01.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-7",
+      "Villains Seeking Hero",
+      "7",
+      "Action Lab Comics",
+      "2020-04-14",
+      "",
+      "",
+      "Villains Seeking Hero #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7323066-07.jpg"
+      }
+    ],
+    [
+      "actlab-villains-seeking-hero-2020-8",
+      "Villains Seeking Hero",
+      "8",
+      "Action Lab Comics",
+      "2020-04-14",
+      "",
+      "",
+      "Villains Seeking Hero #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7323068-08.jpg"
+      }
+    ],
+    [
+      "actlab-the-argus-2020-3",
+      "The Argus (2020)",
+      "3",
+      "Action Lab Comics",
+      "2020-04-14",
+      "",
+      "",
+      "The Argus (2020) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7323054-03.jpg"
+      }
+    ],
+    [
+      "actlab-cut-man-2020-1",
+      "Cut Man",
+      "1",
+      "Action Lab Comics",
+      "2020-04-08",
+      "",
+      "",
+      "Cut Man #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312488-01.jpg"
+      }
+    ],
+    [
+      "actlab-burning-rubber-2020-1",
+      "Burning Rubber",
+      "1",
+      "Action Lab Comics",
+      "2020-04-08",
+      "",
+      "",
+      "Burning Rubber #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312485-01.jpg"
+      }
+    ],
+    [
+      "actlab-mr-beaver-2019-5",
+      "Mr. Beaver",
+      "5",
+      "Action Lab Comics",
+      "2020-03-23",
+      "",
+      "",
+      "Mr. Beaver #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7290243-05.jpg"
+      }
+    ],
+    [
+      "actlab-supermom-expecting-trouble-2020-2",
+      "Supermom: Expecting Trouble",
+      "2",
+      "Action Lab Comics",
+      "2020-03-11",
+      "",
+      "",
+      "Supermom: Expecting Trouble #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272911-02.jpg"
+      }
+    ],
+    [
+      "actlab-supermom-expecting-trouble-2020-3",
+      "Supermom: Expecting Trouble",
+      "3",
+      "Action Lab Comics",
+      "2020-03-11",
+      "",
+      "",
+      "Supermom: Expecting Trouble #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272912-03.jpg"
+      }
+    ],
+    [
+      "actlab-supermom-expecting-trouble-2020-4",
+      "Supermom: Expecting Trouble",
+      "4",
+      "Action Lab Comics",
+      "2020-03-11",
+      "",
+      "",
+      "Supermom: Expecting Trouble #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272913-04.jpg"
+      }
+    ],
+    [
+      "actlab-supermom-expecting-trouble-2020-5",
+      "Supermom: Expecting Trouble",
+      "5",
+      "Action Lab Comics",
+      "2020-03-11",
+      "",
+      "",
+      "Supermom: Expecting Trouble #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272914-05.jpg"
+      }
+    ],
+    [
+      "actlab-mr-beaver-2019-3",
+      "Mr. Beaver",
+      "3",
+      "Action Lab Comics",
+      "2020-03-10",
+      "",
+      "",
+      "Mr. Beaver #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272899-03.jpg"
+      }
+    ],
+    [
+      "actlab-mr-beaver-2019-4",
+      "Mr. Beaver",
+      "4",
+      "Action Lab Comics",
+      "2020-03-10",
+      "",
+      "",
+      "Mr. Beaver #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272900-04.jpg"
+      }
+    ],
+    [
+      "actlab-twin-worlds-2020-3",
+      "Twin Worlds",
+      "3",
+      "Action Lab Comics",
+      "2020-03-01",
+      "",
+      "",
+      "Twin Worlds #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7323063-03.jpg"
+      }
+    ],
+    [
+      "actlab-the-argus-2020-2",
+      "The Argus (2020)",
+      "2",
+      "Action Lab Comics",
+      "2020-03-01",
+      "",
+      "",
+      "The Argus (2020) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312484-02.jpg"
+      }
+    ],
+    [
+      "actlab-lucifer-s-knight-2020-2",
+      "Lucifer's Knight",
+      "2",
+      "Action Lab Comics",
+      "2020-03-01",
+      "",
+      "",
+      "Lucifer's Knight #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7335623-02.jpg"
+      }
+    ],
+    [
+      "actlab-twin-worlds-2020-2",
+      "Twin Worlds",
+      "2",
+      "Action Lab Comics",
+      "2020-02-01",
+      "",
+      "",
+      "Twin Worlds #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312515-02.jpg"
+      }
+    ],
+    [
+      "actlab-the-world-s-strongest-2020-1",
+      "The World's Strongest",
+      "1",
+      "Action Lab Comics",
+      "2020-02-01",
+      "",
+      "",
+      "The World's Strongest #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272909-01.jpg"
+      }
+    ],
+    [
+      "actlab-the-argus-2020-1",
+      "The Argus (2020)",
+      "1",
+      "Action Lab Comics",
+      "2020-02-01",
+      "",
+      "",
+      "The Argus (2020) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7266207-01.jpg"
+      }
+    ],
+    [
+      "actlab-lucifer-s-knight-2020-1",
+      "Lucifer's Knight",
+      "1",
+      "Action Lab Comics",
+      "2020-02-01",
+      "",
+      "",
+      "Lucifer's Knight #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7302011-01.jpg"
+      }
+    ],
+    [
+      "actlab-twin-worlds-2020-1",
+      "Twin Worlds",
+      "1",
+      "Action Lab Comics",
+      "2020-01-28",
+      "",
+      "",
+      "Twin Worlds #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7266198-01a.jpg"
+      }
+    ],
+    [
+      "actlab-killswitch-2019-4",
+      "Killswitch",
+      "4",
+      "Action Lab Comics",
+      "2020-01-01",
+      "",
+      "",
+      "Killswitch #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-05-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312491-04.jpg"
+      }
+    ],
+    [
+      "actlab-kiss-kiss-blam-blam-2019-1",
+      "Kiss Kiss Blam Blam",
+      "1",
+      "Action Lab Comics",
+      "2019-12-22",
+      "",
+      "",
+      "Kiss Kiss Blam Blam #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7186394-01.jpg"
+      }
+    ],
+    [
+      "actlab-killswitch-2019-3",
+      "Killswitch",
+      "3",
+      "Action Lab Comics",
+      "2019-12-21",
+      "",
+      "",
+      "Killswitch #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7312565-8946681782-81104.jpg"
+      }
+    ],
+    [
+      "actlab-going-to-the-chapel-2019-4",
+      "Going To the Chapel",
+      "4",
+      "Action Lab Comics",
+      "2019-12-21",
+      "",
+      "",
+      "Going To the Chapel #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7232827-04a.jpg"
+      }
+    ],
+    [
+      "actlab-supermom-expecting-trouble-2020-1",
+      "Supermom: Expecting Trouble",
+      "1",
+      "Action Lab Comics",
+      "2019-12-01",
+      "",
+      "",
+      "Supermom: Expecting Trouble #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7290244-01.jpg"
+      }
+    ],
+    [
+      "actlab-mr-beaver-2019-2",
+      "Mr. Beaver",
+      "2",
+      "Action Lab Comics",
+      "2019-12-01",
+      "",
+      "",
+      "Mr. Beaver #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7272894-02.jpg"
+      }
+    ],
+    [
+      "actlab-mr-beaver-2019-1",
+      "Mr. Beaver",
+      "1",
+      "Action Lab Comics",
+      "2019-11-10",
+      "",
+      "",
+      "Mr. Beaver #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7139027-01.jpg"
+      }
+    ],
+    [
+      "actlab-the-consultant-quid-pro-quo-2019-4",
+      "The Consultant: Quid Pro Quo",
+      "4",
+      "Action Lab Comics",
+      "2019-11-01",
+      "",
+      "",
+      "The Consultant: Quid Pro Quo #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-08-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7038841-04.jpg"
+      }
+    ],
+    [
+      "actlab-shinobi-ninja-princess-illuminations-2019-1",
+      "Shinobi: Ninja Princess: Illuminations",
+      "1",
+      "Action Lab Comics",
+      "2019-11-01",
+      "",
+      "",
+      "Shinobi: Ninja Princess: Illuminations #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7164465-01.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-massacre-2019-3",
+      "Midnight Massacre",
+      "3",
+      "Action Lab Comics",
+      "2019-10-28",
+      "",
+      "",
+      "Midnight Massacre #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7122975-03.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-massacre-2019-4",
+      "Midnight Massacre",
+      "4",
+      "Action Lab Comics",
+      "2019-10-28",
+      "",
+      "",
+      "Midnight Massacre #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7122976-04.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-massacre-2019-1",
+      "Midnight Massacre",
+      "1",
+      "Action Lab Comics",
+      "2019-10-15",
+      "",
+      "",
+      "Midnight Massacre #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7108368-01.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-massacre-2019-2",
+      "Midnight Massacre",
+      "2",
+      "Action Lab Comics",
+      "2019-10-15",
+      "",
+      "",
+      "Midnight Massacre #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7108372-02.jpg"
+      }
+    ],
+    [
+      "actlab-awry-2019-1",
+      "Awry",
+      "1",
+      "Action Lab Comics",
+      "2019-10-08",
+      "",
+      "",
+      "Awry #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7100104-01.jpg"
+      }
+    ],
+    [
+      "actlab-awry-2019-2",
+      "Awry",
+      "2",
+      "Action Lab Comics",
+      "2019-10-08",
+      "",
+      "",
+      "Awry #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7100110-02.jpg"
+      }
+    ],
+    [
+      "actlab-awry-2019-3",
+      "Awry",
+      "3",
+      "Action Lab Comics",
+      "2019-10-08",
+      "",
+      "",
+      "Awry #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7100111-03.jpg"
+      }
+    ],
+    [
+      "actlab-awry-2019-4",
+      "Awry",
+      "4",
+      "Action Lab Comics",
+      "2019-10-08",
+      "",
+      "",
+      "Awry #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7100113-04.jpg"
+      }
+    ],
+    [
+      "actlab-blu-lullaby-2019-1",
+      "Blu Lullaby",
+      "1",
+      "Action Lab Comics",
+      "2019-09-12",
+      "",
+      "",
+      "Blu Lullaby #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7068473-01.jpg"
+      }
+    ],
+    [
+      "actlab-blu-lullaby-2019-2",
+      "Blu Lullaby",
+      "2",
+      "Action Lab Comics",
+      "2019-09-12",
+      "",
+      "",
+      "Blu Lullaby #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7068474-02.jpg"
+      }
+    ],
+    [
+      "actlab-blu-lullaby-2019-3",
+      "Blu Lullaby",
+      "3",
+      "Action Lab Comics",
+      "2019-09-12",
+      "",
+      "",
+      "Blu Lullaby #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7068475-03.jpg"
+      }
+    ],
+    [
+      "actlab-blu-lullaby-2019-4",
+      "Blu Lullaby",
+      "4",
+      "Action Lab Comics",
+      "2019-09-12",
+      "",
+      "",
+      "Blu Lullaby #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7068476-04.jpg"
+      }
+    ],
+    [
+      "actlab-the-consultant-quid-pro-quo-2019-2",
+      "The Consultant: Quid Pro Quo",
+      "2",
+      "Action Lab Comics",
+      "2019-09-01",
+      "",
+      "",
+      "The Consultant: Quid Pro Quo #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6957033-02.jpg"
+      }
+    ],
+    [
+      "actlab-the-world-front-2019-3",
+      "The World Front",
+      "3",
+      "Action Lab Comics",
+      "2019-07-03",
+      "",
+      "",
+      "The World Front #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-07-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6991688-03.jpg"
+      }
+    ],
+    [
+      "actlab-the-consultant-quid-pro-quo-2019-3",
+      "The Consultant: Quid Pro Quo",
+      "3",
+      "Action Lab Comics",
+      "2019-07-03",
+      "",
+      "",
+      "The Consultant: Quid Pro Quo #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-07-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6991672-03.jpg"
+      }
+    ],
+    [
+      "actlab-the-world-front-2019-2",
+      "The World Front",
+      "2",
+      "Action Lab Comics",
+      "2019-06-04",
+      "",
+      "",
+      "The World Front #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6957038-02.jpg"
+      }
+    ],
+    [
+      "actlab-the-world-front-2019-1",
+      "The World Front",
+      "1",
+      "Action Lab Comics",
+      "2019-05-06",
+      "",
+      "",
+      "The World Front #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6920448-01.jpg"
+      }
+    ],
+    [
+      "actlab-the-consultant-quid-pro-quo-2019-1",
+      "The Consultant: Quid Pro Quo",
+      "1",
+      "Action Lab Comics",
+      "2019-05-02",
+      "",
+      "",
+      "The Consultant: Quid Pro Quo #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6913367-01.jpg"
+      }
+    ],
+    [
+      "actlab-toyetica-2017-12",
+      "Toyetica",
+      "12",
+      "Action Lab Comics",
+      "2019-04-04",
+      "",
+      "",
+      "Toyetica #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-04-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6875421-12.jpg"
+      }
+    ],
+    [
+      "actlab-nutmeg-2015-13",
+      "Nutmeg",
+      "13",
+      "Action Lab Comics",
+      "2019-04-01",
+      "",
+      "",
+      "Nutmeg #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6957035-13.jpg"
+      }
+    ],
+    [
+      "actlab-nutmeg-2015-14",
+      "Nutmeg",
+      "14",
+      "Action Lab Comics",
+      "2019-04-01",
+      "",
+      "",
+      "Nutmeg #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6957037-14.jpg"
+      }
+    ],
+    [
+      "actlab-nutmeg-2015-15",
+      "Nutmeg",
+      "15",
+      "Action Lab Comics",
+      "2019-04-01",
+      "",
+      "",
+      "Nutmeg #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6957036-15.jpg"
+      }
+    ],
+    [
+      "actlab-toyetica-2017-11",
+      "Toyetica",
+      "11",
+      "Action Lab Comics",
+      "2019-03-28",
+      "",
+      "",
+      "Toyetica #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-03-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6864555-11.jpg"
+      }
+    ],
+    [
+      "actlab-toyetica-2017-9",
+      "Toyetica",
+      "9",
+      "Action Lab Comics",
+      "2018-11-01",
+      "",
+      "",
+      "Toyetica #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-06-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6492853-09.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-tiger-stronger-2018-4",
+      "Midnight Tiger: Stronger",
+      "4",
+      "Action Lab Comics",
+      "2018-10-03",
+      "",
+      "",
+      "Midnight Tiger: Stronger #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-10-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6632960-04.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-girls-rock-girls-leadership-a-2018-6",
+      "Princeless: Girls Rock/Girls Leadership Anthology",
+      "6",
+      "Action Lab Comics",
+      "2018-09-19",
+      "",
+      "",
+      "Princeless: Girls Rock/Girls Leadership Anthology #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-09-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6615963-06.jpg"
+      }
+    ],
+    [
+      "actlab-toyetica-2017-10",
+      "Toyetica",
+      "10",
+      "Action Lab Comics",
+      "2018-09-12",
+      "",
+      "",
+      "Toyetica #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-09-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6606888-10.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-tiger-stronger-2018-3",
+      "Midnight Tiger: Stronger",
+      "3",
+      "Action Lab Comics",
+      "2018-08-22",
+      "",
+      "",
+      "Midnight Tiger: Stronger #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-08-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6572672-03.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-tiger-stronger-2018-1",
+      "Midnight Tiger: Stronger",
+      "1",
+      "Action Lab Comics",
+      "2018-07-26",
+      "",
+      "",
+      "Midnight Tiger: Stronger #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-07-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6531321-01.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-tiger-stronger-2018-2",
+      "Midnight Tiger: Stronger",
+      "2",
+      "Action Lab Comics",
+      "2018-07-26",
+      "",
+      "",
+      "Midnight Tiger: Stronger #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-07-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6531394-02.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-girls-rock-girls-leadership-a-2018-5",
+      "Princeless: Girls Rock/Girls Leadership Anthology",
+      "5",
+      "Action Lab Comics",
+      "2018-07-21",
+      "",
+      "",
+      "Princeless: Girls Rock/Girls Leadership Anthology #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-07-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6524052-05.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-girls-rock-girls-leadership-a-2018-4",
+      "Princeless: Girls Rock/Girls Leadership Anthology",
+      "4",
+      "Action Lab Comics",
+      "2018-06-15",
+      "",
+      "",
+      "Princeless: Girls Rock/Girls Leadership Anthology #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-06-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6471821-04.jpg"
+      }
+    ],
+    [
+      "actlab-miraculous-adventures-of-ladybug-and-cat-2017-6",
+      "Miraculous: Adventures of Ladybug and Cat Noir",
+      "6",
+      "Action Lab Comics",
+      "2018-06-12",
+      "",
+      "",
+      "Miraculous: Adventures of Ladybug and Cat Noir #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-06-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6467703-06a.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-girls-rock-girls-leadership-a-2018-3",
+      "Princeless: Girls Rock/Girls Leadership Anthology",
+      "3",
+      "Action Lab Comics",
+      "2018-05-19",
+      "",
+      "",
+      "Princeless: Girls Rock/Girls Leadership Anthology #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-05-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6433682-03.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-girls-rock-girls-leadership-a-2018-2",
+      "Princeless: Girls Rock/Girls Leadership Anthology",
+      "2",
+      "Action Lab Comics",
+      "2018-03-31",
+      "",
+      "",
+      "Princeless: Girls Rock/Girls Leadership Anthology #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-03-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6352727-02.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-girls-rock-girls-leadership-a-2018-1",
+      "Princeless: Girls Rock/Girls Leadership Anthology",
+      "1",
+      "Action Lab Comics",
+      "2018-02-28",
+      "",
+      "",
+      "Princeless: Girls Rock/Girls Leadership Anthology #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-02-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6289112-01.jpg"
+      }
+    ],
+    [
+      "actlab-toyetica-2017-5",
+      "Toyetica",
+      "5",
+      "Action Lab Comics",
+      "2017-11-30",
+      "",
+      "",
+      "Toyetica #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-02-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6277672-05.jpg"
+      }
+    ],
+    [
+      "actlab-nutmeg-2015-10",
+      "Nutmeg",
+      "10",
+      "Action Lab Comics",
+      "2017-11-30",
+      "",
+      "",
+      "Nutmeg #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-11-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6159427-10.jpg"
+      }
+    ],
+    [
+      "actlab-nutmeg-2015-11",
+      "Nutmeg",
+      "11",
+      "Action Lab Comics",
+      "2017-11-30",
+      "",
+      "",
+      "Nutmeg #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-11-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6159428-11.jpg"
+      }
+    ],
+    [
+      "actlab-nutmeg-2015-12",
+      "Nutmeg",
+      "12",
+      "Action Lab Comics",
+      "2017-11-30",
+      "",
+      "",
+      "Nutmeg #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-11-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6159429-12.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-hunting-day-2017-1",
+      "Princeless: Hunting Day",
+      "1",
+      "Action Lab Comics",
+      "2017-10-31",
+      "",
+      "",
+      "Princeless: Hunting Day #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-10-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6084554-01.jpg"
+      }
+    ],
+    [
+      "actlab-shinobi-ninja-princess-the-lightning-oni-2017-1",
+      "Shinobi: Ninja Princess: The Lightning Oni",
+      "1",
+      "Action Lab Comics",
+      "2017-09-30",
+      "",
+      "",
+      "Shinobi: Ninja Princess: The Lightning Oni #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-09-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6050305-01.jpg"
+      }
+    ],
+    [
+      "actlab-voracious-appetite-for-destruction-ashca-2017-1",
+      "Voracious: Appetite For Destruction Ashcan Edition",
+      "1",
+      "Action Lab Comics",
+      "2017-07-31",
+      "",
+      "",
+      "Voracious: Appetite For Destruction Ashcan Edition #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-07-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5961619-01.jpg"
+      }
+    ],
+    [
+      "actlab-cougar-and-cub-2017-5",
+      "Cougar and Cub",
+      "5",
+      "Action Lab Comics",
+      "2017-05-31",
+      "",
+      "",
+      "Cougar and Cub #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-05-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5873163-05.jpg"
+      }
+    ],
+    [
+      "actlab-cougar-and-cub-2017-4",
+      "Cougar and Cub",
+      "4",
+      "Action Lab Comics",
+      "2017-04-30",
+      "",
+      "",
+      "Cougar and Cub #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-04-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5819752-04.jpg"
+      }
+    ],
+    [
+      "actlab-zombie-tramp-vs-dollface-halloween-comic-2016-1",
+      "Zombie Tramp vs Dollface: Halloween ComicFest",
+      "1",
+      "Action Lab Comics",
+      "2016-10-31",
+      "",
+      "",
+      "Zombie Tramp vs Dollface: Halloween ComicFest #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5515172-01.jpg"
+      }
+    ],
+    [
+      "actlab-puppet-master-annual-2015-2",
+      "Puppet Master Annual",
+      "2",
+      "Action Lab Comics",
+      "2016-10-31",
+      "",
+      "",
+      "Puppet Master Annual #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5477341-02a.jpg"
+      }
+    ],
+    [
+      "actlab-soft-spots-2016-1",
+      "Soft Spots",
+      "1",
+      "Action Lab Comics",
+      "2016-05-31",
+      "",
+      "",
+      "Soft Spots #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5186583-01.jpg"
+      }
+    ],
+    [
+      "actlab-stillwater-2016-1",
+      "Stillwater (2016)",
+      "1",
+      "Action Lab Comics",
+      "2016-03-31",
+      "",
+      "",
+      "Stillwater (2016) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5121101-01.jpg"
+      }
+    ],
+    [
+      "actlab-stillwater-2016-2",
+      "Stillwater (2016)",
+      "2",
+      "Action Lab Comics",
+      "2016-03-31",
+      "",
+      "",
+      "Stillwater (2016) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5121102-02.jpg"
+      }
+    ],
+    [
+      "actlab-stillwater-2016-3",
+      "Stillwater (2016)",
+      "3",
+      "Action Lab Comics",
+      "2016-03-31",
+      "",
+      "",
+      "Stillwater (2016) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5121103-03.jpg"
+      }
+    ],
+    [
+      "actlab-stillwater-2016-4",
+      "Stillwater (2016)",
+      "4",
+      "Action Lab Comics",
+      "2016-03-31",
+      "",
+      "",
+      "Stillwater (2016) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5121104-04.jpg"
+      }
+    ],
+    [
+      "actlab-yo-mago-2016-1",
+      "Yo, Mago",
+      "1",
+      "Action Lab Comics",
+      "2016-02-29",
+      "",
+      "",
+      "Yo, Mago #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-02-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5042153-01.jpg"
+      }
+    ],
+    [
+      "actlab-vampblade-featuring-zombie-tramp-hallowe-2015-1",
+      "Vampblade Featuring Zombie Tramp: Halloween ComicFest",
+      "1",
+      "Action Lab Comics",
+      "2015-10-31",
+      "",
+      "",
+      "Vampblade Featuring Zombie Tramp: Halloween ComicFest #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-10-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4884830-01.jpg"
+      }
+    ],
+    [
+      "actlab-puppet-master-annual-2015-1",
+      "Puppet Master Annual",
+      "1",
+      "Action Lab Comics",
+      "2015-10-31",
+      "",
+      "",
+      "Puppet Master Annual #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-10-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4885185-01.jpg"
+      }
+    ],
+    [
+      "actlab-gronk-and-friends-2015-1",
+      "Gronk and Friends",
+      "1",
+      "Action Lab Comics",
+      "2015-05-31",
+      "",
+      "",
+      "Gronk and Friends #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-05-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4724335-01.jpg"
+      }
+    ],
+    [
+      "actlab-stray-2014-2",
+      "Stray",
+      "2",
+      "Action Lab Comics",
+      "2015-02-28",
+      "",
+      "",
+      "Stray #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-03-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4359368-02.jpg"
+      }
+    ],
+    [
+      "actlab-ehmm-theory-everything-in-small-doses-2014-4",
+      "Ehmm Theory: Everything In Small Doses",
+      "4",
+      "Action Lab Comics",
+      "2015-01-31",
+      "",
+      "",
+      "Ehmm Theory: Everything In Small Doses #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4328330-04.jpg"
+      }
+    ],
+    [
+      "actlab-the-pantheon-project-2014-3",
+      "The Pantheon Project",
+      "3",
+      "Action Lab Comics",
+      "2014-12-31",
+      "",
+      "",
+      "The Pantheon Project #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4257384-04.jpg"
+      }
+    ],
+    [
+      "actlab-pirate-eye-exiled-from-exile-2014-2",
+      "Pirate Eye: Exiled From Exile",
+      "2",
+      "Action Lab Comics",
+      "2014-12-31",
+      "",
+      "",
+      "Pirate Eye: Exiled From Exile #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4305563-02.jpg"
+      }
+    ],
+    [
+      "actlab-itty-bitty-bunnies-in-rainbow-pixie-cand-2014-1",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land: Cock Fight",
+      "1",
+      "Action Lab Comics",
+      "2014-12-31",
+      "",
+      "",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land: Cock Fight #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4265544-01.jpg"
+      }
+    ],
+    [
+      "actlab-ehmm-theory-everything-in-small-doses-2014-3",
+      "Ehmm Theory: Everything In Small Doses",
+      "3",
+      "Action Lab Comics",
+      "2014-12-31",
+      "",
+      "",
+      "Ehmm Theory: Everything In Small Doses #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-12-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4265539-03.jpg"
+      }
+    ],
+    [
+      "actlab-pirate-eye-exiled-from-exile-2014-1",
+      "Pirate Eye: Exiled From Exile",
+      "1",
+      "Action Lab Comics",
+      "2014-11-30",
+      "",
+      "",
+      "Pirate Eye: Exiled From Exile #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4400686-01.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-9",
+      "Mishka and The Sea Devil",
+      "9",
+      "Action Lab Comics",
+      "2014-11-30",
+      "",
+      "",
+      "Mishka and The Sea Devil #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4212276-09.jpg"
+      }
+    ],
+    [
+      "actlab-ehmm-theory-everything-in-small-doses-2014-2",
+      "Ehmm Theory: Everything In Small Doses",
+      "2",
+      "Action Lab Comics",
+      "2014-11-30",
+      "",
+      "",
+      "Ehmm Theory: Everything In Small Doses #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4215870-02.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-10",
+      "Mishka and The Sea Devil",
+      "10",
+      "Action Lab Comics",
+      "2014-11-17",
+      "",
+      "",
+      "Mishka and The Sea Devil #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-11-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4226681-10.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-6",
+      "Mishka and The Sea Devil",
+      "6",
+      "Action Lab Comics",
+      "2014-10-31",
+      "",
+      "",
+      "Mishka and The Sea Devil #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4133188-06.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-7",
+      "Mishka and The Sea Devil",
+      "7",
+      "Action Lab Comics",
+      "2014-10-31",
+      "",
+      "",
+      "Mishka and The Sea Devil #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4170868-07.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-8",
+      "Mishka and The Sea Devil",
+      "8",
+      "Action Lab Comics",
+      "2014-10-31",
+      "",
+      "",
+      "Mishka and The Sea Devil #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4184591-08.jpg"
+      }
+    ],
+    [
+      "actlab-ehmm-theory-everything-in-small-doses-2014-1",
+      "Ehmm Theory: Everything In Small Doses",
+      "1",
+      "Action Lab Comics",
+      "2014-10-31",
+      "",
+      "",
+      "Ehmm Theory: Everything In Small Doses #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4143844-01.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-4",
+      "Mishka and The Sea Devil",
+      "4",
+      "Action Lab Comics",
+      "2014-09-30",
+      "",
+      "",
+      "Mishka and The Sea Devil #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-09-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4071840-04.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-5",
+      "Mishka and The Sea Devil",
+      "5",
+      "Action Lab Comics",
+      "2014-09-30",
+      "",
+      "",
+      "Mishka and The Sea Devil #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-09-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4119734-05.jpg"
+      }
+    ],
+    [
+      "actlab-planet-gigantic-2014-0",
+      "Planet Gigantic",
+      "0",
+      "Action Lab Comics",
+      "2014-08-31",
+      "",
+      "",
+      "Planet Gigantic #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-08-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4058046-00.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-3",
+      "Mishka and The Sea Devil",
+      "3",
+      "Action Lab Comics",
+      "2014-08-31",
+      "",
+      "",
+      "Mishka and The Sea Devil #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-08-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4058044-03.jpg"
+      }
+    ],
+    [
+      "actlab-the-pantheon-project-2014-1",
+      "The Pantheon Project",
+      "1",
+      "Action Lab Comics",
+      "2014-07-31",
+      "",
+      "",
+      "The Pantheon Project #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-07-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3983589-01.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-1",
+      "Mishka and The Sea Devil",
+      "1",
+      "Action Lab Comics",
+      "2014-07-31",
+      "",
+      "",
+      "Mishka and The Sea Devil #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-07-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3983582-01.jpg"
+      }
+    ],
+    [
+      "actlab-mishka-and-the-sea-devil-2014-2",
+      "Mishka and The Sea Devil",
+      "2",
+      "Action Lab Comics",
+      "2014-07-31",
+      "",
+      "",
+      "Mishka and The Sea Devil #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-07-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3997721-02.jpg"
+      }
+    ],
+    [
+      "actlab-midnight-tiger-2014-0",
+      "Midnight Tiger",
+      "0",
+      "Action Lab Comics",
+      "2014-06-30",
+      "",
+      "",
+      "Midnight Tiger #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3871871-00.jpg"
+      }
+    ],
+    [
+      "actlab-jetta-tales-of-the-toshigawa-2014-2",
+      "Jetta: Tales of the Toshigawa",
+      "2",
+      "Action Lab Comics",
+      "2014-06-30",
+      "",
+      "",
+      "Jetta: Tales of the Toshigawa #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3898585-02.jpg"
+      }
+    ],
+    [
+      "actlab-itty-bitty-bunnies-in-rainbow-pixie-cand-2013-4",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land",
+      "4",
+      "Action Lab Comics",
+      "2014-06-30",
+      "",
+      "",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3902313-04.jpg"
+      }
+    ],
+    [
+      "actlab-zombie-tramp-ehmm-theory-2014-1",
+      "Zombie Tramp & Ehmm Theory",
+      "1",
+      "Action Lab Comics",
+      "2014-05-31",
+      "",
+      "",
+      "Zombie Tramp & Ehmm Theory #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3797280-01.jpg"
+      }
+    ],
+    [
+      "actlab-jetta-tales-of-the-toshigawa-2014-1",
+      "Jetta: Tales of the Toshigawa",
+      "1",
+      "Action Lab Comics",
+      "2014-05-31",
+      "",
+      "",
+      "Jetta: Tales of the Toshigawa #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3854233-01.jpg"
+      }
+    ],
+    [
+      "actlab-itty-bitty-bunnies-in-rainbow-pixie-cand-2013-3",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land",
+      "3",
+      "Action Lab Comics",
+      "2014-04-30",
+      "",
+      "",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3779726-03.jpg"
+      }
+    ],
+    [
+      "actlab-action-lab-confidential-danger-zone-decl-2014-1",
+      "Action Lab Confidential/Danger Zone Declassified: Free Preview",
+      "1",
+      "Action Lab Comics",
+      "2014-03-01",
+      "",
+      "",
+      "Action Lab Confidential/Danger Zone Declassified: Free Preview #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3681102-01.jpg"
+      }
+    ],
+    [
+      "actlab-molly-danger-2013-4",
+      "Molly Danger",
+      "4",
+      "Action Lab Comics",
+      "2014-02-01",
+      "",
+      "",
+      "Molly Danger #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3667467-04.jpg"
+      }
+    ],
+    [
+      "actlab-molly-danger-2013-3",
+      "Molly Danger",
+      "3",
+      "Action Lab Comics",
+      "2014-01-31",
+      "",
+      "",
+      "Molly Danger #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3592892-03.jpg"
+      }
+    ],
+    [
+      "actlab-itty-bitty-bunnies-in-rainbow-pixie-cand-2013-2",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land",
+      "2",
+      "Action Lab Comics",
+      "2013-11-30",
+      "",
+      "",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3453784-02.jpg"
+      }
+    ],
+    [
+      "actlab-ehmm-theory-2013-4",
+      "Ehmm Theory",
+      "4",
+      "Action Lab Comics",
+      "2013-11-01",
+      "",
+      "",
+      "Ehmm Theory #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3455806-04.jpg"
+      }
+    ],
+    [
+      "actlab-molly-danger-2013-2",
+      "Molly Danger",
+      "2",
+      "Action Lab Comics",
+      "2013-10-01",
+      "",
+      "",
+      "Molly Danger #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3365866-02.jpg"
+      }
+    ],
+    [
+      "actlab-itty-bitty-bunnies-in-rainbow-pixie-cand-2013-1",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land",
+      "1",
+      "Action Lab Comics",
+      "2013-10-01",
+      "",
+      "",
+      "Itty Bitty Bunnies in Rainbow Pixie Candy Land #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3365596-01.jpg"
+      }
+    ],
+    [
+      "actlab-crimson-society-2013-0",
+      "Crimson Society",
+      "0",
+      "Action Lab Comics",
+      "2013-10-01",
+      "",
+      "",
+      "Crimson Society #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3398146-00.jpg"
+      }
+    ],
+    [
+      "actlab-ehmm-theory-2013-3",
+      "Ehmm Theory",
+      "3",
+      "Action Lab Comics",
+      "2013-09-01",
+      "",
+      "",
+      "Ehmm Theory #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3320603-03.jpg"
+      }
+    ],
+    [
+      "actlab-princeless-tales-of-girls-who-rock-2013-1",
+      "Princeless: Tales of Girls Who Rock!",
+      "1",
+      "Action Lab Comics",
+      "2013-08-01",
+      "",
+      "",
+      "Princeless: Tales of Girls Who Rock! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3257516-01.jpg"
+      }
+    ],
+    [
+      "actlab-ehmm-theory-2013-2",
+      "Ehmm Theory",
+      "2",
+      "Action Lab Comics",
+      "2013-07-01",
+      "",
+      "",
+      "Ehmm Theory #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3207938-02.jpg"
+      }
+    ],
+    [
+      "actlab-globworld-2013-2",
+      "GlobWorld",
+      "2",
+      "Action Lab Comics",
+      "2013-03-06",
+      "",
+      "",
+      "GlobWorld #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2911950-02.jpg"
+      }
+    ],
+    [
+      "actlab-globworld-2013-3",
+      "GlobWorld",
+      "3",
+      "Action Lab Comics",
+      "2013-03-06",
+      "",
+      "",
+      "GlobWorld #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2911961-03.jpg"
+      }
+    ],
+    [
+      "actlab-globworld-2013-4",
+      "GlobWorld",
+      "4",
+      "Action Lab Comics",
+      "2013-03-06",
+      "",
+      "",
+      "GlobWorld #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2911963-04.jpg"
+      }
+    ],
+    [
+      "actlab-the-order-of-dagonet-2012-3",
+      "The Order of Dagonet",
+      "3",
+      "Action Lab Comics",
+      "2013-02-01",
+      "",
+      "",
+      "The Order of Dagonet #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-02-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2962589-03.jpg"
+      }
+    ],
+    [
+      "actlab-nfl-rush-zone-season-of-the-guardians-2013-1",
+      "NFL Rush Zone: Season of the Guardians",
+      "1",
+      "Action Lab Comics",
+      "2013-02-01",
+      "",
+      "",
+      "NFL Rush Zone: Season of the Guardians #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842556-01.jpg"
+      }
+    ],
+    [
+      "actlab-nfl-rush-zone-guardians-of-the-core-2013-2",
+      "NFL Rush Zone: Guardians of the Core",
+      "2",
+      "Action Lab Comics",
+      "2013-02-01",
+      "",
+      "",
+      "NFL Rush Zone: Guardians of the Core #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842557-02.jpg"
+      }
+    ],
+    [
+      "actlab-the-order-of-dagonet-2012-2",
+      "The Order of Dagonet",
+      "2",
+      "Action Lab Comics",
+      "2013-01-01",
+      "",
+      "",
+      "The Order of Dagonet #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2828991-02.jpg"
+      }
+    ],
+    [
+      "actlab-nfl-rush-zone-guardians-of-the-core-supe-2013-1",
+      "NFL Rush Zone: Guardians of the Core Super Bowl Edition",
+      "1",
+      "Action Lab Comics",
+      "2013-01-01",
+      "",
+      "",
+      "NFL Rush Zone: Guardians of the Core Super Bowl Edition #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842555-01.jpg"
+      }
+    ],
+    [
+      "actlab-nfl-rush-zone-guardians-of-the-core-2013-1",
+      "NFL Rush Zone: Guardians of the Core",
+      "1",
+      "Action Lab Comics",
+      "2013-01-01",
+      "",
+      "",
+      "NFL Rush Zone: Guardians of the Core #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842554-01.jpg"
+      }
+    ],
+    [
+      "actlab-globworld-2013-0",
+      "GlobWorld",
+      "0",
+      "Action Lab Comics",
+      "2013-01-01",
+      "",
+      "",
+      "GlobWorld #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829206-00.jpg"
+      }
+    ],
+    [
+      "actlab-globworld-2013-1",
+      "GlobWorld",
+      "1",
+      "Action Lab Comics",
+      "2013-01-01",
+      "",
+      "",
+      "GlobWorld #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2842434-01.jpg"
+      }
+    ],
+    [
+      "actlab-the-order-of-dagonet-2012-1",
+      "The Order of Dagonet",
+      "1",
+      "Action Lab Comics",
+      "2012-10-01",
+      "",
+      "",
+      "The Order of Dagonet #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2815089-01.jpg"
+      }
+    ],
+    [
+      "actlab-action-lab-confidential-2012-1",
+      "Action Lab Confidential",
+      "1",
+      "Action Lab Comics",
+      "2012-05-01",
+      "",
+      "",
+      "Action Lab Confidential #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-05-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3227301-action%20lab%20confidential%20v1%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "actlab-monsters-are-just-like-us-2012-1",
+      "Monsters Are Just Like Us",
+      "1",
+      "Action Lab Comics",
+      "2012-03-01",
+      "",
+      "",
+      "Monsters Are Just Like Us #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2785628-01.jpg"
+      }
+    ],
+    [
+      "actlab-back-in-the-day-2011-1",
+      "Back in the Day",
+      "1",
+      "Action Lab Comics",
+      "2011-04-01",
+      "",
+      "",
+      "Back in the Day #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2785600-01.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
