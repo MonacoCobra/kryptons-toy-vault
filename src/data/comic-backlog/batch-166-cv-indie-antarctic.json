@@ -1,0 +1,4826 @@
+{
+  "id": "batch-166-cv-indie-antarctic",
+  "title": "Antarctic Press US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-22",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comic Vine publisher 488 (Antarctic Press). Missing-issue gaps of catalog Antarctic series plus series absent from catalog; skipped collected/TPB/GN volumes, coloring/how-to-draw/sketchbook/sourcebook items, [nn] one-shot matches, Exciting Comics legacy numbering dups, Furrlough (publisher spans Radio Comix). Held: Mangazine volumes (1985/1989/1999/2018 numbering overlap), Gold Digger (1999) 1-4/6 (vs 1993 Gold Digger), Warrior Nun Areala (2001) issues (vs 1999 series), Cat Shit One (2020) #2-3 (vs 2022 rows), batch-131 holds.",
+  "source": "comicvine-api",
+  "addedCount": 263,
+  "byPublisher": {
+    "Antarctic Press": 263
+  },
+  "rows": [
+    [
+      "antarc-fang-hunters-2026-1",
+      "Fang Hunters",
+      "1",
+      "Antarctic Press",
+      "2026-11-25",
+      "",
+      "",
+      "Fang Hunters #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10243968-cover.jpg"
+      }
+    ],
+    [
+      "antarc-savage-sasquanaut-2026-1",
+      "Savage Sasquanaut",
+      "1",
+      "Antarctic Press",
+      "2026-11-18",
+      "",
+      "",
+      "Savage Sasquanaut #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10243104-2305251924-s-l16.jpg"
+      }
+    ],
+    [
+      "antarc-spy-bunnies-2026-2",
+      "Spy Bunnies",
+      "2",
+      "Antarctic Press",
+      "2026-08-26",
+      "",
+      "",
+      "Spy Bunnies #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10170180-cover.jpg"
+      }
+    ],
+    [
+      "antarc-spy-bunnies-2026-1",
+      "Spy Bunnies",
+      "1",
+      "Antarctic Press",
+      "2026-08-12",
+      "",
+      "",
+      "Spy Bunnies #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10154003-cover.jpg"
+      }
+    ],
+    [
+      "antarc-pounds-of-power-2026-4",
+      "Pounds of Power",
+      "4",
+      "Antarctic Press",
+      "2026-07-22",
+      "",
+      "",
+      "Pounds of Power #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-07-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10133368-cover.jpg"
+      }
+    ],
+    [
+      "antarc-critterverse-presents-2025-4",
+      "Critterverse Presents",
+      "4",
+      "Antarctic Press",
+      "2026-06-17",
+      "",
+      "",
+      "Critterverse Presents #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-06-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10099844-cover.jpg"
+      }
+    ],
+    [
+      "antarc-shaman-kane-2026-3",
+      "Shaman Kane",
+      "3",
+      "Antarctic Press",
+      "2026-05-01",
+      "",
+      "",
+      "Shaman Kane #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-05-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10067769-cover.jpg"
+      }
+    ],
+    [
+      "antarc-pounds-of-power-2026-1",
+      "Pounds of Power",
+      "1",
+      "Antarctic Press",
+      "2026-04-29",
+      "",
+      "",
+      "Pounds of Power #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10054293-cover.jpg"
+      }
+    ],
+    [
+      "antarc-furforce-2026-3",
+      "Furforce",
+      "3",
+      "Antarctic Press",
+      "2026-04-29",
+      "",
+      "",
+      "Furforce #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10054239-cover.jpg"
+      }
+    ],
+    [
+      "antarc-furforce-2026-2",
+      "Furforce",
+      "2",
+      "Antarctic Press",
+      "2026-04-22",
+      "",
+      "",
+      "Furforce #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10048087-cover.jpg"
+      }
+    ],
+    [
+      "antarc-critterverse-presents-2025-3",
+      "Critterverse Presents",
+      "3",
+      "Antarctic Press",
+      "2026-04-22",
+      "",
+      "",
+      "Critterverse Presents #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10048060-cover.jpg"
+      }
+    ],
+    [
+      "antarc-cosplayer-versus-shark-None-1",
+      "Cosplayer Versus Shark",
+      "1",
+      "Antarctic Press",
+      "2026-04-01",
+      "",
+      "",
+      "Cosplayer Versus Shark #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10029519-cover.jpg"
+      }
+    ],
+    [
+      "antarc-critterverse-presents-2025-2",
+      "Critterverse Presents",
+      "2",
+      "Antarctic Press",
+      "2026-02-25",
+      "",
+      "",
+      "Critterverse Presents #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-02-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9998085-cover.jpg"
+      }
+    ],
+    [
+      "antarc-furforce-2026-1",
+      "Furforce",
+      "1",
+      "Antarctic Press",
+      "2026-02-11",
+      "",
+      "",
+      "Furforce #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-02-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10048086-cover.jpg"
+      }
+    ],
+    [
+      "antarc-shaman-kane-2026-1",
+      "Shaman Kane",
+      "1",
+      "Antarctic Press",
+      "2026-02-01",
+      "",
+      "",
+      "Shaman Kane #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-04-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10035630-cover.jpg"
+      }
+    ],
+    [
+      "antarc-axicab-2026-1",
+      "AxiCab",
+      "1",
+      "Antarctic Press",
+      "2026-01-14",
+      "",
+      "",
+      "AxiCab #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9961194-cover.jpg"
+      }
+    ],
+    [
+      "antarc-punchline-2018-17",
+      "PunchLine",
+      "17",
+      "Antarctic Press",
+      "2026-01-01",
+      "",
+      "",
+      "PunchLine #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9972451-cover.jpg"
+      }
+    ],
+    [
+      "antarc-vampire-ninja-ono-curse-of-the-hakken-2025-1",
+      "Vampire Ninja Ono: Curse of the Hakken",
+      "1",
+      "Antarctic Press",
+      "2025-12-17",
+      "",
+      "",
+      "Vampire Ninja Ono: Curse of the Hakken #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9939024-cover.jpg"
+      }
+    ],
+    [
+      "antarc-critterverse-presents-2025-1",
+      "Critterverse Presents",
+      "1",
+      "Antarctic Press",
+      "2025-12-01",
+      "",
+      "",
+      "Critterverse Presents #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9950365-cover.jpg"
+      }
+    ],
+    [
+      "antarc-punchline-2018-16",
+      "PunchLine",
+      "16",
+      "Antarctic Press",
+      "2025-11-05",
+      "",
+      "",
+      "PunchLine #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9972454-cover.jpg"
+      }
+    ],
+    [
+      "antarc-patriotika-united-2021-2",
+      "Patriotika United",
+      "2",
+      "Antarctic Press",
+      "2022-02-01",
+      "",
+      "",
+      "Patriotika United #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-02-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8520423-9516031715-20122.jpg"
+      }
+    ],
+    [
+      "antarc-o-b-e-out-of-body-experience-2021-4",
+      "O.B.E. Out of Body Experience",
+      "4",
+      "Antarctic Press",
+      "2021-10-23",
+      "",
+      "",
+      "O.B.E. Out of Body Experience #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8211623-04.jpg"
+      }
+    ],
+    [
+      "antarc-o-b-e-out-of-body-experience-2021-3",
+      "O.B.E. Out of Body Experience",
+      "3",
+      "Antarctic Press",
+      "2021-08-23",
+      "",
+      "",
+      "O.B.E. Out of Body Experience #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-08-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8116075-03.jpg"
+      }
+    ],
+    [
+      "antarc-o-b-e-out-of-body-experience-2021-2",
+      "O.B.E. Out of Body Experience",
+      "2",
+      "Antarctic Press",
+      "2021-07-01",
+      "",
+      "",
+      "O.B.E. Out of Body Experience #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-07-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8081589-02.jpg"
+      }
+    ],
+    [
+      "antarc-o-b-e-out-of-body-experience-2021-1",
+      "O.B.E. Out of Body Experience",
+      "1",
+      "Antarctic Press",
+      "2021-05-23",
+      "",
+      "",
+      "O.B.E. Out of Body Experience #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-05-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7982900-01.jpg"
+      }
+    ],
+    [
+      "antarc-horror-comics-black-white-2021-3",
+      "Horror Comics: Black & White",
+      "3",
+      "Antarctic Press",
+      "2021-04-17",
+      "",
+      "",
+      "Horror Comics: Black & White #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-04-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7916872-03.jpg"
+      }
+    ],
+    [
+      "antarc-horror-comics-black-white-2021-2",
+      "Horror Comics: Black & White",
+      "2",
+      "Antarctic Press",
+      "2021-03-01",
+      "",
+      "",
+      "Horror Comics: Black & White #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-03-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7897318-02.jpg"
+      }
+    ],
+    [
+      "antarc-rags-2018-7",
+      "Rags",
+      "7",
+      "Antarctic Press",
+      "2020-11-12",
+      "",
+      "",
+      "Rags #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7664364-07a.jpg"
+      }
+    ],
+    [
+      "antarc-teether-2018-4",
+      "Teether",
+      "4",
+      "Antarctic Press",
+      "2020-08-07",
+      "",
+      "",
+      "Teether #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7506716-04.jpg"
+      }
+    ],
+    [
+      "antarc-dog-eaters-2019-6",
+      "Dog Eaters",
+      "6",
+      "Antarctic Press",
+      "2020-03-20",
+      "",
+      "",
+      "Dog Eaters #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7285155-06.jpg"
+      }
+    ],
+    [
+      "antarc-dog-eaters-2019-5",
+      "Dog Eaters",
+      "5",
+      "Antarctic Press",
+      "2020-02-28",
+      "",
+      "",
+      "Dog Eaters #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7268267-05.jpg"
+      }
+    ],
+    [
+      "antarc-rags-2018-6",
+      "Rags",
+      "6",
+      "Antarctic Press",
+      "2020-02-21",
+      "",
+      "",
+      "Rags #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7252595-06a.jpg"
+      }
+    ],
+    [
+      "antarc-dog-eaters-2019-4",
+      "Dog Eaters",
+      "4",
+      "Antarctic Press",
+      "2020-01-10",
+      "",
+      "",
+      "Dog Eaters #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7205366-04.jpg"
+      }
+    ],
+    [
+      "antarc-dog-eaters-2019-3",
+      "Dog Eaters",
+      "3",
+      "Antarctic Press",
+      "2019-12-13",
+      "",
+      "",
+      "Dog Eaters #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7177024-03.jpg"
+      }
+    ],
+    [
+      "antarc-the-v-card-2020-2",
+      "The V-Card",
+      "2",
+      "Antarctic Press",
+      "2019-12-01",
+      "",
+      "",
+      "The V-Card #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7275847-9974518320-84848.jpg"
+      }
+    ],
+    [
+      "antarc-strong-box-the-big-bad-book-of-boon-2018-7",
+      "Strong Box: The Big Bad Book of Boon",
+      "7",
+      "Antarctic Press",
+      "2019-12-01",
+      "",
+      "",
+      "Strong Box: The Big Bad Book of Boon #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7311888-07.jpg"
+      }
+    ],
+    [
+      "antarc-dog-eaters-2019-2",
+      "Dog Eaters",
+      "2",
+      "Antarctic Press",
+      "2019-11-22",
+      "",
+      "",
+      "Dog Eaters #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7154483-02.jpg"
+      }
+    ],
+    [
+      "antarc-dog-eaters-2019-1",
+      "Dog Eaters",
+      "1",
+      "Antarctic Press",
+      "2019-11-08",
+      "",
+      "",
+      "Dog Eaters #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7136623-01.jpg"
+      }
+    ],
+    [
+      "antarc-strong-box-the-big-bad-book-of-boon-2018-6",
+      "Strong Box: The Big Bad Book of Boon",
+      "6",
+      "Antarctic Press",
+      "2019-11-01",
+      "",
+      "",
+      "Strong Box: The Big Bad Book of Boon #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7205378-06.jpg"
+      }
+    ],
+    [
+      "antarc-rags-2018-5",
+      "Rags",
+      "5",
+      "Antarctic Press",
+      "2019-10-04",
+      "",
+      "",
+      "Rags #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7094010-05.jpg"
+      }
+    ],
+    [
+      "antarc-strong-box-the-big-bad-book-of-boon-2018-5",
+      "Strong Box: The Big Bad Book of Boon",
+      "5",
+      "Antarctic Press",
+      "2019-10-01",
+      "",
+      "",
+      "Strong Box: The Big Bad Book of Boon #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7191125-05.jpg"
+      }
+    ],
+    [
+      "antarc-steampunk-glamour-gazette-2018-4",
+      "Steampunk Glamour Gazette",
+      "4",
+      "Antarctic Press",
+      "2019-09-26",
+      "",
+      "",
+      "Steampunk Glamour Gazette #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7085981-04.jpg"
+      }
+    ],
+    [
+      "antarc-strong-box-the-big-bad-book-of-boon-2018-4",
+      "Strong Box: The Big Bad Book of Boon",
+      "4",
+      "Antarctic Press",
+      "2019-09-01",
+      "",
+      "",
+      "Strong Box: The Big Bad Book of Boon #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7154499-04.jpg"
+      }
+    ],
+    [
+      "antarc-strong-box-the-big-bad-book-of-boon-2018-3",
+      "Strong Box: The Big Bad Book of Boon",
+      "3",
+      "Antarctic Press",
+      "2019-08-01",
+      "",
+      "",
+      "Strong Box: The Big Bad Book of Boon #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7085982-03.jpg"
+      }
+    ],
+    [
+      "antarc-strong-box-the-big-bad-book-of-boon-2018-2",
+      "Strong Box: The Big Bad Book of Boon",
+      "2",
+      "Antarctic Press",
+      "2019-07-01",
+      "",
+      "",
+      "Strong Box: The Big Bad Book of Boon #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-07-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11136/111368482/6990929-44581776_294256334520671_1066575829980413952_n.jpg"
+      }
+    ],
+    [
+      "antarc-strong-box-the-big-bad-book-of-boon-2018-1",
+      "Strong Box: The Big Bad Book of Boon",
+      "1",
+      "Antarctic Press",
+      "2019-06-01",
+      "",
+      "",
+      "Strong Box: The Big Bad Book of Boon #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-12-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6728767-01.jpg"
+      }
+    ],
+    [
+      "antarc-rags-2018-4",
+      "Rags",
+      "4",
+      "Antarctic Press",
+      "2019-05-29",
+      "",
+      "",
+      "Rags #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6948319-04.jpg"
+      }
+    ],
+    [
+      "antarc-tainted-love-2019-3",
+      "Tainted Love",
+      "3",
+      "Antarctic Press",
+      "2019-04-01",
+      "",
+      "",
+      "Tainted Love #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7136737-03.jpg"
+      }
+    ],
+    [
+      "antarc-steampunk-glamour-gazette-2018-3",
+      "Steampunk Glamour Gazette",
+      "3",
+      "Antarctic Press",
+      "2019-03-07",
+      "",
+      "",
+      "Steampunk Glamour Gazette #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-03-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6830181-03.jpg"
+      }
+    ],
+    [
+      "antarc-tainted-love-2019-2",
+      "Tainted Love",
+      "2",
+      "Antarctic Press",
+      "2019-03-01",
+      "",
+      "",
+      "Tainted Love #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6939323-02.jpg"
+      }
+    ],
+    [
+      "antarc-the-devils-2019-1",
+      "The Devils",
+      "1",
+      "Antarctic Press",
+      "2019-02-13",
+      "",
+      "",
+      "The Devils #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-02-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6816012-5833225646-75843.jpg"
+      }
+    ],
+    [
+      "antarc-team-m-o-b-i-l-e-2018-2",
+      "Team M.O.B.I.L.E.",
+      "2",
+      "Antarctic Press",
+      "2019-01-23",
+      "",
+      "",
+      "Team M.O.B.I.L.E. #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-01-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6859246-02.jpg"
+      }
+    ],
+    [
+      "antarc-stars-end-2018-2",
+      "Stars End",
+      "2",
+      "Antarctic Press",
+      "2018-12-13",
+      "",
+      "",
+      "Stars End #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-12-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9804518-starsend2a.jpg"
+      }
+    ],
+    [
+      "antarc-stars-end-2018-1",
+      "Stars End",
+      "1",
+      "Antarctic Press",
+      "2018-11-28",
+      "",
+      "",
+      "Stars End #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-11-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9804519-starsend1a.jpg"
+      }
+    ],
+    [
+      "antarc-steampunk-glamour-gazette-2018-2",
+      "Steampunk Glamour Gazette",
+      "2",
+      "Antarctic Press",
+      "2018-10-03",
+      "",
+      "",
+      "Steampunk Glamour Gazette #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-10-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6632974-02.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-halloween-special-2005-14",
+      "Gold Digger Halloween Special",
+      "14",
+      "Antarctic Press",
+      "2018-10-03",
+      "",
+      "",
+      "Gold Digger Halloween Special #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-10-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6632953-14.jpg"
+      }
+    ],
+    [
+      "antarc-the-trials-and-tribulations-of-miss-tiln-2018-1",
+      "The Trials and Tribulations of Miss Tilney",
+      "1",
+      "Antarctic Press",
+      "2018-08-21",
+      "",
+      "",
+      "The Trials and Tribulations of Miss Tilney #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-08-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6572547-01.jpg"
+      }
+    ],
+    [
+      "antarc-teether-2018-2",
+      "Teether",
+      "2",
+      "Antarctic Press",
+      "2018-08-15",
+      "",
+      "",
+      "Teether #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-08-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6561175-02.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-swimsuit-special-2000-26",
+      "Gold Digger Swimsuit Special",
+      "26",
+      "Antarctic Press",
+      "2018-06-06",
+      "",
+      "",
+      "Gold Digger Swimsuit Special #26",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-06-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6458288-26.jpg"
+      }
+    ],
+    [
+      "antarc-sidewinder-2017-1",
+      "Sidewinder",
+      "1",
+      "Antarctic Press",
+      "2017-07-31",
+      "",
+      "",
+      "Sidewinder #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-07-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5973439-01.jpg"
+      }
+    ],
+    [
+      "antarc-dead-pooh-2012-3",
+      "Dead Pooh",
+      "3",
+      "Antarctic Press",
+      "2014-08-01",
+      "",
+      "",
+      "Dead Pooh #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5400289-03a.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-halloween-special-2005-8",
+      "Gold Digger Halloween Special",
+      "8",
+      "Antarctic Press",
+      "2012-09-01",
+      "",
+      "",
+      "Gold Digger Halloween Special #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3416899-08.jpg"
+      }
+    ],
+    [
+      "antarc-chip-second-crack-2010-2",
+      "Chip: Second Crack",
+      "2",
+      "Antarctic Press",
+      "2010-11-30",
+      "",
+      "",
+      "Chip: Second Crack #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3075610-chi2.jpg"
+      }
+    ],
+    [
+      "antarc-a-very-zombie-christmas-2009-2",
+      "A Very... Zombie Christmas",
+      "2",
+      "Antarctic Press",
+      "2010-11-01",
+      "",
+      "",
+      "A Very... Zombie Christmas #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1538070-02.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-tech-manual-2009-10",
+      "Gold Digger: Tech Manual",
+      "10",
+      "Antarctic Press",
+      "2009-12-31",
+      "",
+      "",
+      "Gold Digger: Tech Manual #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-01-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4579767-10.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-tech-manual-2009-8",
+      "Gold Digger: Tech Manual",
+      "8",
+      "Antarctic Press",
+      "2009-10-01",
+      "",
+      "",
+      "Gold Digger: Tech Manual #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50638/2207011-cover.jpg"
+      }
+    ],
+    [
+      "antarc-demon-cleaner-2009-3",
+      "Demon Cleaner",
+      "3",
+      "Antarctic Press",
+      "2009-05-01",
+      "",
+      "",
+      "Demon Cleaner #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/875273-dc3.jpg"
+      }
+    ],
+    [
+      "antarc-demon-cleaner-2009-2",
+      "Demon Cleaner",
+      "2",
+      "Antarctic Press",
+      "2009-04-01",
+      "",
+      "",
+      "Demon Cleaner #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/875276-dc2.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-tech-manual-2009-3",
+      "Gold Digger: Tech Manual",
+      "3",
+      "Antarctic Press",
+      "2009-03-01",
+      "",
+      "",
+      "Gold Digger: Tech Manual #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50638/2207009-cover.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-tech-manual-2009-1",
+      "Gold Digger: Tech Manual",
+      "1",
+      "Antarctic Press",
+      "2009-01-01",
+      "",
+      "",
+      "Gold Digger: Tech Manual #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50638/2207005-cover.jpg"
+      }
+    ],
+    [
+      "antarc-yeti-vs-vampire-2008-2",
+      "Yeti vs. Vampire",
+      "2",
+      "Antarctic Press",
+      "2008-12-01",
+      "",
+      "",
+      "Yeti vs. Vampire #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2140644-02.jpg"
+      }
+    ],
+    [
+      "antarc-gold-digger-tifanny-charlotte-2008-2",
+      "Gold Digger Tifanny & Charlotte",
+      "2",
+      "Antarctic Press",
+      "2008-07-01",
+      "",
+      "",
+      "Gold Digger Tifanny & Charlotte #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3119330-02.jpg"
+      }
+    ],
+    [
+      "antarc-sky-sharks-2007-5",
+      "Sky Sharks",
+      "5",
+      "Antarctic Press",
+      "2007-12-01",
+      "",
+      "",
+      "Sky Sharks #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829587-05.jpg"
+      }
+    ],
+    [
+      "antarc-sky-sharks-2007-4",
+      "Sky Sharks",
+      "4",
+      "Antarctic Press",
+      "2007-11-01",
+      "",
+      "",
+      "Sky Sharks #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829586-04.jpg"
+      }
+    ],
+    [
+      "antarc-sky-sharks-2007-3",
+      "Sky Sharks",
+      "3",
+      "Antarctic Press",
+      "2007-10-01",
+      "",
+      "",
+      "Sky Sharks #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829585-03.jpg"
+      }
+    ],
+    [
+      "antarc-sky-sharks-2007-2",
+      "Sky Sharks",
+      "2",
+      "Antarctic Press",
+      "2007-09-01",
+      "",
+      "",
+      "Sky Sharks #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829584-02.jpg"
+      }
+    ],
+    [
+      "antarc-final-girl-2007-5",
+      "Final Girl",
+      "5",
+      "Antarctic Press",
+      "2007-09-01",
+      "",
+      "",
+      "Final Girl #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1769873-final_girl__5__2007____page_1.jpg"
+      }
+    ],
+    [
+      "antarc-sky-sharks-2007-1",
+      "Sky Sharks",
+      "1",
+      "Antarctic Press",
+      "2007-08-01",
+      "",
+      "",
+      "Sky Sharks #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829583-01.jpg"
+      }
+    ],
+    [
+      "antarc-final-girl-2007-4",
+      "Final Girl",
+      "4",
+      "Antarctic Press",
+      "2007-08-01",
+      "",
+      "",
+      "Final Girl #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1156055-fi4.jpg"
+      }
+    ],
+    [
+      "antarc-final-girl-2007-3",
+      "Final Girl",
+      "3",
+      "Antarctic Press",
+      "2007-06-01",
+      "",
+      "",
+      "Final Girl #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1156054-fi3.jpg"
+      }
+    ],
+    [
+      "antarc-final-girl-2007-2",
+      "Final Girl",
+      "2",
+      "Antarctic Press",
+      "2007-05-01",
+      "",
+      "",
+      "Final Girl #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1156053-fi2.jpg"
+      }
+    ],
+    [
+      "antarc-dinowars-extinction-files-2007-1",
+      "Dinowars: Extinction Files",
+      "1",
+      "Antarctic Press",
+      "2007-04-01",
+      "",
+      "",
+      "Dinowars: Extinction Files #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829603-01.jpg"
+      }
+    ],
+    [
+      "antarc-dinowars-jurassic-war-of-the-worlds-2006-4",
+      "DinoWars: Jurassic War of the Worlds",
+      "4",
+      "Antarctic Press",
+      "2007-03-01",
+      "",
+      "",
+      "DinoWars: Jurassic War of the Worlds #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829479-04.jpg"
+      }
+    ],
+    [
+      "antarc-dinowars-jurassic-war-of-the-worlds-2006-3",
+      "DinoWars: Jurassic War of the Worlds",
+      "3",
+      "Antarctic Press",
+      "2007-02-01",
+      "",
+      "",
+      "DinoWars: Jurassic War of the Worlds #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829478-03.jpg"
+      }
+    ],
+    [
+      "antarc-dinowars-jurassic-war-of-the-worlds-2006-2",
+      "DinoWars: Jurassic War of the Worlds",
+      "2",
+      "Antarctic Press",
+      "2007-01-01",
+      "",
+      "",
+      "DinoWars: Jurassic War of the Worlds #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829477-02.jpg"
+      }
+    ],
+    [
+      "antarc-dinowars-jurassic-war-of-the-worlds-2006-1",
+      "DinoWars: Jurassic War of the Worlds",
+      "1",
+      "Antarctic Press",
+      "2006-12-01",
+      "",
+      "",
+      "DinoWars: Jurassic War of the Worlds #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829476-01.jpg"
+      }
+    ],
+    [
+      "antarc-duel-2005-3",
+      "Duel (2005)",
+      "3",
+      "Antarctic Press",
+      "2006-04-01",
+      "",
+      "",
+      "Duel (2005) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2563574-2563572-4.jpeg"
+      }
+    ],
+    [
+      "antarc-duel-2005-2",
+      "Duel (2005)",
+      "2",
+      "Antarctic Press",
+      "2006-01-01",
+      "",
+      "",
+      "Duel (2005) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2563571-2563570-3.jpeg"
+      }
+    ],
+    [
+      "antarc-duel-2005-1",
+      "Duel (2005)",
+      "1",
+      "Antarctic Press",
+      "2005-12-01",
+      "",
+      "",
+      "Duel (2005) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2563564-2563563-2.jpeg"
+      }
+    ],
+    [
+      "antarc-chisuji-2005-3",
+      "Chisuji",
+      "3",
+      "Antarctic Press",
+      "2005-10-01",
+      "",
+      "",
+      "Chisuji #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1023367-chis3.jpeg"
+      }
+    ],
+    [
+      "antarc-duel-2005-0",
+      "Duel",
+      "0",
+      "Antarctic Press",
+      "2005-08-01",
+      "",
+      "",
+      "Duel #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2563550-2563549-1.jpeg"
+      }
+    ],
+    [
+      "antarc-heaven-sent-stand-alone-special-2005-1",
+      "Heaven Sent: Stand Alone Special",
+      "1",
+      "Antarctic Press",
+      "2005-06-01",
+      "",
+      "",
+      "Heaven Sent: Stand Alone Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829523-01.jpg"
+      }
+    ],
+    [
+      "antarc-families-of-altered-wars-presents-angels-2004-3",
+      "Families of Altered Wars Presents Angels 750",
+      "3",
+      "Antarctic Press",
+      "2004-07-24",
+      "",
+      "",
+      "Families of Altered Wars Presents Angels 750 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3196964-fam3.jpg"
+      }
+    ],
+    [
+      "antarc-families-of-altered-wars-presents-angels-2004-2",
+      "Families of Altered Wars Presents Angels 750",
+      "2",
+      "Antarctic Press",
+      "2004-05-23",
+      "",
+      "",
+      "Families of Altered Wars Presents Angels 750 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3194261-fam2.jpg"
+      }
+    ],
+    [
+      "antarc-families-of-altered-wars-presents-angels-2004-4",
+      "Families of Altered Wars Presents Angels 750",
+      "4",
+      "Antarctic Press",
+      "2004-01-26",
+      "",
+      "",
+      "Families of Altered Wars Presents Angels 750 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3199122-fam4.jpg"
+      }
+    ],
+    [
+      "antarc-ninja-high-school-yearbook-1989-15",
+      "Ninja High School Yearbook",
+      "15",
+      "Antarctic Press",
+      "2003-09-01",
+      "",
+      "",
+      "Ninja High School Yearbook #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4587385-nin15.jpg"
+      }
+    ],
+    [
+      "antarc-antarctic-press-presents-convention-tour-2003-1",
+      "Antarctic Press Presents: Convention Tour Book",
+      "1",
+      "Antarctic Press",
+      "2003-05-31",
+      "",
+      "",
+      "Antarctic Press Presents: Convention Tour Book #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/10/107504/3258470-1.jpeg"
+      }
+    ],
+    [
+      "antarc-specter-7-2003-3",
+      "Specter 7",
+      "3",
+      "Antarctic Press",
+      "2003-04-30",
+      "",
+      "",
+      "Specter 7 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3796561-spe3.jpg"
+      }
+    ],
+    [
+      "antarc-rehd-2003-0",
+      "Rehd",
+      "0",
+      "Antarctic Press",
+      "2003-01-01",
+      "",
+      "",
+      "Rehd #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3698968-reh0.jpg"
+      }
+    ],
+    [
+      "antarc-battle-girlz-2002-4",
+      "Battle Girlz",
+      "4",
+      "Antarctic Press",
+      "2002-05-01",
+      "",
+      "",
+      "Battle Girlz #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/657739-battleg4.jpg"
+      }
+    ],
+    [
+      "antarc-battle-girlz-2002-3",
+      "Battle Girlz",
+      "3",
+      "Antarctic Press",
+      "2002-04-01",
+      "",
+      "",
+      "Battle Girlz #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/657738-battleg3.jpg"
+      }
+    ],
+    [
+      "antarc-battle-girlz-2002-2",
+      "Battle Girlz",
+      "2",
+      "Antarctic Press",
+      "2002-03-01",
+      "",
+      "",
+      "Battle Girlz #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/657737-battleg2.jpg"
+      }
+    ],
+    [
+      "antarc-dictators-of-the-twentieth-century-hitle-2004-3",
+      "Dictators of the Twentieth Century: Hitler",
+      "3",
+      "Antarctic Press",
+      "2002-01-01",
+      "",
+      "",
+      "Dictators of the Twentieth Century: Hitler #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1000301-dic3.jpeg"
+      }
+    ],
+    [
+      "antarc-dictators-of-the-twentieth-century-hitle-2004-2",
+      "Dictators of the Twentieth Century: Hitler",
+      "2",
+      "Antarctic Press",
+      "2001-01-01",
+      "",
+      "",
+      "Dictators of the Twentieth Century: Hitler #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1000299-dic2.jpeg"
+      }
+    ],
+    [
+      "antarc-benzine-2000-1",
+      "Benzine",
+      "1",
+      "Antarctic Press",
+      "2000-10-29",
+      "",
+      "",
+      "Benzine #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3015399-ben1.jpg"
+      }
+    ],
+    [
+      "antarc-box-office-poison-1996-19",
+      "Box Office Poison",
+      "19",
+      "Antarctic Press",
+      "2000-06-01",
+      "",
+      "",
+      "Box Office Poison #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/44896-6827-51949-1-box-office-poison.jpg"
+      }
+    ],
+    [
+      "antarc-westside-2000-3",
+      "Westside",
+      "3",
+      "Antarctic Press",
+      "2000-05-01",
+      "",
+      "",
+      "Westside #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4227944-wes3.jpg"
+      }
+    ],
+    [
+      "antarc-westside-2000-2",
+      "Westside",
+      "2",
+      "Antarctic Press",
+      "2000-04-01",
+      "",
+      "",
+      "Westside #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4225989-wes2.jpg"
+      }
+    ],
+    [
+      "antarc-benzine-2000-2",
+      "Benzine",
+      "2",
+      "Antarctic Press",
+      "2000-01-30",
+      "",
+      "",
+      "Benzine #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3017245-ben2.gif"
+      }
+    ],
+    [
+      "antarc-wanderlust-1999-2",
+      "Wanderlust",
+      "2",
+      "Antarctic Press",
+      "2000-01-01",
+      "",
+      "",
+      "Wanderlust #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2461028-2461027-wander2.jpeg"
+      }
+    ],
+    [
+      "antarc-twilight-x-tra-1999-2",
+      "Twilight X-tra",
+      "2",
+      "Antarctic Press",
+      "2000-01-01",
+      "",
+      "",
+      "Twilight X-tra #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3990465-twi2.jpg"
+      }
+    ],
+    [
+      "antarc-twilight-x-tra-1999-1",
+      "Twilight X-tra",
+      "1",
+      "Antarctic Press",
+      "1999-12-31",
+      "",
+      "",
+      "Twilight X-tra #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3988388-twi1.jpg"
+      }
+    ],
+    [
+      "antarc-razor-warrior-nun-areala-dark-prophecy-1999-2",
+      "Razor/Warrior Nun Areala: Dark Prophecy",
+      "2",
+      "Antarctic Press",
+      "1999-11-01",
+      "",
+      "",
+      "Razor/Warrior Nun Areala: Dark Prophecy #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/62392/2253588-darkprophecy2.jpg"
+      }
+    ],
+    [
+      "antarc-big-game-1999-1",
+      "Big Game (1999)",
+      "1",
+      "Antarctic Press",
+      "1999-11-01",
+      "",
+      "",
+      "Big Game (1999) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2509171-big.jpeg"
+      }
+    ],
+    [
+      "antarc-razor-warrior-nun-areala-dark-prophecy-1999-1",
+      "Razor/Warrior Nun Areala: Dark Prophecy",
+      "1",
+      "Antarctic Press",
+      "1999-09-01",
+      "",
+      "",
+      "Razor/Warrior Nun Areala: Dark Prophecy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/62392/2250982-razor_warriornun_darkprophecy1.jpg"
+      }
+    ],
+    [
+      "antarc-betti-cozmo-1999-3",
+      "Betti Cozmo",
+      "3",
+      "Antarctic Press",
+      "1999-08-01",
+      "",
+      "",
+      "Betti Cozmo #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2565119-13.jpeg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1998-2",
+      "A-Bomb",
+      "2",
+      "Antarctic Press",
+      "1999-07-01",
+      "",
+      "",
+      "A-Bomb #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1389177-02.jpg"
+      }
+    ],
+    [
+      "antarc-betti-cozmo-1999-2",
+      "Betti Cozmo",
+      "2",
+      "Antarctic Press",
+      "1999-06-01",
+      "",
+      "",
+      "Betti Cozmo #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/83918/2565117-12.jpeg"
+      }
+    ],
+    [
+      "antarc-areala-angel-of-war-1998-4",
+      "Areala: Angel Of War",
+      "4",
+      "Antarctic Press",
+      "1999-06-01",
+      "",
+      "",
+      "Areala: Angel Of War #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26625/958829-areala_angel_of_war_4.jpg"
+      }
+    ],
+    [
+      "antarc-taoland-adventures-1999-2",
+      "Taoland Adventures",
+      "2",
+      "Antarctic Press",
+      "1999-05-01",
+      "",
+      "",
+      "Taoland Adventures #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8355986-7340232849-10142.jpg"
+      }
+    ],
+    [
+      "antarc-warrior-nun-black-white-1997-19",
+      "Warrior Nun: Black & White",
+      "19",
+      "Antarctic Press",
+      "1999-04-01",
+      "",
+      "",
+      "Warrior Nun: Black & White #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/1867/713583-wn19.jpg"
+      }
+    ],
+    [
+      "antarc-shadowgear-1999-3",
+      "Shadowgear",
+      "3",
+      "Antarctic Press",
+      "1999-04-01",
+      "",
+      "",
+      "Shadowgear #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3725214-sha3.jpg"
+      }
+    ],
+    [
+      "antarc-taoland-adventures-1999-1",
+      "Taoland Adventures",
+      "1",
+      "Antarctic Press",
+      "1999-03-01",
+      "",
+      "",
+      "Taoland Adventures #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8355985-1738888706-10142.jpg"
+      }
+    ],
+    [
+      "antarc-shadowgear-1999-2",
+      "Shadowgear",
+      "2",
+      "Antarctic Press",
+      "1999-03-01",
+      "",
+      "",
+      "Shadowgear #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3723384-sha2.jpg"
+      }
+    ],
+    [
+      "antarc-valhalla-1999-1",
+      "Valhalla",
+      "1",
+      "Antarctic Press",
+      "1999-02-01",
+      "",
+      "",
+      "Valhalla #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3851900-val1.jpg"
+      }
+    ],
+    [
+      "antarc-shadowgear-1999-1",
+      "Shadowgear",
+      "1",
+      "Antarctic Press",
+      "1999-02-01",
+      "",
+      "",
+      "Shadowgear #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3721581-sha1.jpg"
+      }
+    ],
+    [
+      "antarc-areala-angel-of-war-1998-3",
+      "Areala: Angel Of War",
+      "3",
+      "Antarctic Press",
+      "1999-02-01",
+      "",
+      "",
+      "Areala: Angel Of War #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26625/958828-areala_angel_of_war_3.jpg"
+      }
+    ],
+    [
+      "antarc-silver-cross-1997-3",
+      "Silver Cross",
+      "3",
+      "Antarctic Press",
+      "1998-03-01",
+      "",
+      "",
+      "Silver Cross #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3779288-sil3.jpg"
+      }
+    ],
+    [
+      "antarc-helter-skelter-1997-6",
+      "Helter Skelter",
+      "6",
+      "Antarctic Press",
+      "1998-03-01",
+      "",
+      "",
+      "Helter Skelter #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3348962-hel6.jpg"
+      }
+    ],
+    [
+      "antarc-scenario-a-1998-1",
+      "Scenario A",
+      "1",
+      "Antarctic Press",
+      "1998-01-01",
+      "",
+      "",
+      "Scenario A #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3707175-sce1.jpg"
+      }
+    ],
+    [
+      "antarc-scenario-a-1998-2",
+      "Scenario A",
+      "2",
+      "Antarctic Press",
+      "1998-01-01",
+      "",
+      "",
+      "Scenario A #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3711185-sce2.jpg"
+      }
+    ],
+    [
+      "antarc-helter-skelter-1997-5",
+      "Helter Skelter",
+      "5",
+      "Antarctic Press",
+      "1998-01-01",
+      "",
+      "",
+      "Helter Skelter #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3346740-helt5.jpg"
+      }
+    ],
+    [
+      "antarc-helter-skelter-1997-4",
+      "Helter Skelter",
+      "4",
+      "Antarctic Press",
+      "1997-12-01",
+      "",
+      "",
+      "Helter Skelter #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3344935-hel4.jpg"
+      }
+    ],
+    [
+      "antarc-helter-skelter-1997-3",
+      "Helter Skelter",
+      "3",
+      "Antarctic Press",
+      "1997-11-01",
+      "",
+      "",
+      "Helter Skelter #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3341080-hel3.jpg"
+      }
+    ],
+    [
+      "antarc-code-name-scorpio-1996-4",
+      "Code Name: Scorpio",
+      "4",
+      "Antarctic Press",
+      "1997-09-03",
+      "",
+      "",
+      "Code Name: Scorpio #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3086008-cod4.jpg"
+      }
+    ],
+    [
+      "antarc-helter-skelter-1997-2",
+      "Helter Skelter",
+      "2",
+      "Antarctic Press",
+      "1997-09-01",
+      "",
+      "",
+      "Helter Skelter #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3339559-hel2.jpg"
+      }
+    ],
+    [
+      "antarc-addam-omega-1997-4",
+      "Addam Omega",
+      "4",
+      "Antarctic Press",
+      "1997-08-01",
+      "",
+      "",
+      "Addam Omega #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/615320-4_1.jpg"
+      }
+    ],
+    [
+      "antarc-code-name-scorpio-1996-3",
+      "Code Name: Scorpio",
+      "3",
+      "Antarctic Press",
+      "1997-07-02",
+      "",
+      "",
+      "Code Name: Scorpio #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3083436-cod3.jpg"
+      }
+    ],
+    [
+      "antarc-helter-skelter-1997-1",
+      "Helter Skelter",
+      "1",
+      "Antarctic Press",
+      "1997-06-01",
+      "",
+      "",
+      "Helter Skelter #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3337125-hel1.jpg"
+      }
+    ],
+    [
+      "antarc-addam-omega-1997-3",
+      "Addam Omega",
+      "3",
+      "Antarctic Press",
+      "1997-06-01",
+      "",
+      "",
+      "Addam Omega #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/615318-136914_20080717114713_large.jpg"
+      }
+    ],
+    [
+      "antarc-helter-skelter-1997-0",
+      "Helter Skelter",
+      "0",
+      "Antarctic Press",
+      "1997-05-01",
+      "",
+      "",
+      "Helter Skelter #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/4/43144/890153-helterskelter_1997_05_00.jpg"
+      }
+    ],
+    [
+      "antarc-code-name-scorpio-1996-2",
+      "Code Name: Scorpio",
+      "2",
+      "Antarctic Press",
+      "1997-04-01",
+      "",
+      "",
+      "Code Name: Scorpio #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3081189-code2.jpg"
+      }
+    ],
+    [
+      "antarc-addam-omega-1997-2",
+      "Addam Omega",
+      "2",
+      "Antarctic Press",
+      "1997-04-01",
+      "",
+      "",
+      "Addam Omega #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/615316-129791_20080520133134_large.jpg"
+      }
+    ],
+    [
+      "antarc-addam-omega-1997-1",
+      "Addam Omega",
+      "1",
+      "Antarctic Press",
+      "1997-02-01",
+      "",
+      "",
+      "Addam Omega #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/23749/615314-1_1.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-19",
+      "Silbuster",
+      "19",
+      "Antarctic Press",
+      "1997-01-01",
+      "",
+      "",
+      "Silbuster #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3765877-sil19.jpg"
+      }
+    ],
+    [
+      "antarc-taboux-1996-2",
+      "Taboux",
+      "2",
+      "Antarctic Press",
+      "1996-12-31",
+      "",
+      "",
+      "Taboux #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3821292-tab2.jpg"
+      }
+    ],
+    [
+      "antarc-zombie-boy-1996-1",
+      "Zombie Boy",
+      "1",
+      "Antarctic Press",
+      "1996-11-30",
+      "",
+      "",
+      "Zombie Boy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1996-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3468675-zom1.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-17",
+      "Silbuster",
+      "17",
+      "Antarctic Press",
+      "1996-09-01",
+      "",
+      "",
+      "Silbuster #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3762117-sil17.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-18",
+      "Silbuster",
+      "18",
+      "Antarctic Press",
+      "1996-09-01",
+      "",
+      "",
+      "Silbuster #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3763995-sil18.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-14",
+      "A-Bomb",
+      "14",
+      "Antarctic Press",
+      "1996-09-01",
+      "",
+      "",
+      "A-Bomb #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8795055-a-bomb14a.jpg"
+      }
+    ],
+    [
+      "antarc-hurricane-girls-1995-7",
+      "Hurricane Girls",
+      "7",
+      "Antarctic Press",
+      "1996-08-31",
+      "",
+      "",
+      "Hurricane Girls #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3418436-hur7.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-10",
+      "F-3 Bandit",
+      "10",
+      "Antarctic Press",
+      "1996-07-01",
+      "",
+      "",
+      "F-3 Bandit #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3189718-f10.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-13",
+      "A-Bomb",
+      "13",
+      "Antarctic Press",
+      "1996-07-01",
+      "",
+      "",
+      "A-Bomb #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8795054-a-bomb13a.jpg"
+      }
+    ],
+    [
+      "antarc-hurricane-girls-1995-6",
+      "Hurricane Girls",
+      "6",
+      "Antarctic Press",
+      "1996-05-31",
+      "",
+      "",
+      "Hurricane Girls #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3416982-hur6.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-15",
+      "Silbuster",
+      "15",
+      "Antarctic Press",
+      "1996-05-01",
+      "",
+      "",
+      "Silbuster #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3757658-sil115.jpg"
+      }
+    ],
+    [
+      "antarc-serina-1996-2",
+      "Serina",
+      "2",
+      "Antarctic Press",
+      "1996-05-01",
+      "",
+      "",
+      "Serina #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110802/2332073-00.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-9",
+      "F-3 Bandit",
+      "9",
+      "Antarctic Press",
+      "1996-05-01",
+      "",
+      "",
+      "F-3 Bandit #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3187340-f9.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-12",
+      "A-Bomb",
+      "12",
+      "Antarctic Press",
+      "1996-05-01",
+      "",
+      "",
+      "A-Bomb #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8795053-a-bomb12a.jpg"
+      }
+    ],
+    [
+      "antarc-gojin-1995-7",
+      "Gojin",
+      "7",
+      "Antarctic Press",
+      "1996-04-01",
+      "",
+      "",
+      "Gojin #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3330717-goj7.jpg"
+      }
+    ],
+    [
+      "antarc-hurricane-girls-1995-5",
+      "Hurricane Girls",
+      "5",
+      "Antarctic Press",
+      "1996-03-31",
+      "",
+      "",
+      "Hurricane Girls #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3414440-hur5.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-8",
+      "F-3 Bandit",
+      "8",
+      "Antarctic Press",
+      "1996-03-01",
+      "",
+      "",
+      "F-3 Bandit #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3186045-f8.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-11",
+      "A-Bomb",
+      "11",
+      "Antarctic Press",
+      "1996-03-01",
+      "",
+      "",
+      "A-Bomb #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8795052-a-bomb11a.jpg"
+      }
+    ],
+    [
+      "antarc-dragon-flux-1996-1",
+      "Dragon Flux",
+      "1",
+      "Antarctic Press",
+      "1996-02-28",
+      "",
+      "",
+      "Dragon Flux #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3138302-dra1.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-7",
+      "F-3 Bandit",
+      "7",
+      "Antarctic Press",
+      "1996-02-01",
+      "",
+      "",
+      "F-3 Bandit #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3183197-f7.jpg"
+      }
+    ],
+    [
+      "antarc-broken-axis-1996-1",
+      "Broken Axis",
+      "1",
+      "Antarctic Press",
+      "1996-01-07",
+      "",
+      "",
+      "Broken Axis #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3031147-bro1.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-14",
+      "Silbuster",
+      "14",
+      "Antarctic Press",
+      "1996-01-01",
+      "",
+      "",
+      "Silbuster #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3756397-sil14.jpg"
+      }
+    ],
+    [
+      "antarc-stainless-steel-armadillo-1995-6",
+      "Stainless Steel Armadillo",
+      "6",
+      "Antarctic Press",
+      "1995-12-31",
+      "",
+      "",
+      "Stainless Steel Armadillo #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4618459-sta6.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-13",
+      "Silbuster",
+      "13",
+      "Antarctic Press",
+      "1995-12-01",
+      "",
+      "",
+      "Silbuster #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3753861-sil13.jpg"
+      }
+    ],
+    [
+      "antarc-gojin-1995-5",
+      "Gojin",
+      "5",
+      "Antarctic Press",
+      "1995-12-01",
+      "",
+      "",
+      "Gojin #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3326968-goj5.jpg"
+      }
+    ],
+    [
+      "antarc-hurricane-girls-1995-3",
+      "Hurricane Girls",
+      "3",
+      "Antarctic Press",
+      "1995-11-30",
+      "",
+      "",
+      "Hurricane Girls #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3410810-hur3.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-12",
+      "Silbuster",
+      "12",
+      "Antarctic Press",
+      "1995-11-01",
+      "",
+      "",
+      "Silbuster #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3751618-sil12.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-6",
+      "F-3 Bandit",
+      "6",
+      "Antarctic Press",
+      "1995-11-01",
+      "",
+      "",
+      "F-3 Bandit #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3180400-f6.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-9",
+      "A-Bomb",
+      "9",
+      "Antarctic Press",
+      "1995-11-01",
+      "",
+      "",
+      "A-Bomb #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8795050-a-bomb9.jpg"
+      }
+    ],
+    [
+      "antarc-stainless-steel-armadillo-1995-5",
+      "Stainless Steel Armadillo",
+      "5",
+      "Antarctic Press",
+      "1995-10-31",
+      "",
+      "",
+      "Stainless Steel Armadillo #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4616595-sta5.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-11",
+      "Silbuster",
+      "11",
+      "Antarctic Press",
+      "1995-10-01",
+      "",
+      "",
+      "Silbuster #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/57713/1098966-silbuster__11_1.jpg"
+      }
+    ],
+    [
+      "antarc-hurricane-girls-1995-2",
+      "Hurricane Girls",
+      "2",
+      "Antarctic Press",
+      "1995-09-30",
+      "",
+      "",
+      "Hurricane Girls #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3408828-hur2.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-5",
+      "F-3 Bandit",
+      "5",
+      "Antarctic Press",
+      "1995-09-01",
+      "",
+      "",
+      "F-3 Bandit #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3178160-f5.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-8",
+      "A-Bomb",
+      "8",
+      "Antarctic Press",
+      "1995-09-01",
+      "",
+      "",
+      "A-Bomb #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8795049-a-bomb8a.jpg"
+      }
+    ],
+    [
+      "antarc-stainless-steel-armadillo-1995-4",
+      "Stainless Steel Armadillo",
+      "4",
+      "Antarctic Press",
+      "1995-08-31",
+      "",
+      "",
+      "Stainless Steel Armadillo #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4614270-sta4.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-10",
+      "Silbuster",
+      "10",
+      "Antarctic Press",
+      "1995-08-01",
+      "",
+      "",
+      "Silbuster #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3750054-sil10.jpg"
+      }
+    ],
+    [
+      "antarc-gojin-1995-3",
+      "Gojin",
+      "3",
+      "Antarctic Press",
+      "1995-08-01",
+      "",
+      "",
+      "Gojin #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3325541-goj3.jpg"
+      }
+    ],
+    [
+      "antarc-hurricane-girls-1995-1",
+      "Hurricane Girls",
+      "1",
+      "Antarctic Press",
+      "1995-07-31",
+      "",
+      "",
+      "Hurricane Girls #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3405896-hurr1.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-4",
+      "F-3 Bandit",
+      "4",
+      "Antarctic Press",
+      "1995-07-01",
+      "",
+      "",
+      "F-3 Bandit #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3175965-f4.jpg"
+      }
+    ],
+    [
+      "antarc-tomorrow-man-knight-hunter-last-rites-1994-6",
+      "Tomorrow Man & Knight Hunter: Last Rites",
+      "6",
+      "Antarctic Press",
+      "1995-06-30",
+      "",
+      "",
+      "Tomorrow Man & Knight Hunter: Last Rites #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3954918-tom6.jpg"
+      }
+    ],
+    [
+      "antarc-stainless-steel-armadillo-1995-3",
+      "Stainless Steel Armadillo",
+      "3",
+      "Antarctic Press",
+      "1995-06-30",
+      "",
+      "",
+      "Stainless Steel Armadillo #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4611548-sta3.jpg"
+      }
+    ],
+    [
+      "antarc-dodekain-1994-8",
+      "Dodekain",
+      "8",
+      "Antarctic Press",
+      "1995-06-24",
+      "",
+      "",
+      "Dodekain #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1995-06-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3129211-dod8.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-7",
+      "A-Bomb",
+      "7",
+      "Antarctic Press",
+      "1995-06-01",
+      "",
+      "",
+      "A-Bomb #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8795048-a-bomb7a.jpg"
+      }
+    ],
+    [
+      "antarc-cheeta-pop-scream-queen-1994-5",
+      "Cheeta Pop: Scream Queen",
+      "5",
+      "Antarctic Press",
+      "1995-05-27",
+      "",
+      "",
+      "Cheeta Pop: Scream Queen #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3070797-che5.jpg"
+      }
+    ],
+    [
+      "antarc-dodekain-1994-7",
+      "Dodekain",
+      "7",
+      "Antarctic Press",
+      "1995-05-21",
+      "",
+      "",
+      "Dodekain #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1995-05-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3122427-dod7.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-3",
+      "F-3 Bandit",
+      "3",
+      "Antarctic Press",
+      "1995-05-01",
+      "",
+      "",
+      "F-3 Bandit #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1995-05-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3173828-f3.jpg"
+      }
+    ],
+    [
+      "antarc-tomorrow-man-knight-hunter-last-rites-1994-5",
+      "Tomorrow Man & Knight Hunter: Last Rites",
+      "5",
+      "Antarctic Press",
+      "1995-04-30",
+      "",
+      "",
+      "Tomorrow Man & Knight Hunter: Last Rites #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3952502-tom5.jpg"
+      }
+    ],
+    [
+      "antarc-sentai-1994-7",
+      "Sentai",
+      "7",
+      "Antarctic Press",
+      "1995-04-30",
+      "",
+      "",
+      "Sentai #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4740744-sen7.jpg"
+      }
+    ],
+    [
+      "antarc-s-a-king-s-naked-eye-1994-3",
+      "S. A. King's Naked Eye",
+      "3",
+      "Antarctic Press",
+      "1995-04-30",
+      "",
+      "",
+      "S. A. King's Naked Eye #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4596584-nak3.jpg"
+      }
+    ],
+    [
+      "antarc-tomorrow-man-knight-hunter-last-rites-1994-4",
+      "Tomorrow Man & Knight Hunter: Last Rites",
+      "4",
+      "Antarctic Press",
+      "1995-03-31",
+      "",
+      "",
+      "Tomorrow Man & Knight Hunter: Last Rites #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3947773-tom4.jpg"
+      }
+    ],
+    [
+      "antarc-dodekain-1994-5",
+      "Dodekain",
+      "5",
+      "Antarctic Press",
+      "1995-03-19",
+      "",
+      "",
+      "Dodekain #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1995-03-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3118846-dod5.jpg"
+      }
+    ],
+    [
+      "antarc-konny-and-czu-1994-4",
+      "Konny and Czu",
+      "4",
+      "Antarctic Press",
+      "1995-03-01",
+      "",
+      "",
+      "Konny and Czu #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3449147-kon4.jpg"
+      }
+    ],
+    [
+      "antarc-sentai-1994-6",
+      "Sentai",
+      "6",
+      "Antarctic Press",
+      "1995-02-28",
+      "",
+      "",
+      "Sentai #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4739010-sen6.jpg"
+      }
+    ],
+    [
+      "antarc-dodekain-1994-4",
+      "Dodekain",
+      "4",
+      "Antarctic Press",
+      "1995-02-18",
+      "",
+      "",
+      "Dodekain #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1995-02-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3116568-dod4.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-11",
+      "Wild Life",
+      "11",
+      "Antarctic Press",
+      "1995-02-01",
+      "",
+      "",
+      "Wild Life #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4248293-wil11.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-9",
+      "Silbuster",
+      "9",
+      "Antarctic Press",
+      "1995-02-01",
+      "",
+      "",
+      "Silbuster #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3747231-sil9.jpg"
+      }
+    ],
+    [
+      "antarc-battle-binder-plus-1994-4",
+      "Battle Binder Plus",
+      "4",
+      "Antarctic Press",
+      "1995-02-01",
+      "",
+      "",
+      "Battle Binder Plus #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2635756-04.jpg"
+      }
+    ],
+    [
+      "antarc-hurricane-girls-1995-4",
+      "Hurricane Girls",
+      "4",
+      "Antarctic Press",
+      "1995-01-31",
+      "",
+      "",
+      "Hurricane Girls #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3412769-hur4.jpg"
+      }
+    ],
+    [
+      "antarc-dodekain-1994-3",
+      "Dodekain",
+      "3",
+      "Antarctic Press",
+      "1995-01-17",
+      "",
+      "",
+      "Dodekain #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1995-01-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3114003-dod3.jpg"
+      }
+    ],
+    [
+      "antarc-velvet-touch-1993-6",
+      "Velvet Touch",
+      "6",
+      "Antarctic Press",
+      "1995-01-01",
+      "",
+      "",
+      "Velvet Touch #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4219377-vel6.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-8",
+      "Silbuster",
+      "8",
+      "Antarctic Press",
+      "1995-01-01",
+      "",
+      "",
+      "Silbuster #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3741308-sil8.jpg"
+      }
+    ],
+    [
+      "antarc-f-3-bandit-1995-1",
+      "F-3 Bandit",
+      "1",
+      "Antarctic Press",
+      "1995-01-01",
+      "",
+      "",
+      "F-3 Bandit #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3169664-f1.jpg"
+      }
+    ],
+    [
+      "antarc-cheeta-pop-scream-queen-1994-3",
+      "Cheeta Pop: Scream Queen",
+      "3",
+      "Antarctic Press",
+      "1995-01-01",
+      "",
+      "",
+      "Cheeta Pop: Scream Queen #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50638/1150213-cover.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-10",
+      "Wild Life",
+      "10",
+      "Antarctic Press",
+      "1994-12-31",
+      "",
+      "",
+      "Wild Life #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9349112-wildlife10.jpg"
+      }
+    ],
+    [
+      "antarc-tomorrow-man-knight-hunter-last-rites-1994-3",
+      "Tomorrow Man & Knight Hunter: Last Rites",
+      "3",
+      "Antarctic Press",
+      "1994-12-31",
+      "",
+      "",
+      "Tomorrow Man & Knight Hunter: Last Rites #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3944925-tom3.jpg"
+      }
+    ],
+    [
+      "antarc-dodekain-1994-2",
+      "Dodekain",
+      "2",
+      "Antarctic Press",
+      "1994-12-16",
+      "",
+      "",
+      "Dodekain #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1994-12-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3111485-dod1.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-7",
+      "Silbuster",
+      "7",
+      "Antarctic Press",
+      "1994-12-01",
+      "",
+      "",
+      "Silbuster #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3744767-sil7.jpg"
+      }
+    ],
+    [
+      "antarc-battle-binder-plus-1994-2",
+      "Battle Binder Plus",
+      "2",
+      "Antarctic Press",
+      "1994-12-01",
+      "",
+      "",
+      "Battle Binder Plus #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2635749-02.jpg"
+      }
+    ],
+    [
+      "antarc-sentai-1994-5",
+      "Sentai",
+      "5",
+      "Antarctic Press",
+      "1994-11-30",
+      "",
+      "",
+      "Sentai #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4736191-sen5.jpg"
+      }
+    ],
+    [
+      "antarc-dodekain-1994-1",
+      "Dodekain",
+      "1",
+      "Antarctic Press",
+      "1994-11-15",
+      "",
+      "",
+      "Dodekain #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1994-11-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3109745-dod1.jpg"
+      }
+    ],
+    [
+      "antarc-emblem-1994-6",
+      "Emblem",
+      "6",
+      "Antarctic Press",
+      "1994-11-09",
+      "",
+      "",
+      "Emblem #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3162759-emb6.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-6",
+      "Silbuster",
+      "6",
+      "Antarctic Press",
+      "1994-11-01",
+      "",
+      "",
+      "Silbuster #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3742802-sil6.jpg"
+      }
+    ],
+    [
+      "antarc-cheeta-pop-scream-queen-1994-2",
+      "Cheeta Pop: Scream Queen",
+      "2",
+      "Antarctic Press",
+      "1994-11-01",
+      "",
+      "",
+      "Cheeta Pop: Scream Queen #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50638/1150208-cover.jpg"
+      }
+    ],
+    [
+      "antarc-battle-binder-plus-1994-1",
+      "Battle Binder Plus",
+      "1",
+      "Antarctic Press",
+      "1994-11-01",
+      "",
+      "",
+      "Battle Binder Plus #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2635748-01.jpg"
+      }
+    ],
+    [
+      "antarc-amazing-strip-1994-9",
+      "Amazing Strip",
+      "9",
+      "Antarctic Press",
+      "1994-11-01",
+      "",
+      "",
+      "Amazing Strip #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3000434-ama9.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-9",
+      "Wild Life",
+      "9",
+      "Antarctic Press",
+      "1994-10-31",
+      "",
+      "",
+      "Wild Life #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4244761-wild9.jpg"
+      }
+    ],
+    [
+      "antarc-tomorrow-man-knight-hunter-last-rites-1994-2",
+      "Tomorrow Man & Knight Hunter: Last Rites",
+      "2",
+      "Antarctic Press",
+      "1994-10-31",
+      "",
+      "",
+      "Tomorrow Man & Knight Hunter: Last Rites #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3941981-tom2.jpg"
+      }
+    ],
+    [
+      "antarc-velvet-touch-1993-5",
+      "Velvet Touch",
+      "5",
+      "Antarctic Press",
+      "1994-10-01",
+      "",
+      "",
+      "Velvet Touch #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4220774-vel5.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-5",
+      "Silbuster",
+      "5",
+      "Antarctic Press",
+      "1994-10-01",
+      "",
+      "",
+      "Silbuster #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3739818-sil5.jpg"
+      }
+    ],
+    [
+      "antarc-sentai-1994-4",
+      "Sentai",
+      "4",
+      "Antarctic Press",
+      "1994-09-30",
+      "",
+      "",
+      "Sentai #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4734532-sen4.jpg"
+      }
+    ],
+    [
+      "antarc-konny-and-czu-1994-1",
+      "Konny and Czu",
+      "1",
+      "Antarctic Press",
+      "1994-09-01",
+      "",
+      "",
+      "Konny and Czu #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3447770-kon1.jpg"
+      }
+    ],
+    [
+      "antarc-amazing-strip-1994-8",
+      "Amazing Strip",
+      "8",
+      "Antarctic Press",
+      "1994-09-01",
+      "",
+      "",
+      "Amazing Strip #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2990857-ama8.jpg"
+      }
+    ],
+    [
+      "antarc-a-bomb-1993-4",
+      "A-Bomb",
+      "4",
+      "Antarctic Press",
+      "1994-09-01",
+      "",
+      "",
+      "A-Bomb #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8794997-a-bomb4a.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-8",
+      "Wild Life",
+      "8",
+      "Antarctic Press",
+      "1994-08-01",
+      "",
+      "",
+      "Wild Life #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4242962-wil8.jpg"
+      }
+    ],
+    [
+      "antarc-velvet-touch-1993-4",
+      "Velvet Touch",
+      "4",
+      "Antarctic Press",
+      "1994-08-01",
+      "",
+      "",
+      "Velvet Touch #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4217480-vel4.jpg"
+      }
+    ],
+    [
+      "antarc-amazing-strip-1994-7",
+      "Amazing Strip",
+      "7",
+      "Antarctic Press",
+      "1994-08-01",
+      "",
+      "",
+      "Amazing Strip #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2995309-ama7.jpg"
+      }
+    ],
+    [
+      "antarc-velvet-touch-1993-3",
+      "Velvet Touch",
+      "3",
+      "Antarctic Press",
+      "1994-07-31",
+      "",
+      "",
+      "Velvet Touch #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4215392-vel3.jpg"
+      }
+    ],
+    [
+      "antarc-tomorrow-man-knight-hunter-last-rites-1994-1",
+      "Tomorrow Man & Knight Hunter: Last Rites",
+      "1",
+      "Antarctic Press",
+      "1994-07-31",
+      "",
+      "",
+      "Tomorrow Man & Knight Hunter: Last Rites #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3939923-tom1.jpg"
+      }
+    ],
+    [
+      "antarc-sentai-1994-3",
+      "Sentai",
+      "3",
+      "Antarctic Press",
+      "1994-07-31",
+      "",
+      "",
+      "Sentai #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4733247-sen3.jpg"
+      }
+    ],
+    [
+      "antarc-emblem-1994-3",
+      "Emblem",
+      "3",
+      "Antarctic Press",
+      "1994-07-06",
+      "",
+      "",
+      "Emblem #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3156132-emb3.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-7",
+      "Wild Life",
+      "7",
+      "Antarctic Press",
+      "1994-06-30",
+      "",
+      "",
+      "Wild Life #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4241489-wild7.jpg"
+      }
+    ],
+    [
+      "antarc-amazing-strip-1994-5",
+      "Amazing Strip",
+      "5",
+      "Antarctic Press",
+      "1994-06-01",
+      "",
+      "",
+      "Amazing Strip #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2992796-ama5.jpg"
+      }
+    ],
+    [
+      "antarc-emblem-1994-1",
+      "Emblem",
+      "1",
+      "Antarctic Press",
+      "1994-05-04",
+      "",
+      "",
+      "Emblem #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3151215-emb1.jpg"
+      }
+    ],
+    [
+      "antarc-amazing-strip-1994-4",
+      "Amazing Strip",
+      "4",
+      "Antarctic Press",
+      "1994-05-01",
+      "",
+      "",
+      "Amazing Strip #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2987349-ama4.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-6",
+      "Wild Life",
+      "6",
+      "Antarctic Press",
+      "1994-04-30",
+      "",
+      "",
+      "Wild Life #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4239572-wild6.jpg"
+      }
+    ],
+    [
+      "antarc-crossfire-1994-1",
+      "Crossfire (1994)",
+      "1",
+      "Antarctic Press",
+      "1994-04-12",
+      "",
+      "",
+      "Crossfire (1994) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3104600-cro1.jpg"
+      }
+    ],
+    [
+      "antarc-velvet-touch-1993-2",
+      "Velvet Touch",
+      "2",
+      "Antarctic Press",
+      "1994-04-01",
+      "",
+      "",
+      "Velvet Touch #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4213432-vel2.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-4",
+      "Silbuster",
+      "4",
+      "Antarctic Press",
+      "1994-04-01",
+      "",
+      "",
+      "Silbuster #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3737313-sil4.jpg"
+      }
+    ],
+    [
+      "antarc-sentai-1994-1",
+      "Sentai",
+      "1",
+      "Antarctic Press",
+      "1994-02-28",
+      "",
+      "",
+      "Sentai #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4729485-sen1.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-5",
+      "Wild Life",
+      "5",
+      "Antarctic Press",
+      "1994-02-01",
+      "",
+      "",
+      "Wild Life #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4233744-wil5.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-2",
+      "Silbuster",
+      "2",
+      "Antarctic Press",
+      "1994-02-01",
+      "",
+      "",
+      "Silbuster #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3735066-sil2.jpg"
+      }
+    ],
+    [
+      "antarc-dark-tales-of-daily-horror-1994-1",
+      "Dark Tales of Daily Horror",
+      "1",
+      "Antarctic Press",
+      "1994-02-01",
+      "",
+      "",
+      "Dark Tales of Daily Horror #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2516252-dark1.jpg"
+      }
+    ],
+    [
+      "antarc-twilight-x-1993-4",
+      "Twilight X",
+      "4",
+      "Antarctic Press",
+      "1993-12-31",
+      "",
+      "",
+      "Twilight X #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3971809-twi4.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-4",
+      "Wild Life",
+      "4",
+      "Antarctic Press",
+      "1993-11-30",
+      "",
+      "",
+      "Wild Life #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4231956-wil4.jpg"
+      }
+    ],
+    [
+      "antarc-velvet-touch-1993-1",
+      "Velvet Touch",
+      "1",
+      "Antarctic Press",
+      "1993-10-31",
+      "",
+      "",
+      "Velvet Touch #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4035198-vel1.jpg"
+      }
+    ],
+    [
+      "antarc-twilight-x-1993-3",
+      "Twilight X",
+      "3",
+      "Antarctic Press",
+      "1993-08-31",
+      "",
+      "",
+      "Twilight X #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3969957-twi3.jpg"
+      }
+    ],
+    [
+      "antarc-wild-life-1993-3",
+      "Wild Life",
+      "3",
+      "Antarctic Press",
+      "1993-08-01",
+      "",
+      "",
+      "Wild Life #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8359821-2274968951-12310.jpg"
+      }
+    ],
+    [
+      "antarc-cheeta-pop-scream-queen-1994-1",
+      "Cheeta Pop: Scream Queen",
+      "1",
+      "Antarctic Press",
+      "1993-05-26",
+      "",
+      "",
+      "Cheeta Pop: Scream Queen #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3069120-chee1.jpg"
+      }
+    ],
+    [
+      "antarc-stellar-losers-1993-2",
+      "Stellar Losers",
+      "2",
+      "Antarctic Press",
+      "1993-04-30",
+      "",
+      "",
+      "Stellar Losers #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3813727-ste2.jpg"
+      }
+    ],
+    [
+      "antarc-space-wolf-1992-2",
+      "Space Wolf",
+      "2",
+      "Antarctic Press",
+      "1993-02-28",
+      "",
+      "",
+      "Space Wolf #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4608596-spa2.jpg"
+      }
+    ],
+    [
+      "antarc-silbuster-1993-1",
+      "Silbuster",
+      "1",
+      "Antarctic Press",
+      "1993-01-01",
+      "",
+      "",
+      "Silbuster #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/57713/1098693-silbuster__1_1.jpg"
+      }
+    ],
+    [
+      "antarc-a-traveller-s-tale-1992-3",
+      "A Traveller's Tale",
+      "3",
+      "Antarctic Press",
+      "1992-10-31",
+      "",
+      "",
+      "A Traveller's Tale #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3961978-tra3.jpg"
+      }
+    ],
+    [
+      "antarc-twilight-x-interlude-1992-2",
+      "Twilight X: Interlude",
+      "2",
+      "Antarctic Press",
+      "1992-09-01",
+      "",
+      "",
+      "Twilight X: Interlude #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3997853-twi2.jpg"
+      }
+    ],
+    [
+      "antarc-a-traveller-s-tale-1992-1",
+      "A Traveller's Tale",
+      "1",
+      "Antarctic Press",
+      "1992-06-30",
+      "",
+      "",
+      "A Traveller's Tale #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3956094-tra1.jpg"
+      }
+    ],
+    [
+      "antarc-kimber-prince-of-the-feylons-1992-1",
+      "Kimber, Prince of the Feylons",
+      "1",
+      "Antarctic Press",
+      "1992-04-01",
+      "",
+      "",
+      "Kimber, Prince of the Feylons #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3445375-kim1.jpg"
+      }
+    ],
+    [
+      "antarc-trouble-with-tigers-1992-2",
+      "Trouble With Tigers",
+      "2",
+      "Antarctic Press",
+      "1992-02-01",
+      "",
+      "",
+      "Trouble With Tigers #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3674603-tro1.jpg"
+      }
+    ],
+    [
+      "antarc-trouble-with-tigers-1992-1",
+      "Trouble With Tigers",
+      "1",
+      "Antarctic Press",
+      "1992-01-01",
+      "",
+      "",
+      "Trouble With Tigers #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3674600-tro1.jpg"
+      }
+    ],
+    [
+      "antarc-starlight-agency-1991-3",
+      "Starlight Agency",
+      "3",
+      "Antarctic Press",
+      "1991-09-01",
+      "",
+      "",
+      "Starlight Agency #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3810487-sta3.jpg"
+      }
+    ],
+    [
+      "antarc-starlight-agency-1991-2",
+      "Starlight Agency",
+      "2",
+      "Antarctic Press",
+      "1991-08-01",
+      "",
+      "",
+      "Starlight Agency #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3808541-sta2.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
