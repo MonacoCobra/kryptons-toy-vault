@@ -1,0 +1,623 @@
+{
+  "id": "batch-168-cv-indie-bigdog",
+  "title": "Big Dog Ink US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-23",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comic Vine publisher 2496 (Big Dog Ink, Arlington IL). Missing-issue gaps of catalog Big Dog series (Legend of Oz: The Wicked West (2012) 2/5/11/14/16/18/20/22/23, Serusis 2-5, Knightingail: Shadow Divisions 4-6, Rex Zombie Killer 1/3/4, Ursa Minor #5) plus series absent from catalog (Ned the Chainsaw Guy 1-3, Legends of Oz: The Scarecrow 1-2, The Legend of Oz: The Wicked West (2011) mini #2/#5, Island Tales: Nanaue%s Bite, Pinpoint, Electric Youth, Critter Annual #1, Princesses vs. Zombies #0). Skipped TPB/Volume editions (Knightingail Legend Begins, Shadow Divisions Volume 2, Penny For Your Soul collections, In Crowd High Tide, Shahrazad Volume One, Legend of Oz Volume 2), [nn] matches (Cricket, Critter: Origin), Rookie Special = catalog Rookie #1, Knightingail: The Shadow Divisions 1-3 = catalog Knightingail: Shadow Divisions 1-3, Ursa Minor (2013) #3-4 = catalog 2012 #3-4, The Legend of Oz: The Wicked West (2015) 1-6 = catalog Aspen \"The Legend of Oz: Wicked West\" 1-6. Held: all Penny for Your Soul volumes (2010/False Prophet/2013 numbering overlap with catalog Penny for Your Soul 1/3/4/7), Ursa Minor 2021 #5 and 2023 #7-8, Rex: Zombie Killer (2012) #1, Antoinette #225.",
+  "source": "comicvine-api",
+  "addedCount": 32,
+  "byPublisher": {
+    "Big Dog Ink": 32
+  },
+  "rows": [
+    [
+      "bigdog-princesses-vs-zombies-2019-0",
+      "Princesses vs. Zombies",
+      "0",
+      "Big Dog Ink",
+      "2019-10-01",
+      "",
+      "",
+      "Princesses vs. Zombies #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/85575/7728054-cover.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-23",
+      "Legend of Oz: The Wicked West",
+      "23",
+      "Big Dog Ink",
+      "2014-08-01",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/9634132-5286981872-large.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-22",
+      "Legend of Oz: The Wicked West",
+      "22",
+      "Big Dog Ink",
+      "2014-07-01",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/9634131-5938100017-large.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-20",
+      "Legend of Oz: The Wicked West",
+      "20",
+      "Big Dog Ink",
+      "2014-06-01",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/9634129-6372829613-large.jpg"
+      }
+    ],
+    [
+      "bigdog-rex-zombie-killer-2013-4",
+      "Rex Zombie Killer",
+      "4",
+      "Big Dog Ink",
+      "2014-05-31",
+      "",
+      "",
+      "Rex Zombie Killer #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3805453-04.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-18",
+      "Legend of Oz: The Wicked West",
+      "18",
+      "Big Dog Ink",
+      "2014-05-31",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3850222-18.jpg"
+      }
+    ],
+    [
+      "bigdog-serusis-2013-5",
+      "Serusis",
+      "5",
+      "Big Dog Ink",
+      "2014-02-01",
+      "",
+      "",
+      "Serusis #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3664302-05.jpg"
+      }
+    ],
+    [
+      "bigdog-rex-zombie-killer-2013-3",
+      "Rex Zombie Killer",
+      "3",
+      "Big Dog Ink",
+      "2014-02-01",
+      "",
+      "",
+      "Rex Zombie Killer #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3664300-03.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-16",
+      "Legend of Oz: The Wicked West",
+      "16",
+      "Big Dog Ink",
+      "2014-02-01",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3673455-16.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-14",
+      "Legend of Oz: The Wicked West",
+      "14",
+      "Big Dog Ink",
+      "2014-01-01",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3556643-14.jpg"
+      }
+    ],
+    [
+      "bigdog-serusis-2013-4",
+      "Serusis",
+      "4",
+      "Big Dog Ink",
+      "2013-12-01",
+      "",
+      "",
+      "Serusis #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3508069-04.jpg"
+      }
+    ],
+    [
+      "bigdog-knightingail-the-shadow-divisions-2013-6",
+      "Knightingail: Shadow Divisions",
+      "6",
+      "Big Dog Ink",
+      "2013-12-01",
+      "",
+      "",
+      "Knightingail: Shadow Divisions #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3508065-06.jpg"
+      }
+    ],
+    [
+      "bigdog-serusis-2013-3",
+      "Serusis",
+      "3",
+      "Big Dog Ink",
+      "2013-11-01",
+      "",
+      "",
+      "Serusis #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3453965-03.jpg"
+      }
+    ],
+    [
+      "bigdog-knightingail-the-shadow-divisions-2013-5",
+      "Knightingail: Shadow Divisions",
+      "5",
+      "Big Dog Ink",
+      "2013-11-01",
+      "",
+      "",
+      "Knightingail: Shadow Divisions #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3424079-05.jpg"
+      }
+    ],
+    [
+      "bigdog-rex-zombie-killer-2013-1",
+      "Rex Zombie Killer",
+      "1",
+      "Big Dog Ink",
+      "2013-10-01",
+      "",
+      "",
+      "Rex Zombie Killer #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3409529-01.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-11",
+      "Legend of Oz: The Wicked West",
+      "11",
+      "Big Dog Ink",
+      "2013-10-01",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3345449-11.jpg"
+      }
+    ],
+    [
+      "bigdog-knightingail-the-shadow-divisions-2013-4",
+      "Knightingail: Shadow Divisions",
+      "4",
+      "Big Dog Ink",
+      "2013-10-01",
+      "",
+      "",
+      "Knightingail: Shadow Divisions #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3409519-04.jpg"
+      }
+    ],
+    [
+      "bigdog-critter-annual-2013-1",
+      "Critter Annual",
+      "1",
+      "Big Dog Ink",
+      "2013-09-30",
+      "",
+      "",
+      "Critter Annual #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3317525-01a.jpg"
+      }
+    ],
+    [
+      "bigdog-serusis-2013-2",
+      "Serusis",
+      "2",
+      "Big Dog Ink",
+      "2013-08-01",
+      "",
+      "",
+      "Serusis #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3222910-02.jpg"
+      }
+    ],
+    [
+      "bigdog-ursa-minor-2012-5",
+      "Ursa Minor",
+      "5",
+      "Big Dog Ink",
+      "2013-06-01",
+      "",
+      "",
+      "Ursa Minor #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3086736-05.jpg"
+      }
+    ],
+    [
+      "bigdog-legends-of-oz-the-scarecrow-2013-2",
+      "Legends of Oz: The Scarecrow",
+      "2",
+      "Big Dog Ink",
+      "2013-06-01",
+      "",
+      "",
+      "Legends of Oz: The Scarecrow #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-06-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11111/111117865/3108784-legends%20of%20oz%20scarecrow%20cover.jpg"
+      }
+    ],
+    [
+      "bigdog-legends-of-oz-the-scarecrow-2013-1",
+      "Legends of Oz: The Scarecrow",
+      "1",
+      "Big Dog Ink",
+      "2013-04-01",
+      "",
+      "",
+      "Legends of Oz: The Scarecrow #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110802/3024442-legends%20of%20oz%20-%20the%20scarecrow%2001%20%28of%2002%29%20%282013%29%20%281920px%29%20%28darkness-empire%29%20001.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-5",
+      "Legend of Oz: The Wicked West",
+      "5",
+      "Big Dog Ink",
+      "2013-03-09",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3504152-05a.jpg"
+      }
+    ],
+    [
+      "bigdog-electric-youth-2012-1",
+      "Electric Youth",
+      "1",
+      "Big Dog Ink",
+      "2012-11-30",
+      "",
+      "",
+      "Electric Youth #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3188733-01.jpg"
+      }
+    ],
+    [
+      "bigdog-legend-of-oz-the-wicked-west-2012-2",
+      "Legend of Oz: The Wicked West",
+      "2",
+      "Big Dog Ink",
+      "2012-11-09",
+      "",
+      "",
+      "Legend of Oz: The Wicked West #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3548718-02a.jpg"
+      }
+    ],
+    [
+      "bigdog-the-legend-of-oz-the-wicked-west-2011-5",
+      "The Legend of Oz: The Wicked West",
+      "5",
+      "Big Dog Ink",
+      "2012-07-01",
+      "",
+      "",
+      "The Legend of Oz: The Wicked West #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-07-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110802/2523534-wickedwest5_001.jpg"
+      }
+    ],
+    [
+      "bigdog-the-legend-of-oz-the-wicked-west-2011-2",
+      "The Legend of Oz: The Wicked West",
+      "2",
+      "Big Dog Ink",
+      "2012-01-01",
+      "",
+      "",
+      "The Legend of Oz: The Wicked West #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-01-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3548712-02a.jpg"
+      }
+    ],
+    [
+      "bigdog-pinpoint-2011-1",
+      "Pinpoint",
+      "1",
+      "Big Dog Ink",
+      "2011-03-01",
+      "",
+      "",
+      "Pinpoint #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/87073/1748958-pinpoint_1.jpg"
+      }
+    ],
+    [
+      "bigdog-ned-the-chainsaw-guy-2010-3",
+      "Ned the Chainsaw Guy",
+      "3",
+      "Big Dog Ink",
+      "2010-12-01",
+      "",
+      "",
+      "Ned the Chainsaw Guy #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-12-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1540641-ned_the_chainsaw_guy_3.jpg"
+      }
+    ],
+    [
+      "bigdog-island-tales-nanaue-s-bite-2010-1",
+      "Island Tales: Nanaue's Bite",
+      "1",
+      "Big Dog Ink",
+      "2010-12-01",
+      "",
+      "",
+      "Island Tales: Nanaue's Bite #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-12-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55545/1356375-nanaue_cvra_frontp2.jpg"
+      }
+    ],
+    [
+      "bigdog-ned-the-chainsaw-guy-2010-2",
+      "Ned the Chainsaw Guy",
+      "2",
+      "Big Dog Ink",
+      "2010-09-01",
+      "",
+      "",
+      "Ned the Chainsaw Guy #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1540577-ned_the_chainsaw_guy_2.jpg"
+      }
+    ],
+    [
+      "bigdog-ned-the-chainsaw-guy-2010-1",
+      "Ned the Chainsaw Guy",
+      "1",
+      "Big Dog Ink",
+      "2010-07-01",
+      "",
+      "",
+      "Ned the Chainsaw Guy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-07-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1319679-ned_the_chainsaw_guy_1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
