@@ -1,0 +1,1159 @@
+{
+  "id": "batch-167-cv-indie-heroic",
+  "title": "Heroic Publishing US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-23",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comic Vine publisher 1984 (Heroic Publishing, La Palma CA). Missing-issue gaps of catalog Heroic series plus series absent from catalog (Anthem 2006-2025 1-6, Champions Classics 1-12, Tales of the Champions Presents 1-4, Heroic Super-Spectacular #1). Skipped collected Volume/Book/TPB editions (Flare: Conflict/Dark Justice/Lessons Learned/Her Mother%s Daughter/Adventures in Olympus/The New Adventures/The Shining Star, Eternity Smith Book 1, Lady Arcane Book One, Chrissie Claus Volume One, Adventures of Giant TPB, Psyche Vol. 1, Liberty Girl Return Volume 1, Witchgirls Origins Volume 1, Sensational G-Girl Volume 1), numbering-variant dups (Flare (2004) 1-5 = catalog \"1 (20)\"..\"5 (24)\", Flare #25-26 = \"25 (5)\"/\"26 (6)\", Flare Adventures 2-12 = catalog \"Champions / Flare Adventures\" 2-12, Captain Thunder and Blue Bolt #11-12 1992 = catalog #11-12 dated 2014-15, [nn] one-shot matches Murcielaga Special/Reiki Warriors Special/Coming of Aphrodite, Heather Reilly = Adventures of Heather Reilly), Jay-Na Italian edition #2. Held: Captain Thunder and Blue Bolt (1992) #1-2, Champions Annual (1988) #1 dated 1998.",
+  "source": "comicvine-api",
+  "addedCount": 62,
+  "byPublisher": {
+    "Heroic Publishing": 63
+  },
+  "rows": [
+    [
+      "heroic-flare-2004-49",
+      "Flare (2005)",
+      "49",
+      "Heroic Publishing",
+      "2026-07-13",
+      "",
+      "",
+      "Flare (2005) #49",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-07-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111133305/10114050-569311.jpg"
+      }
+    ],
+    [
+      "heroic-the-sensational-g-girl-2016-8",
+      "The Sensational G-Girl",
+      "8",
+      "Heroic Publishing",
+      "2026-02-19",
+      "",
+      "",
+      "The Sensational G-Girl #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-02-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111133305/10007080-7376314157-55786.jpg"
+      }
+    ],
+    [
+      "heroic-liberty-girl-2006-7",
+      "Liberty Girl",
+      "7",
+      "Heroic Publishing",
+      "2026-02-02",
+      "",
+      "",
+      "Liberty Girl #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-02-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111133305/9978325-download%281%29.png"
+      }
+    ],
+    [
+      "heroic-league-of-champions-2026-1",
+      "League of Champions (2026)",
+      "1",
+      "Heroic Publishing",
+      "2026-01-30",
+      "",
+      "",
+      "League of Champions (2026) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111133305/9980278-leagueofchampionsthecurseofthehellfirecrownv1-page1.jpg"
+      }
+    ],
+    [
+      "heroic-heroic-spotlight-2010-27",
+      "Heroic Spotlight",
+      "27",
+      "Heroic Publishing",
+      "2025-12-25",
+      "",
+      "",
+      "Heroic Spotlight #27",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111133305/9946433-550668.jpg"
+      }
+    ],
+    [
+      "heroic-the-league-of-champions-1990-19",
+      "League of Champions",
+      "19",
+      "Heroic Publishing",
+      "2025-12-04",
+      "",
+      "",
+      "League of Champions #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927422-cover1.jpg"
+      }
+    ],
+    [
+      "heroic-tales-of-the-champions-2025-68",
+      "Tales of The Champions",
+      "68",
+      "Heroic Publishing",
+      "2025-10-30",
+      "",
+      "",
+      "Tales of The Champions #68",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111133305/9936499-3afevn176545828-page1.jpg"
+      }
+    ],
+    [
+      "heroic-alter-ego-2012-6",
+      "Alter Ego [25th Anniversary Edition]",
+      "6",
+      "Heroic Publishing",
+      "2025-09-10",
+      "",
+      "",
+      "Alter Ego [25th Anniversary Edition] #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-09-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111133305/9934537-63ul6n176545805-page1.jpg"
+      }
+    ],
+    [
+      "heroic-anthem-2006-6",
+      "Anthem",
+      "6",
+      "Heroic Publishing",
+      "2025-07-06",
+      "",
+      "",
+      "Anthem #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-07-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927416-an06a.jpg"
+      }
+    ],
+    [
+      "heroic-the-black-enchantress-2004-6",
+      "The Black Enchantress",
+      "6",
+      "Heroic Publishing",
+      "2023-01-01",
+      "",
+      "",
+      "The Black Enchantress #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927541-be06a.jpg"
+      }
+    ],
+    [
+      "heroic-the-league-of-champions-1990-18",
+      "League of Champions",
+      "18",
+      "Heroic Publishing",
+      "2022-08-01",
+      "",
+      "",
+      "League of Champions #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927427-3671_211770b.jpg"
+      }
+    ],
+    [
+      "heroic-tigress-1992-12",
+      "The Tigress",
+      "12",
+      "Heroic Publishing",
+      "2022-05-01",
+      "",
+      "",
+      "The Tigress #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927511-3671_208285b.jpg"
+      }
+    ],
+    [
+      "heroic-tigress-1992-11",
+      "The Tigress",
+      "11",
+      "Heroic Publishing",
+      "2022-04-01",
+      "",
+      "",
+      "The Tigress #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927509-3671_208284b.jpg"
+      }
+    ],
+    [
+      "heroic-huntsman-2016-8",
+      "The Huntsman",
+      "8",
+      "Heroic Publishing",
+      "2022-01-01",
+      "",
+      "",
+      "The Huntsman #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927590-3671_205852b.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-19",
+      "Murci\u00e9laga She-Bat",
+      "19",
+      "Heroic Publishing",
+      "2022-01-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927613-3671_205620b.jpg"
+      }
+    ],
+    [
+      "heroic-huntsman-2016-7",
+      "The Huntsman",
+      "7",
+      "Heroic Publishing",
+      "2021-11-01",
+      "",
+      "",
+      "The Huntsman #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927589-3671_203876b.jpg"
+      }
+    ],
+    [
+      "heroic-huntsman-2016-6",
+      "The Huntsman",
+      "6",
+      "Heroic Publishing",
+      "2021-08-01",
+      "",
+      "",
+      "The Huntsman #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927588-3671_200878b.jpg"
+      }
+    ],
+    [
+      "heroic-huntsman-2016-5",
+      "The Huntsman",
+      "5",
+      "Heroic Publishing",
+      "2021-05-01",
+      "",
+      "",
+      "The Huntsman #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927587-3671_198882b.jpg"
+      }
+    ],
+    [
+      "heroic-huntsman-2016-4",
+      "The Huntsman",
+      "4",
+      "Heroic Publishing",
+      "2021-04-01",
+      "",
+      "",
+      "The Huntsman #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927586-3671_198405b.jpg"
+      }
+    ],
+    [
+      "heroic-tigress-1992-10",
+      "The Tigress",
+      "10",
+      "Heroic Publishing",
+      "2021-02-28",
+      "",
+      "",
+      "The Tigress #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7833236-10.jpg"
+      }
+    ],
+    [
+      "heroic-jay-na-the-jungle-queen-2019-2",
+      "Jay-Na: The Jungle Queen",
+      "2",
+      "Heroic Publishing",
+      "2021-02-28",
+      "",
+      "",
+      "Jay-Na: The Jungle Queen #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7833221-02.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-18",
+      "Murci\u00e9laga She-Bat",
+      "18",
+      "Heroic Publishing",
+      "2020-07-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7578436-18.jpg"
+      }
+    ],
+    [
+      "heroic-liberty-girl-2006-5",
+      "Liberty Girl",
+      "5",
+      "Heroic Publishing",
+      "2020-07-01",
+      "",
+      "",
+      "Liberty Girl #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7578435-05.jpg"
+      }
+    ],
+    [
+      "heroic-liberty-comics-2007-10",
+      "Liberty Comics",
+      "10",
+      "Heroic Publishing",
+      "2020-07-01",
+      "",
+      "",
+      "Liberty Comics #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7578433-10.jpg"
+      }
+    ],
+    [
+      "heroic-tigress-1992-9",
+      "The Tigress",
+      "9",
+      "Heroic Publishing",
+      "2020-03-01",
+      "",
+      "",
+      "The Tigress #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8927512-3671_208283b.jpg"
+      }
+    ],
+    [
+      "heroic-huntsman-2016-3",
+      "The Huntsman",
+      "3",
+      "Heroic Publishing",
+      "2020-03-01",
+      "",
+      "",
+      "The Huntsman #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7578427-03.jpg"
+      }
+    ],
+    [
+      "heroic-liberty-comics-2007-9",
+      "Liberty Comics",
+      "9",
+      "Heroic Publishing",
+      "2020-03-01",
+      "",
+      "",
+      "Liberty Comics #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7578432-09.jpg"
+      }
+    ],
+    [
+      "heroic-flare-2004-48",
+      "Flare (2005)",
+      "48",
+      "Heroic Publishing",
+      "2019-06-01",
+      "",
+      "",
+      "Flare (2005) #48",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11154/111543045/8919043-277792.jpg"
+      }
+    ],
+    [
+      "heroic-witchgirls-inc-2005-13",
+      "Witchgirls Inc.",
+      "13",
+      "Heroic Publishing",
+      "2019-04-01",
+      "",
+      "",
+      "Witchgirls Inc. #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-04-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6983433-13.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-17",
+      "Murci\u00e9laga She-Bat",
+      "17",
+      "Heroic Publishing",
+      "2018-01-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #17",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-09-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6626340-17.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-16",
+      "Murci\u00e9laga She-Bat",
+      "16",
+      "Heroic Publishing",
+      "2017-10-31",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-08-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/71121/6034622-cover1.jpg"
+      }
+    ],
+    [
+      "heroic-witchgirls-inc-2005-12",
+      "Witchgirls Inc.",
+      "12",
+      "Heroic Publishing",
+      "2017-09-30",
+      "",
+      "",
+      "Witchgirls Inc. #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-07-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/71121/6034624-cover1.jpg"
+      }
+    ],
+    [
+      "heroic-tigress-1992-8",
+      "The Tigress",
+      "8",
+      "Heroic Publishing",
+      "2017-06-30",
+      "",
+      "",
+      "The Tigress #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-08-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6022547-08.jpg"
+      }
+    ],
+    [
+      "heroic-champions-adventures-2011-15",
+      "Champions Adventures",
+      "15",
+      "Heroic Publishing",
+      "2017-06-30",
+      "",
+      "",
+      "Champions Adventures #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-08-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6022529-15.jpg"
+      }
+    ],
+    [
+      "heroic-witchgirls-inc-2005-11",
+      "Witchgirls Inc.",
+      "11",
+      "Heroic Publishing",
+      "2017-03-31",
+      "",
+      "",
+      "Witchgirls Inc. #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-07-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5949914-11.jpg"
+      }
+    ],
+    [
+      "heroic-anthem-2006-5",
+      "Anthem",
+      "5",
+      "Heroic Publishing",
+      "2009-06-30",
+      "",
+      "",
+      "Anthem #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4133637-05.jpg"
+      }
+    ],
+    [
+      "heroic-anthem-2006-4",
+      "Anthem",
+      "4",
+      "Heroic Publishing",
+      "2007-03-01",
+      "",
+      "",
+      "Anthem #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/85496/1878091-anthem4.jpg"
+      }
+    ],
+    [
+      "heroic-anthem-2006-3",
+      "Anthem",
+      "3",
+      "Heroic Publishing",
+      "2006-08-01",
+      "",
+      "",
+      "Anthem #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4079334-03.jpg"
+      }
+    ],
+    [
+      "heroic-tales-of-the-champions-presents-2005-4",
+      "Tales of the Champions Presents",
+      "4",
+      "Heroic Publishing",
+      "2006-06-30",
+      "",
+      "",
+      "Tales of the Champions Presents #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/624218-tales4.jpg"
+      }
+    ],
+    [
+      "heroic-anthem-2006-2",
+      "Anthem",
+      "2",
+      "Heroic Publishing",
+      "2006-05-01",
+      "",
+      "",
+      "Anthem #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/85496/1878088-anthem2.jpg"
+      }
+    ],
+    [
+      "heroic-anthem-2006-1",
+      "Anthem",
+      "1",
+      "Heroic Publishing",
+      "2006-03-01",
+      "",
+      "",
+      "Anthem #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11112/111121457/5434281-anthem%20v2006%20%231%20-%20anthem%20%282006_3%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "heroic-tales-of-the-champions-presents-2005-3",
+      "Tales of the Champions Presents",
+      "3",
+      "Heroic Publishing",
+      "2006-02-28",
+      "",
+      "",
+      "Tales of the Champions Presents #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/624216-tales3.jpg"
+      }
+    ],
+    [
+      "heroic-tales-of-the-champions-presents-2005-2",
+      "Tales of the Champions Presents",
+      "2",
+      "Heroic Publishing",
+      "2005-11-01",
+      "",
+      "",
+      "Tales of the Champions Presents #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/624215-tales2.jpg"
+      }
+    ],
+    [
+      "heroic-tales-of-the-champions-presents-2005-1",
+      "Tales of the Champions Presents",
+      "1",
+      "Heroic Publishing",
+      "2005-08-01",
+      "",
+      "",
+      "Tales of the Champions Presents #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/624195-tales1.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-7",
+      "Murci\u00e9laga She-Bat",
+      "7",
+      "Heroic Publishing",
+      "2002-07-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2491920-murcielage_she_bat__7__2002_7____page_1.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-6",
+      "Murci\u00e9laga She-Bat",
+      "6",
+      "Heroic Publishing",
+      "2001-10-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2491916-murcielage_she_bat__6__2001_10____page_1.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-5",
+      "Murci\u00e9laga She-Bat",
+      "5",
+      "Heroic Publishing",
+      "2001-09-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2491910-murcielage_she_bat__5__2001_9____page_1.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-4",
+      "Murci\u00e9laga She-Bat",
+      "4",
+      "Heroic Publishing",
+      "2001-08-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2491906-murcielage_she_bat__4__2001_8____page_1.jpg"
+      }
+    ],
+    [
+      "heroic-murci-laga-she-bat-1993-3",
+      "Murci\u00e9laga She-Bat",
+      "3",
+      "Heroic Publishing",
+      "1993-07-01",
+      "",
+      "",
+      "Murci\u00e9laga She-Bat #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/1298599-sb03a.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-12",
+      "Champions Classics",
+      "12",
+      "Heroic Publishing",
+      "1993-07-01",
+      "",
+      "",
+      "Champions Classics #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/33565-5121-37483-1-champions-classics-.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-11",
+      "Champions Classics",
+      "11",
+      "Heroic Publishing",
+      "1993-06-01",
+      "",
+      "",
+      "Champions Classics #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/4973573-champions%20classics%20v1993%20%2311%20%28of%2015%29%20%281992_8%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-10",
+      "Champions Classics",
+      "10",
+      "Heroic Publishing",
+      "1993-05-01",
+      "",
+      "",
+      "Champions Classics #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/33318-5121-37201-1-champions-classics-.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-9",
+      "Champions Classics",
+      "9",
+      "Heroic Publishing",
+      "1993-04-01",
+      "",
+      "",
+      "Champions Classics #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/4973572-champions%20classics%20v1993%20%239%20%28of%2015%29%20%281993_8%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-8",
+      "Champions Classics",
+      "8",
+      "Heroic Publishing",
+      "1993-03-01",
+      "",
+      "",
+      "Champions Classics #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/33094-5121-36947-1-champions-classics-.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-7",
+      "Champions Classics",
+      "7",
+      "Heroic Publishing",
+      "1993-02-01",
+      "",
+      "",
+      "Champions Classics #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/4973570-champions%20classics%20v1993%20%237%20%28of%2015%29%20%281993_8%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-6",
+      "Champions Classics",
+      "6",
+      "Heroic Publishing",
+      "1993-01-01",
+      "",
+      "",
+      "Champions Classics #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/4973569-champions%20classics%20v1993%20%236%20%28of%2015%29%20%281993_8%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-5",
+      "Champions Classics",
+      "5",
+      "Heroic Publishing",
+      "1992-12-01",
+      "",
+      "",
+      "Champions Classics #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/4973568-champions%20classics%20v1993%20%235%20%28of%2015%29%20%281992_8%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-4",
+      "Champions Classics",
+      "4",
+      "Heroic Publishing",
+      "1992-11-01",
+      "",
+      "",
+      "Champions Classics #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/4974901-champions%20classics%20v1993%20%234%20%28of%2015%29%20%281992_8%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-3",
+      "Champions Classics",
+      "3",
+      "Heroic Publishing",
+      "1992-09-01",
+      "",
+      "",
+      "Champions Classics #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/1298696-ch21a.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-2",
+      "Champions Classics",
+      "2",
+      "Heroic Publishing",
+      "1992-08-01",
+      "",
+      "",
+      "Champions Classics #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/32293-5121-36011-1-champions-classics-.jpg"
+      }
+    ],
+    [
+      "heroic-heroic-super-spectacular-1992-1",
+      "Heroic Super-Spectacular",
+      "1",
+      "Heroic Publishing",
+      "1992-04-30",
+      "",
+      "",
+      "Heroic Super-Spectacular #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4440026-her1.jpg"
+      }
+    ],
+    [
+      "heroic-champions-classics-1993-1",
+      "Champions Classics",
+      "1",
+      "Heroic Publishing",
+      "1992-02-01",
+      "",
+      "",
+      "Champions Classics #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/1298695-ch19a.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
