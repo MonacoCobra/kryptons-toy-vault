@@ -1,0 +1,1331 @@
+{
+  "id": "batch-170-metron-indie-dynamite-pre2024",
+  "title": "Dynamite Entertainment pre-2024 US indie single-issue gap fill (Metron)",
+  "created": "2026-12-23",
+  "status": "injected",
+  "focus": "US indie expansion via Metron API publisher issue lists (collected-edition volumes excluded); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Metron publisher 21 (Dynamite Entertainment), issues with store date before 2024-01-01 (2024-26 covered by batch-118); series types from Metron series list. Missing-issue gaps of catalog Dynamite series plus series absent from catalog (Chosen (2012) 1-3, Legendary Talespinners 2-3, The Expendables 1-4, The Death of Elvira #1). Skipped [nn] one-shot matches (holiday/Halloween/Valentine specials, Altered States, James Bond one-shots, Pathfinder Worldscape one-shots, Red Sonja one-shots, Swords of Sorrow specials, Li%sl one-shots, etc.), title-variant dups ((Classic) Battlestar Galactica: Starbuck = Battlestar Galactica: Starbuck, Jungle Girl: Season 3 = Season Three, Red Sitha = Red Sonja: Red Sitha, Red Team/Price of Blood/Cry Wolf/Corpse Makers/Death of Zorro/Uncanny Season Two/Shadow #100/Gargoyles Dark Ages #6/Red Sonja Reborn #3), facsimiles/replicas (Vampirella 1969 Facsimile #30, Vengeance of Vampirella 1994 Replica, Red Sonja 1982, Vampirella 1992), Season Zero #0 = FCBD edition. Held: Army of Darkness: Ash Saves Obama #3-4 (Metron dates precede catalog #1-2), The Green Hornet: Golden Age Re-Mastered #2 (golden-age reprint), Battlestar Galactica One-Shot (2016).",
+  "source": "metron-api",
+  "addedCount": 69,
+  "byPublisher": {
+    "Dynamite Entertainment": 69
+  },
+  "rows": [
+    [
+      "dynm-the-death-of-elvira-2022-1",
+      "The Death of Elvira",
+      "1",
+      "Dynamite Entertainment",
+      "2022-06-01",
+      "",
+      "",
+      "The Death of Elvira #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-06-15",
+        "cover": "https://static.metron.cloud/media/issue/2026/10/19/The_Death_of_Elvira-0000.jpg"
+      }
+    ],
+    [
+      "dynm-pathfinder-origins-2015-1",
+      "Pathfinder: Origins",
+      "1",
+      "Dynamite Entertainment",
+      "2015-02-01",
+      "",
+      "",
+      "Pathfinder: Origins #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-02-18",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/16/28dcf2e3382a45ac9c1975992493f0ab.jpg"
+      }
+    ],
+    [
+      "dynm-the-lone-ranger-2012-24",
+      "Lone Ranger (2012)",
+      "24",
+      "Dynamite Entertainment",
+      "2014-05-01",
+      "",
+      "",
+      "Lone Ranger (2012) #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-05-07",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/14/783579f393744f7798e960c6f9af6d32.jpg"
+      }
+    ],
+    [
+      "dynm-chosen-2012-3",
+      "Chosen (2012)",
+      "3",
+      "Dynamite Entertainment",
+      "2012-12-01",
+      "",
+      "",
+      "Chosen (2012) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-12-12",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/15/215fce4e2efe46bab85cb2da639c97dd.jpg"
+      }
+    ],
+    [
+      "dynm-chosen-2012-2",
+      "Chosen (2012)",
+      "2",
+      "Dynamite Entertainment",
+      "2012-11-01",
+      "",
+      "",
+      "Chosen (2012) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/15/9d1faf5fe4424d5d9cbedb10da11307c.jpg"
+      }
+    ],
+    [
+      "dynm-chosen-2012-1",
+      "Chosen (2012)",
+      "1",
+      "Dynamite Entertainment",
+      "2012-10-01",
+      "",
+      "",
+      "Chosen (2012) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/15/aa0f60e546d2415187b0f7c3f7518df7.jpg"
+      }
+    ],
+    [
+      "dynm-kirby-genesis-silver-star-2011-4",
+      "Kirby: Genesis - Silver Star",
+      "4",
+      "Dynamite Entertainment",
+      "2012-03-01",
+      "",
+      "",
+      "Kirby: Genesis - Silver Star #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-03-21",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/12/155e43a8a4564497820e9f87353aa3b6.jpg"
+      }
+    ],
+    [
+      "dynm-kirby-genesis-silver-star-2011-3",
+      "Kirby: Genesis - Silver Star",
+      "3",
+      "Dynamite Entertainment",
+      "2012-02-01",
+      "",
+      "",
+      "Kirby: Genesis - Silver Star #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-02-08",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/12/e3dc109e34764c2185ed577027e2dbfb.jpg"
+      }
+    ],
+    [
+      "dynm-kirby-genesis-silver-star-2011-2",
+      "Kirby: Genesis - Silver Star",
+      "2",
+      "Dynamite Entertainment",
+      "2011-12-01",
+      "",
+      "",
+      "Kirby: Genesis - Silver Star #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-12-14",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/12/89fb1c13b2434642a4324b819af491c2.jpg"
+      }
+    ],
+    [
+      "dynm-hack-slash-eva-monster-s-ball-2011-2",
+      "Hack/Slash/Eva: Monster's Ball",
+      "2",
+      "Dynamite Entertainment",
+      "2011-06-01",
+      "",
+      "",
+      "Hack/Slash/Eva: Monster's Ball #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-06-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/08/d3ef8aab0d3f4ab58db2ba457cdbd393.jpg"
+      }
+    ],
+    [
+      "dynm-l-a-banks-vampire-huntress-the-hidden-da-2010-4",
+      "L.A. Banks' Vampire Huntress: The Hidden Darkness",
+      "4",
+      "Dynamite Entertainment",
+      "2011-05-01",
+      "",
+      "",
+      "L.A. Banks' Vampire Huntress: The Hidden Darkness #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-05-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/f271da1f13ec4c25a826ddadcbc883cc.jpg"
+      }
+    ],
+    [
+      "dynm-dean-koontz-s-frankenstein-prodigal-son-2010-4",
+      "Dean Koontz's Frankenstein: Prodigal Son",
+      "4",
+      "Dynamite Entertainment",
+      "2011-03-01",
+      "",
+      "",
+      "Dean Koontz's Frankenstein: Prodigal Son #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-03-02",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/25/589cf36f9bf14aa3800572e013832a96.jpg"
+      }
+    ],
+    [
+      "dynm-dean-koontz-s-frankenstein-prodigal-son-2010-5",
+      "Dean Koontz's Frankenstein: Prodigal Son",
+      "5",
+      "Dynamite Entertainment",
+      "2011-03-01",
+      "",
+      "",
+      "Dean Koontz's Frankenstein: Prodigal Son #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-03-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/25/9a2791f7165d428fb428a9bc205c4c2c.jpg"
+      }
+    ],
+    [
+      "dynm-dean-koontz-s-frankenstein-prodigal-son-2010-3",
+      "Dean Koontz's Frankenstein: Prodigal Son",
+      "3",
+      "Dynamite Entertainment",
+      "2011-02-01",
+      "",
+      "",
+      "Dean Koontz's Frankenstein: Prodigal Son #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-02-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/25/fe82b47598a14543ac861046923ac6ff.jpg"
+      }
+    ],
+    [
+      "dynm-john-moore-presents-dead-soldier-2010-4",
+      "John Moore Presents: Dead Soldier",
+      "4",
+      "Dynamite Entertainment",
+      "2010-12-01",
+      "",
+      "",
+      "John Moore Presents: Dead Soldier #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-12-22",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/10/470c91dc67344d4bb9389cf628f77fa8.jpg"
+      }
+    ],
+    [
+      "dynm-patricia-briggs-mercy-thompson-moon-call-2010-3",
+      "Patricia Briggs' Mercy Thompson: Moon Called",
+      "3",
+      "Dynamite Entertainment",
+      "2010-11-01",
+      "",
+      "",
+      "Patricia Briggs' Mercy Thompson: Moon Called #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-12-15",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/17/a5677af2fc21487cbe7061c8a0eba8fa.jpg"
+      }
+    ],
+    [
+      "dynm-the-green-hornet-strikes-2010-4",
+      "The Green Hornet Strikes!",
+      "4",
+      "Dynamite Entertainment",
+      "2010-10-01",
+      "",
+      "",
+      "The Green Hornet Strikes! #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-10-13",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/04/ea993c0ac2b54be4bfa9b1086f6cfce9.jpg"
+      }
+    ],
+    [
+      "dynm-john-moore-presents-dead-soldier-2010-2",
+      "John Moore Presents: Dead Soldier",
+      "2",
+      "Dynamite Entertainment",
+      "2010-10-01",
+      "",
+      "",
+      "John Moore Presents: Dead Soldier #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-10-20",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/10/543daac4c5c04d28a715a9f528f29b73.jpg"
+      }
+    ],
+    [
+      "dynm-the-green-hornet-strikes-2010-3",
+      "The Green Hornet Strikes!",
+      "3",
+      "Dynamite Entertainment",
+      "2010-09-01",
+      "",
+      "",
+      "The Green Hornet Strikes! #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/04/b30b6fec06a342bf9207ee3b97bc91aa.jpg"
+      }
+    ],
+    [
+      "dynm-prince-of-persia-before-the-sandstorm-2010-4",
+      "Prince of Persia: Before the Sandstorm",
+      "4",
+      "Dynamite Entertainment",
+      "2010-09-01",
+      "",
+      "",
+      "Prince of Persia: Before the Sandstorm #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-10-27",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/18/4c6ce77781064efd8fbe20a2c38ed376.jpg"
+      }
+    ],
+    [
+      "dynm-john-moore-presents-dead-soldier-2010-1",
+      "John Moore Presents: Dead Soldier",
+      "1",
+      "Dynamite Entertainment",
+      "2010-09-01",
+      "",
+      "",
+      "John Moore Presents: Dead Soldier #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-09",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/10/e47d6692e0f543a5b636f1b072239254.jpg"
+      }
+    ],
+    [
+      "dynm-prince-of-persia-before-the-sandstorm-2010-3",
+      "Prince of Persia: Before the Sandstorm",
+      "3",
+      "Dynamite Entertainment",
+      "2010-08-01",
+      "",
+      "",
+      "Prince of Persia: Before the Sandstorm #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-22",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/18/3e296466f8a848b298db0c57239bc46b.jpg"
+      }
+    ],
+    [
+      "dynm-the-green-hornet-strikes-2010-2",
+      "The Green Hornet Strikes!",
+      "2",
+      "Dynamite Entertainment",
+      "2010-07-01",
+      "",
+      "",
+      "The Green Hornet Strikes! #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-07-28",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/04/0b6c014da83c4430a1494aa5e55d924e.jpg"
+      }
+    ],
+    [
+      "dynm-the-expendables-2010-4",
+      "The Expendables",
+      "4",
+      "Dynamite Entertainment",
+      "2010-07-01",
+      "",
+      "",
+      "The Expendables #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-07-14",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/02/e042cf423b2543dc97fb6363d95c23eb.jpg"
+      }
+    ],
+    [
+      "dynm-prince-of-persia-before-the-sandstorm-2010-2",
+      "Prince of Persia: Before the Sandstorm",
+      "2",
+      "Dynamite Entertainment",
+      "2010-07-01",
+      "",
+      "",
+      "Prince of Persia: Before the Sandstorm #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-08-11",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/18/200114bb884c45c1bd5e081dae5c6c92.jpg"
+      }
+    ],
+    [
+      "dynm-the-expendables-2010-2",
+      "The Expendables",
+      "2",
+      "Dynamite Entertainment",
+      "2010-06-01",
+      "",
+      "",
+      "The Expendables #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-06-09",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/02/9c2f48e31d7348d7a08f46de28fdd3db.jpg"
+      }
+    ],
+    [
+      "dynm-the-expendables-2010-3",
+      "The Expendables",
+      "3",
+      "Dynamite Entertainment",
+      "2010-06-01",
+      "",
+      "",
+      "The Expendables #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-06-30",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/02/137b5ac171b74c79b6277842de600793.jpg"
+      }
+    ],
+    [
+      "dynm-the-expendables-2010-1",
+      "The Expendables",
+      "1",
+      "Dynamite Entertainment",
+      "2010-05-01",
+      "",
+      "",
+      "The Expendables #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-05-19",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/02/f94dd87b02954e679c1f3c1206996514.jpg"
+      }
+    ],
+    [
+      "dynm-buck-rogers-2009-11",
+      "Buck Rogers",
+      "11",
+      "Dynamite Entertainment",
+      "2010-05-01",
+      "",
+      "",
+      "Buck Rogers #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-05-05",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/17/c9d4fbe7e08e46d691f6143c5b3f85b0.jpg"
+      }
+    ],
+    [
+      "dynm-blackbeard-legend-of-the-pyrate-king-2009-5",
+      "Blackbeard: Legend of the Pyrate King",
+      "5",
+      "Dynamite Entertainment",
+      "2010-05-01",
+      "",
+      "",
+      "Blackbeard: Legend of the Pyrate King #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/a77dd79aa60f445a9236961ebf23e28d.jpg"
+      }
+    ],
+    [
+      "dynm-legendary-talespinners-2010-3",
+      "Legendary Talespinners",
+      "3",
+      "Dynamite Entertainment",
+      "2010-04-01",
+      "",
+      "",
+      "Legendary Talespinners #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-06-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/94741179bf6c4fa4ac9441c305d05377.jpg"
+      }
+    ],
+    [
+      "dynm-buck-rogers-2009-10",
+      "Buck Rogers",
+      "10",
+      "Dynamite Entertainment",
+      "2010-04-01",
+      "",
+      "",
+      "Buck Rogers #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-04-14",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/17/d4360ad7a1134892ad1e9ca20bacbff8.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-27",
+      "Army of Darkness (2007)",
+      "27",
+      "Dynamite Entertainment",
+      "2010-04-01",
+      "",
+      "",
+      "Army of Darkness (2007) #27",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-04-14",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/d1c74c99b94641b29b235dd4aee0cb56.jpg"
+      }
+    ],
+    [
+      "dynm-legendary-talespinners-2010-2",
+      "Legendary Talespinners",
+      "2",
+      "Dynamite Entertainment",
+      "2010-03-01",
+      "",
+      "",
+      "Legendary Talespinners #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-03-31",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/13/69018efb5d484d4cb8ed3f0a878e314e.jpg"
+      }
+    ],
+    [
+      "dynm-blackbeard-legend-of-the-pyrate-king-2009-4",
+      "Blackbeard: Legend of the Pyrate King",
+      "4",
+      "Dynamite Entertainment",
+      "2010-03-01",
+      "",
+      "",
+      "Blackbeard: Legend of the Pyrate King #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-06-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/bd259a4ef9674d8da0ec55923f52a1a1.jpg"
+      }
+    ],
+    [
+      "dynm-buck-rogers-2009-9",
+      "Buck Rogers",
+      "9",
+      "Dynamite Entertainment",
+      "2010-02-01",
+      "",
+      "",
+      "Buck Rogers #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-02-24",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/17/7d6378bfbc5d4b0dbc7ae1bc171e0f89.jpg"
+      }
+    ],
+    [
+      "dynm-the-good-the-bad-and-the-ugly-2009-7",
+      "The Good, The Bad, and The Ugly",
+      "7",
+      "Dynamite Entertainment",
+      "2010-01-01",
+      "",
+      "",
+      "The Good, The Bad, and The Ugly #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-01-13",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/03/48ccb5570d4e493982f424ba79ac30e1.jpg"
+      }
+    ],
+    [
+      "dynm-buck-rogers-2009-8",
+      "Buck Rogers",
+      "8",
+      "Dynamite Entertainment",
+      "2010-01-01",
+      "",
+      "",
+      "Buck Rogers #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-01-27",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/17/5c44d730c29942c183210c25a3584f42.jpg"
+      }
+    ],
+    [
+      "dynm-blackbeard-legend-of-the-pyrate-king-2009-3",
+      "Blackbeard: Legend of the Pyrate King",
+      "3",
+      "Dynamite Entertainment",
+      "2010-01-01",
+      "",
+      "",
+      "Blackbeard: Legend of the Pyrate King #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-02-10",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/3b7567ea2b27490a820a8bab7e08a21f.jpg"
+      }
+    ],
+    [
+      "dynm-the-good-the-bad-and-the-ugly-2009-6",
+      "The Good, The Bad, and The Ugly",
+      "6",
+      "Dynamite Entertainment",
+      "2009-12-01",
+      "",
+      "",
+      "The Good, The Bad, and The Ugly #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-12-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/03/7d5a11b9d392427682db325efa64a479.jpg"
+      }
+    ],
+    [
+      "dynm-thulsa-doom-2009-3",
+      "Thulsa Doom",
+      "3",
+      "Dynamite Entertainment",
+      "2009-11-01",
+      "",
+      "",
+      "Thulsa Doom #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/27/214454aff58147c9a018434cf1b10d8a.jpg"
+      }
+    ],
+    [
+      "dynm-the-good-the-bad-and-the-ugly-2009-5",
+      "The Good, The Bad, and The Ugly",
+      "5",
+      "Dynamite Entertainment",
+      "2009-11-01",
+      "",
+      "",
+      "The Good, The Bad, and The Ugly #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-11-11",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/03/069e43c22a87495b9b60bf6aef9fdbbf.jpg"
+      }
+    ],
+    [
+      "dynm-buck-rogers-2009-6",
+      "Buck Rogers",
+      "6",
+      "Dynamite Entertainment",
+      "2009-11-01",
+      "",
+      "",
+      "Buck Rogers #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-11-25",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/17/a38fb2e79dcf42e7886224a69dd2eda5.jpg"
+      }
+    ],
+    [
+      "dynm-the-good-the-bad-and-the-ugly-2009-4",
+      "The Good, The Bad, and The Ugly",
+      "4",
+      "Dynamite Entertainment",
+      "2009-10-01",
+      "",
+      "",
+      "The Good, The Bad, and The Ugly #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-10-07",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/03/54e536cca917491bafd639754ef95db6.jpg"
+      }
+    ],
+    [
+      "dynm-the-good-the-bad-and-the-ugly-2009-3",
+      "The Good, The Bad, and The Ugly",
+      "3",
+      "Dynamite Entertainment",
+      "2009-09-01",
+      "",
+      "",
+      "The Good, The Bad, and The Ugly #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-09-02",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/03/a77a91e295fd4ffebfb4cff37e4e81a1.jpg"
+      }
+    ],
+    [
+      "dynm-the-good-the-bad-and-the-ugly-2009-2",
+      "The Good, The Bad, and The Ugly",
+      "2",
+      "Dynamite Entertainment",
+      "2009-08-01",
+      "",
+      "",
+      "The Good, The Bad, and The Ugly #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-08-05",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/03/ed8126be0677456ea0186dc8701a8feb.jpg"
+      }
+    ],
+    [
+      "dynm-battlestar-galactica-the-final-five-2009-4",
+      "Battlestar Galactica: The Final Five",
+      "4",
+      "Dynamite Entertainment",
+      "2009-07-01",
+      "",
+      "",
+      "Battlestar Galactica: The Final Five #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-01",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/29/90c372fa480c4623ad38865ff78386c2.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-22",
+      "Army of Darkness (2007)",
+      "22",
+      "Dynamite Entertainment",
+      "2009-07-01",
+      "",
+      "",
+      "Army of Darkness (2007) #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-08",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/934fea80c7e742a7b29c0d99f047239a.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-23",
+      "Army of Darkness (2007)",
+      "23",
+      "Dynamite Entertainment",
+      "2009-07-01",
+      "",
+      "",
+      "Army of Darkness (2007) #23",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-07-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/19b485e33d0f4b8ea4c92990c3b98d1f.jpg"
+      }
+    ],
+    [
+      "dynm-super-zombies-2009-4",
+      "Super Zombies",
+      "4",
+      "Dynamite Entertainment",
+      "2009-06-01",
+      "",
+      "",
+      "Super Zombies #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-06-10",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/25/19f6ae0e55d944ecbdcb03f720cf081b.jpg"
+      }
+    ],
+    [
+      "dynm-dead-irons-2009-4",
+      "Dead Irons",
+      "4",
+      "Dynamite Entertainment",
+      "2009-06-01",
+      "",
+      "",
+      "Dead Irons #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-06-03",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/25/280bfcd804084863a7c1c61f796fff3c.jpg"
+      }
+    ],
+    [
+      "dynm-super-zombies-2009-3",
+      "Super Zombies",
+      "3",
+      "Dynamite Entertainment",
+      "2009-05-01",
+      "",
+      "",
+      "Super Zombies #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-05-13",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/25/00bfcd8574d74a7cb1148a73377b6007.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-20",
+      "Army of Darkness (2007)",
+      "20",
+      "Dynamite Entertainment",
+      "2009-05-01",
+      "",
+      "",
+      "Army of Darkness (2007) #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-05-06",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/a06fe7bdb9864573bc98eb1c1f745c3b.jpg"
+      }
+    ],
+    [
+      "dynm-dead-irons-2009-3",
+      "Dead Irons",
+      "3",
+      "Dynamite Entertainment",
+      "2009-04-01",
+      "",
+      "",
+      "Dead Irons #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-04-08",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/25/8a6b28c93db3436d9d8f35fe8bbb35ff.jpg"
+      }
+    ],
+    [
+      "dynm-battlestar-galactica-ghosts-2008-3",
+      "Battlestar Galactica: Ghosts",
+      "3",
+      "Dynamite Entertainment",
+      "2008-12-01",
+      "",
+      "",
+      "Battlestar Galactica: Ghosts #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-12-10",
+        "cover": "https://static.metron.cloud/media/issue/2025/04/29/b601610ab8e241eab1f3e88bb4098b5f.jpg"
+      }
+    ],
+    [
+      "dynm-battlestar-galactica-season-zero-2007-12",
+      "Battlestar Galactica: Season Zero",
+      "12",
+      "Dynamite Entertainment",
+      "2008-09-01",
+      "",
+      "",
+      "Battlestar Galactica: Season Zero #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-09-04",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/29/978a16eb6a8242b997619d9f3ae70cce.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-12",
+      "Army of Darkness (2007)",
+      "12",
+      "Dynamite Entertainment",
+      "2008-09-01",
+      "",
+      "",
+      "Army of Darkness (2007) #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-09-04",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/33cd6ad8fcf042be852a77670d087034.jpg"
+      }
+    ],
+    [
+      "dynm-the-darkness-vs-eva-daughter-of-dracula-2008-2",
+      "The Darkness vs. Eva: Daughter of Dracula",
+      "2",
+      "Dynamite Entertainment",
+      "2008-04-01",
+      "",
+      "",
+      "The Darkness vs. Eva: Daughter of Dracula #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-04-23",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/23/425e9d1dda104761a0a452198d7e4683.jpg"
+      }
+    ],
+    [
+      "dynm-the-darkness-vs-eva-daughter-of-dracula-2008-1",
+      "The Darkness vs. Eva: Daughter of Dracula",
+      "1",
+      "Dynamite Entertainment",
+      "2008-03-01",
+      "",
+      "",
+      "The Darkness vs. Eva: Daughter of Dracula #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-03-19",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/23/bb43d685e2a741bfb49f82cc8322c700.jpg"
+      }
+    ],
+    [
+      "dynm-battlestar-galactica-season-zero-2007-5",
+      "Battlestar Galactica: Season Zero",
+      "5",
+      "Dynamite Entertainment",
+      "2008-01-01",
+      "",
+      "",
+      "Battlestar Galactica: Season Zero #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-01-23",
+        "cover": "https://static.metron.cloud/media/issue/2023/10/29/470800ba9b8a41ceb6d52b4f528f6956.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-5",
+      "Army of Darkness (2007)",
+      "5",
+      "Dynamite Entertainment",
+      "2008-01-01",
+      "",
+      "",
+      "Army of Darkness (2007) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-01-09",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/2377f9b356314d37a01ef56ec661ec88.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-4",
+      "Army of Darkness (2007)",
+      "4",
+      "Dynamite Entertainment",
+      "2007-11-01",
+      "",
+      "",
+      "Army of Darkness (2007) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-11-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/621604fa224f4bdda238f716e5cd9d66.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-3",
+      "Army of Darkness (2007)",
+      "3",
+      "Dynamite Entertainment",
+      "2007-10-01",
+      "",
+      "",
+      "Army of Darkness (2007) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-10-31",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/8bebaf28feb84dedab205e74f1396881.jpg"
+      }
+    ],
+    [
+      "dynm-highlander-2006-11",
+      "Highlander",
+      "11",
+      "Dynamite Entertainment",
+      "2007-09-01",
+      "",
+      "",
+      "Highlander #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-09-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/08/5031e951fd9b43609476d4e1bec6672d.jpg"
+      }
+    ],
+    [
+      "dynm-army-of-darkness-2007-2",
+      "Army of Darkness (2007)",
+      "2",
+      "Dynamite Entertainment",
+      "2007-09-01",
+      "",
+      "",
+      "Army of Darkness (2007) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-09-26",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/16/f222390d38ce4746ac8ed02655642de9.jpg"
+      }
+    ],
+    [
+      "dynm-raise-the-dead-2007-3",
+      "Raise the Dead",
+      "3",
+      "Dynamite Entertainment",
+      "2007-06-01",
+      "",
+      "",
+      "Raise the Dead #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-06-06",
+        "cover": "https://static.metron.cloud/media/issue/2025/03/21/9282ba0f795d4204a8c3e9439ee8718a.jpg"
+      }
+    ],
+    [
+      "dynm-battlestar-galactica-cylon-apocalypse-2007-4",
+      "Battlestar Galactica: Cylon Apocalypse",
+      "4",
+      "Dynamite Entertainment",
+      "2007-06-01",
+      "",
+      "",
+      "Battlestar Galactica: Cylon Apocalypse #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-06-06",
+        "cover": "https://static.metron.cloud/media/issue/2025/12/06/262f345b1cda4a6c850cb19d7f58bc09.jpg"
+      }
+    ],
+    [
+      "dynm-battlestar-galactica-cylon-apocalypse-2007-3",
+      "Battlestar Galactica: Cylon Apocalypse",
+      "3",
+      "Dynamite Entertainment",
+      "2007-05-01",
+      "",
+      "",
+      "Battlestar Galactica: Cylon Apocalypse #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2007-05-02",
+        "cover": "https://static.metron.cloud/media/issue/2025/12/06/84144367322c49c88983fafabcc6a806.jpg"
+      }
+    ],
+    [
+      "dynm-classic-battlestar-galactica-2006-3",
+      "Classic Battlestar Galactica",
+      "3",
+      "Dynamite Entertainment",
+      "2006-09-01",
+      "",
+      "",
+      "Classic Battlestar Galactica #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2006-11-29",
+        "cover": "https://static.metron.cloud/media/issue/2025/02/21/f89bddccf26045558603ebffb6d4d5f5.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Metron cover_date; streetDate = Metron store_date",
+    "msrp": "3.99 placeholder",
+    "covers": "Metron cover image URL"
+  }
+}
