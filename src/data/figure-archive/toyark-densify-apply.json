@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:53:52Z",
+  "generatedAt": "2026-12-23T18:51:02Z",
   "mode": "apply",
   "applyWired": true,
   "source": "https://www.toyark.com/wp-json/wp/v2/posts",
@@ -26,7 +26,7 @@
   },
   "window": {
     "days": 7,
-    "after": "2026-12-12T18:53:51.489805+00:00",
+    "after": "2026-12-16T18:51:01.260123+00:00",
     "before": null
   },
   "fetch": {
@@ -45,18 +45,18 @@
     "blocker": null,
     "notes": [],
     "perPage": 20,
-    "fetchedPostCount": 8,
+    "fetchedPostCount": 11,
     "userAgent": "KryptonsToyVault-ToyarkDensify/1.1 (+https://github.com/MonacoCobra/kryptons-toy-vault; figure-archive densify bot; polite; never invent GTIN)"
   },
   "oneshot": {
     "path": "src/data/figure-archive/oneshot.json",
-    "indexedRows": 14147,
+    "indexedRows": 14159,
     "mode": "apply"
   },
   "summary": {
-    "fetchedPosts": 8,
-    "acceptedCandidates": 1,
-    "rejectedRows": 7,
+    "fetchedPosts": 11,
+    "acceptedCandidates": 3,
+    "rejectedRows": 9,
     "byCompany": {
       "hasbro": {
         "accepted": 0,
@@ -67,7 +67,7 @@
         "rejected": 0
       },
       "neca": {
-        "accepted": 0,
+        "accepted": 1,
         "rejected": 2
       },
       "jazwares": {
@@ -79,7 +79,7 @@
         "rejected": 0
       },
       "hottoys": {
-        "accepted": 1,
+        "accepted": 2,
         "rejected": 0
       },
       "mondo": {
@@ -108,36 +108,147 @@
       }
     },
     "byRejectReason": {
-      "already-in-oneshot": 2,
+      "sponsor-newsletter": 1,
       "company-unknown": 3,
-      "news-event-post": 1,
-      "company-not-allowlisted": 1
+      "company-not-allowlisted": 1,
+      "news-event-post": 2,
+      "already-in-oneshot": 2
     },
-    "applied": 0,
-    "skippedApply": 1
+    "applied": 3,
+    "skippedApply": 0
   },
   "candidates": [
     {
       "decision": "accept",
-      "name": "Captain America",
+      "name": "Spider-Man 3 – 1/6th Scale Spider-Man Collectible",
       "company": "hottoys",
       "line": "Hot Toys",
       "year": null,
       "releaseWindow": null,
-      "variant": "Avengers: Endgame Battling Version",
-      "sourceUrl": "https://www.toyark.com/2026/12/15/avengers-endgame-captain-america-battling-version-603789",
-      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Endgame-Captain-America-Battling-Version-001.jpg",
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/23/spider-man-3-new-hot-toys-spider-man-figure-604105",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Spider-Man-3-Updated-DX-002.jpg",
       "aliases": [],
       "codes": [],
       "gtin": null,
-      "toyarkPostId": 603789,
+      "toyarkPostId": 604105,
       "postYear": 2026,
       "pack": null,
-      "title": "Avengers: Endgame – Captain America Battling Version",
-      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; variant=Avengers: Endgame Battling Version; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+      "title": "Spider-Man 3 – New Hot Toys Spider-Man Figure",
+      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+    },
+    {
+      "decision": "accept",
+      "name": "Spider-Man 3 – 1/6th Scale Spider-Man Collectible",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": null,
+      "releaseWindow": null,
+      "variant": "Deluxe Version",
+      "sourceUrl": "https://www.toyark.com/2026/12/23/spider-man-3-new-hot-toys-spider-man-figure-604105",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Spider-Man-3-Updated-DX-002.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 604105,
+      "postYear": 2026,
+      "pack": null,
+      "title": "Spider-Man 3 – New Hot Toys Spider-Man Figure",
+      "rationale": "hottoys via class:companies-hot-toys; line=Hot Toys; variant=Deluxe Version; no street year in prose (not invented); new/reveal/pre-order/official-image signal"
+    },
+    {
+      "decision": "accept",
+      "name": "12 Days of Downloads 2026 Days 1-8",
+      "company": "neca",
+      "line": "Toony Terrors",
+      "year": 2026,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/21/neca-12-days-of-downloads-2026-days-1-8-604025",
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/NECA-12-Days-of-Downloads-2026-Day-2.jpg",
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 604025,
+      "postYear": 2026,
+      "pack": null,
+      "title": "NECA 12 Days of Downloads 2026 Days 1-8",
+      "rationale": "neca via class:companies-neca; line=Toony Terrors; year=2026; new/reveal/pre-order/official-image signal"
     }
   ],
   "rejects": [
+    {
+      "decision": "reject",
+      "reason": "sponsor-newsletter",
+      "name": null,
+      "company": null,
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/22/tfsource-news-iron-factory-fans-toys-dr-wu-winter-sale-huge-400-restock-and-more-604102",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 604102,
+      "title": "TFSource News! Iron Factory, Fans Toys, Dr. Wu, Winter Sale, Huge 400+ Restock and More!",
+      "rationale": "Sponsor newsletter / retailer roundup — not a single-figure identity."
+    },
+    {
+      "decision": "reject",
+      "reason": "company-unknown",
+      "name": null,
+      "company": null,
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/22/jfs-toys-enters-judicial-liquidation-604100",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 604100,
+      "title": "JFS Toys Enters Judicial Liquidation",
+      "rationale": "No allowlisted companies-* class or unique body-text company."
+    },
+    {
+      "decision": "reject",
+      "reason": "company-not-allowlisted",
+      "name": null,
+      "company": "mezco",
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/22/the-nightmare-before-christmas-mezco-jack-and-sally-figures-604063",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 604063,
+      "title": "The Nightmare Before Christmas – Mezco Jack and Sally Figures",
+      "rationale": "Recognized mezco via class:companies-mezco; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
+    },
+    {
+      "decision": "reject",
+      "reason": "news-event-post",
+      "name": null,
+      "company": null,
+      "line": null,
+      "year": null,
+      "releaseWindow": null,
+      "variant": null,
+      "sourceUrl": "https://www.toyark.com/2026/12/21/hasbro-reveals-harry-potter-hbo-series-figures-and-magical-wands-604036",
+      "imageUrl": null,
+      "aliases": [],
+      "codes": [],
+      "gtin": null,
+      "toyarkPostId": 604036,
+      "title": "Hasbro Reveals Harry Potter HBO Series Figures and Magical Wands",
+      "rationale": "Stream / panel / reveals / roundup / news / event post ('Reveals') — not a single product."
+    },
     {
       "decision": "reject",
       "reason": "already-in-oneshot",
@@ -233,62 +344,59 @@
       "toyarkPostId": 603866,
       "title": "Hasbro Star Wars Fanstream Reveals Death Star Duel, George Lucas and More",
       "rationale": "Stream / panel / reveals / roundup / news / event post ('Reveals') — not a single product."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-unknown",
-      "name": null,
-      "company": null,
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/16/mega-man-jada-toys-rush-guts-man-and-bomb-man-pre-orders-603837",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603837,
-      "title": "Mega Man – Jada Toys Rush, Guts Man, and Bomb Man Pre-Orders",
-      "rationale": "No allowlisted companies-* class or unique body-text company."
-    },
-    {
-      "decision": "reject",
-      "reason": "company-not-allowlisted",
-      "name": null,
-      "company": "mattel",
-      "line": null,
-      "year": null,
-      "releaseWindow": null,
-      "variant": null,
-      "sourceUrl": "https://www.toyark.com/2026/12/16/motu-origins-snake-mountain-pre-order-603831",
-      "imageUrl": null,
-      "aliases": [],
-      "codes": [],
-      "gtin": null,
-      "toyarkPostId": 603831,
-      "title": "MOTU: Origins Snake Mountain Pre-Order",
-      "rationale": "Recognized mattel via class:companies-mattel; allowlist is hasbro, mcfarlane, neca, jazwares, super7, hottoys, mondo, threezero, enterbay, asmus, starace, exo6."
     }
   ],
-  "applied": [],
-  "applySkipped": [
+  "applied": [
     {
-      "name": "Captain America",
+      "id": "ta-0d0e708077b1",
+      "name": "Spider-Man 3 – 1/6th Scale Spider-Man Collectible",
       "company": "hottoys",
-      "reason": "already-in-oneshot",
-      "oneshotIds": [
-        "ta-45eaf2aca455"
-      ],
-      "toyarkPostId": 603789
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": null,
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Spider-Man-3-Updated-DX-002.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/23/spider-man-3-new-hot-toys-spider-man-figure-604105",
+      "toyarkPostId": 604105
+    },
+    {
+      "id": "ta-46702de73d4d",
+      "name": "Spider-Man 3 – 1/6th Scale Spider-Man Collectible",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": "Deluxe Version",
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Spider-Man-3-Updated-DX-002.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/23/spider-man-3-new-hot-toys-spider-man-figure-604105",
+      "toyarkPostId": 604105
+    },
+    {
+      "id": "ta-6c76fac616d0",
+      "name": "12 Days of Downloads 2026 Days 1-8",
+      "company": "neca",
+      "line": "Toony Terrors",
+      "year": 2026,
+      "variant": null,
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/NECA-12-Days-of-Downloads-2026-Day-2.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/21/neca-12-days-of-downloads-2026-days-1-8-604025",
+      "toyarkPostId": 604025
     }
   ],
+  "applySkipped": [],
   "applyStats": {
-    "accepted": 1,
-    "applied": 0,
-    "skippedApply": 1,
-    "aliasAdded": 0,
-    "withImage": 0,
+    "accepted": 3,
+    "applied": 3,
+    "skippedApply": 0,
+    "aliasAdded": 7,
+    "withImage": 3,
     "cap": 50,
     "blocker": null
   }

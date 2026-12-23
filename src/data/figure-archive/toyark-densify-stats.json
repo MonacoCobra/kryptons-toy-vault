@@ -1,14 +1,14 @@
 {
   "source": "toyark-densify",
-  "finishedAt": "2026-12-19T18:53:52Z",
+  "finishedAt": "2026-12-23T18:51:02Z",
   "mode": "apply",
   "cap": 50,
-  "acceptedCandidates": 1,
-  "applied": 0,
-  "skippedApply": 1,
-  "rejectedRows": 7,
-  "withImage": 0,
-  "aliasAdded": 0,
+  "acceptedCandidates": 3,
+  "applied": 3,
+  "skippedApply": 0,
+  "rejectedRows": 9,
+  "withImage": 3,
+  "aliasAdded": 7,
   "byCompany": {
     "hasbro": {
       "accepted": 0,
@@ -19,7 +19,7 @@
       "rejected": 0
     },
     "neca": {
-      "accepted": 0,
+      "accepted": 1,
       "rejected": 2
     },
     "jazwares": {
@@ -31,7 +31,7 @@
       "rejected": 0
     },
     "hottoys": {
-      "accepted": 1,
+      "accepted": 2,
       "rejected": 0
     },
     "mondo": {
@@ -60,26 +60,64 @@
     }
   },
   "byRejectReason": {
-    "already-in-oneshot": 2,
+    "sponsor-newsletter": 1,
     "company-unknown": 3,
-    "news-event-post": 1,
-    "company-not-allowlisted": 1
+    "company-not-allowlisted": 1,
+    "news-event-post": 2,
+    "already-in-oneshot": 2
   },
-  "appliedIds": [],
-  "appliedSample": [],
-  "skippedSample": [
+  "appliedIds": [
+    "ta-0d0e708077b1",
+    "ta-46702de73d4d",
+    "ta-6c76fac616d0"
+  ],
+  "appliedSample": [
     {
-      "name": "Captain America",
+      "id": "ta-0d0e708077b1",
+      "name": "Spider-Man 3 – 1/6th Scale Spider-Man Collectible",
       "company": "hottoys",
-      "reason": "already-in-oneshot",
-      "oneshotIds": [
-        "ta-45eaf2aca455"
-      ],
-      "toyarkPostId": 603789
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": null,
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Spider-Man-3-Updated-DX-002.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/23/spider-man-3-new-hot-toys-spider-man-figure-604105",
+      "toyarkPostId": 604105
+    },
+    {
+      "id": "ta-46702de73d4d",
+      "name": "Spider-Man 3 – 1/6th Scale Spider-Man Collectible",
+      "company": "hottoys",
+      "line": "Hot Toys",
+      "year": 2026,
+      "variant": "Deluxe Version",
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/Hot-Toys-Spider-Man-3-Updated-DX-002.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/23/spider-man-3-new-hot-toys-spider-man-figure-604105",
+      "toyarkPostId": 604105
+    },
+    {
+      "id": "ta-6c76fac616d0",
+      "name": "12 Days of Downloads 2026 Days 1-8",
+      "company": "neca",
+      "line": "Toony Terrors",
+      "year": 2026,
+      "variant": null,
+      "sku": null,
+      "image": true,
+      "imageUrl": "https://www.toyark.com/wp-content/uploads/2026/12/NECA-12-Days-of-Downloads-2026-Day-2.jpg",
+      "aliases": [],
+      "sourceUrl": "https://www.toyark.com/2026/12/21/neca-12-days-of-downloads-2026-days-1-8-604025",
+      "toyarkPostId": 604025
     }
   ],
-  "archiveSize": 37265,
+  "skippedSample": [],
+  "archiveSize": 37299,
   "fetchBlocker": null,
-  "wroteOneshot": false,
+  "wroteOneshot": true,
   "comics": "untouched"
 }
