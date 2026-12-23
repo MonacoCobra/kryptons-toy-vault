@@ -1,0 +1,1389 @@
+{
+  "id": "batch-169-cv-indie-badidea-ignition-opus-z2",
+  "title": "Bad Idea, Ignition Press, Opus Comics and Z2 Comics US indie single-issue gap fill (Comic Vine)",
+  "created": "2026-12-23",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comic Vine publishers 10122 (Bad Idea), 11649 (Ignition Press), 8947 (Opus Comics), 5813 (Z2 Comics). Missing-issue gaps of catalog series plus series absent from catalog. Skipped GN/HC/TPB one-shots (most Z2 titles, Legendary-style collections), [nn] one-shot matches (Slay Bells, Whalesville, Oddball%s Odyssey, Love Ignited, Bill & Ted Present Death), Megalith: The Olympus Saga 1-3 = catalog \"Olympus Saga: Megalith\" 1-3, Queens of the Lost World 1-2 = catalog \"Sanjulian%s Queens of the Lost World\", Bad Idea Crass Promotional Module. ",
+  "source": "comicvine-api",
+  "addedCount": 72,
+  "byPublisher": {
+    "Bad Idea": 25,
+    "Ignition Press": 20,
+    "Opus Comics": 17,
+    "Z2 Comics": 10
+  },
+  "rows": [
+    [
+      "badid-planet-death-2025-3",
+      "Planet Death",
+      "3",
+      "Bad Idea",
+      "2026-12-16",
+      "",
+      "",
+      "Planet Death #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10261167-cover.jpg"
+      }
+    ],
+    [
+      "badid-lancer-2026-1",
+      "Lancer",
+      "1",
+      "Bad Idea",
+      "2026-12-09",
+      "",
+      "",
+      "Lancer #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10255246-cover.jpg"
+      }
+    ],
+    [
+      "ignit-dispatched-2026-5",
+      "Dispatched",
+      "5",
+      "Ignition Press",
+      "2026-12-09",
+      "",
+      "",
+      "Dispatched #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10255192-cover.jpg"
+      }
+    ],
+    [
+      "ignit-arcadia-2025-10",
+      "Arcadia",
+      "10",
+      "Ignition Press",
+      "2026-12-09",
+      "",
+      "",
+      "Arcadia #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10255680-cover.jpg"
+      }
+    ],
+    [
+      "badid-warbird-2026-2",
+      "Warbird",
+      "2",
+      "Bad Idea",
+      "2026-11-25",
+      "",
+      "",
+      "Warbird #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10244113-cover.jpg"
+      }
+    ],
+    [
+      "badid-the-hab-2026-5",
+      "The Hab",
+      "5",
+      "Bad Idea",
+      "2026-11-25",
+      "",
+      "",
+      "The Hab #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10244001-cover.jpg"
+      }
+    ],
+    [
+      "badid-tankers-vs-ancient-aliens-None-5",
+      "Tankers vs Ancient Aliens",
+      "5",
+      "Bad Idea",
+      "2026-10-28",
+      "",
+      "",
+      "Tankers vs Ancient Aliens #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10221709-cover.jpg"
+      }
+    ],
+    [
+      "badid-it-demands-sacrifice-2026-1",
+      "It Demands Sacrifice",
+      "1",
+      "Bad Idea",
+      "2026-10-28",
+      "",
+      "",
+      "It Demands Sacrifice #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10217444-cover.jpg"
+      }
+    ],
+    [
+      "ignit-minotaur-2026-3",
+      "Minotaur",
+      "3",
+      "Ignition Press",
+      "2026-10-07",
+      "",
+      "",
+      "Minotaur #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10206474-cover.jpg"
+      }
+    ],
+    [
+      "ignit-dinner-date-2026-1",
+      "Dinner Date",
+      "1",
+      "Ignition Press",
+      "2026-10-07",
+      "",
+      "",
+      "Dinner Date #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10206114-cover.jpg"
+      }
+    ],
+    [
+      "ignit-the-beauty-2025-9",
+      "The Beauty (2025)",
+      "9",
+      "Ignition Press",
+      "2026-09-30",
+      "",
+      "",
+      "The Beauty (2025) #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10200764-cover.jpg"
+      }
+    ],
+    [
+      "ignit-the-dogsitter-2026-3",
+      "The Dogsitter",
+      "3",
+      "Ignition Press",
+      "2026-09-23",
+      "",
+      "",
+      "The Dogsitter #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10195043-cover.jpg"
+      }
+    ],
+    [
+      "ignit-everyone-loves-a-jewel-thief-2026-5",
+      "Everyone Loves a Jewel Thief",
+      "5",
+      "Ignition Press",
+      "2026-09-23",
+      "",
+      "",
+      "Everyone Loves a Jewel Thief #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10194914-cover.jpg"
+      }
+    ],
+    [
+      "ignit-dispatched-2026-3",
+      "Dispatched",
+      "3",
+      "Ignition Press",
+      "2026-09-23",
+      "",
+      "",
+      "Dispatched #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10194906-cover.jpg"
+      }
+    ],
+    [
+      "ignit-cult-de-sac-2026-2",
+      "Cult-de-Sac",
+      "2",
+      "Ignition Press",
+      "2026-09-23",
+      "",
+      "",
+      "Cult-de-Sac #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10194887-cover.jpg"
+      }
+    ],
+    [
+      "ignit-tyler-rake-an-extraction-story-2026-5",
+      "Tyler Rake: An Extraction Story",
+      "5",
+      "Ignition Press",
+      "2026-09-18",
+      "",
+      "",
+      "Tyler Rake: An Extraction Story #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10188483-cover.jpg"
+      }
+    ],
+    [
+      "ignit-the-patron-2026-2",
+      "The Patron",
+      "2",
+      "Ignition Press",
+      "2026-09-18",
+      "",
+      "",
+      "The Patron #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10188478-cover.jpg"
+      }
+    ],
+    [
+      "badid-the-hab-2026-4",
+      "The Hab",
+      "4",
+      "Bad Idea",
+      "2026-09-18",
+      "",
+      "",
+      "The Hab #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10188257-cover.jpg"
+      }
+    ],
+    [
+      "ignit-showdown-2026-4",
+      "Showdown",
+      "4",
+      "Ignition Press",
+      "2026-09-18",
+      "",
+      "",
+      "Showdown #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10188415-cover.jpg"
+      }
+    ],
+    [
+      "ignit-just-brutal-2026-6",
+      "Just Brutal",
+      "6",
+      "Ignition Press",
+      "2026-09-18",
+      "",
+      "",
+      "Just Brutal #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10188318-cover.jpg"
+      }
+    ],
+    [
+      "ignit-arcadia-2025-8",
+      "Arcadia",
+      "8",
+      "Ignition Press",
+      "2026-09-18",
+      "",
+      "",
+      "Arcadia #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10188188-cover.jpg"
+      }
+    ],
+    [
+      "ignit-the-other-half-2026-5",
+      "The Other/Half",
+      "5",
+      "Ignition Press",
+      "2026-09-10",
+      "",
+      "",
+      "The Other/Half #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10182137-cover.jpg"
+      }
+    ],
+    [
+      "ignit-the-folk-of-dooney-hollow-2026-1",
+      "The Folk of Dooney Hollow",
+      "1",
+      "Ignition Press",
+      "2026-09-10",
+      "",
+      "",
+      "The Folk of Dooney Hollow #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10182007-cover.jpg"
+      }
+    ],
+    [
+      "badid-tankers-vs-ancient-aliens-None-4",
+      "Tankers vs Ancient Aliens",
+      "4",
+      "Bad Idea",
+      "2026-09-10",
+      "",
+      "",
+      "Tankers vs Ancient Aliens #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10182130-cover.jpg"
+      }
+    ],
+    [
+      "ignit-innards-2026-4",
+      "Innards",
+      "4",
+      "Ignition Press",
+      "2026-09-10",
+      "",
+      "",
+      "Innards #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10182028-cover.jpg"
+      }
+    ],
+    [
+      "badid-warbird-2026-1",
+      "Warbird",
+      "1",
+      "Bad Idea",
+      "2026-09-02",
+      "",
+      "",
+      "Warbird #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10176653-cover.jpg"
+      }
+    ],
+    [
+      "ignit-sicko-2026-2",
+      "Sicko",
+      "2",
+      "Ignition Press",
+      "2026-09-02",
+      "",
+      "",
+      "Sicko #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10176629-cover.jpg"
+      }
+    ],
+    [
+      "badid-save-now-2025-4",
+      "Save Now",
+      "4",
+      "Bad Idea",
+      "2026-09-02",
+      "",
+      "",
+      "Save Now #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10176622-cover.jpg"
+      }
+    ],
+    [
+      "ignit-prima-apparata-2026-1",
+      "Prima Apparata",
+      "1",
+      "Ignition Press",
+      "2026-09-02",
+      "",
+      "",
+      "Prima Apparata #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10176597-cover.jpg"
+      }
+    ],
+    [
+      "ignit-bad-thoughts-2026-4",
+      "Bad Thoughts",
+      "4",
+      "Ignition Press",
+      "2026-09-01",
+      "",
+      "",
+      "Bad Thoughts #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-09-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10200603-cover.jpg"
+      }
+    ],
+    [
+      "badid-tankers-vs-ancient-aliens-None-3",
+      "Tankers vs Ancient Aliens",
+      "3",
+      "Bad Idea",
+      "2026-08-19",
+      "",
+      "",
+      "Tankers vs Ancient Aliens #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10162152-cover.jpg"
+      }
+    ],
+    [
+      "badid-hank-howard-pizza-detective-fair-play-2026-1",
+      "Hank Howard, Pizza Detective: Fair Play",
+      "1",
+      "Bad Idea",
+      "2026-08-12",
+      "",
+      "",
+      "Hank Howard, Pizza Detective: Fair Play #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10153955-cover.jpg"
+      }
+    ],
+    [
+      "badid-realligator-2026-1",
+      "Realligator",
+      "1",
+      "Bad Idea",
+      "2026-08-08",
+      "",
+      "",
+      "Realligator #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-08-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10147010-cover.jpg"
+      }
+    ],
+    [
+      "badid-hank-howard-pizza-detective-the-inside-j-2026-1",
+      "Hank Howard, Pizza Detective: The Inside Job",
+      "1",
+      "Bad Idea",
+      "2026-07-25",
+      "",
+      "",
+      "Hank Howard, Pizza Detective: The Inside Job #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-07-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10133297-cover.jpg"
+      }
+    ],
+    [
+      "badid-dingoliath-2026-1",
+      "Dingoliath",
+      "1",
+      "Bad Idea",
+      "2026-07-25",
+      "",
+      "",
+      "Dingoliath #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-07-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10133232-cover.jpg"
+      }
+    ],
+    [
+      "badid-hank-howard-pizza-detective-a-slice-of-l-2026-2",
+      "Hank Howard, Pizza Detective: A Slice of Life",
+      "2",
+      "Bad Idea",
+      "2026-06-10",
+      "",
+      "",
+      "Hank Howard, Pizza Detective: A Slice of Life #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-06-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10093865-cover.jpg"
+      }
+    ],
+    [
+      "badid-hank-howard-pizza-detective-a-slice-of-l-2026-1",
+      "Hank Howard, Pizza Detective: A Slice of Life",
+      "1",
+      "Bad Idea",
+      "2026-05-06",
+      "",
+      "",
+      "Hank Howard, Pizza Detective: A Slice of Life #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-05-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10060516-cover.jpg"
+      }
+    ],
+    [
+      "badid-hank-howard-pizza-detective-in-the-two-h-2026-2",
+      "Hank Howard Pizza Detective in The Two Hollywoods",
+      "2",
+      "Bad Idea",
+      "2026-02-11",
+      "",
+      "",
+      "Hank Howard Pizza Detective in The Two Hollywoods #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-02-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9985181-cover.jpg"
+      }
+    ],
+    [
+      "badid-survive-2025-5",
+      "Survive",
+      "5",
+      "Bad Idea",
+      "2026-01-28",
+      "",
+      "",
+      "Survive #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9972480-cover.jpg"
+      }
+    ],
+    [
+      "badid-hank-howard-pizza-detective-in-the-two-h-2026-1",
+      "Hank Howard Pizza Detective in The Two Hollywoods",
+      "1",
+      "Bad Idea",
+      "2026-01-07",
+      "",
+      "",
+      "Hank Howard Pizza Detective in The Two Hollywoods #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-01-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9956002-cover.jpg"
+      }
+    ],
+    [
+      "badid-survive-2025-4",
+      "Survive",
+      "4",
+      "Bad Idea",
+      "2025-12-17",
+      "",
+      "",
+      "Survive #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-12-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9938995-cover.jpg"
+      }
+    ],
+    [
+      "badid-survive-2025-3",
+      "Survive",
+      "3",
+      "Bad Idea",
+      "2025-11-26",
+      "",
+      "",
+      "Survive #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9923041-cover.jpg"
+      }
+    ],
+    [
+      "badid-survive-2025-2",
+      "Survive",
+      "2",
+      "Bad Idea",
+      "2025-10-15",
+      "",
+      "",
+      "Survive #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9892960-cover.jpg"
+      }
+    ],
+    [
+      "badid-survive-2025-1",
+      "Survive",
+      "1",
+      "Bad Idea",
+      "2025-09-01",
+      "",
+      "",
+      "Survive #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-09-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9867267-cover.jpg"
+      }
+    ],
+    [
+      "opus-gene-simmons-dominatrix-2023-3",
+      "Gene Simmons' Dominatrix",
+      "3",
+      "Opus Comics",
+      "2023-10-01",
+      "",
+      "",
+      "Gene Simmons' Dominatrix #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-10-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11158/111583787/9218889-genesimmonsdominatrix2023399676_f.jpg"
+      }
+    ],
+    [
+      "opus-gene-simmons-dominatrix-2023-2",
+      "Gene Simmons' Dominatrix",
+      "2",
+      "Opus Comics",
+      "2023-08-10",
+      "",
+      "",
+      "Gene Simmons' Dominatrix #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-08-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11158/111583787/9054338-stl278410.jpg"
+      }
+    ],
+    [
+      "opus-gene-simmons-dominatrix-2023-1",
+      "Gene Simmons' Dominatrix",
+      "1",
+      "Opus Comics",
+      "2023-07-16",
+      "",
+      "",
+      "Gene Simmons' Dominatrix #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-07-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11158/111583787/9020819-stl275750.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-14",
+      "Frank Frazetta's Death Dealer",
+      "14",
+      "Opus Comics",
+      "2023-06-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-07-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11171/111715454/9020292-9741299107-STL26.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-13",
+      "Frank Frazetta's Death Dealer",
+      "13",
+      "Opus Comics",
+      "2023-05-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-06-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11171/111715454/8980781-9927247085-STL26.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-tales-of-science-fantas-2023-1",
+      "Frank Frazetta's Tales of Science-Fantasy",
+      "1",
+      "Opus Comics",
+      "2023-04-01",
+      "",
+      "",
+      "Frank Frazetta's Tales of Science-Fantasy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-04-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9573805-science-fantasy1a.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-12",
+      "Frank Frazetta's Death Dealer",
+      "12",
+      "Opus Comics",
+      "2023-04-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-05-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11171/111715454/8980780-1788312157-STL26.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-11",
+      "Frank Frazetta's Death Dealer",
+      "11",
+      "Opus Comics",
+      "2023-03-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-04-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11171/111715454/8980779-4266593229-STL25.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-10",
+      "Frank Frazetta's Death Dealer",
+      "10",
+      "Opus Comics",
+      "2023-02-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-03-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11171/111715454/8980778-3969293663-STL25.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-9",
+      "Frank Frazetta's Death Dealer",
+      "9",
+      "Opus Comics",
+      "2023-01-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-02-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11171/111715454/8980770-3949776887-STL25.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-8",
+      "Frank Frazetta's Death Dealer",
+      "8",
+      "Opus Comics",
+      "2022-12-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-12-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/14/146723/8899051-dd8-1.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-7",
+      "Frank Frazetta's Death Dealer",
+      "7",
+      "Opus Comics",
+      "2022-11-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-11-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/14/146723/8899050-dd7-1.jpg"
+      }
+    ],
+    [
+      "opus-eternal-descent-2022-2",
+      "Eternal Descent (2022)",
+      "2",
+      "Opus Comics",
+      "2022-10-01",
+      "",
+      "",
+      "Eternal Descent (2022) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/114926/9161747-eternaldescentv2022%232%282022%29-page1.jpg"
+      }
+    ],
+    [
+      "opus-eternal-descent-2022-3",
+      "Eternal Descent (2022)",
+      "3",
+      "Opus Comics",
+      "2022-10-01",
+      "",
+      "",
+      "Eternal Descent (2022) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9162135-3.jpg"
+      }
+    ],
+    [
+      "opus-frank-frazetta-s-death-dealer-2022-3",
+      "Frank Frazetta's Death Dealer",
+      "3",
+      "Opus Comics",
+      "2022-07-01",
+      "",
+      "",
+      "Frank Frazetta's Death Dealer #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-07-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11141/111414280/8689219-8025248565-large.jpg"
+      }
+    ],
+    [
+      "badid-monster-kill-squad-2021-2",
+      "Monster Kill Squad",
+      "2",
+      "Bad Idea",
+      "2021-10-17",
+      "",
+      "",
+      "Monster Kill Squad #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8201677-02.jpg"
+      }
+    ],
+    [
+      "opus-strange-paradigm-2019-2",
+      "Strange Paradigm",
+      "2",
+      "Opus Comics",
+      "2019-07-09",
+      "",
+      "",
+      "Strange Paradigm #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-07-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6998047-02.jpg"
+      }
+    ],
+    [
+      "opus-strange-paradigm-2019-1",
+      "Strange Paradigm",
+      "1",
+      "Opus Comics",
+      "2019-04-21",
+      "",
+      "",
+      "Strange Paradigm #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-04-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6900600-01.jpg"
+      }
+    ],
+    [
+      "z2-the-sweetness-2016-5",
+      "The Sweetness",
+      "5",
+      "Z2 Comics",
+      "2017-10-31",
+      "",
+      "",
+      "The Sweetness #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-10-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6084568-05.jpg"
+      }
+    ],
+    [
+      "z2-grave-lilies-2017-2",
+      "Grave Lilies",
+      "2",
+      "Z2 Comics",
+      "2017-04-30",
+      "",
+      "",
+      "Grave Lilies #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-04-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5822791-02.jpg"
+      }
+    ],
+    [
+      "z2-grave-lilies-2017-1",
+      "Grave Lilies",
+      "1",
+      "Z2 Comics",
+      "2017-01-31",
+      "",
+      "",
+      "Grave Lilies #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-01-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5640122-01.jpg"
+      }
+    ],
+    [
+      "z2-indoctrination-2016-5",
+      "Indoctrination",
+      "5",
+      "Z2 Comics",
+      "2016-11-30",
+      "",
+      "",
+      "Indoctrination #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5571048-05.jpg"
+      }
+    ],
+    [
+      "z2-indoctrination-2016-4",
+      "Indoctrination",
+      "4",
+      "Z2 Comics",
+      "2016-10-31",
+      "",
+      "",
+      "Indoctrination #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5490585-04.jpg"
+      }
+    ],
+    [
+      "z2-legend-2016-4",
+      "Legend",
+      "4",
+      "Z2 Comics",
+      "2016-09-30",
+      "",
+      "",
+      "Legend #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5424765-04.jpg"
+      }
+    ],
+    [
+      "z2-indoctrination-2016-3",
+      "Indoctrination",
+      "3",
+      "Z2 Comics",
+      "2016-09-30",
+      "",
+      "",
+      "Indoctrination #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5422544-03.jpg"
+      }
+    ],
+    [
+      "z2-carver-a-paris-story-2015-5",
+      "Carver: A Paris Story",
+      "5",
+      "Z2 Comics",
+      "2016-08-31",
+      "",
+      "",
+      "Carver: A Paris Story #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-08-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5385626-05.jpg"
+      }
+    ],
+    [
+      "z2-legend-2016-2",
+      "Legend",
+      "2",
+      "Z2 Comics",
+      "2016-06-30",
+      "",
+      "",
+      "Legend #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5271885-02.jpg"
+      }
+    ],
+    [
+      "z2-carver-a-paris-story-2015-4",
+      "Carver: A Paris Story",
+      "4",
+      "Z2 Comics",
+      "2016-06-30",
+      "",
+      "",
+      "Carver: A Paris Story #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5267908-04.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
