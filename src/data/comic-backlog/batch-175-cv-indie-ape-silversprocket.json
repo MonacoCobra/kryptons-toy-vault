@@ -1,0 +1,114 @@
+{
+  "id": "batch-175-cv-indie-ape-silversprocket",
+  "title": "Ape Entertainment / Silver Sprocket US indie gap fill (small follow-up)",
+  "created": "2026-12-24",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Ape White Picket Fences #2-3 + Silver Sprocket Daygloayhole Quarterly 1-3.",
+  "source": "comicvine-api",
+  "addedCount": 5,
+  "byPublisher": {
+    "Silver Sprocket": 3,
+    "Ape Entertainment": 2
+  },
+  "rows": [
+    [
+      "silsp-daygloayhole-quarterly-2018-3",
+      "Daygloayhole Quarterly",
+      "3",
+      "Silver Sprocket",
+      "2018-12-18",
+      "",
+      "",
+      "Daygloayhole Quarterly #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-12-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/71975/6729152-6485542721-STL098758"
+      }
+    ],
+    [
+      "silsp-daygloayhole-quarterly-2018-2",
+      "Daygloayhole Quarterly",
+      "2",
+      "Silver Sprocket",
+      "2018-08-07",
+      "",
+      "",
+      "Daygloayhole Quarterly #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-08-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/71975/6549546-3048813904-STL085168"
+      }
+    ],
+    [
+      "silsp-daygloayhole-quarterly-2018-1",
+      "Daygloayhole Quarterly",
+      "1",
+      "Silver Sprocket",
+      "2018-05-31",
+      "",
+      "",
+      "Daygloayhole Quarterly #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-05-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/71975/6407070-5558392671-STL076858"
+      }
+    ],
+    [
+      "apeen-white-picket-fences-2007-3",
+      "White Picket Fences",
+      "3",
+      "Ape Entertainment",
+      "2007-11-01",
+      "",
+      "",
+      "White Picket Fences #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/6063/752976-n579863284_1532074_1464297.jpg"
+      }
+    ],
+    [
+      "apeen-white-picket-fences-2007-2",
+      "White Picket Fences",
+      "2",
+      "Ape Entertainment",
+      "2007-10-01",
+      "",
+      "",
+      "White Picket Fences #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/6063/752958-n579863284_1532074_1464297.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
