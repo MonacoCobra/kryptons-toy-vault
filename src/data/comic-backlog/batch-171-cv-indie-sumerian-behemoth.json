@@ -1,0 +1,1024 @@
+{
+  "id": "batch-171-cv-indie-sumerian-behemoth",
+  "title": "Sumerian / Behemoth Comics US indie gap fill",
+  "created": "2026-12-24",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Sumerian CV 10645 + Behemoth Comics CV 9661.",
+  "source": "comicvine-api",
+  "addedCount": 53,
+  "byPublisher": {
+    "Sumerian Comics": 14,
+    "Behemoth Comics": 39
+  },
+  "rows": [
+    [
+      "sumer-the-crow-flesh-blood-2026-3",
+      "The Crow: Flesh & Blood (2026)",
+      "3",
+      "Sumerian Comics",
+      "2026-12-24",
+      "",
+      "",
+      "The Crow: Flesh & Blood (2026) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-12-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10265928-cover.jpg"
+      }
+    ],
+    [
+      "sumer-the-crow-flesh-blood-2026-2",
+      "The Crow: Flesh & Blood (2026)",
+      "2",
+      "Sumerian Comics",
+      "2026-11-11",
+      "",
+      "",
+      "The Crow: Flesh & Blood (2026) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10232582-cover.jpg"
+      }
+    ],
+    [
+      "sumer-the-crow-flesh-blood-2026-1",
+      "The Crow: Flesh & Blood (2026)",
+      "1",
+      "Sumerian Comics",
+      "2026-10-07",
+      "",
+      "",
+      "The Crow: Flesh & Blood (2026) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-10-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10206099-cover.jpg"
+      }
+    ],
+    [
+      "sumer-american-psycho-None-3",
+      "American Psycho",
+      "3",
+      "Sumerian Comics",
+      "2024-01-31",
+      "",
+      "",
+      "American Psycho #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-01-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9254556-cover.jpg"
+      }
+    ],
+    [
+      "sumer-american-psycho-None-2",
+      "American Psycho",
+      "2",
+      "Sumerian Comics",
+      "2023-12-06",
+      "",
+      "",
+      "American Psycho #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9212564-cover.jpg"
+      }
+    ],
+    [
+      "sumer-popscars-2023-6",
+      "Popscars",
+      "6",
+      "Sumerian Comics",
+      "2023-08-01",
+      "",
+      "",
+      "Popscars #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-08-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11114/111149757/9087959-2225265_xl.jpg"
+      }
+    ],
+    [
+      "sumer-popscars-2023-4",
+      "Popscars",
+      "4",
+      "Sumerian Comics",
+      "2023-07-01",
+      "",
+      "",
+      "Popscars #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-07-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11114/111149757/9087957-2208486_xl.jpg"
+      }
+    ],
+    [
+      "sumer-popscars-2023-5",
+      "Popscars",
+      "5",
+      "Sumerian Comics",
+      "2023-07-01",
+      "",
+      "",
+      "Popscars #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-07-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11114/111149757/9087958-2216542_xl.jpg"
+      }
+    ],
+    [
+      "sumer-popscars-2023-3",
+      "Popscars",
+      "3",
+      "Sumerian Comics",
+      "2023-05-01",
+      "",
+      "",
+      "Popscars #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-05-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11114/111149757/9087956-2198421_xl.jpg"
+      }
+    ],
+    [
+      "sumer-popscars-2023-2",
+      "Popscars",
+      "2",
+      "Sumerian Comics",
+      "2023-04-01",
+      "",
+      "",
+      "Popscars #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-04-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11114/111149757/9087955-2189214_xl.jpg"
+      }
+    ],
+    [
+      "sumer-popscars-2023-1",
+      "Popscars",
+      "1",
+      "Sumerian Comics",
+      "2023-03-01",
+      "",
+      "",
+      "Popscars #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-03-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11114/111149757/9087954-2180699_xl.jpg"
+      }
+    ],
+    [
+      "behem-neverender-2022-6",
+      "Neverender",
+      "6",
+      "Behemoth Comics",
+      "2022-10-01",
+      "",
+      "",
+      "Neverender #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-10-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11156/111567728/8709313-neverender%236%282022%29.jpg"
+      }
+    ],
+    [
+      "sumer-kingdom-come-deliverance-2022-3",
+      "Kingdom Come: Deliverance",
+      "3",
+      "Sumerian Comics",
+      "2022-10-01",
+      "",
+      "",
+      "Kingdom Come: Deliverance #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11201/112016727/9982041-kingdom_come_deliverance_3a.jpeg"
+      }
+    ],
+    [
+      "behem-the-illusion-witch-2022-4",
+      "The Illusion Witch",
+      "4",
+      "Behemoth Comics",
+      "2022-09-01",
+      "",
+      "",
+      "The Illusion Witch #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-10-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11155/111559298/8667850-the-illusion-witch-004.jpeg"
+      }
+    ],
+    [
+      "behem-neverender-2022-5",
+      "Neverender",
+      "5",
+      "Behemoth Comics",
+      "2022-09-01",
+      "",
+      "",
+      "Neverender #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-09-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11156/111567728/8670696-0714020010-86673.jpg"
+      }
+    ],
+    [
+      "sumer-kingdom-come-deliverance-2022-2",
+      "Kingdom Come: Deliverance",
+      "2",
+      "Sumerian Comics",
+      "2022-09-01",
+      "",
+      "",
+      "Kingdom Come: Deliverance #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11201/112016727/9982040-kingdom_come_deliverance_2a.jpg"
+      }
+    ],
+    [
+      "behem-neverender-2022-4",
+      "Neverender",
+      "4",
+      "Behemoth Comics",
+      "2022-08-17",
+      "",
+      "",
+      "Neverender #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-08-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11143/111431054/8622463-neverender-004-%282022%29-%28digital%29-%28mephisto-empire%29-001.jpg"
+      }
+    ],
+    [
+      "behem-neverender-2022-3",
+      "Neverender",
+      "3",
+      "Behemoth Comics",
+      "2022-08-11",
+      "",
+      "",
+      "Neverender #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-08-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11156/111567728/8614140-neverender%233%282022%29.jpg"
+      }
+    ],
+    [
+      "behem-the-illusion-witch-2022-3",
+      "The Illusion Witch",
+      "3",
+      "Behemoth Comics",
+      "2022-08-01",
+      "",
+      "",
+      "The Illusion Witch #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-08-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11135/111359134/8653632-theillusionwitch%233%282022%29-page1.jpg"
+      }
+    ],
+    [
+      "sumer-kingdom-come-deliverance-2022-1",
+      "Kingdom Come: Deliverance",
+      "1",
+      "Sumerian Comics",
+      "2022-08-01",
+      "",
+      "",
+      "Kingdom Come: Deliverance #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9981671-cover.jpg"
+      }
+    ],
+    [
+      "behem-neverender-2022-2",
+      "Neverender",
+      "2",
+      "Behemoth Comics",
+      "2022-06-29",
+      "",
+      "",
+      "Neverender #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-06-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11143/111431054/8553820-neverender-002-%282022%29-%28digital%29-%28mephisto-empire%29-001.jpg"
+      }
+    ],
+    [
+      "behem-strgrl-2022-3",
+      "STRGRL",
+      "3",
+      "Behemoth Comics",
+      "2022-05-30",
+      "",
+      "",
+      "STRGRL #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-05-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11156/111567728/8516781-strgrl%233%282022%29-page1.jpg"
+      }
+    ],
+    [
+      "behem-no-holds-bard-2021-6",
+      "No Holds Bard",
+      "6",
+      "Behemoth Comics",
+      "2022-05-13",
+      "",
+      "",
+      "No Holds Bard #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-05-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8536957-6401753402-B09RY.jpg"
+      }
+    ],
+    [
+      "behem-strgrl-2022-2",
+      "STRGRL",
+      "2",
+      "Behemoth Comics",
+      "2022-05-05",
+      "",
+      "",
+      "STRGRL #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-05-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11143/111431054/8479262-strgrl002-000.jpg"
+      }
+    ],
+    [
+      "behem-neverender-2022-1",
+      "Neverender",
+      "1",
+      "Behemoth Comics",
+      "2022-05-01",
+      "",
+      "",
+      "Neverender #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-05-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11143/111431054/8553785-neverender-001-%282022%29-%28digital%29-%28mephisto-empire%29-001.jpg"
+      }
+    ],
+    [
+      "behem-no-holds-bard-2021-5",
+      "No Holds Bard",
+      "5",
+      "Behemoth Comics",
+      "2022-04-13",
+      "",
+      "",
+      "No Holds Bard #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-04-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11142/111426427/8448663-noholdsbard5.jpg"
+      }
+    ],
+    [
+      "behem-nine-stones-2021-8",
+      "Nine Stones",
+      "8",
+      "Behemoth Comics",
+      "2022-03-21",
+      "",
+      "",
+      "Nine Stones #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-03-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11142/111426427/8416895-ninestones8.jpg"
+      }
+    ],
+    [
+      "behem-no-holds-bard-2021-4",
+      "No Holds Bard",
+      "4",
+      "Behemoth Comics",
+      "2022-03-13",
+      "",
+      "",
+      "No Holds Bard #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-03-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8416613-9085139947-20762.jpg"
+      }
+    ],
+    [
+      "behem-nine-stones-2021-7",
+      "Nine Stones",
+      "7",
+      "Behemoth Comics",
+      "2022-02-19",
+      "",
+      "",
+      "Nine Stones #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-02-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/60822/8379535-ninestones%237%282022%29-page1.jpg"
+      }
+    ],
+    [
+      "behem-no-holds-bard-2021-2",
+      "No Holds Bard",
+      "2",
+      "Behemoth Comics",
+      "2022-01-10",
+      "",
+      "",
+      "No Holds Bard #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-01-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/60822/8324907-noholdsbard%232%282022%29-page1.jpg"
+      }
+    ],
+    [
+      "behem-nine-stones-2021-6",
+      "Nine Stones",
+      "6",
+      "Behemoth Comics",
+      "2022-01-01",
+      "",
+      "",
+      "Nine Stones #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-01-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/60822/8379533-ninestones%236%282022%29-page1.jpg"
+      }
+    ],
+    [
+      "behem-nine-stones-2021-5",
+      "Nine Stones",
+      "5",
+      "Behemoth Comics",
+      "2021-12-24",
+      "",
+      "",
+      "Nine Stones #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-12-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/60822/8301356-ninestones%235%282021%29-page1.jpg"
+      }
+    ],
+    [
+      "behem-nine-stones-2021-3",
+      "Nine Stones",
+      "3",
+      "Behemoth Comics",
+      "2021-10-23",
+      "",
+      "",
+      "Nine Stones #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8211578-03.jpg"
+      }
+    ],
+    [
+      "behem-nobody-s-child-2021-1",
+      "Nobody's Child",
+      "1",
+      "Behemoth Comics",
+      "2021-09-19",
+      "",
+      "",
+      "Nobody's Child #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8158975-01a.jpg"
+      }
+    ],
+    [
+      "behem-nine-stones-2021-2",
+      "Nine Stones",
+      "2",
+      "Behemoth Comics",
+      "2021-09-19",
+      "",
+      "",
+      "Nine Stones #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8158967-02a.jpg"
+      }
+    ],
+    [
+      "behem-you-promised-me-darkness-2021-5",
+      "You Promised Me Darkness",
+      "5",
+      "Behemoth Comics",
+      "2021-08-22",
+      "",
+      "",
+      "You Promised Me Darkness #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8114019-05.jpg"
+      }
+    ],
+    [
+      "behem-nine-stones-2021-1",
+      "Nine Stones",
+      "1",
+      "Behemoth Comics",
+      "2021-08-22",
+      "",
+      "",
+      "Nine Stones #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8145408-01a.jpg"
+      }
+    ],
+    [
+      "behem-junky-cable-2021-4",
+      "Junky Cable",
+      "4",
+      "Behemoth Comics",
+      "2021-08-15",
+      "",
+      "",
+      "Junky Cable #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8101635-04.jpg"
+      }
+    ],
+    [
+      "behem-you-promised-me-darkness-2021-4",
+      "You Promised Me Darkness",
+      "4",
+      "Behemoth Comics",
+      "2021-07-16",
+      "",
+      "",
+      "You Promised Me Darkness #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-07-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8064811-04.jpg"
+      }
+    ],
+    [
+      "behem-vietnam-horror-2021-4",
+      "Vietnam Horror",
+      "4",
+      "Behemoth Comics",
+      "2021-06-27",
+      "",
+      "",
+      "Vietnam Horror #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-06-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8043952-04.jpg"
+      }
+    ],
+    [
+      "behem-you-promised-me-darkness-2021-3",
+      "You Promised Me Darkness",
+      "3",
+      "Behemoth Comics",
+      "2021-06-18",
+      "",
+      "",
+      "You Promised Me Darkness #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-06-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8051747-03a.jpg"
+      }
+    ],
+    [
+      "behem-junky-cable-2021-2",
+      "Junky Cable",
+      "2",
+      "Behemoth Comics",
+      "2021-06-10",
+      "",
+      "",
+      "Junky Cable #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-06-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8016815-02.jpg"
+      }
+    ],
+    [
+      "behem-vietnam-horror-2021-3",
+      "Vietnam Horror",
+      "3",
+      "Behemoth Comics",
+      "2021-05-20",
+      "",
+      "",
+      "Vietnam Horror #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-05-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7977717-03.jpg"
+      }
+    ],
+    [
+      "behem-you-promised-me-darkness-2021-2",
+      "You Promised Me Darkness",
+      "2",
+      "Behemoth Comics",
+      "2021-05-15",
+      "",
+      "",
+      "You Promised Me Darkness #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-05-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7967883-02a.jpg"
+      }
+    ],
+    [
+      "behem-paranormal-hitmen-2021-4",
+      "Paranormal Hitmen",
+      "4",
+      "Behemoth Comics",
+      "2021-05-15",
+      "",
+      "",
+      "Paranormal Hitmen #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-05-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7973875-0414041976-92180.jpg"
+      }
+    ],
+    [
+      "behem-junky-cable-2021-1",
+      "Junky Cable",
+      "1",
+      "Behemoth Comics",
+      "2021-05-09",
+      "",
+      "",
+      "Junky Cable #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-05-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7957439-01.jpg"
+      }
+    ],
+    [
+      "behem-vietnam-horror-2021-2",
+      "Vietnam Horror",
+      "2",
+      "Behemoth Comics",
+      "2021-04-23",
+      "",
+      "",
+      "Vietnam Horror #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-04-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7947115-9344677716-93960.jpg"
+      }
+    ],
+    [
+      "behem-paranormal-hitmen-2021-3",
+      "Paranormal Hitmen",
+      "3",
+      "Behemoth Comics",
+      "2021-04-17",
+      "",
+      "",
+      "Paranormal Hitmen #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-04-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7916875-03.jpg"
+      }
+    ],
+    [
+      "behem-vietnam-horror-2021-1",
+      "Vietnam Horror",
+      "1",
+      "Behemoth Comics",
+      "2021-03-30",
+      "",
+      "",
+      "Vietnam Horror #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-03-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7947114-2548036735-93959.jpg"
+      }
+    ],
+    [
+      "behem-steambound-2021-2",
+      "Steambound",
+      "2",
+      "Behemoth Comics",
+      "2021-03-22",
+      "",
+      "",
+      "Steambound #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-03-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7947125-9500414034-93953.jpg"
+      }
+    ],
+    [
+      "behem-paranormal-hitmen-2021-2",
+      "Paranormal Hitmen",
+      "2",
+      "Behemoth Comics",
+      "2021-03-22",
+      "",
+      "",
+      "Paranormal Hitmen #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-03-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7874340-02.jpg"
+      }
+    ],
+    [
+      "behem-paranormal-hitmen-2021-1",
+      "Paranormal Hitmen",
+      "1",
+      "Behemoth Comics",
+      "2021-02-28",
+      "",
+      "",
+      "Paranormal Hitmen #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7831679-01a.jpg"
+      }
+    ],
+    [
+      "behem-space-copz-origins-2019-1",
+      "Space Copz: Origins",
+      "1",
+      "Behemoth Comics",
+      "2019-10-01",
+      "",
+      "",
+      "Space Copz: Origins #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9135214-spacecopsorigins2019_cover.png"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
