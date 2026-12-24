@@ -1,0 +1,790 @@
+{
+  "id": "batch-173-cv-indie-comixtribe-american-gothic",
+  "title": "ComixTribe / American Gothic Press US indie gap fill",
+  "created": "2026-12-24",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. ComixTribe CV 3331 + American Gothic Press CV 6661.",
+  "source": "comicvine-api",
+  "addedCount": 41,
+  "byPublisher": {
+    "American Gothic Press": 15,
+    "ComixTribe": 26
+  },
+  "rows": [
+    [
+      "amgth-black-sunday-2019-4",
+      "Black Sunday",
+      "4",
+      "American Gothic Press",
+      "2020-03-25",
+      "",
+      "",
+      "Black Sunday #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7291868-04.jpg"
+      }
+    ],
+    [
+      "amgth-black-sunday-2019-3",
+      "Black Sunday",
+      "3",
+      "American Gothic Press",
+      "2020-02-27",
+      "",
+      "",
+      "Black Sunday #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7259721-03.jpg"
+      }
+    ],
+    [
+      "amgth-hag-2020-3",
+      "Hag",
+      "3",
+      "American Gothic Press",
+      "2020-02-01",
+      "",
+      "",
+      "Hag #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7286023-03.jpg"
+      }
+    ],
+    [
+      "amgth-black-sunday-2019-2",
+      "Black Sunday",
+      "2",
+      "American Gothic Press",
+      "2020-01-29",
+      "",
+      "",
+      "Black Sunday #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7225755-02.jpg"
+      }
+    ],
+    [
+      "amgth-hag-2020-2",
+      "Hag",
+      "2",
+      "American Gothic Press",
+      "2020-01-01",
+      "",
+      "",
+      "Hag #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7240947-02.jpg"
+      }
+    ],
+    [
+      "amgth-monster-world-the-golden-age-2019-5",
+      "Monster World: The Golden Age",
+      "5",
+      "American Gothic Press",
+      "2019-12-19",
+      "",
+      "",
+      "Monster World: The Golden Age #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7206428-1572824052-3349c.jpg"
+      }
+    ],
+    [
+      "amgth-hag-2020-1",
+      "Hag",
+      "1",
+      "American Gothic Press",
+      "2019-12-01",
+      "",
+      "",
+      "Hag #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7207719-01.jpg"
+      }
+    ],
+    [
+      "amgth-black-sunday-2019-1",
+      "Black Sunday",
+      "1",
+      "American Gothic Press",
+      "2019-11-10",
+      "",
+      "",
+      "Black Sunday #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7139022-01.jpg"
+      }
+    ],
+    [
+      "amgth-monster-world-the-golden-age-2019-4",
+      "Monster World: The Golden Age",
+      "4",
+      "American Gothic Press",
+      "2019-10-22",
+      "",
+      "",
+      "Monster World: The Golden Age #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7115666-04.jpg"
+      }
+    ],
+    [
+      "amgth-monster-world-the-golden-age-2019-3",
+      "Monster World: The Golden Age",
+      "3",
+      "American Gothic Press",
+      "2019-09-19",
+      "",
+      "",
+      "Monster World: The Golden Age #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7076100-03.jpg"
+      }
+    ],
+    [
+      "ctrib-quilte-2017-1",
+      "Quilte",
+      "1",
+      "ComixTribe",
+      "2017-02-28",
+      "",
+      "",
+      "Quilte #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-02-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5679350-01.jpg"
+      }
+    ],
+    [
+      "ctrib-mummy-s-always-right-halloween-comicfest-2016--",
+      "Mummy's Always Right: Halloween ComicFest",
+      "\u00bd",
+      "ComixTribe",
+      "2016-10-31",
+      "",
+      "",
+      "Mummy's Always Right: Halloween ComicFest #\u00bd",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5515160-01.jpg"
+      }
+    ],
+    [
+      "ctrib-exit-generation-2015-4",
+      "Exit Generation",
+      "4",
+      "ComixTribe",
+      "2015-12-31",
+      "",
+      "",
+      "Exit Generation #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-12-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4974431-04.jpg"
+      }
+    ],
+    [
+      "amgth-broken-moon-2015-3",
+      "Broken Moon",
+      "3",
+      "American Gothic Press",
+      "2015-12-31",
+      "",
+      "",
+      "Broken Moon #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-12-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4945305-03.jpg"
+      }
+    ],
+    [
+      "amgth-gunsuits-2015-4",
+      "Gunsuits",
+      "4",
+      "American Gothic Press",
+      "2015-09-30",
+      "",
+      "",
+      "Gunsuits #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-09-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4815137-04a.jpg"
+      }
+    ],
+    [
+      "amgth-gunsuits-2015-3",
+      "Gunsuits",
+      "3",
+      "American Gothic Press",
+      "2015-08-31",
+      "",
+      "",
+      "Gunsuits #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-08-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4768636-03a.jpg"
+      }
+    ],
+    [
+      "amgth-gunsuits-2015-2",
+      "Gunsuits",
+      "2",
+      "American Gothic Press",
+      "2015-07-31",
+      "",
+      "",
+      "Gunsuits #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-07-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4721137-02a.jpg"
+      }
+    ],
+    [
+      "amgth-gunsuits-2015-1",
+      "Gunsuits",
+      "1",
+      "American Gothic Press",
+      "2015-06-30",
+      "",
+      "",
+      "Gunsuits #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-06-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4608775-01a.jpg"
+      }
+    ],
+    [
+      "ctrib-and-then-emily-was-gone-free-comic-book--2015-0",
+      "And Then Emily Was Gone Free Comic Book Day Special",
+      "0",
+      "ComixTribe",
+      "2015-05-31",
+      "",
+      "",
+      "And Then Emily Was Gone Free Comic Book Day Special #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-05-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4537710-01.jpg"
+      }
+    ],
+    [
+      "ctrib-the-standard-2013-6",
+      "The Standard",
+      "6",
+      "ComixTribe",
+      "2014-10-31",
+      "",
+      "",
+      "The Standard #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4175707-06.jpg"
+      }
+    ],
+    [
+      "ctrib-the-red-ten-2011-6",
+      "The Red Ten",
+      "6",
+      "ComixTribe",
+      "2014-06-30",
+      "",
+      "",
+      "The Red Ten #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-06-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3919943-06.jpg"
+      }
+    ],
+    [
+      "ctrib-the-red-ten-2011-5",
+      "The Red Ten",
+      "5",
+      "ComixTribe",
+      "2013-12-31",
+      "",
+      "",
+      "The Red Ten #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3508066-05.jpg"
+      }
+    ],
+    [
+      "ctrib-oxymoron-2013-4",
+      "Oxymoron",
+      "4",
+      "ComixTribe",
+      "2013-11-01",
+      "",
+      "",
+      "Oxymoron #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3443192-04.jpg"
+      }
+    ],
+    [
+      "ctrib-oxymoron-2013-3",
+      "Oxymoron",
+      "3",
+      "ComixTribe",
+      "2013-10-01",
+      "",
+      "",
+      "Oxymoron #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3365335-03.jpg"
+      }
+    ],
+    [
+      "ctrib-the-red-ten-2011-4",
+      "The Red Ten",
+      "4",
+      "ComixTribe",
+      "2013-09-30",
+      "",
+      "",
+      "The Red Ten #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3286308-04.jpg"
+      }
+    ],
+    [
+      "ctrib-oxymoron-2013-2",
+      "Oxymoron",
+      "2",
+      "ComixTribe",
+      "2013-09-01",
+      "",
+      "",
+      "Oxymoron #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/74140/3330564-oxymoron%20%232%20%282013%29.jpg"
+      }
+    ],
+    [
+      "ctrib-oxymoron-2013-1",
+      "Oxymoron",
+      "1",
+      "ComixTribe",
+      "2013-08-01",
+      "",
+      "",
+      "Oxymoron #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110802/3256325-oxymoron%20001%20%282013%29%20%28digital%29%20%28darkness-empire%29%20001.jpg"
+      }
+    ],
+    [
+      "ctrib-the-red-ten-2011-3",
+      "The Red Ten",
+      "3",
+      "ComixTribe",
+      "2013-05-13",
+      "",
+      "",
+      "The Red Ten #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/15/150171/2937672-trt_03_cover_lr.jpg"
+      }
+    ],
+    [
+      "ctrib-the-red-ten-2011-0",
+      "The Red Ten",
+      "0",
+      "ComixTribe",
+      "2013-05-13",
+      "",
+      "",
+      "The Red Ten #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3045934-00.jpg"
+      }
+    ],
+    [
+      "ctrib-the-red-ten-2011-2",
+      "The Red Ten",
+      "2",
+      "ComixTribe",
+      "2013-03-31",
+      "",
+      "",
+      "The Red Ten #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-02-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2372183-the_red_ten__2__of_10___2012____page_1.jpg"
+      }
+    ],
+    [
+      "ctrib-the-red-ten-2011-1",
+      "The Red Ten",
+      "1",
+      "ComixTribe",
+      "2012-12-01",
+      "",
+      "",
+      "The Red Ten #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2372179-the_red_ten__1__of_10___2012____page_1.jpg"
+      }
+    ],
+    [
+      "ctrib-over-2010-5",
+      "Over",
+      "5",
+      "ComixTribe",
+      "2011-05-03",
+      "",
+      "",
+      "Over #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2960608-05.jpg"
+      }
+    ],
+    [
+      "ctrib-comixtribe-red-handed-studios-free-comic-2011-1",
+      "ComixTribe / Red Handed Studios Free Comic Book Day Special 2011",
+      "1",
+      "ComixTribe",
+      "2011-05-01",
+      "",
+      "",
+      "ComixTribe / Red Handed Studios Free Comic Book Day Special 2011 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-05-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8748592-comixtribe-redhandedstudios.jpg"
+      }
+    ],
+    [
+      "ctrib-tears-of-the-dragon-2010-3",
+      "Tears of the Dragon",
+      "3",
+      "ComixTribe",
+      "2011-04-02",
+      "",
+      "",
+      "Tears of the Dragon #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2960595-03.jpg"
+      }
+    ],
+    [
+      "ctrib-runners-None-1",
+      "Runners",
+      "1",
+      "ComixTribe",
+      "2011-01-03",
+      "",
+      "",
+      "Runners #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2961568-01.png"
+      }
+    ],
+    [
+      "ctrib-over-2010-4",
+      "Over",
+      "4",
+      "ComixTribe",
+      "2011-01-03",
+      "",
+      "",
+      "Over #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2960606-04.jpg"
+      }
+    ],
+    [
+      "ctrib-tears-of-the-dragon-2010-2",
+      "Tears of the Dragon",
+      "2",
+      "ComixTribe",
+      "2010-12-02",
+      "",
+      "",
+      "Tears of the Dragon #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2960594-02.jpg"
+      }
+    ],
+    [
+      "ctrib-over-2010-3",
+      "Over",
+      "3",
+      "ComixTribe",
+      "2010-12-02",
+      "",
+      "",
+      "Over #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2960600-03.jpg"
+      }
+    ],
+    [
+      "ctrib-over-2010-2",
+      "Over",
+      "2",
+      "ComixTribe",
+      "2010-02-02",
+      "",
+      "",
+      "Over #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2960599-02.jpg"
+      }
+    ],
+    [
+      "ctrib-over-2010-1",
+      "Over",
+      "1",
+      "ComixTribe",
+      "2010-01-02",
+      "",
+      "",
+      "Over #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2960598-01.jpg"
+      }
+    ],
+    [
+      "ctrib-tears-of-the-dragon-2010-1",
+      "Tears of the Dragon",
+      "1",
+      "ComixTribe",
+      "2010-01-01",
+      "",
+      "",
+      "Tears of the Dragon #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67047/1285108-tears_of_the_dragon_v0__1___page_1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
