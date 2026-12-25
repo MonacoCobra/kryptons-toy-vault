@@ -1,0 +1,653 @@
+{
+  "id": "batch-180-cv-indie-humanoids-coffin-now",
+  "title": "Humanoids / Coffin Comics / Now Comics US indie print gap fill",
+  "created": "2026-12-25",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Humanoids (CV 7332) print floppies (Omni #7-10, The Incal #2-5/#7-11, Whispers in the Walls #1-4) + Coffin Comics (CV 2077) hand-reviewed zero-overlap print singles + Now Comics (CV 390) Eb'nn #1-2.",
+  "source": "comicvine-api",
+  "addedCount": 34,
+  "byPublisher": {
+    "Coffin Comics": 15,
+    "Humanoids": 17,
+    "Now": 2
+  },
+  "rows": [
+    [
+      "coffn-lady-death-immortal-deception-2026-1",
+      "Lady Death: Immortal Deception",
+      "1",
+      "Coffin Comics",
+      "2026-01-07",
+      "",
+      "",
+      "Lady Death: Immortal Deception #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-11-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/10265689-lady_death_immortal_deception.jpg"
+      }
+    ],
+    [
+      "coffn-lady-gunfighter-condemnation-2025-1",
+      "Lady Gunfighter: Condemnation",
+      "1",
+      "Coffin Comics",
+      "2025-10-15",
+      "",
+      "",
+      "Lady Gunfighter: Condemnation #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-10-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11195/111952171/9899910-01.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-savage-reign-2025-1",
+      "Lady Death: Savage Reign ",
+      "1",
+      "Coffin Comics",
+      "2025-06-01",
+      "",
+      "",
+      "Lady Death: Savage Reign  #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-06-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11116/111168846/9888577-ladydeath%28chapter21%29-savagereign001-0000.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-eternal-sabbath-2025-2",
+      "Lady Death: Eternal Sabbath",
+      "2",
+      "Coffin Comics",
+      "2025-05-21",
+      "",
+      "",
+      "Lady Death: Eternal Sabbath #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-05-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9730449-cover.jpg"
+      }
+    ],
+    [
+      "coffn-the-deadly-trio-doomsayer-2025-1",
+      "The Deadly Trio: Doomsayer ",
+      "1",
+      "Coffin Comics",
+      "2025-03-01",
+      "",
+      "",
+      "The Deadly Trio: Doomsayer  #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-03-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11116/111168846/9888581-thedeadlytrio%28001%29-doomsayer001-0000.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-eternal-sabbath-2025-1",
+      "Lady Death: Eternal Sabbath",
+      "1",
+      "Coffin Comics",
+      "2025-03-01",
+      "",
+      "",
+      "Lady Death: Eternal Sabbath #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2025-03-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9673257-cover.jpg"
+      }
+    ],
+    [
+      "coffn-mike-morgue-necromorphosis-2025-1",
+      "Mike Morgue: Necromorphosis",
+      "1",
+      "Coffin Comics",
+      "2025-02-01",
+      "",
+      "",
+      "Mike Morgue: Necromorphosis #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11136/111362202/9691586-mikemorgue%231%282025%29-cover.jpg"
+      }
+    ],
+    [
+      "humn-omni-2019-7",
+      "Omni",
+      "7",
+      "Humanoids",
+      "2021-02-05",
+      "",
+      "",
+      "Omni #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7796735-07.jpg"
+      }
+    ],
+    [
+      "humn-omni-2019-8",
+      "Omni",
+      "8",
+      "Humanoids",
+      "2021-02-05",
+      "",
+      "",
+      "Omni #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7796736-08.jpg"
+      }
+    ],
+    [
+      "humn-omni-2019-9",
+      "Omni",
+      "9",
+      "Humanoids",
+      "2021-02-05",
+      "",
+      "",
+      "Omni #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7796737-09.jpg"
+      }
+    ],
+    [
+      "humn-omni-2019-10",
+      "Omni",
+      "10",
+      "Humanoids",
+      "2021-02-05",
+      "",
+      "",
+      "Omni #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7796738-10.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-echoes-2020-1",
+      "Lady Death: Echoes",
+      "1",
+      "Coffin Comics",
+      "2020-02-01",
+      "",
+      "",
+      "Lady Death: Echoes #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11136/111360539/7263197-ld-echoes-front.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-mischief-nights-2018-1",
+      "Lady Death: Mischief Nights",
+      "1",
+      "Coffin Comics",
+      "2018-06-01",
+      "",
+      "",
+      "Lady Death: Mischief Nights #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11136/111360539/7276518-5129888.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-devotions-2018-1",
+      "Lady Death: Devotions",
+      "1",
+      "Coffin Comics",
+      "2018-05-01",
+      "",
+      "",
+      "Lady Death: Devotions #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-07-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11136/111360539/7299337-lady_death__devotions__1_by_kenhunt_dc2k9wv-fullview.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-zodiac-2016-1",
+      "Lady Death: Zodiac",
+      "1",
+      "Coffin Comics",
+      "2016-11-30",
+      "",
+      "",
+      "Lady Death: Zodiac #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5571062-01.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-oblivion-kiss-2017-1",
+      "Lady Death: Oblivion Kiss",
+      "1",
+      "Coffin Comics",
+      "2016-11-01",
+      "",
+      "",
+      "Lady Death: Oblivion Kiss #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-04-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5814217-01.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-naughty-2016-1",
+      "Lady Death: Naughty!",
+      "1",
+      "Coffin Comics",
+      "2016-05-31",
+      "",
+      "",
+      "Lady Death: Naughty! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5199911-01.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-chaos-rules-2015-1",
+      "Lady Death: Chaos Rules",
+      "1",
+      "Coffin Comics",
+      "2015-02-28",
+      "",
+      "",
+      "Lady Death: Chaos Rules #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-04-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11112/111129651/4660965-lady%20death%20-%20chaos%20rules%20001%20%232%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "coffn-lady-death-hot-shots-2014-1",
+      "Lady Death: Hot Shots",
+      "1",
+      "Coffin Comics",
+      "2014-11-30",
+      "",
+      "",
+      "Lady Death: Hot Shots #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/118064/4308186-xmas.jpg"
+      }
+    ],
+    [
+      "humn-whispers-in-the-walls-2010-4",
+      "Whispers in the Walls",
+      "4",
+      "Humanoids",
+      "2010-11-01",
+      "",
+      "",
+      "Whispers in the Walls #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-11-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1517838-whispers_in_the_walls_4.jpg"
+      }
+    ],
+    [
+      "humn-whispers-in-the-walls-2010-3",
+      "Whispers in the Walls",
+      "3",
+      "Humanoids",
+      "2010-10-01",
+      "",
+      "",
+      "Whispers in the Walls #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-10-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1439537-whispers_in_the_walls_3.jpg"
+      }
+    ],
+    [
+      "humn-whispers-in-the-walls-2010-2",
+      "Whispers in the Walls",
+      "2",
+      "Humanoids",
+      "2010-09-01",
+      "",
+      "",
+      "Whispers in the Walls #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1439534-whispers_in_the_walls_2.jpg"
+      }
+    ],
+    [
+      "humn-whispers-in-the-walls-2010-1",
+      "Whispers in the Walls",
+      "1",
+      "Humanoids",
+      "2010-08-01",
+      "",
+      "",
+      "Whispers in the Walls #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-08-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1324152-whispers_in_the_walls_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-11",
+      "The Incal",
+      "11",
+      "Humanoids",
+      "2002-08-01",
+      "",
+      "",
+      "The Incal #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517865-incal__11___page_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-10",
+      "The Incal",
+      "10",
+      "Humanoids",
+      "2002-07-01",
+      "",
+      "",
+      "The Incal #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517864-incal__10___page_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-9",
+      "The Incal",
+      "9",
+      "Humanoids",
+      "2002-05-01",
+      "",
+      "",
+      "The Incal #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517863-incal__9___page_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-8",
+      "The Incal",
+      "8",
+      "Humanoids",
+      "2002-04-01",
+      "",
+      "",
+      "The Incal #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517862-incal__8___page_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-7",
+      "The Incal",
+      "7",
+      "Humanoids",
+      "2002-03-01",
+      "",
+      "",
+      "The Incal #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517861-incal__7___page_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-5",
+      "The Incal",
+      "5",
+      "Humanoids",
+      "2001-12-01",
+      "",
+      "",
+      "The Incal #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517858-incal__5___page_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-4",
+      "The Incal",
+      "4",
+      "Humanoids",
+      "2001-11-01",
+      "",
+      "",
+      "The Incal #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517857-incal__4___page_1.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-3",
+      "The Incal",
+      "3",
+      "Humanoids",
+      "2001-10-01",
+      "",
+      "",
+      "The Incal #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/61728-4056-94723-1-incal-the.jpg"
+      }
+    ],
+    [
+      "humn-the-incal-2001-2",
+      "The Incal",
+      "2",
+      "Humanoids",
+      "2001-07-01",
+      "",
+      "",
+      "The Incal #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/73936/1517856-incal__2___page_1.jpg"
+      }
+    ],
+    [
+      "nowcm-eb-nn-1985-2",
+      "Eb'nn",
+      "2",
+      "Now",
+      "1986-02-01",
+      "",
+      "",
+      "Eb'nn #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2182410-02.jpg"
+      }
+    ],
+    [
+      "nowcm-eb-nn-1985-1",
+      "Eb'nn",
+      "1",
+      "Now",
+      "1985-10-01",
+      "",
+      "",
+      "Eb'nn #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2182409-01.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
