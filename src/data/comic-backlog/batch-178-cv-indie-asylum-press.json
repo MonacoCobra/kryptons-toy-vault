@@ -1,0 +1,1806 @@
+{
+  "id": "batch-178-cv-indie-asylum-press",
+  "title": "Asylum Press US indie gap fill",
+  "created": "2026-12-25",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Asylum Press (CV 2133); excluded TPBs, FCBD/samplers, [nn] overlaps, and ambiguous 2020 reprints.",
+  "source": "comicvine-api",
+  "addedCount": 96,
+  "byPublisher": {
+    "Asylum Press": 96
+  },
+  "rows": [
+    [
+      "asylm-fearless-dawn-the-battle-of-el-gigante-p-2026-1",
+      "Fearless Dawn: The Battle of El Gigante Pequeno",
+      "1",
+      "Asylum Press",
+      "2026-11-25",
+      "",
+      "",
+      "Fearless Dawn: The Battle of El Gigante Pequeno #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2026-11-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/10243970-cover.jpg"
+      }
+    ],
+    [
+      "asylm-the-vampire-verses-blood-rites-2021-1",
+      "The Vampire Verses: Blood Rites",
+      "1",
+      "Asylum Press",
+      "2021-11-01",
+      "",
+      "",
+      "The Vampire Verses: Blood Rites #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8729385-bloodrites.jpg"
+      }
+    ],
+    [
+      "asylm-warlash-zombie-mutant-genesis-2008-3",
+      "Warlash: Zombie Mutant Genesis",
+      "3",
+      "Asylum Press",
+      "2017-05-01",
+      "",
+      "",
+      "Warlash: Zombie Mutant Genesis #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-04-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7545307-03.jpg"
+      }
+    ],
+    [
+      "asylm-warlash-zombie-mutant-genesis-2008-2",
+      "Warlash: Zombie Mutant Genesis",
+      "2",
+      "Asylum Press",
+      "2017-03-01",
+      "",
+      "",
+      "Warlash: Zombie Mutant Genesis #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-02-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7545306-02.jpg"
+      }
+    ],
+    [
+      "asylm-insidious-tales-2013-2",
+      "Insidious Tales (2013)",
+      "2",
+      "Asylum Press",
+      "2017-01-31",
+      "",
+      "",
+      "Insidious Tales (2013) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-01-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5665674-02.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-0",
+      "Farmhouse",
+      "0",
+      "Asylum Press",
+      "2016-11-30",
+      "",
+      "",
+      "Farmhouse #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5525850-00.jpg"
+      }
+    ],
+    [
+      "asylm-beyond-doomsday-2016-2",
+      "Beyond Doomsday",
+      "2",
+      "Asylum Press",
+      "2016-11-30",
+      "",
+      "",
+      "Beyond Doomsday #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5525836-02.jpg"
+      }
+    ],
+    [
+      "asylm-fearless-dawn-chibi-finale-2016-1",
+      "Fearless Dawn: Chibi Finale!",
+      "1",
+      "Asylum Press",
+      "2016-07-31",
+      "",
+      "",
+      "Fearless Dawn: Chibi Finale! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5328083-01.jpg"
+      }
+    ],
+    [
+      "asylm-shocking-terror-2016-1",
+      "Shocking Terror",
+      "1",
+      "Asylum Press",
+      "2016-06-30",
+      "",
+      "",
+      "Shocking Terror #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5265020-01.jpg"
+      }
+    ],
+    [
+      "asylm-undead-evil-2013-2",
+      "Undead Evil",
+      "2",
+      "Asylum Press",
+      "2016-05-31",
+      "",
+      "",
+      "Undead Evil #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-05-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5273918-02.jpg"
+      }
+    ],
+    [
+      "asylm-jesus-christ-demon-slayer-2015-3",
+      "Jesus Christ Demon Slayer",
+      "3",
+      "Asylum Press",
+      "2016-04-30",
+      "",
+      "",
+      "Jesus Christ Demon Slayer #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-04-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5146942-03.jpg"
+      }
+    ],
+    [
+      "asylm-hex-of-the-wicked-witch-2016-1",
+      "Hex of the Wicked Witch (2016)",
+      "1",
+      "Asylum Press",
+      "2016-03-31",
+      "",
+      "",
+      "Hex of the Wicked Witch (2016) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5103144-01.jpg"
+      }
+    ],
+    [
+      "asylm-beyond-doomsday-2016-1",
+      "Beyond Doomsday",
+      "1",
+      "Asylum Press",
+      "2016-03-31",
+      "",
+      "",
+      "Beyond Doomsday #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5146680-01.jpg"
+      }
+    ],
+    [
+      "asylm-warlash-zombie-mutant-genesis-2008-1",
+      "Warlash: Zombie Mutant Genesis",
+      "1",
+      "Asylum Press",
+      "2016-03-01",
+      "",
+      "",
+      "Warlash: Zombie Mutant Genesis #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7545305-01.jpg"
+      }
+    ],
+    [
+      "asylm-jesus-christ-demon-slayer-2015-2",
+      "Jesus Christ Demon Slayer",
+      "2",
+      "Asylum Press",
+      "2015-11-30",
+      "",
+      "",
+      "Jesus Christ Demon Slayer #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-11-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4928905-02.jpg"
+      }
+    ],
+    [
+      "asylm-jesus-christ-demon-slayer-2015-1",
+      "Jesus Christ Demon Slayer",
+      "1",
+      "Asylum Press",
+      "2015-08-31",
+      "",
+      "",
+      "Jesus Christ Demon Slayer #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-08-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4748820-01.jpg"
+      }
+    ],
+    [
+      "asylm-fearless-dawn-eye-of-the-beholder-2014-1",
+      "Fearless Dawn: Eye of the Beholder",
+      "1",
+      "Asylum Press",
+      "2014-09-30",
+      "",
+      "",
+      "Fearless Dawn: Eye of the Beholder #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4129835-01.jpg"
+      }
+    ],
+    [
+      "asylm-fearless-dawn-hard-times-2014-1",
+      "Fearless Dawn: Hard Times",
+      "1",
+      "Asylum Press",
+      "2014-07-31",
+      "",
+      "",
+      "Fearless Dawn: Hard Times #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-07-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3930396-01.jpg"
+      }
+    ],
+    [
+      "asylm-black-powder-2011-6",
+      "Black Powder",
+      "6",
+      "Asylum Press",
+      "2014-04-30",
+      "",
+      "",
+      "Black Powder #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3794785-06.jpg"
+      }
+    ],
+    [
+      "asylm-strange-battle-tales-2012-1",
+      "Strange Battle Tales",
+      "1",
+      "Asylum Press",
+      "2014-04-15",
+      "",
+      "",
+      "Strange Battle Tales #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/81074/2782158-strange_battle_tales__1__2012____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-black-powder-2011-5",
+      "Black Powder",
+      "5",
+      "Asylum Press",
+      "2014-03-01",
+      "",
+      "",
+      "Black Powder #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3694352-05.jpg"
+      }
+    ],
+    [
+      "asylm-black-powder-2011-4",
+      "Black Powder",
+      "4",
+      "Asylum Press",
+      "2014-01-01",
+      "",
+      "",
+      "Black Powder #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-01-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3577543-04.jpg"
+      }
+    ],
+    [
+      "asylm-fearless-dawn-jurassic-jungle-boogie-nig-2013-1",
+      "Fearless Dawn: Jurassic Jungle Boogie Nights",
+      "1",
+      "Asylum Press",
+      "2013-12-01",
+      "",
+      "",
+      "Fearless Dawn: Jurassic Jungle Boogie Nights #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3493867-01.jpg"
+      }
+    ],
+    [
+      "asylm-retrowood-all-roads-lead-to-rome-2013-2",
+      "Retrowood: All Roads Lead To Rome",
+      "2",
+      "Asylum Press",
+      "2013-11-01",
+      "",
+      "",
+      "Retrowood: All Roads Lead To Rome #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3427356-02.jpg"
+      }
+    ],
+    [
+      "asylm-retrowood-all-roads-lead-to-rome-2013-3",
+      "Retrowood: All Roads Lead To Rome",
+      "3",
+      "Asylum Press",
+      "2013-11-01",
+      "",
+      "",
+      "Retrowood: All Roads Lead To Rome #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3823945-03.jpg"
+      }
+    ],
+    [
+      "asylm-retrowood-all-roads-lead-to-rome-2013-1",
+      "Retrowood: All Roads Lead To Rome",
+      "1",
+      "Asylum Press",
+      "2013-10-01",
+      "",
+      "",
+      "Retrowood: All Roads Lead To Rome #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3398167-01.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-7",
+      "Farmhouse",
+      "7",
+      "Asylum Press",
+      "2013-08-01",
+      "",
+      "",
+      "Farmhouse #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3241054-07.jpg"
+      }
+    ],
+    [
+      "asylm-undead-evil-2013-1",
+      "Undead Evil",
+      "1",
+      "Asylum Press",
+      "2013-07-31",
+      "",
+      "",
+      "Undead Evil #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3180029-01.jpg"
+      }
+    ],
+    [
+      "asylm-fearless-dawn-in-outer-space-2013-1",
+      "Fearless Dawn: In Outer Space",
+      "1",
+      "Asylum Press",
+      "2013-07-01",
+      "",
+      "",
+      "Fearless Dawn: In Outer Space #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-08-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3257414-01.jpg"
+      }
+    ],
+    [
+      "asylm-hairbutt-the-hippo-private-eye-2012-5",
+      "Hairbutt the Hippo: Private Eye",
+      "5",
+      "Asylum Press",
+      "2013-05-31",
+      "",
+      "",
+      "Hairbutt the Hippo: Private Eye #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3237352-hairbutt%20the%20hippo%20-%20private%20eye%20005%20%282013%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-zombi-groza-2013-1",
+      "Zombi Groza",
+      "1",
+      "Asylum Press",
+      "2013-05-08",
+      "",
+      "",
+      "Zombi Groza #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-05-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3032971-01.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-10",
+      "Eeek!",
+      "10",
+      "Asylum Press",
+      "2013-03-28",
+      "",
+      "",
+      "Eeek! #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2951885-10.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-9",
+      "Eeek!",
+      "9",
+      "Asylum Press",
+      "2013-03-20",
+      "",
+      "",
+      "Eeek! #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2940872-09.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-8",
+      "Eeek!",
+      "8",
+      "Asylum Press",
+      "2013-03-13",
+      "",
+      "",
+      "Eeek! #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2926163-08.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-7",
+      "Eeek!",
+      "7",
+      "Asylum Press",
+      "2013-03-06",
+      "",
+      "",
+      "Eeek! #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2911935-07.jpg"
+      }
+    ],
+    [
+      "asylm-retrowood-gypsy-twins-2013-1",
+      "Retrowood: Gypsy Twins",
+      "1",
+      "Asylum Press",
+      "2013-02-01",
+      "",
+      "",
+      "Retrowood: Gypsy Twins #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-02-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2870607-01.jpg"
+      }
+    ],
+    [
+      "asylm-insidious-tales-2013-1",
+      "Insidious Tales (2013)",
+      "1",
+      "Asylum Press",
+      "2013-02-01",
+      "",
+      "",
+      "Insidious Tales (2013) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-03-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2940989-01.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-6",
+      "Eeek!",
+      "6",
+      "Asylum Press",
+      "2013-02-01",
+      "",
+      "",
+      "Eeek! #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2898537-06.jpg"
+      }
+    ],
+    [
+      "asylm-wulf-and-batsy-scarifying-tales-2013-1",
+      "Wulf and Batsy: Scarifying Tales",
+      "1",
+      "Asylum Press",
+      "2013-01-01",
+      "",
+      "",
+      "Wulf and Batsy: Scarifying Tales #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2815390-01.jpg"
+      }
+    ],
+    [
+      "asylm-the-cletus-and-floyd-show-2013-1",
+      "The Cletus and Floyd Show",
+      "1",
+      "Asylum Press",
+      "2013-01-01",
+      "",
+      "",
+      "The Cletus and Floyd Show #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829174-01.jpg"
+      }
+    ],
+    [
+      "asylm-the-asylum-of-horrors-2008-3",
+      "The Asylum of Horrors",
+      "3",
+      "Asylum Press",
+      "2013-01-01",
+      "",
+      "",
+      "The Asylum of Horrors #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-01-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2829068-03.jpg"
+      }
+    ],
+    [
+      "asylm-retrowood-h-i-or-l-o-2012-1",
+      "Retrowood: H.I. or L.O.",
+      "1",
+      "Asylum Press",
+      "2012-12-12",
+      "",
+      "",
+      "Retrowood: H.I. or L.O. #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-12-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2750411-01.jpg"
+      }
+    ],
+    [
+      "asylm-retrowood-h-i-or-l-o-2012-2",
+      "Retrowood: H.I. or L.O.",
+      "2",
+      "Asylum Press",
+      "2012-12-12",
+      "",
+      "",
+      "Retrowood: H.I. or L.O. #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-12-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2750412-02.jpg"
+      }
+    ],
+    [
+      "asylm-zombie-terrors-2011-4",
+      "Zombie Terrors",
+      "4",
+      "Asylum Press",
+      "2012-12-01",
+      "",
+      "",
+      "Zombie Terrors #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/81074/2782595-zombie_terrors__4__2012____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-retrowood-the-daisy-chain-2012-1",
+      "Retrowood: The Daisy Chain",
+      "1",
+      "Asylum Press",
+      "2012-12-01",
+      "",
+      "",
+      "Retrowood: The Daisy Chain #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-12-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2750334-01.jpg"
+      }
+    ],
+    [
+      "asylm-lori-lovecraft-the-road-to-kadath-2012-1",
+      "Lori Lovecraft: The Road To Kadath",
+      "1",
+      "Asylum Press",
+      "2012-11-30",
+      "",
+      "",
+      "Lori Lovecraft: The Road To Kadath #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-12-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3223244-lori%20lovecraft%20-%20the%20road%20to%20kadath%20001%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-lori-lovecraft-s-voodoo-mansion-2013-1",
+      "Lori Lovecraft's Voodoo Mansion",
+      "1",
+      "Asylum Press",
+      "2012-11-27",
+      "",
+      "",
+      "Lori Lovecraft's Voodoo Mansion #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-06-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3134644-01.jpg"
+      }
+    ],
+    [
+      "asylm-satan-s-circus-of-hell-2012-2",
+      "Satan's Circus of Hell",
+      "2",
+      "Asylum Press",
+      "2012-11-14",
+      "",
+      "",
+      "Satan's Circus of Hell #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2932462-02.jpg"
+      }
+    ],
+    [
+      "asylm-satan-s-circus-of-hell-2012-3",
+      "Satan's Circus of Hell",
+      "3",
+      "Asylum Press",
+      "2012-11-14",
+      "",
+      "",
+      "Satan's Circus of Hell #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2932463-03.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-5",
+      "Farmhouse",
+      "5",
+      "Asylum Press",
+      "2012-11-14",
+      "",
+      "",
+      "Farmhouse #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2770829-farmhouse__5__2012____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-satan-s-circus-of-hell-2012-1",
+      "Satan's Circus of Hell",
+      "1",
+      "Asylum Press",
+      "2012-11-07",
+      "",
+      "",
+      "Satan's Circus of Hell #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-11-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2932421-01.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-4",
+      "Farmhouse",
+      "4",
+      "Asylum Press",
+      "2012-11-07",
+      "",
+      "",
+      "Farmhouse #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2773061-04.jpg"
+      }
+    ],
+    [
+      "asylm-lori-lovecraft-back-to-the-garden-2012-1",
+      "Lori Lovecraft: Back to the Garden",
+      "1",
+      "Asylum Press",
+      "2012-11-01",
+      "",
+      "",
+      "Lori Lovecraft: Back to the Garden #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-12-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3223226-lori%20lovecraft%20-%20back%20to%20the%20garden%20001%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-6",
+      "Farmhouse",
+      "6",
+      "Asylum Press",
+      "2012-10-28",
+      "",
+      "",
+      "Farmhouse #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2769560-farmhouse__6__2012_10____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-hairbutt-the-hippo-private-eye-2012-1",
+      "Hairbutt the Hippo: Private Eye",
+      "1",
+      "Asylum Press",
+      "2012-10-26",
+      "",
+      "",
+      "Hairbutt the Hippo: Private Eye #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3201853-hairbutt%20the%20hippo%20-%20private%20eye%20001%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-hairbutt-the-hippo-private-eye-2012-2",
+      "Hairbutt the Hippo: Private Eye",
+      "2",
+      "Asylum Press",
+      "2012-10-26",
+      "",
+      "",
+      "Hairbutt the Hippo: Private Eye #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3201856-hairbutt%20the%20hippo%20-%20private%20eye%20002%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-hairbutt-the-hippo-private-eye-2012-3",
+      "Hairbutt the Hippo: Private Eye",
+      "3",
+      "Asylum Press",
+      "2012-10-26",
+      "",
+      "",
+      "Hairbutt the Hippo: Private Eye #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3201857-hairbutt%20the%20hippo%20-%20private%20eye%20003%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-hairbutt-the-hippo-private-eye-2012-4",
+      "Hairbutt the Hippo: Private Eye",
+      "4",
+      "Asylum Press",
+      "2012-10-26",
+      "",
+      "",
+      "Hairbutt the Hippo: Private Eye #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3201860-hairbutt%20the%20hippo%20-%20private%20eye%20004%20%282012%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-the-adversary-reborn-2012-1",
+      "The Adversary: Reborn",
+      "1",
+      "Asylum Press",
+      "2012-10-01",
+      "",
+      "",
+      "The Adversary: Reborn #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/2836301-the_adversary_v2012__2012_11____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-3",
+      "Farmhouse",
+      "3",
+      "Asylum Press",
+      "2012-10-01",
+      "",
+      "",
+      "Farmhouse #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2773060-03.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-1",
+      "Farmhouse",
+      "1",
+      "Asylum Press",
+      "2012-09-01",
+      "",
+      "",
+      "Farmhouse #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2773057-01.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-5",
+      "Eeek!",
+      "5",
+      "Asylum Press",
+      "2012-09-01",
+      "",
+      "",
+      "Eeek! #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2898536-05.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-4",
+      "Eeek!",
+      "4",
+      "Asylum Press",
+      "2012-08-22",
+      "",
+      "",
+      "Eeek! #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2898535-04.jpg"
+      }
+    ],
+    [
+      "asylm-trenchcoats-cigarettes-and-shotguns-2012-3",
+      "Trenchcoats, Cigarettes and Shotguns",
+      "3",
+      "Asylum Press",
+      "2012-08-15",
+      "",
+      "",
+      "Trenchcoats, Cigarettes and Shotguns #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2817177-03.jpg"
+      }
+    ],
+    [
+      "asylm-trenchcoats-cigarettes-and-shotguns-2012-2",
+      "Trenchcoats, Cigarettes and Shotguns",
+      "2",
+      "Asylum Press",
+      "2012-08-08",
+      "",
+      "",
+      "Trenchcoats, Cigarettes and Shotguns #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2817176-02.jpg"
+      }
+    ],
+    [
+      "asylm-trenchcoats-cigarettes-and-shotguns-2012-1",
+      "Trenchcoats, Cigarettes and Shotguns",
+      "1",
+      "Asylum Press",
+      "2012-08-01",
+      "",
+      "",
+      "Trenchcoats, Cigarettes and Shotguns #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/13/135331/2651199-trenchcoats__1.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-3",
+      "Eeek!",
+      "3",
+      "Asylum Press",
+      "2012-08-01",
+      "",
+      "",
+      "Eeek! #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2898534-03.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-2",
+      "Eeek!",
+      "2",
+      "Asylum Press",
+      "2012-07-25",
+      "",
+      "",
+      "Eeek! #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2898533-02.jpg"
+      }
+    ],
+    [
+      "asylm-eeek-2012-1",
+      "Eeek!",
+      "1",
+      "Asylum Press",
+      "2012-07-18",
+      "",
+      "",
+      "Eeek! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2898532-01.jpg"
+      }
+    ],
+    [
+      "asylm-black-powder-2011-3",
+      "Black Powder",
+      "3",
+      "Asylum Press",
+      "2012-07-01",
+      "",
+      "",
+      "Black Powder #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3577542-03.jpg"
+      }
+    ],
+    [
+      "asylm-zombie-terrors-2011-3",
+      "Zombie Terrors",
+      "3",
+      "Asylum Press",
+      "2012-02-01",
+      "",
+      "",
+      "Zombie Terrors #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/81074/2782593-zombie_terrors__3__2012____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-black-powder-2011-2",
+      "Black Powder",
+      "2",
+      "Asylum Press",
+      "2012-02-01",
+      "",
+      "",
+      "Black Powder #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3577541-02.jpg"
+      }
+    ],
+    [
+      "asylm-zombie-terrors-2011-1",
+      "Zombie Terrors",
+      "1",
+      "Asylum Press",
+      "2012-01-11",
+      "",
+      "",
+      "Zombie Terrors #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/81074/2782588-zombie_terrors__1__2012____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-zombie-terrors-2011-2",
+      "Zombie Terrors",
+      "2",
+      "Asylum Press",
+      "2012-01-11",
+      "",
+      "",
+      "Zombie Terrors #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/8/81074/2782590-zombie_terrors__2__2012____page_1.jpg"
+      }
+    ],
+    [
+      "asylm-fearless-dawn-the-secret-of-the-swamp-2011-1",
+      "Fearless Dawn: The Secret of the Swamp",
+      "1",
+      "Asylum Press",
+      "2011-12-22",
+      "",
+      "",
+      "Fearless Dawn: The Secret of the Swamp #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-02-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3190709-fearless%20dawn%20-%20the%20secret%20of%20the%20swamp%20%282011%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "asylm-chopper-2011-2",
+      "Chopper",
+      "2",
+      "Asylum Press",
+      "2011-12-01",
+      "",
+      "",
+      "Chopper #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-12-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3407584-02.jpg"
+      }
+    ],
+    [
+      "asylm-chopper-2011-1",
+      "Chopper",
+      "1",
+      "Asylum Press",
+      "2011-10-01",
+      "",
+      "",
+      "Chopper #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-10-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3407583-01.jpg"
+      }
+    ],
+    [
+      "asylm-black-powder-2011-1",
+      "Black Powder",
+      "1",
+      "Asylum Press",
+      "2011-09-01",
+      "",
+      "",
+      "Black Powder #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-10-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3242288-bla1.jpg"
+      }
+    ],
+    [
+      "asylm-the-asylum-of-horrors-2008-2",
+      "The Asylum of Horrors",
+      "2",
+      "Asylum Press",
+      "2009-10-01",
+      "",
+      "",
+      "The Asylum of Horrors #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/53142/1021621-00.jpg"
+      }
+    ],
+    [
+      "asylm-farmhouse-2012-2",
+      "Farmhouse",
+      "2",
+      "Asylum Press",
+      "2009-09-01",
+      "",
+      "",
+      "Farmhouse #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2773059-02.jpg"
+      }
+    ],
+    [
+      "asylm-warlash-dark-noir-2008-3",
+      "Warlash: Dark Noir",
+      "3",
+      "Asylum Press",
+      "2009-06-01",
+      "",
+      "",
+      "Warlash: Dark Noir #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110802/2424346-warlashdark3.jpg"
+      }
+    ],
+    [
+      "asylm-warlash-dark-noir-2008-2",
+      "Warlash: Dark Noir",
+      "2",
+      "Asylum Press",
+      "2008-12-01",
+      "",
+      "",
+      "Warlash: Dark Noir #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110802/2424342-warlashdarknoir2.jpg"
+      }
+    ],
+    [
+      "asylm-wulf-and-batsy-2008-5",
+      "Wulf and Batsy (2008)",
+      "5",
+      "Asylum Press",
+      "2008-11-30",
+      "",
+      "",
+      "Wulf and Batsy (2008) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-11-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2834491-05.jpg"
+      }
+    ],
+    [
+      "asylm-wulf-and-batsy-2008-4",
+      "Wulf and Batsy (2008)",
+      "4",
+      "Asylum Press",
+      "2008-09-30",
+      "",
+      "",
+      "Wulf and Batsy (2008) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-09-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2834490-04.jpg"
+      }
+    ],
+    [
+      "asylm-warlash-dark-noir-2008-1",
+      "Warlash: Dark Noir",
+      "1",
+      "Asylum Press",
+      "2008-08-01",
+      "",
+      "",
+      "Warlash: Dark Noir #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110802/2424337-warlash_dark_noir_01b_a_pagenumber.001.jpg"
+      }
+    ],
+    [
+      "asylm-warlash-zombie-mutant-genesis-2008-0",
+      "Warlash: Zombie Mutant Genesis",
+      "0",
+      "Asylum Press",
+      "2008-07-01",
+      "",
+      "",
+      "Warlash: Zombie Mutant Genesis #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3484962-war0.jpg"
+      }
+    ],
+    [
+      "asylm-the-bomb-2008-1",
+      "The Bomb",
+      "1",
+      "Asylum Press",
+      "2008-01-01",
+      "",
+      "",
+      "The Bomb #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3461617-bomb1.jpg"
+      }
+    ],
+    [
+      "asylm-the-asylum-of-horrors-2008-1",
+      "The Asylum of Horrors",
+      "1",
+      "Asylum Press",
+      "2008-01-01",
+      "",
+      "",
+      "The Asylum of Horrors #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/4/40077/871870-aoh_01_cover_250.jpg"
+      }
+    ],
+    [
+      "asylm-dtox-2007-0",
+      "DTOX",
+      "0",
+      "Asylum Press",
+      "2007-07-01",
+      "",
+      "",
+      "DTOX #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3465424-dto0.jpg"
+      }
+    ],
+    [
+      "asylm-chestacles-2007-1",
+      "Chestacles",
+      "1",
+      "Asylum Press",
+      "2007-01-01",
+      "",
+      "",
+      "Chestacles #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3464134-che1.jpg"
+      }
+    ],
+    [
+      "asylm-satan-gone-wild-2005-1",
+      "Satan Gone Wild",
+      "1",
+      "Asylum Press",
+      "2005-08-01",
+      "",
+      "",
+      "Satan Gone Wild #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/736364-asylum.jpg"
+      }
+    ],
+    [
+      "asylm-chicken-soup-for-satan-2003-1",
+      "Chicken Soup for Satan",
+      "1",
+      "Asylum Press",
+      "2003-01-01",
+      "",
+      "",
+      "Chicken Soup for Satan #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3459919-chi1.jpg"
+      }
+    ],
+    [
+      "asylm-selected-readings-from-satan-s-powder-ro-2002-1",
+      "Selected Readings from Satan's Powder Room",
+      "1",
+      "Asylum Press",
+      "2002-01-01",
+      "",
+      "",
+      "Selected Readings from Satan's Powder Room #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3479219-sele1.jpg"
+      }
+    ],
+    [
+      "asylm-billy-boy-the-sick-little-fat-kid-2001-1",
+      "Billy Boy the Sick Little Fat Kid",
+      "1",
+      "Asylum Press",
+      "2001-09-01",
+      "",
+      "",
+      "Billy Boy the Sick Little Fat Kid #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/4/47029/1807421-jul011853.jpg"
+      }
+    ],
+    [
+      "asylm-vampire-verses-1995-2",
+      "Vampire Verses",
+      "2",
+      "Asylum Press",
+      "1996-01-01",
+      "",
+      "",
+      "Vampire Verses #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8729331-vampireverses2a.jpg"
+      }
+    ],
+    [
+      "asylm-vampire-verses-1995-4",
+      "Vampire Verses",
+      "4",
+      "Asylum Press",
+      "1996-01-01",
+      "",
+      "",
+      "Vampire Verses #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8729392-vampireverses4a.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
