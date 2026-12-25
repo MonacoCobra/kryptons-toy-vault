@@ -1,0 +1,1363 @@
+{
+  "id": "batch-179-cv-indie-archaia-albatross",
+  "title": "Archaia Studios Press / Albatross Funnybooks US indie print gap fill",
+  "created": "2026-12-25",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Archaia (CV 1971) print-only gaps (digital chapters excluded) + Albatross Funnybooks (CV 2521) clean singles.",
+  "source": "comicvine-api",
+  "addedCount": 72,
+  "byPublisher": {
+    "Albatross": 16,
+    "Archaia Studios Press": 56
+  },
+  "rows": [
+    [
+      "albat-fearless-dawn-return-of-old-number-seven-2020-1",
+      "Fearless Dawn: Return of Old Number Seven",
+      "1",
+      "Albatross",
+      "2020-12-30",
+      "",
+      "",
+      "Fearless Dawn: Return of Old Number Seven #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-12-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7802831-01.jpg"
+      }
+    ],
+    [
+      "albat-grumble-memphis-and-beyond-the-infinite-2020-5",
+      "Grumble: Memphis and Beyond the Infinite!",
+      "5",
+      "Albatross",
+      "2020-11-22",
+      "",
+      "",
+      "Grumble: Memphis and Beyond the Infinite! #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7679350-05.jpg"
+      }
+    ],
+    [
+      "albat-unholy-bastards-2020-1",
+      "Unholy Bastards",
+      "1",
+      "Albatross",
+      "2020-10-01",
+      "",
+      "",
+      "Unholy Bastards #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-10-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7661637-7828644730-90230.jpg"
+      }
+    ],
+    [
+      "albat-grumble-memphis-and-beyond-the-infinite-2020-4",
+      "Grumble: Memphis and Beyond the Infinite!",
+      "4",
+      "Albatross",
+      "2020-10-01",
+      "",
+      "",
+      "Grumble: Memphis and Beyond the Infinite! #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-10-28",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7645608-04.jpg"
+      }
+    ],
+    [
+      "albat-grumble-memphis-and-beyond-the-infinite-2020-3",
+      "Grumble: Memphis and Beyond the Infinite!",
+      "3",
+      "Albatross",
+      "2020-09-01",
+      "",
+      "",
+      "Grumble: Memphis and Beyond the Infinite! #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7596236-03.jpg"
+      }
+    ],
+    [
+      "albat-hillbilly-the-lizard-of-rusty-creek-cave-2020-1",
+      "Hillbilly: The Lizard of Rusty Creek Cave",
+      "1",
+      "Albatross",
+      "2020-08-15",
+      "",
+      "",
+      "Hillbilly: The Lizard of Rusty Creek Cave #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-08-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7521701-01.jpg"
+      }
+    ],
+    [
+      "albat-grumble-2018-10",
+      "Grumble",
+      "10",
+      "Albatross",
+      "2019-09-19",
+      "",
+      "",
+      "Grumble #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7076096-10.jpg"
+      }
+    ],
+    [
+      "albat-grumble-2018-9",
+      "Grumble",
+      "9",
+      "Albatross",
+      "2019-08-21",
+      "",
+      "",
+      "Grumble #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-08-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7047216-09.jpg"
+      }
+    ],
+    [
+      "albat-grumble-2018-8",
+      "Grumble",
+      "8",
+      "Albatross",
+      "2019-07-25",
+      "",
+      "",
+      "Grumble #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-07-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7018681-08.jpg"
+      }
+    ],
+    [
+      "albat-grumble-2018-7",
+      "Grumble",
+      "7",
+      "Albatross",
+      "2019-06-13",
+      "",
+      "",
+      "Grumble #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-06-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6967639-07.jpg"
+      }
+    ],
+    [
+      "albat-grumble-2018-6",
+      "Grumble",
+      "6",
+      "Albatross",
+      "2019-05-08",
+      "",
+      "",
+      "Grumble #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6922717-06.jpg"
+      }
+    ],
+    [
+      "albat-grumble-vs-the-goon-2019-1",
+      "Grumble Vs The Goon",
+      "1",
+      "Albatross",
+      "2019-05-05",
+      "",
+      "",
+      "Grumble Vs The Goon #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-05-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/71975/6918036-0456295563-STL111578"
+      }
+    ],
+    [
+      "albat-ssb-ii-2016-1",
+      "SSB II",
+      "1",
+      "Albatross",
+      "2016-07-31",
+      "",
+      "",
+      "SSB II #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5302735-02.jpg"
+      }
+    ],
+    [
+      "arch-moon-lake-2013-4",
+      "Moon Lake",
+      "4",
+      "Archaia Studios Press",
+      "2013-12-01",
+      "",
+      "",
+      "Moon Lake #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3484843-04.jpg"
+      }
+    ],
+    [
+      "arch-moon-lake-2013-5",
+      "Moon Lake",
+      "5",
+      "Archaia Studios Press",
+      "2013-12-01",
+      "",
+      "",
+      "Moon Lake #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3513172-05.jpg"
+      }
+    ],
+    [
+      "arch-moon-lake-2013-6",
+      "Moon Lake",
+      "6",
+      "Archaia Studios Press",
+      "2013-12-01",
+      "",
+      "",
+      "Moon Lake #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3524377-06.jpg"
+      }
+    ],
+    [
+      "arch-an-aurora-grimeon-story-will-o-the-wisp-2013-4",
+      "An Aurora Grimeon Story: Will O' the Wisp",
+      "4",
+      "Archaia Studios Press",
+      "2013-12-01",
+      "",
+      "",
+      "An Aurora Grimeon Story: Will O' the Wisp #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3513152-04.jpg"
+      }
+    ],
+    [
+      "arch-old-city-blues-2013-4",
+      "Old City Blues",
+      "4",
+      "Archaia Studios Press",
+      "2013-11-01",
+      "",
+      "",
+      "Old City Blues #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3483910-04.jpg"
+      }
+    ],
+    [
+      "arch-moon-lake-2013-1",
+      "Moon Lake (2013)",
+      "1",
+      "Archaia Studios Press",
+      "2013-11-01",
+      "",
+      "",
+      "Moon Lake (2013) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3427808-01.jpg"
+      }
+    ],
+    [
+      "arch-moon-lake-2013-3",
+      "Moon Lake",
+      "3",
+      "Archaia Studios Press",
+      "2013-11-01",
+      "",
+      "",
+      "Moon Lake #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3483909-03.jpg"
+      }
+    ],
+    [
+      "arch-hopeless-maine-inheritance-2013-4",
+      "Hopeless, Maine: Inheritance",
+      "4",
+      "Archaia Studios Press",
+      "2013-11-01",
+      "",
+      "",
+      "Hopeless, Maine: Inheritance #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3443185-04.jpg"
+      }
+    ],
+    [
+      "arch-fraggle-rock-classics-2013-4",
+      "Fraggle Rock Classics",
+      "4",
+      "Archaia Studios Press",
+      "2013-11-01",
+      "",
+      "",
+      "Fraggle Rock Classics #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3483906-04.jpg"
+      }
+    ],
+    [
+      "arch-an-aurora-grimeon-story-will-o-the-wisp-2013-2",
+      "An Aurora Grimeon Story: Will O' the Wisp",
+      "2",
+      "Archaia Studios Press",
+      "2013-11-01",
+      "",
+      "",
+      "An Aurora Grimeon Story: Will O' the Wisp #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3427341-02.jpg"
+      }
+    ],
+    [
+      "arch-an-aurora-grimeon-story-will-o-the-wisp-2013-3",
+      "An Aurora Grimeon Story: Will O' the Wisp",
+      "3",
+      "Archaia Studios Press",
+      "2013-11-01",
+      "",
+      "",
+      "An Aurora Grimeon Story: Will O' the Wisp #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-11-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3483902-03.jpg"
+      }
+    ],
+    [
+      "arch-old-city-blues-2013-3",
+      "Old City Blues",
+      "3",
+      "Archaia Studios Press",
+      "2013-10-01",
+      "",
+      "",
+      "Old City Blues #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3412606-03.jpg"
+      }
+    ],
+    [
+      "arch-hopeless-maine-inheritance-2013-3",
+      "Hopeless, Maine: Inheritance",
+      "3",
+      "Archaia Studios Press",
+      "2013-10-01",
+      "",
+      "",
+      "Hopeless, Maine: Inheritance #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3397947-03.jpg"
+      }
+    ],
+    [
+      "arch-fraggle-rock-classics-2013-3",
+      "Fraggle Rock Classics",
+      "3",
+      "Archaia Studios Press",
+      "2013-10-01",
+      "",
+      "",
+      "Fraggle Rock Classics #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3412599-03.jpg"
+      }
+    ],
+    [
+      "arch-an-aurora-grimeon-story-will-o-the-wisp-2013-1",
+      "An Aurora Grimeon Story: Will O' the Wisp",
+      "1",
+      "Archaia Studios Press",
+      "2013-10-01",
+      "",
+      "",
+      "An Aurora Grimeon Story: Will O' the Wisp #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-10-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3380793-01.jpg"
+      }
+    ],
+    [
+      "arch-hopeless-maine-inheritance-2013-2",
+      "Hopeless, Maine: Inheritance",
+      "2",
+      "Archaia Studios Press",
+      "2013-09-25",
+      "",
+      "",
+      "Hopeless, Maine: Inheritance #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11112/111123037/3334505-hm_cover.jpg"
+      }
+    ],
+    [
+      "arch-old-city-blues-2013-1",
+      "Old City Blues (2013)",
+      "1",
+      "Archaia Studios Press",
+      "2013-09-01",
+      "",
+      "",
+      "Old City Blues (2013) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3290330-01.jpg"
+      }
+    ],
+    [
+      "arch-hopeless-maine-inheritance-2013-1",
+      "Hopeless, Maine: Inheritance",
+      "1",
+      "Archaia Studios Press",
+      "2013-09-01",
+      "",
+      "",
+      "Hopeless, Maine: Inheritance #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3305545-01.jpg"
+      }
+    ],
+    [
+      "arch-fraggle-rock-classics-2013-1",
+      "Fraggle Rock Classics (2013)",
+      "1",
+      "Archaia Studios Press",
+      "2013-09-01",
+      "",
+      "",
+      "Fraggle Rock Classics (2013) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-09-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3290326-01.jpg"
+      }
+    ],
+    [
+      "arch-genetiks-2012-3",
+      "genetiks",
+      "3",
+      "Archaia Studios Press",
+      "2012-06-01",
+      "",
+      "",
+      "genetiks #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2765061-03.jpg"
+      }
+    ],
+    [
+      "arch-genetiks-2012-2",
+      "genetiks",
+      "2",
+      "Archaia Studios Press",
+      "2012-05-01",
+      "",
+      "",
+      "genetiks #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2765060-02.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-14",
+      "The Secret History",
+      "14",
+      "Archaia Studios Press",
+      "2011-02-01",
+      "",
+      "",
+      "The Secret History #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1635874-14.jpg"
+      }
+    ],
+    [
+      "arch-lucid-2010-3",
+      "Lucid",
+      "3",
+      "Archaia Studios Press",
+      "2011-01-01",
+      "",
+      "",
+      "Lucid #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-01-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/1627342-3.jpg"
+      }
+    ],
+    [
+      "arch-days-missing-kestus-2010-3",
+      "Days Missing: Kestus",
+      "3",
+      "Archaia Studios Press",
+      "2011-01-01",
+      "",
+      "",
+      "Days Missing: Kestus #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1660695-03.jpg"
+      }
+    ],
+    [
+      "arch-critical-millennium-the-dark-frontier-2010-3",
+      "Critical Millennium: The Dark Frontier",
+      "3",
+      "Archaia Studios Press",
+      "2011-01-01",
+      "",
+      "",
+      "Critical Millennium: The Dark Frontier #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-01-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/1627337-3.jpg"
+      }
+    ],
+    [
+      "albat-pug-davis-2010-1",
+      "Pug Davis",
+      "1",
+      "Albatross",
+      "2010-12-01",
+      "",
+      "",
+      "Pug Davis #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/57023/2166548-pug_davis.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-13",
+      "The Secret History",
+      "13",
+      "Archaia Studios Press",
+      "2010-11-01",
+      "",
+      "",
+      "The Secret History #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1575990-13.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-air-2010-4",
+      "Okko: The Cycle of Air",
+      "4",
+      "Archaia Studios Press",
+      "2010-10-01",
+      "",
+      "",
+      "Okko: The Cycle of Air #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/7/78668/1525788-okko_04_001.jpg"
+      }
+    ],
+    [
+      "arch-lucid-2010-2",
+      "Lucid",
+      "2",
+      "Archaia Studios Press",
+      "2010-10-01",
+      "",
+      "",
+      "Lucid #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-11-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/1501261-2.jpeg"
+      }
+    ],
+    [
+      "arch-days-missing-kestus-2010-2",
+      "Days Missing: Kestus",
+      "2",
+      "Archaia Studios Press",
+      "2010-10-01",
+      "",
+      "",
+      "Days Missing: Kestus #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-12-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/69175/1552596-days_missing_kestus_002_cover.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-12",
+      "The Secret History",
+      "12",
+      "Archaia Studios Press",
+      "2010-09-01",
+      "",
+      "",
+      "The Secret History #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1575989-12.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-air-2010-3",
+      "Okko: The Cycle of Air",
+      "3",
+      "Archaia Studios Press",
+      "2010-09-01",
+      "",
+      "",
+      "Okko: The Cycle of Air #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1429609-okko_the_cycle_of_air_3.jpg"
+      }
+    ],
+    [
+      "arch-critical-millennium-the-dark-frontier-2010-2",
+      "Critical Millennium: The Dark Frontier",
+      "2",
+      "Archaia Studios Press",
+      "2010-08-01",
+      "",
+      "",
+      "Critical Millennium: The Dark Frontier #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-09-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1374925-critical_millenium_2.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-11",
+      "The Secret History",
+      "11",
+      "Archaia Studios Press",
+      "2010-07-01",
+      "",
+      "",
+      "The Secret History #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-07-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/1292351-11.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-10",
+      "The Secret History",
+      "10",
+      "Archaia Studios Press",
+      "2010-06-01",
+      "",
+      "",
+      "The Secret History #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1575991-10.jpg"
+      }
+    ],
+    [
+      "albat-chimichanga-2009-3",
+      "Chimichanga",
+      "3",
+      "Albatross",
+      "2010-06-01",
+      "",
+      "",
+      "Chimichanga #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-06-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1286030-chimichanga_3.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-9",
+      "The Secret History",
+      "9",
+      "Archaia Studios Press",
+      "2010-05-01",
+      "",
+      "",
+      "The Secret History #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-05-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1245595-secret_history_9.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-air-2010-2",
+      "Okko: The Cycle of Air",
+      "2",
+      "Archaia Studios Press",
+      "2010-05-01",
+      "",
+      "",
+      "Okko: The Cycle of Air #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-05-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1243369-okko_cycle_of_air_2.jpg"
+      }
+    ],
+    [
+      "albat-chimichanga-2009-2",
+      "Chimichanga",
+      "2",
+      "Albatross",
+      "2010-05-01",
+      "",
+      "",
+      "Chimichanga #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-05-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1253913-chimichanga_2.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-air-2010-1",
+      "Okko: The Cycle of Air",
+      "1",
+      "Archaia Studios Press",
+      "2010-04-01",
+      "",
+      "",
+      "Okko: The Cycle of Air #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2010-04-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2670603-01.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-6",
+      "The Secret History",
+      "6",
+      "Archaia Studios Press",
+      "2009-10-01",
+      "",
+      "",
+      "The Secret History #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-11-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1576005-06.jpg"
+      }
+    ],
+    [
+      "arch-awakening-2007-4",
+      "Awakening (2007)",
+      "4",
+      "Archaia Studios Press",
+      "2009-01-01",
+      "",
+      "",
+      "Awakening (2007) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3230533-awakening%20004%20%28of%20010%29%20%282009%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "arch-awakening-2007-10",
+      "Awakening",
+      "10",
+      "Archaia Studios Press",
+      "2009-01-01",
+      "",
+      "",
+      "Awakening #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3230514-awakening%20010%20%28of%20010%29%20%282009%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "arch-awakening-2007-9",
+      "Awakening",
+      "9",
+      "Archaia Studios Press",
+      "2009-01-01",
+      "",
+      "",
+      "Awakening #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3230527-awakening%20009%20%28of%20010%29%20%282009%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "arch-awakening-2007-8",
+      "Awakening",
+      "8",
+      "Archaia Studios Press",
+      "2009-01-01",
+      "",
+      "",
+      "Awakening #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3230528-awakening%20008%20%28of%20010%29%20%282009%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "arch-awakening-2007-7",
+      "Awakening",
+      "7",
+      "Archaia Studios Press",
+      "2009-01-01",
+      "",
+      "",
+      "Awakening #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3230529-awakening%20007%20%28of%20010%29%20%282009%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "arch-awakening-2007-6",
+      "Awakening",
+      "6",
+      "Archaia Studios Press",
+      "2009-01-01",
+      "",
+      "",
+      "Awakening #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3230530-awakening%20006%20%28of%20010%29%20%282009%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "arch-awakening-2007-5",
+      "Awakening",
+      "5",
+      "Archaia Studios Press",
+      "2009-01-01",
+      "",
+      "",
+      "Awakening #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3230531-awakening%20005%20%28of%20010%29%20%282009%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "arch-engineer-konstrukt-2007-3",
+      "Engineer: Konstrukt",
+      "3",
+      "Archaia Studios Press",
+      "2008-03-01",
+      "",
+      "",
+      "Engineer: Konstrukt #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/8282360-engineer-konstruktv2007003%282008%29pagecover.jpg"
+      }
+    ],
+    [
+      "arch-engineer-konstrukt-2007-2",
+      "Engineer: Konstrukt",
+      "2",
+      "Archaia Studios Press",
+      "2008-01-31",
+      "",
+      "",
+      "Engineer: Konstrukt #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/980446-engineer_konstruckt_2.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-5",
+      "The Secret History",
+      "5",
+      "Archaia Studios Press",
+      "2008-01-01",
+      "",
+      "",
+      "The Secret History #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1576002-05.jpg"
+      }
+    ],
+    [
+      "arch-engineer-konstrukt-2007-1",
+      "Engineer: Konstrukt",
+      "1",
+      "Archaia Studios Press",
+      "2007-11-30",
+      "",
+      "",
+      "Engineer: Konstrukt #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/980445-engineer_konstruckt_1.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-7",
+      "The Secret History",
+      "7",
+      "Archaia Studios Press",
+      "2007-11-01",
+      "",
+      "",
+      "The Secret History #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-12-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1576007-07.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-4",
+      "The Secret History",
+      "4",
+      "Archaia Studios Press",
+      "2007-10-01",
+      "",
+      "",
+      "The Secret History #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1576001-04.jpg"
+      }
+    ],
+    [
+      "arch-the-secret-history-2007-3",
+      "The Secret History",
+      "3",
+      "Archaia Studios Press",
+      "2007-09-01",
+      "",
+      "",
+      "The Secret History #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1575998-03.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-water-2006-4",
+      "Okko: The Cycle of Water",
+      "4",
+      "Archaia Studios Press",
+      "2007-06-01",
+      "",
+      "",
+      "Okko: The Cycle of Water #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/962151-okko_4.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-water-2006-3",
+      "Okko: The Cycle of Water",
+      "3",
+      "Archaia Studios Press",
+      "2007-04-01",
+      "",
+      "",
+      "Okko: The Cycle of Water #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/962150-okko_3.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-water-2006-2",
+      "Okko: The Cycle of Water",
+      "2",
+      "Archaia Studios Press",
+      "2007-02-01",
+      "",
+      "",
+      "Okko: The Cycle of Water #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/962071-okko_2.jpg"
+      }
+    ],
+    [
+      "arch-okko-the-cycle-of-water-2006-1",
+      "Okko: The Cycle of Water",
+      "1",
+      "Archaia Studios Press",
+      "2006-12-01",
+      "",
+      "",
+      "Okko: The Cycle of Water #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/962100-okko_1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
