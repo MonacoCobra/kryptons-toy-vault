@@ -1,0 +1,1441 @@
+{
+  "id": "batch-176-cv-indie-stranger-bigcity-studio407",
+  "title": "Stranger Comics / Big City Comics / Studio 407 US indie gap fill",
+  "created": "2026-12-25",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Stranger Comics (CV 3547, 0 prior) + Big City Comics (CV 2072, 0 prior) + Studio 407 (CV 2003, 0 prior); TPB/HC/GN/Volume collections and FCBD sampler excluded.",
+  "source": "comicvine-api",
+  "addedCount": 77,
+  "byPublisher": {
+    "Stranger Comics": 30,
+    "Big City Comics": 30,
+    "Studio 407": 17
+  },
+  "rows": [
+    [
+      "strng-the-untamed-still-a-fool-2020-1",
+      "The Untamed: Still A Fool",
+      "1",
+      "Stranger Comics",
+      "2020-05-08",
+      "",
+      "",
+      "The Untamed: Still A Fool #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-05-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7367001-01.jpg"
+      }
+    ],
+    [
+      "strng-essessa-the-fallen-2020-1",
+      "Essessa: The Fallen",
+      "1",
+      "Stranger Comics",
+      "2020-04-17",
+      "",
+      "",
+      "Essessa: The Fallen #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-04-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7326911-01.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-death-2019-4",
+      "Niobe: She Is Death",
+      "4",
+      "Stranger Comics",
+      "2020-04-16",
+      "",
+      "",
+      "Niobe: She Is Death #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7551802-04a.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-death-2019-3",
+      "Niobe: She Is Death",
+      "3",
+      "Stranger Comics",
+      "2020-03-12",
+      "",
+      "",
+      "Niobe: She Is Death #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-03-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7274946-03a.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-death-2019-2",
+      "Niobe: She Is Death",
+      "2",
+      "Stranger Comics",
+      "2020-01-17",
+      "",
+      "",
+      "Niobe: She Is Death #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7213571-02a.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-death-2019-1",
+      "Niobe: She Is Death",
+      "1",
+      "Stranger Comics",
+      "2019-11-08",
+      "",
+      "",
+      "Niobe: She Is Death #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7136630-01a.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-a-sinner-s-prayer-2011-5",
+      "The Untamed: A Sinner's Prayer",
+      "5",
+      "Stranger Comics",
+      "2019-01-19",
+      "",
+      "",
+      "The Untamed: A Sinner's Prayer #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-01-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6766328-05.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-a-sinner-s-prayer-2011-6",
+      "The Untamed: A Sinner's Prayer",
+      "6",
+      "Stranger Comics",
+      "2019-01-19",
+      "",
+      "",
+      "The Untamed: A Sinner's Prayer #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-01-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6766329-06.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-a-sinner-s-prayer-2011-7",
+      "The Untamed: A Sinner's Prayer",
+      "7",
+      "Stranger Comics",
+      "2019-01-19",
+      "",
+      "",
+      "The Untamed: A Sinner's Prayer #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-01-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6766330-07.jpg"
+      }
+    ],
+    [
+      "strng-erathune-2016-3",
+      "Erathune",
+      "3",
+      "Stranger Comics",
+      "2018-11-09",
+      "",
+      "",
+      "Erathune #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-11-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6680640-03.jpg"
+      }
+    ],
+    [
+      "strng-erathune-2016-4",
+      "Erathune",
+      "4",
+      "Stranger Comics",
+      "2018-11-09",
+      "",
+      "",
+      "Erathune #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-11-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6680642-04.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-ii-2016-4",
+      "The Untamed II",
+      "4",
+      "Stranger Comics",
+      "2017-08-31",
+      "",
+      "",
+      "The Untamed II #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-08-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6687259-7245877965-72474.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-ii-2016-3",
+      "The Untamed II",
+      "3",
+      "Stranger Comics",
+      "2017-03-31",
+      "",
+      "",
+      "The Untamed II #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-03-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5764801-03a.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-ii-2016-2",
+      "The Untamed II",
+      "2",
+      "Stranger Comics",
+      "2017-01-31",
+      "",
+      "",
+      "The Untamed II #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-01-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5665684-02a.jpg"
+      }
+    ],
+    [
+      "strng-vampire-hunter-d-message-from-mars-2016-1",
+      "Vampire Hunter D: Message From Mars",
+      "1",
+      "Stranger Comics",
+      "2016-11-30",
+      "",
+      "",
+      "Vampire Hunter D: Message From Mars #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5543005-01a.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-ii-2016-1",
+      "The Untamed II",
+      "1",
+      "Stranger Comics",
+      "2016-11-30",
+      "",
+      "",
+      "The Untamed II #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5534929-01a.jpg"
+      }
+    ],
+    [
+      "bgcty-tesla-and-hyde-scary-fails-2016-1",
+      "Tesla and Hyde: Scary Fails",
+      "1",
+      "Big City Comics",
+      "2016-11-30",
+      "",
+      "",
+      "Tesla and Hyde: Scary Fails #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5533014-01.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-life-2015-4",
+      "Niobe: She Is Life",
+      "4",
+      "Stranger Comics",
+      "2016-11-30",
+      "",
+      "",
+      "Niobe: She Is Life #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-11-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5870527-04.jpg"
+      }
+    ],
+    [
+      "strng-erathune-2016-2",
+      "Erathune",
+      "2",
+      "Stranger Comics",
+      "2016-09-30",
+      "",
+      "",
+      "Erathune #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-09-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5894834-02.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-life-2015-3",
+      "Niobe: She Is Life",
+      "3",
+      "Stranger Comics",
+      "2016-06-30",
+      "",
+      "",
+      "Niobe: She Is Life #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5315469-03.jpg"
+      }
+    ],
+    [
+      "strng-dusu-path-of-the-ancient-2016-4",
+      "Dusu: Path of the Ancient",
+      "4",
+      "Stranger Comics",
+      "2016-06-30",
+      "",
+      "",
+      "Dusu: Path of the Ancient #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-06-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5239300-04.jpg"
+      }
+    ],
+    [
+      "strng-erathune-2016-1",
+      "Erathune",
+      "1",
+      "Stranger Comics",
+      "2016-04-30",
+      "",
+      "",
+      "Erathune #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-04-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5147187-01.jpg"
+      }
+    ],
+    [
+      "strng-dusu-path-of-the-ancient-2016-3",
+      "Dusu: Path of the Ancient",
+      "3",
+      "Stranger Comics",
+      "2016-04-30",
+      "",
+      "",
+      "Dusu: Path of the Ancient #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-04-20",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5315506-03.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-life-2015-2",
+      "Niobe: She Is Life",
+      "2",
+      "Stranger Comics",
+      "2016-03-31",
+      "",
+      "",
+      "Niobe: She Is Life #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5076592-02.jpg"
+      }
+    ],
+    [
+      "strng-dusu-path-of-the-ancient-2016-2",
+      "Dusu: Path of the Ancient",
+      "2",
+      "Stranger Comics",
+      "2016-03-31",
+      "",
+      "",
+      "Dusu: Path of the Ancient #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-03-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5100090-02.jpg"
+      }
+    ],
+    [
+      "strng-dusu-path-of-the-ancient-2016-1",
+      "Dusu: Path of the Ancient",
+      "1",
+      "Stranger Comics",
+      "2016-02-29",
+      "",
+      "",
+      "Dusu: Path of the Ancient #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-02-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5056042-01.jpg"
+      }
+    ],
+    [
+      "strng-niobe-she-is-life-2015-1",
+      "Niobe: She Is Life",
+      "1",
+      "Stranger Comics",
+      "2015-11-30",
+      "",
+      "",
+      "Niobe: She Is Life #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2015-11-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4894843-01.jpg"
+      }
+    ],
+    [
+      "st407-the-night-projectionist-2009-4",
+      "The Night Projectionist",
+      "4",
+      "Studio 407",
+      "2012-07-04",
+      "",
+      "",
+      "The Night Projectionist #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124278/2582602-dec084241c_1.jpg"
+      }
+    ],
+    [
+      "st407-fictionauts-2012-1",
+      "Fictionauts (2012)",
+      "1",
+      "Studio 407",
+      "2012-04-01",
+      "",
+      "",
+      "Fictionauts (2012) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/25703/7889991-fictionautsv2012%231-hc%282012_7_25%29-page1.jpg"
+      }
+    ],
+    [
+      "st407-fictionauts-2012-2",
+      "Fictionauts (2012)",
+      "2",
+      "Studio 407",
+      "2012-04-01",
+      "",
+      "",
+      "Fictionauts (2012) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/25703/7889993-fictionauts%232-page1.jpg"
+      }
+    ],
+    [
+      "st407-fictionauts-2012-3",
+      "Fictionauts (2012)",
+      "3",
+      "Studio 407",
+      "2012-04-01",
+      "",
+      "",
+      "Fictionauts (2012) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/25703/7889997-fictionauts%233-page1.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-a-sinner-s-prayer-2011-4",
+      "The Untamed: A Sinner's Prayer",
+      "4",
+      "Stranger Comics",
+      "2012-03-31",
+      "",
+      "",
+      "The Untamed: A Sinner's Prayer #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-03-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6764363-0342406845-74332.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-a-sinner-s-prayer-2011-3",
+      "The Untamed: A Sinner's Prayer",
+      "3",
+      "Stranger Comics",
+      "2012-02-29",
+      "",
+      "",
+      "The Untamed: A Sinner's Prayer #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6764362-9025343362-74331.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-a-sinner-s-prayer-2011-2",
+      "The Untamed: A Sinner's Prayer",
+      "2",
+      "Stranger Comics",
+      "2011-12-31",
+      "",
+      "",
+      "The Untamed: A Sinner's Prayer #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6764361-3607711054-74331.jpg"
+      }
+    ],
+    [
+      "strng-the-untamed-a-sinner-s-prayer-2011-1",
+      "The Untamed: A Sinner's Prayer",
+      "1",
+      "Stranger Comics",
+      "2011-11-30",
+      "",
+      "",
+      "The Untamed: A Sinner's Prayer #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2011-11-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5328443-01.jpg"
+      }
+    ],
+    [
+      "st407-night-fog-2008-5",
+      "Night & Fog",
+      "5",
+      "Studio 407",
+      "2009-07-08",
+      "",
+      "",
+      "Night & Fog #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/14/143827/3096278-night%20%26%20fog%205.jpg"
+      }
+    ],
+    [
+      "st407-night-fog-2008-4",
+      "Night & Fog",
+      "4",
+      "Studio 407",
+      "2009-06-08",
+      "",
+      "",
+      "Night & Fog #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-10-22",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/14/143827/3096210-night%20%26%20fog%204.jpg"
+      }
+    ],
+    [
+      "st407-the-night-projectionist-2009-2",
+      "The Night Projectionist",
+      "2",
+      "Studio 407",
+      "2009-03-25",
+      "",
+      "",
+      "The Night Projectionist #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124278/2582592-dec084241a_2.jpg"
+      }
+    ],
+    [
+      "st407-golem-2009-1",
+      "Golem (2009)",
+      "1",
+      "Studio 407",
+      "2009-03-01",
+      "",
+      "",
+      "Golem (2009) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/574/713417-g_01.jpg"
+      }
+    ],
+    [
+      "st407-the-night-projectionist-2009-1",
+      "The Night Projectionist",
+      "1",
+      "Studio 407",
+      "2009-02-04",
+      "",
+      "",
+      "The Night Projectionist #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124278/2582578-night1.jpg"
+      }
+    ],
+    [
+      "st407-the-night-projectionist-2009-3",
+      "The Night Projectionist",
+      "3",
+      "Studio 407",
+      "2009-02-04",
+      "",
+      "",
+      "The Night Projectionist #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124278/2582600-dec084241b_1.jpg"
+      }
+    ],
+    [
+      "st407-hybrid-2008-4",
+      "Hybrid",
+      "4",
+      "Studio 407",
+      "2009-01-31",
+      "",
+      "",
+      "Hybrid #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/63176/1447628-moct084357.jpg"
+      }
+    ],
+    [
+      "st407-hybrid-2008-3",
+      "Hybrid",
+      "3",
+      "Studio 407",
+      "2008-12-01",
+      "",
+      "",
+      "Hybrid #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/63176/1447624-maug084291.jpg"
+      }
+    ],
+    [
+      "st407-night-fog-2008-3",
+      "Night & Fog",
+      "3",
+      "Studio 407",
+      "2008-11-08",
+      "",
+      "",
+      "Night & Fog #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-09-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/574/580730-nf_03.jpg"
+      }
+    ],
+    [
+      "st407-night-fog-2008-2",
+      "Night & Fog",
+      "2",
+      "Studio 407",
+      "2008-09-08",
+      "",
+      "",
+      "Night & Fog #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-07-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/574/468681-nf_02.jpg"
+      }
+    ],
+    [
+      "st407-hybrid-2008-2",
+      "Hybrid",
+      "2",
+      "Studio 407",
+      "2008-09-01",
+      "",
+      "",
+      "Hybrid #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/63176/1447626-mjun084201.jpg"
+      }
+    ],
+    [
+      "bgcty-totem-2007-8",
+      "Totem (2007)",
+      "8",
+      "Big City Comics",
+      "2008-08-01",
+      "",
+      "",
+      "Totem (2007) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587171-apr083613f_large.jpg"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-8",
+      "Dragon Cross",
+      "8",
+      "Big City Comics",
+      "2008-08-01",
+      "",
+      "",
+      "Dragon Cross #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587093-720d2fce_fb3c_4b9f_92b3_e94b045d6704.jpg"
+      }
+    ],
+    [
+      "bgcty-totem-2007-7",
+      "Totem (2007)",
+      "7",
+      "Big City Comics",
+      "2008-07-08",
+      "",
+      "",
+      "Totem (2007) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587066-totem_cover_final_issue_7.png"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-7",
+      "Dragon Cross",
+      "7",
+      "Big City Comics",
+      "2008-07-01",
+      "",
+      "",
+      "Dragon Cross #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/574/547750-dc_07.jpg"
+      }
+    ],
+    [
+      "st407-hybrid-2008-1",
+      "Hybrid",
+      "1",
+      "Studio 407",
+      "2008-06-30",
+      "",
+      "",
+      "Hybrid #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/63176/1446809-hybrid1.jpg"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-6",
+      "Dragon Cross",
+      "6",
+      "Big City Comics",
+      "2008-06-01",
+      "",
+      "",
+      "Dragon Cross #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587097-7e418ce1_a558_4da2_ae13_6d4d38e0c885.jpg"
+      }
+    ],
+    [
+      "st407-night-fog-2008-1",
+      "Night & Fog",
+      "1",
+      "Studio 407",
+      "2008-05-08",
+      "",
+      "",
+      "Night & Fog #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-06-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/4/46497/945857-nf1.jpg"
+      }
+    ],
+    [
+      "bgcty-totem-2007-6",
+      "Totem (2007)",
+      "6",
+      "Big City Comics",
+      "2008-04-08",
+      "",
+      "",
+      "Totem (2007) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587064-totem_cover_final_issue_6.png"
+      }
+    ],
+    [
+      "bgcty-totem-2007-5",
+      "Totem (2007)",
+      "5",
+      "Big City Comics",
+      "2008-03-08",
+      "",
+      "",
+      "Totem (2007) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587057-totem_cover_final_issue_5.png"
+      }
+    ],
+    [
+      "bgcty-omega-one-2008-3",
+      "Omega One",
+      "3",
+      "Big City Comics",
+      "2008-03-01",
+      "",
+      "",
+      "Omega One #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/949959-oo3a.jpg"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-5",
+      "Dragon Cross",
+      "5",
+      "Big City Comics",
+      "2008-03-01",
+      "",
+      "",
+      "Dragon Cross #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587096-faaf5107_1717_493a_be22_7f5612dd1aab.jpg"
+      }
+    ],
+    [
+      "bgcty-totem-2007-4",
+      "Totem (2007)",
+      "4",
+      "Big City Comics",
+      "2008-02-08",
+      "",
+      "",
+      "Totem (2007) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587056-totem_cover_final_issue_4.png"
+      }
+    ],
+    [
+      "bgcty-omega-one-2008-2",
+      "Omega One",
+      "2",
+      "Big City Comics",
+      "2008-02-01",
+      "",
+      "",
+      "Omega One #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/949951-oo2a.jpg"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-4",
+      "Dragon Cross",
+      "4",
+      "Big City Comics",
+      "2008-02-01",
+      "",
+      "",
+      "Dragon Cross #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587095-996de0f0_d8e5_4e40_9b69_d88ae57d6f1b.jpg"
+      }
+    ],
+    [
+      "bgcty-ant-unleashed-2007-3",
+      "Ant Unleashed",
+      "3",
+      "Big City Comics",
+      "2008-02-01",
+      "",
+      "",
+      "Ant Unleashed #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/1105882-antu3b.jpg"
+      }
+    ],
+    [
+      "bgcty-totem-2007-3",
+      "Totem (2007)",
+      "3",
+      "Big City Comics",
+      "2008-01-08",
+      "",
+      "",
+      "Totem (2007) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587051-totem_cover_final_issue_3.png"
+      }
+    ],
+    [
+      "bgcty-tempest-2007-4",
+      "Tempest (2007)",
+      "4",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Tempest (2007) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/601118-tempest_cover_final_issue_4.png"
+      }
+    ],
+    [
+      "bgcty-tempest-2007-3",
+      "Tempest (2007)",
+      "3",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Tempest (2007) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/34940/704705-tempest_03.jpg"
+      }
+    ],
+    [
+      "bgcty-tempest-2007-5",
+      "Tempest (2007)",
+      "5",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Tempest (2007) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/34940/704803-tempest_05.jpg"
+      }
+    ],
+    [
+      "bgcty-tempest-2007-6",
+      "Tempest (2007)",
+      "6",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Tempest (2007) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/34940/704691-tempest_06.jpg"
+      }
+    ],
+    [
+      "bgcty-tempest-2007-7",
+      "Tempest (2007)",
+      "7",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Tempest (2007) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/34940/704802-tempest_07.jpg"
+      }
+    ],
+    [
+      "bgcty-omega-one-2008-1",
+      "Omega One",
+      "1",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Omega One #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/601099-omega_one___issue_1___large.png"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-3",
+      "Dragon Cross",
+      "3",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Dragon Cross #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587094-56d4253a_f84d_4f7a_89f7_08f6144d3d39.jpg"
+      }
+    ],
+    [
+      "bgcty-ant-unleashed-2007-2",
+      "Ant Unleashed",
+      "2",
+      "Big City Comics",
+      "2008-01-01",
+      "",
+      "",
+      "Ant Unleashed #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/950851-antu2b.jpg"
+      }
+    ],
+    [
+      "bgcty-totem-2007-2",
+      "Totem (2007)",
+      "2",
+      "Big City Comics",
+      "2007-12-08",
+      "",
+      "",
+      "Totem (2007) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587050-totem_cover_final_issue_2.jpg"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-2",
+      "Dragon Cross",
+      "2",
+      "Big City Comics",
+      "2007-12-01",
+      "",
+      "",
+      "Dragon Cross #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587091-9ad33a83_e0f8_4363_b899_0868a7e725ce.jpg"
+      }
+    ],
+    [
+      "bgcty-ant-unleashed-2007-1",
+      "Ant Unleashed",
+      "1",
+      "Big City Comics",
+      "2007-12-01",
+      "",
+      "",
+      "Ant Unleashed #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9245/286873-20372-121856-2-ant-unleashed.jpg"
+      }
+    ],
+    [
+      "bgcty-totem-2007-1",
+      "Totem (2007)",
+      "1",
+      "Big City Comics",
+      "2007-11-08",
+      "",
+      "",
+      "Totem (2007) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587046-totem_cover_final_issue_1.jpg"
+      }
+    ],
+    [
+      "bgcty-dragon-cross-2007-1",
+      "Dragon Cross",
+      "1",
+      "Big City Comics",
+      "2007-11-01",
+      "",
+      "",
+      "Dragon Cross #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587088-272cd717_cf54_46d4_b0fb_2aff8beaf1aa.jpg"
+      }
+    ],
+    [
+      "bgcty-tempest-2007-1",
+      "Tempest (2007)",
+      "1",
+      "Big City Comics",
+      "2007-01-01",
+      "",
+      "",
+      "Tempest (2007) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/19151/587073-tempest_cover_final_iss_1_.jpg"
+      }
+    ],
+    [
+      "bgcty-tempest-2007-2",
+      "Tempest (2007)",
+      "2",
+      "Big City Comics",
+      "2007-01-01",
+      "",
+      "",
+      "Tempest (2007) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/34940/704701-tempest_02.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
