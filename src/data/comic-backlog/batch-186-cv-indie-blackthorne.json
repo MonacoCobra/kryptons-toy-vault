@@ -1,0 +1,200 @@
+{
+  "id": "batch-186-cv-indie-blackthorne",
+  "title": "Blackthorne US indie print gap fill",
+  "created": "2026-12-28",
+  "status": "queued",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Blackthorne (CV 345), queued for next run. Newspaper strip reprints, 3-D overlaps and how-to books excluded.",
+  "source": "comicvine-api",
+  "addedCount": 10,
+  "byPublisher": {
+    "Blackthorne": 10
+  },
+  "rows": [
+    [
+      "blackthorne-battle-beasts-1988-3",
+      "Battle Beasts",
+      "3",
+      "Blackthorne",
+      "1988-06-01",
+      "",
+      "",
+      "Battle Beasts #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4338069-bat3.jpg"
+      }
+    ],
+    [
+      "blackthorne-battle-beasts-1988-2",
+      "Battle Beasts",
+      "2",
+      "Blackthorne",
+      "1988-04-01",
+      "",
+      "",
+      "Battle Beasts #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4335989-bat2.jpg"
+      }
+    ],
+    [
+      "blackthorne-wizards-of-the-last-resort-1987-4",
+      "Wizards of the Last Resort",
+      "4",
+      "Blackthorne",
+      "1987-09-01",
+      "",
+      "",
+      "Wizards of the Last Resort #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4501630-wiz4.jpg"
+      }
+    ],
+    [
+      "blackthorne-wizards-of-the-last-resort-1987-3",
+      "Wizards of the Last Resort",
+      "3",
+      "Blackthorne",
+      "1987-08-01",
+      "",
+      "",
+      "Wizards of the Last Resort #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4500495-wiz3.jpg"
+      }
+    ],
+    [
+      "blackthorne-labor-force-1986-8",
+      "Labor Force",
+      "8",
+      "Blackthorne",
+      "1987-08-01",
+      "",
+      "",
+      "Labor Force #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/634516-labor8.jpg"
+      }
+    ],
+    [
+      "blackthorne-wizards-of-the-last-resort-1987-2",
+      "Wizards of the Last Resort",
+      "2",
+      "Blackthorne",
+      "1987-07-01",
+      "",
+      "",
+      "Wizards of the Last Resort #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4498753-win2.jpg"
+      }
+    ],
+    [
+      "blackthorne-labor-force-1986-7",
+      "Labor Force",
+      "7",
+      "Blackthorne",
+      "1987-06-01",
+      "",
+      "",
+      "Labor Force #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/634515-labor7.jpg"
+      }
+    ],
+    [
+      "blackthorne-labor-force-1986-4",
+      "Labor Force",
+      "4",
+      "Blackthorne",
+      "1987-02-01",
+      "",
+      "",
+      "Labor Force #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/634512-labor4.jpg"
+      }
+    ],
+    [
+      "blackthorne-cold-blooded-chameleon-commandos-1986-4",
+      "Cold-Blooded Chameleon Commandos",
+      "4",
+      "Blackthorne",
+      "1987-02-01",
+      "",
+      "",
+      "Cold-Blooded Chameleon Commandos #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9245/278876-20330-121440-1-cold-blooded-chamele.jpg"
+      }
+    ],
+    [
+      "blackthorne-possibleman-1987-1",
+      "Possibleman",
+      "1",
+      "Blackthorne",
+      "1987-01-31",
+      "",
+      "",
+      "Possibleman #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4463642-pos.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
