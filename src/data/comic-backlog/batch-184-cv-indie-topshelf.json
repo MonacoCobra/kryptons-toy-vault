@@ -1,0 +1,96 @@
+{
+  "id": "batch-184-cv-indie-topshelf",
+  "title": "Top Shelf US indie print gap fill",
+  "created": "2026-12-28",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Top Shelf (CV 767). Sulk #1-3 print comic set; Mephisto and the Empty Box one-shot. Graphic novels, digital comics, magazines and duplicate alternate titles held.",
+  "source": "comicvine-api",
+  "addedCount": 4,
+  "byPublisher": {
+    "Top Shelf": 4
+  },
+  "rows": [
+    [
+      "topshelf-sulk-2008-3",
+      "Sulk",
+      "3",
+      "Top Shelf",
+      "2009-08-01",
+      "",
+      "",
+      "Sulk #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2009-08-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/66740/2186604-sulk_3_lg.jpg"
+      }
+    ],
+    [
+      "topshelf-sulk-2008-2",
+      "Sulk",
+      "2",
+      "Top Shelf",
+      "2008-10-01",
+      "",
+      "",
+      "Sulk #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-10-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/66740/2186603-sulkftwocov_lg.jpg"
+      }
+    ],
+    [
+      "topshelf-sulk-2008-1",
+      "Sulk",
+      "1",
+      "Top Shelf",
+      "2008-08-01",
+      "",
+      "",
+      "Sulk #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2008-08-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/66740/2185860-sulkonecov_lg.jpg"
+      }
+    ],
+    [
+      "topshelf-mephisto-and-the-empty-box-2001-1",
+      "Mephisto and the Empty Box",
+      "1",
+      "Top Shelf",
+      "2001-06-07",
+      "",
+      "",
+      "Mephisto and the Empty Box #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2001-06-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2972526-meph1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
