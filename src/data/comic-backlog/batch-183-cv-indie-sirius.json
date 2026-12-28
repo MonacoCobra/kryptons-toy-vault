@@ -1,0 +1,976 @@
+{
+  "id": "batch-183-cv-indie-sirius",
+  "title": "Sirius Entertainment US indie print gap fill",
+  "created": "2026-12-28",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Sirius Entertainment (CV 595). Alternate-title duplicates, collections and ambiguous editions held. Greylore (1985) attributed to Sirius Comics per GCD 3130; Armageddonquest held ($13 GCD price).",
+  "source": "comicvine-api",
+  "addedCount": 53,
+  "byPublisher": {
+    "Sirius Entertainment": 48,
+    "Sirius Comics": 5
+  },
+  "rows": [
+    [
+      "sirius-monster-highschool-2001-3",
+      "Monster Highschool",
+      "3",
+      "Sirius Entertainment",
+      "2001-04-01",
+      "",
+      "",
+      "Monster Highschool #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983185-monster_highschool_3.jpg"
+      }
+    ],
+    [
+      "sirius-monster-highschool-2001-2",
+      "Monster Highschool",
+      "2",
+      "Sirius Entertainment",
+      "2001-03-01",
+      "",
+      "",
+      "Monster Highschool #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983184-monster_highschool_2.jpg"
+      }
+    ],
+    [
+      "sirius-monster-highschool-2001-1",
+      "Monster Highschool",
+      "1",
+      "Sirius Entertainment",
+      "2001-02-01",
+      "",
+      "",
+      "Monster Highschool #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983183-monster_highschool_1.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-1",
+      "Empty Zone (1999)",
+      "1",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983094-empty_zone_vol_2_1.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-2",
+      "Empty Zone (1999)",
+      "2",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983096-empty_zone_vol_2_2.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-3",
+      "Empty Zone (1999)",
+      "3",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983097-empty_zone_vol_2_3.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-4",
+      "Empty Zone (1999)",
+      "4",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983099-empty_zone_vol_2_4.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-5",
+      "Empty Zone (1999)",
+      "5",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983103-empty_zone_vol_2_5.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-6",
+      "Empty Zone (1999)",
+      "6",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983104-empty_zone_vol_2_6.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-7",
+      "Empty Zone (1999)",
+      "7",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983105-empty_zone_vol_2_7.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-1999-8",
+      "Empty Zone (1999)",
+      "8",
+      "Sirius Entertainment",
+      "1999-12-31",
+      "",
+      "",
+      "Empty Zone (1999) #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983106-empty_zone_vol_2_8.jpg"
+      }
+    ],
+    [
+      "sirius-7th-system-1998-6",
+      "The 7th System",
+      "6",
+      "Sirius Entertainment",
+      "1999-02-01",
+      "",
+      "",
+      "The 7th System #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8258762-7thsystem6a.jpg"
+      }
+    ],
+    [
+      "sirius-supermodels-in-the-rain-forest-1998-2",
+      "Supermodels in the Rainforest",
+      "2",
+      "Sirius Entertainment",
+      "1999-02-01",
+      "",
+      "",
+      "Supermodels in the Rainforest #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997822-supermodels_in_the_rain_forest_2.jpg"
+      }
+    ],
+    [
+      "sirius-artesia-annual-1999-1",
+      "Artesia Annual",
+      "1",
+      "Sirius Entertainment",
+      "1999-01-01",
+      "",
+      "",
+      "Artesia Annual #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/60778-10884-93773-1-artesia-annual.jpg"
+      }
+    ],
+    [
+      "sirius-wildflower-1998-5",
+      "Wildflower",
+      "5",
+      "Sirius Entertainment",
+      "1998-10-31",
+      "",
+      "",
+      "Wildflower #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1998-11-11",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11111/111111350/2968194-wildflower%205.png"
+      }
+    ],
+    [
+      "sirius-wildflower-1998-4",
+      "Wildflower",
+      "4",
+      "Sirius Entertainment",
+      "1998-08-07",
+      "",
+      "",
+      "Wildflower #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11111/111111350/2968193-wildflower%204.png"
+      }
+    ],
+    [
+      "sirius-chi-chian-1997-6",
+      "Chi-Chian",
+      "6",
+      "Sirius Entertainment",
+      "1998-08-01",
+      "",
+      "",
+      "Chi-Chian #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983807-chi_chian_6.jpg"
+      }
+    ],
+    [
+      "sirius-7th-system-1998-3",
+      "The 7th System",
+      "3",
+      "Sirius Entertainment",
+      "1998-07-31",
+      "",
+      "",
+      "The 7th System #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/4271926-0001.jpg"
+      }
+    ],
+    [
+      "sirius-chi-chian-1997-5",
+      "Chi-Chian",
+      "5",
+      "Sirius Entertainment",
+      "1998-06-01",
+      "",
+      "",
+      "Chi-Chian #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983806-chi_chian_5.jpg"
+      }
+    ],
+    [
+      "sirius-7th-system-1998-5",
+      "The 7th System",
+      "5",
+      "Sirius Entertainment",
+      "1998-05-01",
+      "",
+      "",
+      "The 7th System #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111139104/4178601-798231.jpg"
+      }
+    ],
+    [
+      "sirius-wildflower-1998-2",
+      "Wildflower",
+      "2",
+      "Sirius Entertainment",
+      "1998-04-01",
+      "",
+      "",
+      "Wildflower #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997839-wildflower_2.jpg"
+      }
+    ],
+    [
+      "sirius-7th-system-1998-4",
+      "The 7th System",
+      "4",
+      "Sirius Entertainment",
+      "1998-04-01",
+      "",
+      "",
+      "The 7th System #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8258776-7thsystem4a.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-under-dead-television-skies-1998-4",
+      "Empty Zone Under Dead Television Skies",
+      "4",
+      "Sirius Entertainment",
+      "1998-04-01",
+      "",
+      "",
+      "Empty Zone Under Dead Television Skies #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983091-empty_zone_vol_1_4.jpg"
+      }
+    ],
+    [
+      "sirius-chi-chian-1997-4",
+      "Chi-Chian",
+      "4",
+      "Sirius Entertainment",
+      "1998-04-01",
+      "",
+      "",
+      "Chi-Chian #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983804-chi_chian_4.jpg"
+      }
+    ],
+    [
+      "sirius-warlock-5-1998-3",
+      "Warlock 5",
+      "3",
+      "Sirius Entertainment",
+      "1998-03-01",
+      "",
+      "",
+      "Warlock 5 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997831-warlock_5_3.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-under-dead-television-skies-1998-3",
+      "Empty Zone Under Dead Television Skies",
+      "3",
+      "Sirius Entertainment",
+      "1998-03-01",
+      "",
+      "",
+      "Empty Zone Under Dead Television Skies #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983089-empty_zone_vol_1_3.jpg"
+      }
+    ],
+    [
+      "sirius-7th-system-1998-2",
+      "The 7th System",
+      "2",
+      "Sirius Entertainment",
+      "1998-02-01",
+      "",
+      "",
+      "The 7th System #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11113/111139104/4178583-system%202.jpg"
+      }
+    ],
+    [
+      "sirius-empty-zone-under-dead-television-skies-1998-2",
+      "Empty Zone Under Dead Television Skies",
+      "2",
+      "Sirius Entertainment",
+      "1998-02-01",
+      "",
+      "",
+      "Empty Zone Under Dead Television Skies #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983087-empty_zone_vol_1_2.jpg"
+      }
+    ],
+    [
+      "sirius-chi-chian-1997-3",
+      "Chi-Chian",
+      "3",
+      "Sirius Entertainment",
+      "1998-02-01",
+      "",
+      "",
+      "Chi-Chian #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983803-chi_chian_3.jpg"
+      }
+    ],
+    [
+      "sirius-chi-chian-1997-2",
+      "Chi-Chian",
+      "2",
+      "Sirius Entertainment",
+      "1997-12-01",
+      "",
+      "",
+      "Chi-Chian #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983802-chi_chian_2.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-all-hell-1996-6",
+      "Safety-Belt Man: All Hell",
+      "6",
+      "Sirius Entertainment",
+      "1997-08-01",
+      "",
+      "",
+      "Safety-Belt Man: All Hell #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997810-safety_belt_man_all_hell_6.jpg"
+      }
+    ],
+    [
+      "sirius-animal-mystic-water-wars-1996-4",
+      "Animal Mystic Water Wars",
+      "4",
+      "Sirius Entertainment",
+      "1997-08-01",
+      "",
+      "",
+      "Animal Mystic Water Wars #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/39512-5891-44459-1-animal-mystic-water-.jpg"
+      }
+    ],
+    [
+      "sirius-fang-testament-1996-4",
+      "Fang: Testament",
+      "4",
+      "Sirius Entertainment",
+      "1997-07-01",
+      "",
+      "",
+      "Fang: Testament #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/369838-21328-128699-1-fang-testament.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-all-hell-1996-5",
+      "Safety-Belt Man: All Hell",
+      "5",
+      "Sirius Entertainment",
+      "1997-01-01",
+      "",
+      "",
+      "Safety-Belt Man: All Hell #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997809-safety_belt_man_all_hell_5.jpg"
+      }
+    ],
+    [
+      "sirius-fang-testament-1996-3",
+      "Fang: Testament",
+      "3",
+      "Sirius Entertainment",
+      "1997-01-01",
+      "",
+      "",
+      "Fang: Testament #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/369819-21328-128705-1-fang-testament.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-all-hell-1996-4",
+      "Safety-Belt Man: All Hell",
+      "4",
+      "Sirius Entertainment",
+      "1996-09-01",
+      "",
+      "",
+      "Safety-Belt Man: All Hell #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997808-safety_belt_man_all_hell_4.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-all-hell-1996-3",
+      "Safety-Belt Man: All Hell",
+      "3",
+      "Sirius Entertainment",
+      "1996-08-01",
+      "",
+      "",
+      "Safety-Belt Man: All Hell #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997807-safety_belt_man_all_hell_3.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-all-hell-1996-2",
+      "Safety-Belt Man: All Hell",
+      "2",
+      "Sirius Entertainment",
+      "1996-07-01",
+      "",
+      "",
+      "Safety-Belt Man: All Hell #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997806-safety_belt_man_all_hell_2.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-all-hell-1996-1",
+      "Safety-Belt Man: All Hell",
+      "1",
+      "Sirius Entertainment",
+      "1996-06-01",
+      "",
+      "",
+      "Safety-Belt Man: All Hell #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997805-safety_belt_man_all_hell_1.jpg"
+      }
+    ],
+    [
+      "sirius-halo-an-angel-s-story-1996-3",
+      "Halo, an Angel's Story",
+      "3",
+      "Sirius Entertainment",
+      "1996-06-01",
+      "",
+      "",
+      "Halo, an Angel's Story #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983149-halo_3.jpg"
+      }
+    ],
+    [
+      "sirius-halo-an-angel-s-story-1996-2",
+      "Halo, an Angel's Story",
+      "2",
+      "Sirius Entertainment",
+      "1996-05-01",
+      "",
+      "",
+      "Halo, an Angel's Story #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983148-halo_2.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-1994-6",
+      "Safety-Belt Man",
+      "6",
+      "Sirius Entertainment",
+      "1995-10-01",
+      "",
+      "",
+      "Safety-Belt Man #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997796-safety_belt_man_6.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-1994-5",
+      "Safety-Belt Man",
+      "5",
+      "Sirius Entertainment",
+      "1995-08-01",
+      "",
+      "",
+      "Safety-Belt Man #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997795-safety_belt_man_5.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-1994-4",
+      "Safety-Belt Man",
+      "4",
+      "Sirius Entertainment",
+      "1995-06-01",
+      "",
+      "",
+      "Safety-Belt Man #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997794-safety_belt_man_4.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-1994-3",
+      "Safety-Belt Man",
+      "3",
+      "Sirius Entertainment",
+      "1995-02-01",
+      "",
+      "",
+      "Safety-Belt Man #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997792-safety_belt_man_3.jpg"
+      }
+    ],
+    [
+      "sirius-safety-belt-man-1994-2",
+      "Safety-Belt Man",
+      "2",
+      "Sirius Entertainment",
+      "1994-10-01",
+      "",
+      "",
+      "Safety-Belt Man #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/997791-safety_belt_man_2.jpg"
+      }
+    ],
+    [
+      "sirius-tales-of-the-sun-runners-1986-2",
+      "Tales of the Sun Runners",
+      "2",
+      "Sirius Entertainment",
+      "1986-09-01",
+      "",
+      "",
+      "Tales of the Sun Runners #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/982985-tales_of_the_sun_runners_2.jpg"
+      }
+    ],
+    [
+      "sirius-greylore-1985-5",
+      "Greylore",
+      "5",
+      "Sirius Comics",
+      "1986-08-01",
+      "",
+      "",
+      "Greylore #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983145-greylore_5.jpg"
+      }
+    ],
+    [
+      "sirius-tales-of-the-sun-runners-1986-1",
+      "Tales of the Sun Runners",
+      "1",
+      "Sirius Entertainment",
+      "1986-07-01",
+      "",
+      "",
+      "Tales of the Sun Runners #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/982984-tales_of_the_sun_runners_1.jpg"
+      }
+    ],
+    [
+      "sirius-greylore-1985-4",
+      "Greylore",
+      "4",
+      "Sirius Comics",
+      "1986-05-01",
+      "",
+      "",
+      "Greylore #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983144-greylore_4.jpg"
+      }
+    ],
+    [
+      "sirius-greylore-1985-3",
+      "Greylore",
+      "3",
+      "Sirius Comics",
+      "1986-03-01",
+      "",
+      "",
+      "Greylore #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983143-greylore_3.jpg"
+      }
+    ],
+    [
+      "sirius-greylore-1985-2",
+      "Greylore",
+      "2",
+      "Sirius Comics",
+      "1986-01-01",
+      "",
+      "",
+      "Greylore #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983141-greylore_2.jpg"
+      }
+    ],
+    [
+      "sirius-greylore-1985-1",
+      "Greylore",
+      "1",
+      "Sirius Comics",
+      "1985-12-01",
+      "",
+      "",
+      "Greylore #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/983139-greylore_1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
