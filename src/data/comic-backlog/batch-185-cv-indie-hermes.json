@@ -1,0 +1,172 @@
+{
+  "id": "batch-185-cv-indie-hermes",
+  "title": "Hermes Press US indie print gap fill",
+  "created": "2026-12-28",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Hermes Press (CV 2916). Newspaper strip collections, hardcovers, trade paperbacks and FCBD editions excluded. The Phantom (2014) #1 is distinct from the 2017 Hermes Phantom #1 (GCD 84256 vs 116101).",
+  "source": "comicvine-api",
+  "addedCount": 8,
+  "byPublisher": {
+    "Hermes Press": 8
+  },
+  "rows": [
+    [
+      "hermes-sentient-2016-3",
+      "Sentient",
+      "3",
+      "Hermes Press",
+      "2017-06-30",
+      "",
+      "",
+      "Sentient #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-06-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5901091-03.jpg"
+      }
+    ],
+    [
+      "hermes-sentient-2016-2",
+      "Sentient",
+      "2",
+      "Hermes Press",
+      "2017-02-28",
+      "",
+      "",
+      "Sentient #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-02-15",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5703494-02.jpg"
+      }
+    ],
+    [
+      "hermes-the-phantom-2014-1",
+      "The Phantom (2014)",
+      "1",
+      "Hermes Press",
+      "2014-10-31",
+      "",
+      "",
+      "The Phantom (2014) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-10-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/4288108-01.jpg"
+      }
+    ],
+    [
+      "hermes-sparrow-and-crowe-2012-5",
+      "Sparrow and Crowe: The Demoniac of Los Angeles",
+      "5",
+      "Hermes Press",
+      "2014-04-30",
+      "",
+      "",
+      "Sparrow and Crowe: The Demoniac of Los Angeles #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3779748-05.jpg"
+      }
+    ],
+    [
+      "hermes-sparrow-and-crowe-2012-4",
+      "Sparrow and Crowe: The Demoniac of Los Angeles",
+      "4",
+      "Hermes Press",
+      "2014-03-01",
+      "",
+      "",
+      "Sparrow and Crowe: The Demoniac of Los Angeles #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-03-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3694370-04.jpg"
+      }
+    ],
+    [
+      "hermes-sparrow-and-crowe-2012-3",
+      "Sparrow and Crowe: The Demoniac of Los Angeles",
+      "3",
+      "Hermes Press",
+      "2013-07-01",
+      "",
+      "",
+      "Sparrow and Crowe: The Demoniac of Los Angeles #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-07-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3199661-03.jpg"
+      }
+    ],
+    [
+      "hermes-sparrow-and-crowe-halloween-special-2012-1",
+      "Sparrow and Crowe: Halloween Special",
+      "1",
+      "Hermes Press",
+      "2012-10-25",
+      "",
+      "",
+      "Sparrow and Crowe: Halloween Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3199662-01.jpg"
+      }
+    ],
+    [
+      "hermes-sparrow-and-crowe-2012-2",
+      "Sparrow and Crowe: The Demoniac of Los Angeles",
+      "2",
+      "Hermes Press",
+      "2012-10-01",
+      "",
+      "",
+      "Sparrow and Crowe: The Demoniac of Los Angeles #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2012-10-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2638135-02.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
