@@ -1,0 +1,4664 @@
+{
+  "id": "batch-181-cv-indie-viz-pre2003",
+  "title": "Viz pre-2003 US single-issue comic gap fill",
+  "created": "2026-12-28",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Viz (CV 428), targeted pre-2003 US print single issues, cross-checked against GCD publisher 594. Manga tankobons, collected editions and magazines held. Original Fist of the North Star (1989) and Ranma 1/2 (1992) single issues are distinct from later collected editions.",
+  "source": "comicvine-api",
+  "addedCount": 258,
+  "byPublisher": {
+    "Viz": 258
+  },
+  "rows": [
+    [
+      "viz-ranma-1-2-part-ten-2001-4",
+      "Ranma 1/2 Part Ten",
+      "4",
+      "Viz",
+      "2001-08-01",
+      "",
+      "",
+      "Ranma 1/2 Part Ten #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5100938-ran4.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-three-2001-5",
+      "Aqua Knight Part Three",
+      "5",
+      "Viz",
+      "2001-08-01",
+      "",
+      "",
+      "Aqua Knight Part Three #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3092340-aqua5.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-three-2001-4",
+      "Aqua Knight Part Three",
+      "4",
+      "Viz",
+      "2001-07-01",
+      "",
+      "",
+      "Aqua Knight Part Three #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3089970-aqua4.jpg"
+      }
+    ],
+    [
+      "viz-silent-m-bius-love-and-chaos-2000-5",
+      "Silent M\u00f6bius: Love and Chaos",
+      "5",
+      "Viz",
+      "2001-06-01",
+      "",
+      "",
+      "Silent M\u00f6bius: Love and Chaos #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11155/111550463/8870360-717276.jpg"
+      }
+    ],
+    [
+      "viz-silent-m-bius-love-and-chaos-2000-7",
+      "Silent M\u00f6bius: Love and Chaos",
+      "7",
+      "Viz",
+      "2001-06-01",
+      "",
+      "",
+      "Silent M\u00f6bius: Love and Chaos #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11155/111550463/8870363-835526.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-three-2001-3",
+      "Aqua Knight Part Three",
+      "3",
+      "Viz",
+      "2001-06-01",
+      "",
+      "",
+      "Aqua Knight Part Three #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3087760-aqu3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-ten-2000-7",
+      "No Need for Tenchi! Part Ten",
+      "7",
+      "Viz",
+      "2001-05-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Ten #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3747256-no7.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-three-2001-2",
+      "Aqua Knight Part Three",
+      "2",
+      "Viz",
+      "2001-05-01",
+      "",
+      "",
+      "Aqua Knight Part Three #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3086023-aqua2.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-ten-2000-6",
+      "No Need for Tenchi! Part Ten",
+      "6",
+      "Viz",
+      "2001-04-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Ten #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3744779-no6.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-three-2001-1",
+      "Aqua Knight Part Three",
+      "1",
+      "Viz",
+      "2001-04-01",
+      "",
+      "",
+      "Aqua Knight Part Three #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3083503-aqua1.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-two-2001-4",
+      "Aqua Knight Part Two",
+      "4",
+      "Viz",
+      "2001-03-31",
+      "",
+      "",
+      "Aqua Knight Part Two #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3079605-aqua4.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-two-2001-5",
+      "Aqua Knight Part Two",
+      "5",
+      "Viz",
+      "2001-03-31",
+      "",
+      "",
+      "Aqua Knight Part Two #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3081233-aqua5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-ten-2000-5",
+      "No Need for Tenchi! Part Ten",
+      "5",
+      "Viz",
+      "2001-03-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Ten #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3742812-no5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-ten-2000-4",
+      "No Need for Tenchi! Part Ten",
+      "4",
+      "Viz",
+      "2001-02-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Ten #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3741389-no4.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-part-two-2001-3",
+      "Aqua Knight Part Two",
+      "3",
+      "Viz",
+      "2001-01-31",
+      "",
+      "",
+      "Aqua Knight Part Two #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3077532-aqua3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-ten-2000-3",
+      "No Need for Tenchi! Part Ten",
+      "3",
+      "Viz",
+      "2001-01-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Ten #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3739930-no3.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-nine-2000-7",
+      "Ranma 1/2 Part Nine",
+      "7",
+      "Viz",
+      "2000-12-01",
+      "",
+      "",
+      "Ranma 1/2 Part Nine #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5087625-ran7.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-ten-2000-2",
+      "No Need for Tenchi! Part Ten",
+      "2",
+      "Viz",
+      "2000-12-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Ten #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3737360-no2.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-ten-2000-1",
+      "No Need for Tenchi! Part Ten",
+      "1",
+      "Viz",
+      "2000-11-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Ten #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3735117-no1.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-2000-6",
+      "Aqua Knight",
+      "6",
+      "Viz",
+      "2000-10-31",
+      "",
+      "",
+      "Aqua Knight #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3070868-aqu6.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-nine-2000-6",
+      "No Need for Tenchi! Part Nine",
+      "6",
+      "Viz",
+      "2000-10-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Nine #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3732199-no6.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-2000-5",
+      "Aqua Knight",
+      "5",
+      "Viz",
+      "2000-09-30",
+      "",
+      "",
+      "Aqua Knight #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/653611-aqua5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-nine-2000-5",
+      "No Need for Tenchi! Part Nine",
+      "5",
+      "Viz",
+      "2000-09-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Nine #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3730027-no5.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-2000-4",
+      "Aqua Knight",
+      "4",
+      "Viz",
+      "2000-08-31",
+      "",
+      "",
+      "Aqua Knight #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3069171-aqua4.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-nine-2000-4",
+      "No Need for Tenchi! Part Nine",
+      "4",
+      "Viz",
+      "2000-08-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Nine #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3727592-no4.jpg"
+      }
+    ],
+    [
+      "viz-aqua-knight-2000-3",
+      "Aqua Knight",
+      "3",
+      "Viz",
+      "2000-07-31",
+      "",
+      "",
+      "Aqua Knight #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/653610-aqua3.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-2-2000-6",
+      "Pokemon Adventures Part 2",
+      "6",
+      "Viz",
+      "2000-07-01",
+      "",
+      "",
+      "Pokemon Adventures Part 2 #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076409-pokemon_adventures_vol_2_6.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-nine-2000-3",
+      "No Need for Tenchi! Part Nine",
+      "3",
+      "Viz",
+      "2000-07-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Nine #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3725229-no3.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-nine-2000-1",
+      "Ranma 1/2 Part Nine",
+      "1",
+      "Viz",
+      "2000-06-01",
+      "",
+      "",
+      "Ranma 1/2 Part Nine #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5077791-ran1.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-2-2000-5",
+      "Pokemon Adventures Part 2",
+      "5",
+      "Viz",
+      "2000-06-01",
+      "",
+      "",
+      "Pokemon Adventures Part 2 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076408-pokemon_adventures_vol_2_5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-nine-2000-2",
+      "No Need for Tenchi! Part Nine",
+      "2",
+      "Viz",
+      "2000-06-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Nine #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3723447-no2.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-nine-2000-1",
+      "No Need for Tenchi! Part Nine",
+      "1",
+      "Viz",
+      "2000-05-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Nine #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3721636-no1.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-2-2000-3",
+      "Pokemon Adventures Part 2",
+      "3",
+      "Viz",
+      "2000-04-01",
+      "",
+      "",
+      "Pokemon Adventures Part 2 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076406-pokemon_adventures_vol_2_3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-eight-1999-5",
+      "No Need for Tenchi! Part Eight",
+      "5",
+      "Viz",
+      "2000-04-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Eight #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3719875-no5.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-2-2000-2",
+      "Pokemon Adventures Part 2",
+      "2",
+      "Viz",
+      "2000-03-01",
+      "",
+      "",
+      "Pokemon Adventures Part 2 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076405-pokemon_adventures_vol_2_2.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-eight-1999-4",
+      "No Need for Tenchi! Part Eight",
+      "4",
+      "Viz",
+      "2000-03-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Eight #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3712925-no4.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-2-2000-1",
+      "Pokemon Adventures Part 2",
+      "1",
+      "Viz",
+      "2000-02-01",
+      "",
+      "",
+      "Pokemon Adventures Part 2 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076402-pokemon_adventures_vol_2_1.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-eight-1999-3",
+      "No Need for Tenchi! Part Eight",
+      "3",
+      "Viz",
+      "2000-02-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Eight #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3711197-no3.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-3-2000-1",
+      "Pokemon Adventures, Part 3",
+      "1",
+      "Viz",
+      "2000-01-01",
+      "",
+      "",
+      "Pokemon Adventures, Part 3 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076420-pokemon_adventures_vol_3_1.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-3-2000-2",
+      "Pokemon Adventures, Part 3",
+      "2",
+      "Viz",
+      "2000-01-01",
+      "",
+      "",
+      "Pokemon Adventures, Part 3 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076422-pokemon_adventures_vol_3_2.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-1-1999-5",
+      "Pokemon Adventures, Part 1",
+      "5",
+      "Viz",
+      "2000-01-01",
+      "",
+      "",
+      "Pokemon Adventures, Part 1 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076385-pokemon_adventures_5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-eight-1999-2",
+      "No Need for Tenchi! Part Eight",
+      "2",
+      "Viz",
+      "2000-01-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Eight #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3707219-no2.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-surf-s-up-pikachu-1999-2",
+      "Pok\u00e9mon: Surf's up, Pikachu!",
+      "2",
+      "Viz",
+      "1999-12-01",
+      "",
+      "",
+      "Pok\u00e9mon: Surf's up, Pikachu! #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076437-surfs_up_pikachu_2.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-1-1999-4",
+      "Pokemon Adventures, Part 1",
+      "4",
+      "Viz",
+      "1999-12-01",
+      "",
+      "",
+      "Pokemon Adventures, Part 1 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076384-pokemon_adventures_4.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-eight-1999-1",
+      "No Need for Tenchi! Part Eight",
+      "1",
+      "Viz",
+      "1999-12-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Eight #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3705119-no1.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-eight-1999-7",
+      "Ranma 1/2 Part Eight",
+      "7",
+      "Viz",
+      "1999-11-01",
+      "",
+      "",
+      "Ranma 1/2 Part Eight #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5065781-ran7.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-adventures-part-1-1999-3",
+      "Pokemon Adventures, Part 1",
+      "3",
+      "Viz",
+      "1999-11-01",
+      "",
+      "",
+      "Pokemon Adventures, Part 1 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076383-pokemon_adventures_3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-seven-1999-6",
+      "No Need for Tenchi! Part Seven",
+      "6",
+      "Viz",
+      "1999-11-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Seven #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3702966-no6.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-seven-1999-5",
+      "No Need for Tenchi! Part Seven",
+      "5",
+      "Viz",
+      "1999-10-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Seven #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3699135-no5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-eight-1999-5",
+      "Ranma 1/2 Part Eight",
+      "5",
+      "Viz",
+      "1999-09-01",
+      "",
+      "",
+      "Ranma 1/2 Part Eight #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5061032-ran5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-seven-1999-4",
+      "No Need for Tenchi! Part Seven",
+      "4",
+      "Viz",
+      "1999-09-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Seven #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3697687-no4.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-eight-1999-4",
+      "Ranma 1/2 Part Eight",
+      "4",
+      "Viz",
+      "1999-08-01",
+      "",
+      "",
+      "Ranma 1/2 Part Eight #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5059305-ran4.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-seven-1999-3",
+      "No Need for Tenchi! Part Seven",
+      "3",
+      "Viz",
+      "1999-08-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Seven #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3695642-no3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-seven-1999-2",
+      "No Need for Tenchi! Part Seven",
+      "2",
+      "Viz",
+      "1999-07-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Seven #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3693827-no2.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-seven-1999-1",
+      "No Need for Tenchi! Part Seven",
+      "1",
+      "Viz",
+      "1999-06-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Seven #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3692155-no1.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-six-1999-5",
+      "No Need for Tenchi! Part Six",
+      "5",
+      "Viz",
+      "1999-05-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Six #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3689887-no5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-14",
+      "Ranma 1/2 Part Seven",
+      "14",
+      "Viz",
+      "1999-04-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5053986-ran14.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-six-1999-4",
+      "No Need for Tenchi! Part Six",
+      "4",
+      "Viz",
+      "1999-04-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Six #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3686438-no4.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-13",
+      "Ranma 1/2 Part Seven",
+      "13",
+      "Viz",
+      "1999-03-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5052078-ran13.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-six-1999-3",
+      "No Need for Tenchi! Part Six",
+      "3",
+      "Viz",
+      "1999-03-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Six #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3685124-no3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-six-1999-2",
+      "No Need for Tenchi! Part Six",
+      "2",
+      "Viz",
+      "1999-02-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Six #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3682978-no2.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-11",
+      "Ranma 1/2 Part Seven",
+      "11",
+      "Viz",
+      "1999-01-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5047731-ran11.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-six-1999-1",
+      "No Need for Tenchi! Part Six",
+      "1",
+      "Viz",
+      "1999-01-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Six #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3680582-no1.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-five-1998-5",
+      "No Need for Tenchi! Part Five",
+      "5",
+      "Viz",
+      "1998-12-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Five #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3678534-no5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-9",
+      "Ranma 1/2 Part Seven",
+      "9",
+      "Viz",
+      "1998-11-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5045447-ran9.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-five-1998-4",
+      "No Need for Tenchi! Part Five",
+      "4",
+      "Viz",
+      "1998-11-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Five #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3676363-no4.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-8",
+      "Ranma 1/2 Part Seven",
+      "8",
+      "Viz",
+      "1998-10-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5044045-ran8.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-five-1998-3",
+      "No Need for Tenchi! Part Five",
+      "3",
+      "Viz",
+      "1998-10-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Five #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3674141-no3.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-7",
+      "Ranma 1/2 Part Seven",
+      "7",
+      "Viz",
+      "1998-09-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5042038-ran7.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-five-1998-2",
+      "No Need for Tenchi! Part Five",
+      "2",
+      "Viz",
+      "1998-09-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Five #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3672479-no2.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-6",
+      "Ranma 1/2 Part Seven",
+      "6",
+      "Viz",
+      "1998-08-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5040023-ran6.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-five-1998-1",
+      "No Need for Tenchi! Part Five",
+      "1",
+      "Viz",
+      "1998-08-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Five #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3670983-no1.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-four-1997-6",
+      "No Need for Tenchi Part Four",
+      "6",
+      "Viz",
+      "1998-07-01",
+      "",
+      "",
+      "No Need for Tenchi Part Four #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3669495-no6.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-4",
+      "Ranma 1/2 Part Seven",
+      "4",
+      "Viz",
+      "1998-06-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5037109-ran4.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-four-1997-5",
+      "No Need for Tenchi Part Four",
+      "5",
+      "Viz",
+      "1998-06-01",
+      "",
+      "",
+      "No Need for Tenchi Part Four #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3667865-no5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-3",
+      "Ranma 1/2 Part Seven",
+      "3",
+      "Viz",
+      "1998-05-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5035626-ran3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-four-1997-4",
+      "No Need for Tenchi Part Four",
+      "4",
+      "Viz",
+      "1998-05-01",
+      "",
+      "",
+      "No Need for Tenchi Part Four #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3665805-no4.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-2",
+      "Ranma 1/2 Part Seven",
+      "2",
+      "Viz",
+      "1998-04-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5034007-ran2.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-seven-1998-1",
+      "Ranma 1/2 Part Seven",
+      "1",
+      "Viz",
+      "1998-03-01",
+      "",
+      "",
+      "Ranma 1/2 Part Seven #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5032568-ran1.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-four-1997-2",
+      "No Need for Tenchi Part Four",
+      "2",
+      "Viz",
+      "1998-03-01",
+      "",
+      "",
+      "No Need for Tenchi Part Four #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3661486-no2.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-fo-1997-11",
+      "The Return of Lum * Urusei Yatsura Part Four",
+      "11",
+      "Viz",
+      "1998-02-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Four #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5205100-ret11.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-14",
+      "Ranma 1/2 Part Six",
+      "14",
+      "Viz",
+      "1998-02-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5031132-ran14.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-four-1997-1",
+      "No Need for Tenchi Part Four",
+      "1",
+      "Viz",
+      "1998-02-01",
+      "",
+      "",
+      "No Need for Tenchi Part Four #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3658462-no1.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-fo-1997-10",
+      "The Return of Lum * Urusei Yatsura Part Four",
+      "10",
+      "Viz",
+      "1998-01-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Four #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5203096-ret10.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-13",
+      "Ranma 1/2 Part Six",
+      "13",
+      "Viz",
+      "1998-01-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5028934-ran13.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-the-first-movie-mewtwo-strikes-b-1998-2",
+      "Pokemon the First Movie: MewTwo Strikes Back",
+      "2",
+      "Viz",
+      "1998-01-01",
+      "",
+      "",
+      "Pokemon the First Movie: MewTwo Strikes Back #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076344-pokemon_the_first_movie_mewtwo_strikes_back_2.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-the-first-movie-mewtwo-strikes-b-1998-3",
+      "Pokemon the First Movie: MewTwo Strikes Back",
+      "3",
+      "Viz",
+      "1998-01-01",
+      "",
+      "",
+      "Pokemon the First Movie: MewTwo Strikes Back #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076345-pokemon_the_first_movie_mewtwo_strikes_back_3.jpg"
+      }
+    ],
+    [
+      "viz-pokemon-the-first-movie-mewtwo-strikes-b-1998-4",
+      "Pokemon the First Movie: MewTwo Strikes Back",
+      "4",
+      "Viz",
+      "1998-01-01",
+      "",
+      "",
+      "Pokemon the First Movie: MewTwo Strikes Back #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/38919/1076346-pokemon_the_first_movie_mewtwo_strikes_back_4.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-fo-1997-9",
+      "The Return of Lum * Urusei Yatsura Part Four",
+      "9",
+      "Viz",
+      "1997-12-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Four #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5201414-ret9.jpg"
+      }
+    ],
+    [
+      "viz-ashen-victor-1997-2",
+      "Ashen Victor",
+      "2",
+      "Viz",
+      "1997-12-01",
+      "",
+      "",
+      "Ashen Victor #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/654748-ashen2.jpg"
+      }
+    ],
+    [
+      "viz-ashen-victor-1997-3",
+      "Ashen Victor",
+      "3",
+      "Viz",
+      "1997-12-01",
+      "",
+      "",
+      "Ashen Victor #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/654749-ashen3.jpg"
+      }
+    ],
+    [
+      "viz-ashen-victor-1997-4",
+      "Ashen Victor",
+      "4",
+      "Viz",
+      "1997-12-01",
+      "",
+      "",
+      "Ashen Victor #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/654750-ashen4.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-fo-1997-8",
+      "The Return of Lum * Urusei Yatsura Part Four",
+      "8",
+      "Viz",
+      "1997-11-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Four #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5199506-ret8.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-fo-1997-7",
+      "The Return of Lum * Urusei Yatsura Part Four",
+      "7",
+      "Viz",
+      "1997-10-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Four #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5197019-ret7.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-10",
+      "Ranma 1/2 Part Six",
+      "10",
+      "Viz",
+      "1997-10-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5024760-ran10.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-fo-1997-6",
+      "The Return of Lum * Urusei Yatsura Part Four",
+      "6",
+      "Viz",
+      "1997-09-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Four #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5194951-ret6.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-9",
+      "Ranma 1/2 Part Six",
+      "9",
+      "Viz",
+      "1997-09-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5023134-ran9.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-fo-1997-5",
+      "The Return of Lum * Urusei Yatsura Part Four",
+      "5",
+      "Viz",
+      "1997-08-31",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Four #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5194218-ret5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-8",
+      "Ranma 1/2 Part Six",
+      "8",
+      "Viz",
+      "1997-08-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5021816-ran8.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-6",
+      "Ranma 1/2 Part Six",
+      "6",
+      "Viz",
+      "1997-06-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5017922-ran6.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-two-1996-7",
+      "No Need for Tenchi! Part Two",
+      "7",
+      "Viz",
+      "1997-06-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Two #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3630143-no7.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-5",
+      "Ranma 1/2 Part Six",
+      "5",
+      "Viz",
+      "1997-05-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5016327-ran5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-two-1996-6",
+      "No Need for Tenchi! Part Two",
+      "6",
+      "Viz",
+      "1997-05-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Two #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3628392-no6.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-4",
+      "Ranma 1/2 Part Six",
+      "4",
+      "Viz",
+      "1997-04-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5015239-ran4.jpg"
+      }
+    ],
+    [
+      "viz-one-pound-gospel-round-two-1997-4",
+      "One Pound Gospel Round Two",
+      "4",
+      "Viz",
+      "1997-04-01",
+      "",
+      "",
+      "One Pound Gospel Round Two #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4448440-one4.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-two-1996-5",
+      "No Need for Tenchi! Part Two",
+      "5",
+      "Viz",
+      "1997-04-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Two #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3626397-no5.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-11",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "11",
+      "Viz",
+      "1997-03-31",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5184134-ret11.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-13",
+      "Sanctuary Part 5",
+      "13",
+      "Viz",
+      "1997-03-01",
+      "",
+      "",
+      "Sanctuary Part 5 #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5336772-san13.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-3",
+      "Ranma 1/2 Part Six",
+      "3",
+      "Viz",
+      "1997-03-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5013769-ran3.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-two-1996-4",
+      "No Need for Tenchi! Part Two",
+      "4",
+      "Viz",
+      "1997-03-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Two #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3624121-no4.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-10",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "10",
+      "Viz",
+      "1997-02-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5182060-ret10.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-12",
+      "Sanctuary Part 5",
+      "12",
+      "Viz",
+      "1997-02-01",
+      "",
+      "",
+      "Sanctuary Part 5 #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5336771-san12.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-2",
+      "Ranma 1/2 Part Six",
+      "2",
+      "Viz",
+      "1997-02-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5012224-ran2.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-two-1996-3",
+      "No Need for Tenchi! Part Two",
+      "3",
+      "Viz",
+      "1997-02-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Two #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3621619-no3.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-9",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "9",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5180471-ret9.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-11",
+      "Sanctuary Part 5",
+      "11",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Sanctuary Part 5 #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5336770-san11.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-six-1996-1",
+      "Ranma 1/2 Part Six",
+      "1",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Ranma 1/2 Part Six #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5010421-ran1.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-two-1996-2",
+      "No Need for Tenchi! Part Two",
+      "2",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Two #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3615629-no2.jpg"
+      }
+    ],
+    [
+      "viz-eat-man-1997-1",
+      "Eat-Man",
+      "1",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Eat-Man #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1026502-eat1.jpeg"
+      }
+    ],
+    [
+      "viz-eat-man-1997-2",
+      "Eat-Man",
+      "2",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Eat-Man #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2662621-eat2.jpg"
+      }
+    ],
+    [
+      "viz-eat-man-1997-3",
+      "Eat-Man",
+      "3",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Eat-Man #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2664489-eat3.jpg"
+      }
+    ],
+    [
+      "viz-eat-man-1997-4",
+      "Eat-Man",
+      "4",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Eat-Man #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2665749-eat4.jpg"
+      }
+    ],
+    [
+      "viz-eat-man-1997-5",
+      "Eat-Man",
+      "5",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Eat-Man #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2667307-eat5.jpg"
+      }
+    ],
+    [
+      "viz-eat-man-1997-6",
+      "Eat-Man",
+      "6",
+      "Viz",
+      "1997-01-01",
+      "",
+      "",
+      "Eat-Man #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2668403-eat6.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-8",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "8",
+      "Viz",
+      "1996-12-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5178674-ret8.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-10",
+      "Sanctuary Part 5",
+      "10",
+      "Viz",
+      "1996-12-01",
+      "",
+      "",
+      "Sanctuary Part 5 #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5336768-san10.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-12",
+      "Ranma 1/2 Part Five",
+      "12",
+      "Viz",
+      "1996-12-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5008232-ran12.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-two-1996-1",
+      "No Need for Tenchi! Part Two",
+      "1",
+      "Viz",
+      "1996-12-01",
+      "",
+      "",
+      "No Need for Tenchi! Part Two #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3613393-no1.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-7",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "7",
+      "Viz",
+      "1996-11-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5176608-ret7.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-9",
+      "Sanctuary Part 5",
+      "9",
+      "Viz",
+      "1996-11-01",
+      "",
+      "",
+      "Sanctuary Part 5 #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5335817-san9.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-11",
+      "Ranma 1/2 Part Five",
+      "11",
+      "Viz",
+      "1996-11-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5005023-ran11.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-three-1996-6",
+      "No Need for Tenchi Part Three",
+      "6",
+      "Viz",
+      "1996-11-01",
+      "",
+      "",
+      "No Need for Tenchi Part Three #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3656690-no6.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-6",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "6",
+      "Viz",
+      "1996-10-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5175037-ret6.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-8",
+      "Sanctuary Part 5",
+      "8",
+      "Viz",
+      "1996-10-01",
+      "",
+      "",
+      "Sanctuary Part 5 #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5334098-san8.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-10",
+      "Ranma 1/2 Part Five",
+      "10",
+      "Viz",
+      "1996-10-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5003398-ran10.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-7",
+      "Sanctuary Part 5",
+      "7",
+      "Viz",
+      "1996-09-01",
+      "",
+      "",
+      "Sanctuary Part 5 #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5332593-san7.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-9",
+      "Ranma 1/2 Part Five",
+      "9",
+      "Viz",
+      "1996-09-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5001827-ran9.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-three-1996-4",
+      "No Need for Tenchi Part Three",
+      "4",
+      "Viz",
+      "1996-09-01",
+      "",
+      "",
+      "No Need for Tenchi Part Three #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3652188-no4.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-4",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "4",
+      "Viz",
+      "1996-08-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5170555-ret4.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-6",
+      "Sanctuary Part 5",
+      "6",
+      "Viz",
+      "1996-08-01",
+      "",
+      "",
+      "Sanctuary Part 5 #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5328187-san6.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-8",
+      "Ranma 1/2 Part Five",
+      "8",
+      "Viz",
+      "1996-08-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5000339-ran5.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-three-1996-3",
+      "No Need for Tenchi Part Three",
+      "3",
+      "Viz",
+      "1996-08-01",
+      "",
+      "",
+      "No Need for Tenchi Part Three #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3650244-no3.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-th-1996-3",
+      "The Return of Lum * Urusei Yatsura Part Three",
+      "3",
+      "Viz",
+      "1996-07-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Three #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5168444-ret3.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-5",
+      "Sanctuary Part 5",
+      "5",
+      "Viz",
+      "1996-07-01",
+      "",
+      "",
+      "Sanctuary Part 5 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5326032-san5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-7",
+      "Ranma 1/2 Part Five",
+      "7",
+      "Viz",
+      "1996-07-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4998856-ran7.jpg"
+      }
+    ],
+    [
+      "viz-no-need-for-tenchi-part-three-1996-2",
+      "No Need for Tenchi Part Three",
+      "2",
+      "Viz",
+      "1996-07-01",
+      "",
+      "",
+      "No Need for Tenchi Part Three #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3647261-no2.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-4",
+      "Sanctuary Part 5",
+      "4",
+      "Viz",
+      "1996-06-01",
+      "",
+      "",
+      "Sanctuary Part 5 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5326030-san4.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-6",
+      "Ranma 1/2 Part Five",
+      "6",
+      "Viz",
+      "1996-06-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4997149-ran6.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-3",
+      "Sanctuary Part 5",
+      "3",
+      "Viz",
+      "1996-05-01",
+      "",
+      "",
+      "Sanctuary Part 5 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5326029-san3.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-5",
+      "Ranma 1/2 Part Five",
+      "5",
+      "Viz",
+      "1996-05-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4995495-ran5.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-2",
+      "Sanctuary Part 5",
+      "2",
+      "Viz",
+      "1996-04-01",
+      "",
+      "",
+      "Sanctuary Part 5 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5326025-san2.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-4",
+      "Ranma 1/2 Part Five",
+      "4",
+      "Viz",
+      "1996-04-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4993421-ran4.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-5-1996-1",
+      "Sanctuary Part 5",
+      "1",
+      "Viz",
+      "1996-03-31",
+      "",
+      "",
+      "Sanctuary Part 5 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5326021-san1.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-3",
+      "Ranma 1/2 Part Five",
+      "3",
+      "Viz",
+      "1996-03-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4992070-ran3.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-4-1995-7",
+      "Sanctuary Part 4",
+      "7",
+      "Viz",
+      "1996-02-01",
+      "",
+      "",
+      "Sanctuary Part 4 #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5324399-san7.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-2",
+      "Ranma 1/2 Part Five",
+      "2",
+      "Viz",
+      "1996-02-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4991191-ran2.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-4-1995-6",
+      "Sanctuary Part 4",
+      "6",
+      "Viz",
+      "1996-01-01",
+      "",
+      "",
+      "Sanctuary Part 4 #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5324396-san6.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-five-1996-1",
+      "Ranma 1/2 Part Five",
+      "1",
+      "Viz",
+      "1996-01-01",
+      "",
+      "",
+      "Ranma 1/2 Part Five #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4989780-ran1.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-tw-1995-9",
+      "The Return of Lum * Urusei Yatsura Part Two",
+      "9",
+      "Viz",
+      "1995-12-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Two #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5163850-ret9.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-4-1995-5",
+      "Sanctuary Part 4",
+      "5",
+      "Viz",
+      "1995-12-01",
+      "",
+      "",
+      "Sanctuary Part 4 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5324392-san5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-four-1995-11",
+      "Ranma 1/2 Part Four",
+      "11",
+      "Viz",
+      "1995-12-01",
+      "",
+      "",
+      "Ranma 1/2 Part Four #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4987941-ran11.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-tw-1995-8",
+      "The Return of Lum * Urusei Yatsura Part Two",
+      "8",
+      "Viz",
+      "1995-11-30",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Two #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5161827-ret8.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-four-1995-10",
+      "Ranma 1/2 Part Four",
+      "10",
+      "Viz",
+      "1995-11-01",
+      "",
+      "",
+      "Ranma 1/2 Part Four #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4979763-ran10.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-tw-1995-7",
+      "The Return of Lum * Urusei Yatsura Part Two",
+      "7",
+      "Viz",
+      "1995-10-31",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Two #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5159507-ret7.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-4-1995-3",
+      "Sanctuary Part 4",
+      "3",
+      "Viz",
+      "1995-10-01",
+      "",
+      "",
+      "Sanctuary Part 4 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5321620-san3.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-four-1995-9",
+      "Ranma 1/2 Part Four",
+      "9",
+      "Viz",
+      "1995-10-01",
+      "",
+      "",
+      "Ranma 1/2 Part Four #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4978731-ran9.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-tw-1995-6",
+      "The Return of Lum * Urusei Yatsura Part Two",
+      "6",
+      "Viz",
+      "1995-09-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Two #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5156936-ret6.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-4-1995-2",
+      "Sanctuary Part 4",
+      "2",
+      "Viz",
+      "1995-09-01",
+      "",
+      "",
+      "Sanctuary Part 4 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5320158-san2.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-four-1995-8",
+      "Ranma 1/2 Part Four",
+      "8",
+      "Viz",
+      "1995-09-01",
+      "",
+      "",
+      "Ranma 1/2 Part Four #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4975493-ran8.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-4-1995-1",
+      "Sanctuary Part 4",
+      "1",
+      "Viz",
+      "1995-08-31",
+      "",
+      "",
+      "Sanctuary Part 4 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5318284-san1.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-tw-1995-5",
+      "The Return of Lum * Urusei Yatsura Part Two",
+      "5",
+      "Viz",
+      "1995-08-01",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Two #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5155036-ret5.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-3-1994-8",
+      "Sanctuary Part 3",
+      "8",
+      "Viz",
+      "1995-07-01",
+      "",
+      "",
+      "Sanctuary Part 3 #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5316023-san8.jpg"
+      }
+    ],
+    [
+      "viz-the-return-of-lum-urusei-yatsura-part-tw-1995-3",
+      "The Return of Lum * Urusei Yatsura Part Two",
+      "3",
+      "Viz",
+      "1995-06-30",
+      "",
+      "",
+      "The Return of Lum * Urusei Yatsura Part Two #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/8857549-return-of-lum-ii-3a.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-3-1994-7",
+      "Sanctuary Part 3",
+      "7",
+      "Viz",
+      "1995-06-01",
+      "",
+      "",
+      "Sanctuary Part 3 #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5313430-san7.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-3-1994-5",
+      "Sanctuary Part 3",
+      "5",
+      "Viz",
+      "1995-04-01",
+      "",
+      "",
+      "Sanctuary Part 3 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5310837-san5.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-3-1994-4",
+      "Sanctuary Part 3",
+      "4",
+      "Viz",
+      "1995-03-01",
+      "",
+      "",
+      "Sanctuary Part 3 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5309135-san4.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-3-1994-3",
+      "Sanctuary Part 3",
+      "3",
+      "Viz",
+      "1995-02-01",
+      "",
+      "",
+      "Sanctuary Part 3 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5307392-san3.jpg"
+      }
+    ],
+    [
+      "viz-they-were-11-1995-4",
+      "They Were 11",
+      "4",
+      "Viz",
+      "1995-01-01",
+      "",
+      "",
+      "They Were 11 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5503667-04.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-3-1994-2",
+      "Sanctuary Part 3",
+      "2",
+      "Viz",
+      "1995-01-01",
+      "",
+      "",
+      "Sanctuary Part 3 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5305691-san2.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-3-1994-1",
+      "Sanctuary Part 3",
+      "1",
+      "Viz",
+      "1994-12-31",
+      "",
+      "",
+      "Sanctuary Part 3 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5300974-san1.jpg"
+      }
+    ],
+    [
+      "viz-venger-robo-1993-4",
+      "Venger Robo",
+      "4",
+      "Viz",
+      "1994-12-01",
+      "",
+      "",
+      "Venger Robo #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5518668-ven4.jpg"
+      }
+    ],
+    [
+      "viz-venger-robo-1993-5",
+      "Venger Robo",
+      "5",
+      "Viz",
+      "1994-12-01",
+      "",
+      "",
+      "Venger Robo #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5520661-ven5.jpg"
+      }
+    ],
+    [
+      "viz-venger-robo-1993-6",
+      "Venger Robo",
+      "6",
+      "Viz",
+      "1994-12-01",
+      "",
+      "",
+      "Venger Robo #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5522354-ven6.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-9",
+      "Sanctuary Part 2",
+      "9",
+      "Viz",
+      "1994-11-01",
+      "",
+      "",
+      "Sanctuary Part 2 #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5299226-san9.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-8",
+      "Sanctuary Part 2",
+      "8",
+      "Viz",
+      "1994-10-01",
+      "",
+      "",
+      "Sanctuary Part 2 #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5294258-san8.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-7",
+      "Sanctuary Part 2",
+      "7",
+      "Viz",
+      "1994-09-01",
+      "",
+      "",
+      "Sanctuary Part 2 #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5292647-san7.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-6",
+      "Sanctuary Part 2",
+      "6",
+      "Viz",
+      "1994-08-01",
+      "",
+      "",
+      "Sanctuary Part 2 #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5291108-san6.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-5",
+      "Sanctuary Part 2",
+      "5",
+      "Viz",
+      "1994-07-01",
+      "",
+      "",
+      "Sanctuary Part 2 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5288756-san5.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-4",
+      "Sanctuary Part 2",
+      "4",
+      "Viz",
+      "1994-06-01",
+      "",
+      "",
+      "Sanctuary Part 2 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5286857-san4.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-3",
+      "Sanctuary Part 2",
+      "3",
+      "Viz",
+      "1994-05-01",
+      "",
+      "",
+      "Sanctuary Part 2 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5285817-san3.jpg"
+      }
+    ],
+    [
+      "viz-sanctuary-part-2-1994-1",
+      "Sanctuary Part 2",
+      "1",
+      "Viz",
+      "1994-03-31",
+      "",
+      "",
+      "Sanctuary Part 2 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5282542-san1.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-three-1993-3",
+      "Ranma 1/2 Part Three",
+      "3",
+      "Viz",
+      "1994-02-01",
+      "",
+      "",
+      "Ranma 1/2 Part Three #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4950898-ran3.jpg"
+      }
+    ],
+    [
+      "viz-bio-booster-armor-guyver-1993-5",
+      "Bio-Booster Armor Guyver",
+      "5",
+      "Viz",
+      "1994-02-01",
+      "",
+      "",
+      "Bio-Booster Armor Guyver #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11116/111164469/8451160-bio-boosterarmorguyverpart1%235.jpg"
+      }
+    ],
+    [
+      "viz-ultraman-classic-battle-of-the-ultra-bro-1994-3",
+      "Ultraman Classic: Battle of the Ultra-Brothers",
+      "3",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Ultraman Classic: Battle of the Ultra-Brothers #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5508868-ult3.jpg"
+      }
+    ],
+    [
+      "viz-ultraman-classic-battle-of-the-ultra-bro-1994-5",
+      "Ultraman Classic: Battle of the Ultra-Brothers",
+      "5",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Ultraman Classic: Battle of the Ultra-Brothers #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5512766-ult5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-three-1993-2",
+      "Ranma 1/2 Part Three",
+      "2",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Ranma 1/2 Part Three #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4949484-ran2.jpg"
+      }
+    ],
+    [
+      "viz-lycanthrope-leo-1994-2",
+      "Lycanthrope Leo",
+      "2",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Lycanthrope Leo #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3672471-lyc2.jpg"
+      }
+    ],
+    [
+      "viz-lycanthrope-leo-1994-3",
+      "Lycanthrope Leo",
+      "3",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Lycanthrope Leo #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3674136-lyc3.jpg"
+      }
+    ],
+    [
+      "viz-lycanthrope-leo-1994-4",
+      "Lycanthrope Leo",
+      "4",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Lycanthrope Leo #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3676360-lyc4.jpg"
+      }
+    ],
+    [
+      "viz-lycanthrope-leo-1994-5",
+      "Lycanthrope Leo",
+      "5",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Lycanthrope Leo #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3678523-lyc5.jpg"
+      }
+    ],
+    [
+      "viz-lycanthrope-leo-1994-6",
+      "Lycanthrope Leo",
+      "6",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Lycanthrope Leo #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3680563-lyc6.jpg"
+      }
+    ],
+    [
+      "viz-bio-booster-armor-guyver-1993-4",
+      "Bio-Booster Armor Guyver",
+      "4",
+      "Viz",
+      "1994-01-01",
+      "",
+      "",
+      "Bio-Booster Armor Guyver #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11116/111164469/8451159-bio-boosterarmorguyverpart1%234.jpg"
+      }
+    ],
+    [
+      "viz-venger-robo-1993-2",
+      "Venger Robo",
+      "2",
+      "Viz",
+      "1993-12-01",
+      "",
+      "",
+      "Venger Robo #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5515982-ven2.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-two-1993-10",
+      "Ranma 1/2 Part Two",
+      "10",
+      "Viz",
+      "1993-10-01",
+      "",
+      "",
+      "Ranma 1/2 Part Two #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4944733-ran10.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-two-1993-9",
+      "Ranma 1/2 Part Two",
+      "9",
+      "Viz",
+      "1993-09-01",
+      "",
+      "",
+      "Ranma 1/2 Part Two #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4942538-ran9.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-five-1992-10",
+      "Crying Freeman Part Five",
+      "10",
+      "Viz",
+      "1993-08-31",
+      "",
+      "",
+      "Crying Freeman Part Five #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3232812-10.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-two-1993-8",
+      "Ranma 1/2 Part Two",
+      "8",
+      "Viz",
+      "1993-08-01",
+      "",
+      "",
+      "Ranma 1/2 Part Two #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4941068-ran8.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-part-two-1993-6",
+      "Ranma 1/2 Part Two",
+      "6",
+      "Viz",
+      "1993-06-01",
+      "",
+      "",
+      "Ranma 1/2 Part Two #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4938840-ran6.jpg"
+      }
+    ],
+    [
+      "viz-pixy-junket-1993-2",
+      "Pixy Junket",
+      "2",
+      "Viz",
+      "1993-01-01",
+      "",
+      "",
+      "Pixy Junket #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4466101-pix2.jpg"
+      }
+    ],
+    [
+      "viz-pixy-junket-1993-4",
+      "Pixy Junket",
+      "4",
+      "Viz",
+      "1993-01-01",
+      "",
+      "",
+      "Pixy Junket #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4469942-pix4.jpg"
+      }
+    ],
+    [
+      "viz-pixy-junket-1993-5",
+      "Pixy Junket",
+      "5",
+      "Viz",
+      "1993-01-01",
+      "",
+      "",
+      "Pixy Junket #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4471581-pix5.jpg"
+      }
+    ],
+    [
+      "viz-pixy-junket-1993-6",
+      "Pixy Junket",
+      "6",
+      "Viz",
+      "1993-01-01",
+      "",
+      "",
+      "Pixy Junket #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4473305-pix6.jpg"
+      }
+    ],
+    [
+      "viz-genocyber-1993-2",
+      "Genocyber",
+      "2",
+      "Viz",
+      "1993-01-01",
+      "",
+      "",
+      "Genocyber #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3490189-geno2.jpg"
+      }
+    ],
+    [
+      "viz-genocyber-1993-3",
+      "Genocyber",
+      "3",
+      "Viz",
+      "1993-01-01",
+      "",
+      "",
+      "Genocyber #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3493437-gen3.jpg"
+      }
+    ],
+    [
+      "viz-genocyber-1993-4",
+      "Genocyber",
+      "4",
+      "Viz",
+      "1993-01-01",
+      "",
+      "",
+      "Genocyber #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3495071-geno4.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-1992-7",
+      "Ranma 1/2",
+      "7",
+      "Viz",
+      "1992-12-31",
+      "",
+      "",
+      "Ranma 1/2 #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4734537-ran7.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-1992-6",
+      "Ranma 1/2",
+      "6",
+      "Viz",
+      "1992-11-01",
+      "",
+      "",
+      "Ranma 1/2 #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4733257-ran6.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-1992-5",
+      "Ranma 1/2 (1992)",
+      "5",
+      "Viz",
+      "1992-10-01",
+      "",
+      "",
+      "Ranma 1/2 (1992) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4731336-ran5.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-1992-4",
+      "Ranma 1/2 (1992)",
+      "4",
+      "Viz",
+      "1992-09-01",
+      "",
+      "",
+      "Ranma 1/2 (1992) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4729503-ran4.jpg"
+      }
+    ],
+    [
+      "viz-ranma-1-2-1992-3",
+      "Ranma 1/2 (1992)",
+      "3",
+      "Viz",
+      "1992-08-01",
+      "",
+      "",
+      "Ranma 1/2 (1992) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4727494-ran3.jpg"
+      }
+    ],
+    [
+      "viz-striker-the-armored-warrior-1992-2",
+      "Striker: The Armored Warrior",
+      "2",
+      "Viz",
+      "1992-01-01",
+      "",
+      "",
+      "Striker: The Armored Warrior #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5494267-str2.jpg"
+      }
+    ],
+    [
+      "viz-striker-the-armored-warrior-1992-3",
+      "Striker: The Armored Warrior",
+      "3",
+      "Viz",
+      "1992-01-01",
+      "",
+      "",
+      "Striker: The Armored Warrior #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5495547-str3.jpg"
+      }
+    ],
+    [
+      "viz-striker-the-armored-warrior-1992-4",
+      "Striker: The Armored Warrior",
+      "4",
+      "Viz",
+      "1992-01-01",
+      "",
+      "",
+      "Striker: The Armored Warrior #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5496542-str4.jpg"
+      }
+    ],
+    [
+      "viz-cobra-1990-12",
+      "Cobra",
+      "12",
+      "Viz",
+      "1991-01-10",
+      "",
+      "",
+      "Cobra #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/618095-cobra___no.12__1991.jpg"
+      }
+    ],
+    [
+      "viz-cobra-1990-11",
+      "Cobra",
+      "11",
+      "Viz",
+      "1990-12-10",
+      "",
+      "",
+      "Cobra #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3099541-11.jpg"
+      }
+    ],
+    [
+      "viz-cobra-1990-7",
+      "Cobra",
+      "7",
+      "Viz",
+      "1990-08-10",
+      "",
+      "",
+      "Cobra #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3099538-07.jpg"
+      }
+    ],
+    [
+      "viz-baoh-1989-8",
+      "Baoh",
+      "8",
+      "Viz",
+      "1990-07-31",
+      "",
+      "",
+      "Baoh #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3122625-bao8.jpg"
+      }
+    ],
+    [
+      "viz-cobra-1990-6",
+      "Cobra",
+      "6",
+      "Viz",
+      "1990-07-10",
+      "",
+      "",
+      "Cobra #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3099537-06.jpg"
+      }
+    ],
+    [
+      "viz-cobra-1990-5",
+      "Cobra",
+      "5",
+      "Viz",
+      "1990-06-10",
+      "",
+      "",
+      "Cobra #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3099536-05.jpg"
+      }
+    ],
+    [
+      "viz-cobra-1990-4",
+      "Cobra",
+      "4",
+      "Viz",
+      "1990-05-10",
+      "",
+      "",
+      "Cobra #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3099535-04.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-8",
+      "Crying Freeman",
+      "8",
+      "Viz",
+      "1990-05-01",
+      "",
+      "",
+      "Crying Freeman #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29472-4318-32749-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-2",
+      "Crying Freeman Part 2",
+      "2",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29889-4485-33225-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-3",
+      "Crying Freeman Part 2",
+      "3",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29995-4485-33343-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-4",
+      "Crying Freeman Part 2",
+      "4",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30091-4485-33453-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-5",
+      "Crying Freeman Part 2",
+      "5",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30183-4485-33558-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-6",
+      "Crying Freeman Part 2",
+      "6",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30387-4485-33802-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-7",
+      "Crying Freeman Part 2",
+      "7",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30472-4485-33901-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-8",
+      "Crying Freeman Part 2",
+      "8",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30566-4485-34012-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-9",
+      "Crying Freeman Part 2",
+      "9",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30662-4485-34117-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-7",
+      "Crying Freeman",
+      "7",
+      "Viz",
+      "1990-04-01",
+      "",
+      "",
+      "Crying Freeman #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29386-4318-32653-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-6",
+      "Crying Freeman",
+      "6",
+      "Viz",
+      "1990-03-01",
+      "",
+      "",
+      "Crying Freeman #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29291-4318-32545-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-5",
+      "Crying Freeman (1989)",
+      "5",
+      "Viz",
+      "1990-02-01",
+      "",
+      "",
+      "Crying Freeman (1989) #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29197-4318-32441-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-nausicaa-of-the-valley-of-wind-part-2-1989-4",
+      "Nausicaa of the Valley of Wind Part 2",
+      "4",
+      "Viz",
+      "1990-01-01",
+      "",
+      "",
+      "Nausicaa of the Valley of Wind Part 2 #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4369569-nau4.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-part-2-1990-1",
+      "Crying Freeman Part 2",
+      "1",
+      "Viz",
+      "1990-01-01",
+      "",
+      "",
+      "Crying Freeman Part 2 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29785-4485-33106-1-crying-freeman-part-.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-4",
+      "Crying Freeman (1989)",
+      "4",
+      "Viz",
+      "1990-01-01",
+      "",
+      "",
+      "Crying Freeman (1989) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/29111-4318-32343-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-nausicaa-of-the-valley-of-wind-part-2-1989-3",
+      "Nausicaa of the Valley of Wind Part 2",
+      "3",
+      "Viz",
+      "1989-12-01",
+      "",
+      "",
+      "Nausicaa of the Valley of Wind Part 2 #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4366761-nau3.jpg"
+      }
+    ],
+    [
+      "viz-lum-urusei-yatsura-1989-4",
+      "Lum: Urusei Yatsura",
+      "4",
+      "Viz",
+      "1989-12-01",
+      "",
+      "",
+      "Lum: Urusei Yatsura #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/27668-4320-30700-1-lum-urusei-yatsura.jpg"
+      }
+    ],
+    [
+      "viz-lum-urusei-yatsura-1989-5",
+      "Lum: Urusei Yatsura",
+      "5",
+      "Viz",
+      "1989-12-01",
+      "",
+      "",
+      "Lum: Urusei Yatsura #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/27670-4320-30702-1-lum-urusei-yatsura.jpg"
+      }
+    ],
+    [
+      "viz-lum-urusei-yatsura-1989-7",
+      "Lum: Urusei Yatsura",
+      "7",
+      "Viz",
+      "1989-12-01",
+      "",
+      "",
+      "Lum: Urusei Yatsura #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/27672-4320-30705-1-lum-urusei-yatsura.jpg"
+      }
+    ],
+    [
+      "viz-lum-urusei-yatsura-1989-8",
+      "Lum: Urusei Yatsura",
+      "8",
+      "Viz",
+      "1989-12-01",
+      "",
+      "",
+      "Lum: Urusei Yatsura #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/27673-4320-30706-1-lum-urusei-yatsura.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-3",
+      "Crying Freeman (1989)",
+      "3",
+      "Viz",
+      "1989-12-01",
+      "",
+      "",
+      "Crying Freeman (1989) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/28846-4318-32027-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-nausicaa-of-the-valley-of-wind-part-2-1989-2",
+      "Nausicaa of the Valley of Wind Part 2",
+      "2",
+      "Viz",
+      "1989-11-01",
+      "",
+      "",
+      "Nausicaa of the Valley of Wind Part 2 #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4364658-nau2.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-2",
+      "Crying Freeman (1989)",
+      "2",
+      "Viz",
+      "1989-11-01",
+      "",
+      "",
+      "Crying Freeman (1989) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/28723-4318-31890-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-crying-freeman-1989-1",
+      "Crying Freeman (1989)",
+      "1",
+      "Viz",
+      "1989-10-01",
+      "",
+      "",
+      "Crying Freeman (1989) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/28632-4318-31785-1-crying-freeman.jpg"
+      }
+    ],
+    [
+      "viz-grey-1988-9",
+      "Grey",
+      "9",
+      "Viz",
+      "1989-07-01",
+      "",
+      "",
+      "Grey #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/9/99019/3252775-gret%209.jpg"
+      }
+    ],
+    [
+      "viz-fist-of-the-north-star-1989-1",
+      "Fist of the North Star (1989)",
+      "1",
+      "Viz",
+      "1989-04-30",
+      "",
+      "",
+      "Fist of the North Star (1989) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3408913-fis1.jpg"
+      }
+    ],
+    [
+      "viz-grey-1988-5",
+      "Grey",
+      "5",
+      "Viz",
+      "1989-03-01",
+      "",
+      "",
+      "Grey #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/9/99019/3252765-grey%205.jpg"
+      }
+    ],
+    [
+      "viz-rumic-world-1989-2",
+      "Rumic World",
+      "2",
+      "Viz",
+      "1989-01-01",
+      "",
+      "",
+      "Rumic World #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5220120-rum2.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
