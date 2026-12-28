@@ -1,0 +1,453 @@
+{
+  "id": "batch-182-cv-indie-caliber",
+  "title": "Caliber Press US indie print gap fill",
+  "created": "2026-12-28",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Caliber Comics (CV 573). Digital chapter series, collected editions, [nn] overlaps and previously held ambiguous runs excluded.",
+  "source": "comicvine-api",
+  "addedCount": 24,
+  "byPublisher": {
+    "Caliber Press": 24
+  },
+  "rows": [
+    [
+      "caliber-detective-chronicles-of-max-faccioni-1998-2",
+      "Detective: Chronicles of Max Faccioni",
+      "2",
+      "Caliber Press",
+      "1999-09-01",
+      "",
+      "",
+      "Detective: Chronicles of Max Faccioni #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3287904-det2.jpg"
+      }
+    ],
+    [
+      "caliber-sherlock-holmes-reader-1999-2",
+      "Sherlock Holmes Reader",
+      "2",
+      "Caliber Press",
+      "1999-01-01",
+      "",
+      "",
+      "Sherlock Holmes Reader #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3576950-she2.jpg"
+      }
+    ],
+    [
+      "caliber-detective-chronicles-of-max-faccioni-1998-1",
+      "Detective: Chronicles of Max Faccioni",
+      "1",
+      "Caliber Press",
+      "1998-01-01",
+      "",
+      "",
+      "Detective: Chronicles of Max Faccioni #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3283365-det1.jpg"
+      }
+    ],
+    [
+      "caliber-saint-germaine-1997-2",
+      "Saint Germaine",
+      "2",
+      "Caliber Press",
+      "1997-12-31",
+      "",
+      "",
+      "Saint Germaine #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2645435-saint2.jpg"
+      }
+    ],
+    [
+      "caliber-saint-germaine-1997-3",
+      "Saint Germaine",
+      "3",
+      "Caliber Press",
+      "1997-12-31",
+      "",
+      "",
+      "Saint Germaine #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2647687-sai3.jpg"
+      }
+    ],
+    [
+      "caliber-saint-germaine-1997-4",
+      "Saint Germaine",
+      "4",
+      "Caliber Press",
+      "1997-12-31",
+      "",
+      "",
+      "Saint Germaine #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2649820-saint4.jpg"
+      }
+    ],
+    [
+      "caliber-searchers-apostle-of-mercy-1997-2",
+      "Searchers: Apostle of Mercy",
+      "2",
+      "Caliber Press",
+      "1997-06-01",
+      "",
+      "",
+      "Searchers: Apostle of Mercy #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3522811-sea2.jpg"
+      }
+    ],
+    [
+      "caliber-high-caliber-1997-1",
+      "High Caliber",
+      "1",
+      "Caliber Press",
+      "1997-03-01",
+      "",
+      "",
+      "High Caliber #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/128795/2551236-high_caliber_1a.jpg"
+      }
+    ],
+    [
+      "caliber-shades-of-gray-comics-and-stories-1996-2",
+      "Shades of Gray Comics and Stories",
+      "2",
+      "Caliber Press",
+      "1997-01-01",
+      "",
+      "",
+      "Shades of Gray Comics and Stories #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3533377-sha2.jpg"
+      }
+    ],
+    [
+      "caliber-searchers-apostle-of-mercy-1997-1",
+      "Searchers: Apostle of Mercy",
+      "1",
+      "Caliber Press",
+      "1997-01-01",
+      "",
+      "",
+      "Searchers: Apostle of Mercy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3520687-sea1.jpg"
+      }
+    ],
+    [
+      "caliber-wordsmith-1996-7",
+      "Wordsmith (1996)",
+      "7",
+      "Caliber Press",
+      "1996-12-31",
+      "",
+      "",
+      "Wordsmith (1996) #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3667698-wor7.jpg"
+      }
+    ],
+    [
+      "caliber-the-apparition-1996-2",
+      "The Apparition",
+      "2",
+      "Caliber Press",
+      "1996-08-01",
+      "",
+      "",
+      "The Apparition #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2150450-app2.jpg"
+      }
+    ],
+    [
+      "caliber-the-apparition-1996-4",
+      "The Apparition",
+      "4",
+      "Caliber Press",
+      "1996-01-01",
+      "",
+      "",
+      "The Apparition #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/68754-11521-101752-1-apparition-the.jpg"
+      }
+    ],
+    [
+      "caliber-golgothika-1996-2",
+      "Golgothika",
+      "2",
+      "Caliber Press",
+      "1996-01-01",
+      "",
+      "",
+      "Golgothika #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/625764-golgothika___no.2__1996.jpg"
+      }
+    ],
+    [
+      "caliber-golgothika-1996-3",
+      "Golgothika",
+      "3",
+      "Caliber Press",
+      "1996-01-01",
+      "",
+      "",
+      "Golgothika #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/625780-golgothika___no.3__1996.jpg"
+      }
+    ],
+    [
+      "caliber-the-scary-book-1992-2",
+      "The Scary Book",
+      "2",
+      "Caliber Press",
+      "1992-12-01",
+      "",
+      "",
+      "The Scary Book #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/631807-scary2.jpg"
+      }
+    ],
+    [
+      "caliber-krey-1992-2",
+      "Krey",
+      "2",
+      "Caliber Press",
+      "1992-12-01",
+      "",
+      "",
+      "Krey #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/631763-krey2.jpg"
+      }
+    ],
+    [
+      "caliber-frost-the-dying-breed-1991-2",
+      "Frost: The Dying Breed",
+      "2",
+      "Caliber Press",
+      "1991-05-01",
+      "",
+      "",
+      "Frost: The Dying Breed #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3320932-fro2.jpg"
+      }
+    ],
+    [
+      "caliber-divas-1991-3",
+      "Divas",
+      "3",
+      "Caliber Press",
+      "1991-01-01",
+      "",
+      "",
+      "Divas #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2236086-diva3.jpg"
+      }
+    ],
+    [
+      "caliber-mechanoids-1990-2",
+      "Mechanoids",
+      "2",
+      "Caliber Press",
+      "1990-12-31",
+      "",
+      "",
+      "Mechanoids #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "1991-03-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2500879-mech2.jpg"
+      }
+    ],
+    [
+      "caliber-boston-bombers-1990-3",
+      "The Boston Bombers",
+      "3",
+      "Caliber Press",
+      "1990-12-01",
+      "",
+      "",
+      "The Boston Bombers #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2170197-03.jpg"
+      }
+    ],
+    [
+      "caliber-boston-bombers-1990-2",
+      "The Boston Bombers",
+      "2",
+      "Caliber Press",
+      "1990-11-01",
+      "",
+      "",
+      "The Boston Bombers #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/2170196-02.jpg"
+      }
+    ],
+    [
+      "caliber-god-s-hammer-1990-2",
+      "God's Hammer",
+      "2",
+      "Caliber Press",
+      "1990-04-01",
+      "",
+      "",
+      "God's Hammer #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1003956-gods2.jpeg"
+      }
+    ],
+    [
+      "caliber-varcel-s-vixens-1990-2",
+      "Varcel's Vixens",
+      "2",
+      "Caliber Press",
+      "1990-01-01",
+      "",
+      "",
+      "Varcel's Vixens #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2339699-var1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
