@@ -1,0 +1,489 @@
+{
+  "id": "batch-187-cv-indie-aircel",
+  "title": "Aircel Publishing US indie print gap fill",
+  "created": "2026-12-28",
+  "status": "queued",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Aircel Publishing (CV 824), queued for next run. Existing series filed under Malibu retain that publisher label. Bloodlines #4-7 held because GCD lists those issues under Vortex.",
+  "source": "comicvine-api",
+  "addedCount": 26,
+  "byPublisher": {
+    "Malibu": 24,
+    "Aircel Publishing": 2
+  },
+  "rows": [
+    [
+      "aircel-bad-girls-go-to-hell-1992-2",
+      "Bad Girls Go to Hell",
+      "2",
+      "Malibu",
+      "1993-01-01",
+      "",
+      "",
+      "Bad Girls Go to Hell #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1540259-02.jpg"
+      }
+    ],
+    [
+      "aircel-full-throttle-1991-2",
+      "Full Throttle",
+      "2",
+      "Malibu",
+      "1991-11-01",
+      "",
+      "",
+      "Full Throttle #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/624477-full_throttle___no.2__1991.jpg"
+      }
+    ],
+    [
+      "aircel-born-to-kill-1991-3",
+      "Born to Kill",
+      "3",
+      "Malibu",
+      "1991-07-01",
+      "",
+      "",
+      "Born to Kill #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3407383-03.jpg"
+      }
+    ],
+    [
+      "aircel-fire-team-1991-4",
+      "Fire Team",
+      "4",
+      "Malibu",
+      "1991-03-01",
+      "",
+      "",
+      "Fire Team #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1156067-fire4.jpg"
+      }
+    ],
+    [
+      "aircel-blood-n-guts-1990-3",
+      "Blood 'n Guts",
+      "3",
+      "Malibu",
+      "1991-01-31",
+      "",
+      "",
+      "Blood 'n Guts #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/611549-blood__n_guts___no.3__1991.jpg"
+      }
+    ],
+    [
+      "aircel-fire-team-1991-2",
+      "Fire Team",
+      "2",
+      "Malibu",
+      "1991-01-01",
+      "",
+      "",
+      "Fire Team #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1541647-02.jpg"
+      }
+    ],
+    [
+      "aircel-blood-n-guts-1990-2",
+      "Blood 'n Guts",
+      "2",
+      "Malibu",
+      "1990-12-31",
+      "",
+      "",
+      "Blood 'n Guts #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/611547-blood__n_guts___no.2__1990.jpg"
+      }
+    ],
+    [
+      "aircel-fire-team-1991-1",
+      "Fire Team",
+      "1",
+      "Malibu",
+      "1990-12-01",
+      "",
+      "",
+      "Fire Team #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1156065-fire1.jpg"
+      }
+    ],
+    [
+      "aircel-blood-n-guts-1990-1",
+      "Blood 'n Guts",
+      "1",
+      "Malibu",
+      "1990-11-30",
+      "",
+      "",
+      "Blood 'n Guts #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/610784-blood__n_guts___no.1__1990.jpg"
+      }
+    ],
+    [
+      "aircel-bodyguard-1990-3",
+      "Bodyguard",
+      "3",
+      "Malibu",
+      "1990-11-01",
+      "",
+      "",
+      "Bodyguard #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/615975-bodyguard___no.3__1990.jpg"
+      }
+    ],
+    [
+      "aircel-ripper-1989-6",
+      "Ripper",
+      "6",
+      "Malibu",
+      "1990-04-29",
+      "",
+      "",
+      "Ripper #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/1867/3926492-rip6.jpg"
+      }
+    ],
+    [
+      "aircel-ripper-1989-5",
+      "Ripper",
+      "5",
+      "Malibu",
+      "1990-03-29",
+      "",
+      "",
+      "Ripper #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/1867/3926488-rip5.jpg"
+      }
+    ],
+    [
+      "aircel-ripper-1989-4",
+      "Ripper",
+      "4",
+      "Malibu",
+      "1990-02-01",
+      "",
+      "",
+      "Ripper #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/1867/3926480-rip4.jpg"
+      }
+    ],
+    [
+      "aircel-body-count-1989-3",
+      "Body Count",
+      "3",
+      "Malibu",
+      "1990-02-01",
+      "",
+      "",
+      "Body Count #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6653255-3287153441-8b42f.jpg"
+      }
+    ],
+    [
+      "aircel-ripper-1989-3",
+      "Ripper",
+      "3",
+      "Malibu",
+      "1990-01-29",
+      "",
+      "",
+      "Ripper #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/1867/3926477-rip3.jpg"
+      }
+    ],
+    [
+      "aircel-body-count-1989-2",
+      "Body Count",
+      "2",
+      "Malibu",
+      "1990-01-01",
+      "",
+      "",
+      "Body Count #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6653254-7215716101-ab982.jpg"
+      }
+    ],
+    [
+      "aircel-ripper-1989-2",
+      "Ripper",
+      "2",
+      "Malibu",
+      "1989-12-29",
+      "",
+      "",
+      "Ripper #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/1867/3926471-rip2.jpg"
+      }
+    ],
+    [
+      "aircel-the-walking-dead-1989-4",
+      "The Walking Dead (1989)",
+      "4",
+      "Malibu",
+      "1989-12-01",
+      "",
+      "",
+      "The Walking Dead (1989) #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/10162/215553-19273-115706-1-the-walking-dead.jpg"
+      }
+    ],
+    [
+      "aircel-ripper-1989-1",
+      "Ripper",
+      "1",
+      "Malibu",
+      "1989-11-29",
+      "",
+      "",
+      "Ripper #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/1867/3926465-rip1.jpg"
+      }
+    ],
+    [
+      "aircel-the-walking-dead-1989-3",
+      "The Walking Dead (1989)",
+      "3",
+      "Malibu",
+      "1989-11-01",
+      "",
+      "",
+      "The Walking Dead (1989) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/10162/215549-19273-115705-1-the-walking-dead.jpg"
+      }
+    ],
+    [
+      "aircel-the-walking-dead-1989-2",
+      "The Walking Dead (1989)",
+      "2",
+      "Malibu",
+      "1989-10-01",
+      "",
+      "",
+      "The Walking Dead (1989) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/10162/215548-19273-115703-1-the-walking-dead.jpg"
+      }
+    ],
+    [
+      "aircel-the-walking-dead-1989-1",
+      "The Walking Dead (1989)",
+      "1",
+      "Malibu",
+      "1989-09-30",
+      "",
+      "",
+      "The Walking Dead (1989) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/10162/215388-19273-115691-1-the-walking-dead.JPG"
+      }
+    ],
+    [
+      "aircel-dragonforce-chronicles-1989-3",
+      "Dragonforce Chronicles",
+      "3",
+      "Malibu",
+      "1989-01-01",
+      "",
+      "",
+      "Dragonforce Chronicles #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1541196-03.jpg"
+      }
+    ],
+    [
+      "aircel-dragonforce-chronicles-1989-4",
+      "Dragonforce Chronicles",
+      "4",
+      "Malibu",
+      "1989-01-01",
+      "",
+      "",
+      "Dragonforce Chronicles #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1541197-04.jpg"
+      }
+    ],
+    [
+      "aircel-bloodlines-1987-2",
+      "Bloodlines (1987)",
+      "2",
+      "Aircel Publishing",
+      "1987-01-01",
+      "",
+      "",
+      "Bloodlines (1987) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/56440/1059518-bl2.jpg"
+      }
+    ],
+    [
+      "aircel-bloodlines-1987-3",
+      "Bloodlines (1987)",
+      "3",
+      "Aircel Publishing",
+      "1987-01-01",
+      "",
+      "",
+      "Bloodlines (1987) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/56440/1059520-bl3.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
