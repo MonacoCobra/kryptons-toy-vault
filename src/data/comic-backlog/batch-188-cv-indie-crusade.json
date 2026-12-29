@@ -1,0 +1,164 @@
+{
+  "id": "batch-188-cv-indie-crusade",
+  "title": "Crusade Comics US indie print gap fill",
+  "created": "2026-12-29",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Crusade Comics (CV 1983); cross-checked against GCD publisher country and series records.",
+  "source": "comicvine-api",
+  "addedCount": 8,
+  "byPublisher": {
+    "Crusade Comics": 8
+  },
+  "rows": [
+    [
+      "crusade-some-trouble-of-a-serrious-nature-2001-1",
+      "Some Trouble of a SeRRious Nature",
+      "1",
+      "Crusade Comics",
+      "2001-12-01",
+      "",
+      "",
+      "Some Trouble of a SeRRious Nature #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/444755-some_trouble_of_a_serrious_nature_1_00.jpg"
+      }
+    ],
+    [
+      "crusade-shi-5th-anniversary-special-1999-1",
+      "Shi: 5th Anniversary Special",
+      "1",
+      "Crusade Comics",
+      "1999-10-01",
+      "",
+      "",
+      "Shi: 5th Anniversary Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/444092-shi_5th_anniversary_special_1_00.jpg"
+      }
+    ],
+    [
+      "crusade-shi-heaven-and-earth-1997-2",
+      "Shi: Heaven & Earth",
+      "2",
+      "Crusade Comics",
+      "1997-11-01",
+      "",
+      "",
+      "Shi: Heaven & Earth #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/444310-shi_heaven_and_earth_2_00.jpg"
+      }
+    ],
+    [
+      "crusade-manga-shi-2000-1997-1",
+      "Manga Shi 2000",
+      "1",
+      "Crusade Comics",
+      "1997-02-28",
+      "",
+      "",
+      "Manga Shi 2000 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/27396/5719773-manga%20shi%202000%20%2301%20%281997%29%20%28crusade%20comics%29.jpg"
+      }
+    ],
+    [
+      "crusade-shi-the-blood-of-saints-1996-3",
+      "Shi: The Blood of Saints",
+      "3",
+      "Crusade Comics",
+      "1997-01-01",
+      "",
+      "",
+      "Shi: The Blood of Saints #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/444218-shi_blood_of_saints__tora_no_shi__3_00_signed.jpg"
+      }
+    ],
+    [
+      "crusade-shi-the-blood-of-saints-1996-2",
+      "Shi: The Blood of Saints",
+      "2",
+      "Crusade Comics",
+      "1996-12-01",
+      "",
+      "",
+      "Shi: The Blood of Saints #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/444214-shi_blood_of_saints__tora_no_shi__2_00.jpg"
+      }
+    ],
+    [
+      "crusade-shi-the-blood-of-saints-1996-1",
+      "Shi: The Blood of Saints",
+      "1",
+      "Crusade Comics",
+      "1996-11-01",
+      "",
+      "",
+      "Shi: The Blood of Saints #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/444206-shi_blood_of_saints__tora_no_shi__1_00.jpg"
+      }
+    ],
+    [
+      "crusade-who-is-the-crooked-man-1996-1",
+      "Who Is the Crooked Man?",
+      "1",
+      "Crusade Comics",
+      "1996-09-01",
+      "",
+      "",
+      "Who Is the Crooked Man? #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3538720-who1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
