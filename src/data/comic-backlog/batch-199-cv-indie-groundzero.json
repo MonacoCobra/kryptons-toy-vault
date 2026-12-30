@@ -1,0 +1,92 @@
+{
+  "id": "batch-199-cv-indie-groundzero",
+  "title": "Ground Zero Comics US indie print gap fill",
+  "created": "2026-12-30",
+  "status": "queued",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Ground Zero Comics (CV 2207), queued for next run; cross-checked against GCD US publisher 2445.",
+  "source": "comicvine-api",
+  "addedCount": 4,
+  "byPublisher": {
+    "Ground Zero Comics": 4
+  },
+  "rows": [
+    [
+      "groundzero-harpy-prize-of-the-overlord-1996-3",
+      "Harpy: Prize of the Overlord",
+      "3",
+      "Ground Zero Comics",
+      "1997-04-01",
+      "",
+      "",
+      "Harpy: Prize of the Overlord #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3973737-har3.jpg"
+      }
+    ],
+    [
+      "groundzero-harpy-prize-of-the-overlord-1996-2",
+      "Harpy: Prize of the Overlord",
+      "2",
+      "Ground Zero Comics",
+      "1997-02-01",
+      "",
+      "",
+      "Harpy: Prize of the Overlord #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/625805-harpy._prize_of_the_overlord___no.2__1997.jpg"
+      }
+    ],
+    [
+      "groundzero-widow-cinegraphic-special-daughter-of-da-1996-1",
+      "Widow Cinegraphic Special: Daughter Of Darkness",
+      "1",
+      "Ground Zero Comics",
+      "1996-09-01",
+      "",
+      "",
+      "Widow Cinegraphic Special: Daughter Of Darkness #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/645136-widow1.jpg"
+      }
+    ],
+    [
+      "groundzero-the-shadowalker-chronicles-1991-1",
+      "The Shadowalker Chronicles",
+      "1",
+      "Ground Zero Comics",
+      "1991-07-01",
+      "",
+      "",
+      "The Shadowalker Chronicles #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/645111-sharow1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
