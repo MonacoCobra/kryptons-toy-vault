@@ -1,0 +1,1694 @@
+{
+  "id": "batch-197-cv-indie-revolutionary",
+  "title": "Revolutionary Comics US indie print gap fill",
+  "created": "2026-12-30",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Revolutionary (CV 518), catalog label Revolutionary; cross-checked against GCD US publisher 716.",
+  "source": "comicvine-api+gcd-dump",
+  "addedCount": 93,
+  "byPublisher": {
+    "Revolutionary": 93
+  },
+  "rows": [
+    [
+      "revolutionary-the-elvis-presley-experience-1992-7",
+      "The Elvis Presley Experience",
+      "7",
+      "Revolutionary",
+      "1994-04-01",
+      "",
+      "",
+      "The Elvis Presley Experience #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "300078"
+      }
+    ],
+    [
+      "revolutionary-michael-jordan-tribute-1994-1",
+      "Michael Jordan Tribute",
+      "1",
+      "Revolutionary",
+      "1994-01-01",
+      "",
+      "",
+      "Michael Jordan Tribute #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2771000-mich1.jpg"
+      }
+    ],
+    [
+      "revolutionary-alternative-comics-1994-1",
+      "Alternative Comics",
+      "1",
+      "Revolutionary",
+      "1994-01-01",
+      "",
+      "",
+      "Alternative Comics #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2695573-alt1.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-65",
+      "Rock N' Roll Comics",
+      "65",
+      "Revolutionary",
+      "1993-11-01",
+      "",
+      "",
+      "Rock N' Roll Comics #65",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630854-65.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-64",
+      "Rock N' Roll Comics",
+      "64",
+      "Revolutionary",
+      "1993-10-01",
+      "",
+      "",
+      "Rock N' Roll Comics #64",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630853-64.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-63",
+      "Rock N' Roll Comics",
+      "63",
+      "Revolutionary",
+      "1993-09-01",
+      "",
+      "",
+      "Rock N' Roll Comics #63",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630851-63.jpg"
+      }
+    ],
+    [
+      "revolutionary-baseball-legends-comics-1992-19",
+      "Baseball Legends Comics",
+      "19",
+      "Revolutionary",
+      "1993-09-01",
+      "",
+      "",
+      "Baseball Legends Comics #19",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "273566"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-62",
+      "Rock N' Roll Comics",
+      "62",
+      "Revolutionary",
+      "1993-08-01",
+      "",
+      "",
+      "Rock N' Roll Comics #62",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630850-62.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-15",
+      "Sports Superstars Comics",
+      "15",
+      "Revolutionary",
+      "1993-06-30",
+      "",
+      "",
+      "Sports Superstars Comics #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097958-254949.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-60",
+      "Rock N' Roll Comics",
+      "60",
+      "Revolutionary",
+      "1993-06-01",
+      "",
+      "",
+      "Rock N' Roll Comics #60",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/2230105-60.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-14",
+      "Sports Superstars Comics",
+      "14",
+      "Revolutionary",
+      "1993-05-31",
+      "",
+      "",
+      "Sports Superstars Comics #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2804180-spo14.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-legends-comics-1992-11",
+      "Sports Legends Comics",
+      "11",
+      "Revolutionary",
+      "1993-05-01",
+      "",
+      "",
+      "Sports Legends Comics #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "370730"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-59",
+      "Rock N' Roll Comics",
+      "59",
+      "Revolutionary",
+      "1993-05-01",
+      "",
+      "",
+      "Rock N' Roll Comics #59",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630848-59.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-13",
+      "Sports Superstars Comics",
+      "13",
+      "Revolutionary",
+      "1993-04-30",
+      "",
+      "",
+      "Sports Superstars Comics #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2802594-spo13.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-58",
+      "Rock N' Roll Comics",
+      "58",
+      "Revolutionary",
+      "1993-04-01",
+      "",
+      "",
+      "Rock N' Roll Comics #58",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/2230103-58.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-11",
+      "Sports Superstars Comics",
+      "11",
+      "Revolutionary",
+      "1993-03-31",
+      "",
+      "",
+      "Sports Superstars Comics #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097952-254945.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-12",
+      "Sports Superstars Comics",
+      "12",
+      "Revolutionary",
+      "1993-03-31",
+      "",
+      "",
+      "Sports Superstars Comics #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097954-254946.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-legends-comics-1992-7",
+      "Sports Legends Comics",
+      "7",
+      "Revolutionary",
+      "1993-03-31",
+      "",
+      "",
+      "Sports Legends Comics #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2792011-spo7.jpg"
+      }
+    ],
+    [
+      "revolutionary-star-jam-comics-1992-10",
+      "Star Jam Comics",
+      "10",
+      "Revolutionary",
+      "1993-03-01",
+      "",
+      "",
+      "Star Jam Comics #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2822526-star10.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-57",
+      "Rock N' Roll Comics",
+      "57",
+      "Revolutionary",
+      "1993-03-01",
+      "",
+      "",
+      "Rock N' Roll Comics #57",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/2313078-rock__n__roll_comics_57_00.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-legends-comics-1992-6",
+      "Sports Legends Comics",
+      "6",
+      "Revolutionary",
+      "1993-02-02",
+      "",
+      "",
+      "Sports Legends Comics #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097917-254931.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-annual-1993-1",
+      "Sports Superstars Annual",
+      "1",
+      "Revolutionary",
+      "1993-02-01",
+      "",
+      "",
+      "Sports Superstars Annual #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2800768-spo1.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-56",
+      "Rock N' Roll Comics",
+      "56",
+      "Revolutionary",
+      "1993-02-01",
+      "",
+      "",
+      "Rock N' Roll Comics #56",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630847-56.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-10",
+      "Sports Superstars Comics",
+      "10",
+      "Revolutionary",
+      "1993-01-31",
+      "",
+      "",
+      "Sports Superstars Comics #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097950-254944.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-legends-comics-1992-5",
+      "Sports Legends Comics",
+      "5",
+      "Revolutionary",
+      "1993-01-31",
+      "",
+      "",
+      "Sports Legends Comics #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097916-254930.jpg"
+      }
+    ],
+    [
+      "revolutionary-led-zeppelin-experience-1992-4",
+      "The Led Zeppelin Experience",
+      "4",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "The Led Zeppelin Experience #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2761582-led4.jpg"
+      }
+    ],
+    [
+      "revolutionary-star-jam-comics-1992-8",
+      "Star Jam Comics",
+      "8",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Star Jam Comics #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2818676-star8.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-55",
+      "Rock N' Roll Comics",
+      "55",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Rock N' Roll Comics #55",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/2288719-rock__n__roll_comics_55_00.jpg"
+      }
+    ],
+    [
+      "revolutionary-queen-s-greatest-hits-1993-1",
+      "Queen's Greatest Hits",
+      "1",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Queen's Greatest Hits #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2126476-qgh1.jpg"
+      }
+    ],
+    [
+      "revolutionary-metallica-s-greatest-hits-1993-1",
+      "Metallica's Greatest Hits",
+      "1",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Metallica's Greatest Hits #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2769309-met1.jpg"
+      }
+    ],
+    [
+      "revolutionary-madonna-special-1993-1",
+      "Madonna Special",
+      "1",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Madonna Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2762695-mad1.jpg"
+      }
+    ],
+    [
+      "revolutionary-joe-louis-vs-muhammad-ali-1993-1",
+      "Joe Louis vs. Muhammad Ali",
+      "1",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Joe Louis vs. Muhammad Ali #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097905-792508.jpg"
+      }
+    ],
+    [
+      "revolutionary-hockey-masters-comics-1993-1",
+      "Hockey Masters Comics",
+      "1",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Hockey Masters Comics #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2839062-hoc1.jpg"
+      }
+    ],
+    [
+      "revolutionary-guns-n-roses-greatest-hits-1993-1",
+      "Guns 'n' Roses Greatest Hits",
+      "1",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Guns 'n' Roses Greatest Hits #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2718070-guns1.jpg"
+      }
+    ],
+    [
+      "revolutionary-best-of-the-british-invasion-1993-1",
+      "Best of the British Invasion",
+      "1",
+      "Revolutionary",
+      "1993-01-01",
+      "",
+      "",
+      "Best of the British Invasion #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2697446-best1.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-9",
+      "Sports Superstars Comics",
+      "9",
+      "Revolutionary",
+      "1992-12-31",
+      "",
+      "",
+      "Sports Superstars Comics #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097948-254943.jpg"
+      }
+    ],
+    [
+      "revolutionary-led-zeppelin-experience-1992-3",
+      "The Led Zeppelin Experience",
+      "3",
+      "Revolutionary",
+      "1992-12-01",
+      "",
+      "",
+      "The Led Zeppelin Experience #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2760054-led3.jpg"
+      }
+    ],
+    [
+      "revolutionary-star-jam-comics-1992-7",
+      "Star Jam Comics",
+      "7",
+      "Revolutionary",
+      "1992-12-01",
+      "",
+      "",
+      "Star Jam Comics #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2816884-star7.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-54",
+      "Rock N' Roll Comics",
+      "54",
+      "Revolutionary",
+      "1992-12-01",
+      "",
+      "",
+      "Rock N' Roll Comics #54",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/2305087-rock__n__roll_comics_55_00.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-8",
+      "Sports Superstars Comics",
+      "8",
+      "Revolutionary",
+      "1992-11-30",
+      "",
+      "",
+      "Sports Superstars Comics #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097944-254942.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-53",
+      "Rock N' Roll Comics",
+      "53",
+      "Revolutionary",
+      "1992-11-01",
+      "",
+      "",
+      "Rock N' Roll Comics #53",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630845-53.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-7",
+      "Sports Superstars Comics",
+      "7",
+      "Revolutionary",
+      "1992-10-31",
+      "",
+      "",
+      "Sports Superstars Comics #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097936-254941.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-legends-comics-1992-2",
+      "Sports Legends Comics",
+      "2",
+      "Revolutionary",
+      "1992-10-31",
+      "",
+      "",
+      "Sports Legends Comics #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/128795/4263778-sports%20legends%2002.jpg"
+      }
+    ],
+    [
+      "revolutionary-led-zeppelin-experience-1992-2",
+      "The Led Zeppelin Experience",
+      "2",
+      "Revolutionary",
+      "1992-10-01",
+      "",
+      "",
+      "The Led Zeppelin Experience #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2758353-led2.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-52",
+      "Rock N' Roll Comics",
+      "52",
+      "Revolutionary",
+      "1992-10-01",
+      "",
+      "",
+      "Rock N' Roll Comics #52",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/2272642-rock__n__roll_comics_52_00.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-51",
+      "Rock N' Roll Comics",
+      "51",
+      "Revolutionary",
+      "1992-09-01",
+      "",
+      "",
+      "Rock N' Roll Comics #51",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630844-51.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-5",
+      "Sports Superstars Comics",
+      "5",
+      "Revolutionary",
+      "1992-08-31",
+      "",
+      "",
+      "Sports Superstars Comics #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097930-254939.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-6",
+      "Sports Superstars Comics",
+      "6",
+      "Revolutionary",
+      "1992-08-31",
+      "",
+      "",
+      "Sports Superstars Comics #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097931-254940.jpg"
+      }
+    ],
+    [
+      "revolutionary-led-zeppelin-experience-1992-1",
+      "The Led Zeppelin Experience",
+      "1",
+      "Revolutionary",
+      "1992-08-01",
+      "",
+      "",
+      "The Led Zeppelin Experience #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2756489-led1.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-50",
+      "Rock N' Roll Comics",
+      "50",
+      "Revolutionary",
+      "1992-08-01",
+      "",
+      "",
+      "Rock N' Roll Comics #50",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/2229818-rock__n__roll_comics_50_00.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-4",
+      "Sports Superstars Comics",
+      "4",
+      "Revolutionary",
+      "1992-07-31",
+      "",
+      "",
+      "Sports Superstars Comics #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097928-254938.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-49",
+      "Rock N' Roll Comics",
+      "49",
+      "Revolutionary",
+      "1992-07-01",
+      "",
+      "",
+      "Rock N' Roll Comics #49",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630843-49.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-3",
+      "Sports Superstars Comics",
+      "3",
+      "Revolutionary",
+      "1992-06-30",
+      "",
+      "",
+      "Sports Superstars Comics #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097926-254937.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-48",
+      "Rock N' Roll Comics",
+      "48",
+      "Revolutionary",
+      "1992-06-04",
+      "",
+      "",
+      "Rock N' Roll Comics #48",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630842-48.jpg"
+      }
+    ],
+    [
+      "revolutionary-star-jam-comics-1992-2",
+      "Star Jam Comics",
+      "2",
+      "Revolutionary",
+      "1992-06-01",
+      "",
+      "",
+      "Star Jam Comics #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/635202-star2.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-2",
+      "Sports Superstars Comics",
+      "2",
+      "Revolutionary",
+      "1992-05-31",
+      "",
+      "",
+      "Sports Superstars Comics #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097921-254936.jpg"
+      }
+    ],
+    [
+      "revolutionary-the-beatles-experience-1991-8",
+      "The Beatles Experience",
+      "8",
+      "Revolutionary",
+      "1992-05-01",
+      "",
+      "",
+      "The Beatles Experience #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "541344"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-47",
+      "Rock N' Roll Comics",
+      "47",
+      "Revolutionary",
+      "1992-05-01",
+      "",
+      "",
+      "Rock N' Roll Comics #47",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630841-47.jpg"
+      }
+    ],
+    [
+      "revolutionary-sports-superstars-comics-1992-1",
+      "Sports Superstars Comics",
+      "1",
+      "Revolutionary",
+      "1992-04-30",
+      "",
+      "",
+      "Sports Superstars Comics #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/2097920-254935.jpg"
+      }
+    ],
+    [
+      "revolutionary-star-jam-comics-1992-1",
+      "Star Jam Comics",
+      "1",
+      "Revolutionary",
+      "1992-04-01",
+      "",
+      "",
+      "Star Jam Comics #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/635190-star1.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-46",
+      "Rock N' Roll Comics",
+      "46",
+      "Revolutionary",
+      "1992-04-01",
+      "",
+      "",
+      "Rock N' Roll Comics #46",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630840-46.jpg"
+      }
+    ],
+    [
+      "revolutionary-beatles-experience-1991-7",
+      "The Beatles Experience",
+      "7",
+      "Revolutionary",
+      "1992-03-01",
+      "",
+      "",
+      "The Beatles Experience #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/635022-beatles7.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-45",
+      "Rock N' Roll Comics",
+      "45",
+      "Revolutionary",
+      "1992-03-01",
+      "",
+      "",
+      "Rock N' Roll Comics #45",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630839-45.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-43",
+      "Rock N' Roll Comics",
+      "43",
+      "Revolutionary",
+      "1992-02-01",
+      "",
+      "",
+      "Rock N' Roll Comics #43",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630837-43.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-44",
+      "Rock N' Roll Comics",
+      "44",
+      "Revolutionary",
+      "1992-02-01",
+      "",
+      "",
+      "Rock N' Roll Comics #44",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630838-44.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-42",
+      "Rock N' Roll Comics",
+      "42",
+      "Revolutionary",
+      "1992-01-01",
+      "",
+      "",
+      "Rock N' Roll Comics #42",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630836-42.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-39",
+      "Rock N' Roll Comics",
+      "39",
+      "Revolutionary",
+      "1991-12-01",
+      "",
+      "",
+      "Rock N' Roll Comics #39",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630833-39.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-40",
+      "Rock N' Roll Comics",
+      "40",
+      "Revolutionary",
+      "1991-12-01",
+      "",
+      "",
+      "Rock N' Roll Comics #40",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630834-40.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-37",
+      "Rock N' Roll Comics",
+      "37",
+      "Revolutionary",
+      "1991-11-01",
+      "",
+      "",
+      "Rock N' Roll Comics #37",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630831-37.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-36",
+      "Rock N' Roll Comics",
+      "36",
+      "Revolutionary",
+      "1991-10-01",
+      "",
+      "",
+      "Rock N' Roll Comics #36",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630830-36.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-33",
+      "Rock N' Roll Comics",
+      "33",
+      "Revolutionary",
+      "1991-09-01",
+      "",
+      "",
+      "Rock N' Roll Comics #33",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630828-33.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-34",
+      "Rock N' Roll Comics",
+      "34",
+      "Revolutionary",
+      "1991-09-01",
+      "",
+      "",
+      "Rock N' Roll Comics #34",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630829-34.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-32",
+      "Rock N' Roll Comics",
+      "32",
+      "Revolutionary",
+      "1991-08-01",
+      "",
+      "",
+      "Rock N' Roll Comics #32",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/9116/2230100-32.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-29",
+      "Rock N' Roll Comics",
+      "29",
+      "Revolutionary",
+      "1991-07-01",
+      "",
+      "",
+      "Rock N' Roll Comics #29",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630825-29.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-30",
+      "Rock N' Roll Comics",
+      "30",
+      "Revolutionary",
+      "1991-07-01",
+      "",
+      "",
+      "Rock N' Roll Comics #30",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630826-30.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-28",
+      "Rock N' Roll Comics",
+      "28",
+      "Revolutionary",
+      "1991-06-01",
+      "",
+      "",
+      "Rock N' Roll Comics #28",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630824-28.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-25",
+      "Rock N' Roll Comics",
+      "25",
+      "Revolutionary",
+      "1991-05-01",
+      "",
+      "",
+      "Rock N' Roll Comics #25",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630822-25.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-20",
+      "Rock N' Roll Comics",
+      "20",
+      "Revolutionary",
+      "1991-04-01",
+      "",
+      "",
+      "Rock N' Roll Comics #20",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630817-20.jpg"
+      }
+    ],
+    [
+      "revolutionary-elvis-shrugged-1991-3",
+      "Elvis Shrugged",
+      "3",
+      "Revolutionary",
+      "1991-04-01",
+      "",
+      "",
+      "Elvis Shrugged #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "407849"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-24",
+      "Rock N' Roll Comics",
+      "24",
+      "Revolutionary",
+      "1991-03-01",
+      "",
+      "",
+      "Rock N' Roll Comics #24",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630821-24.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-22",
+      "Rock N' Roll Comics",
+      "22",
+      "Revolutionary",
+      "1991-02-01",
+      "",
+      "",
+      "Rock N' Roll Comics #22",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630819-22.jpg"
+      }
+    ],
+    [
+      "revolutionary-pink-floyd-experience-1991-1",
+      "The Pink Floyd Experience",
+      "1",
+      "Revolutionary",
+      "1991-01-01",
+      "",
+      "",
+      "The Pink Floyd Experience #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2772185-pink1.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-18",
+      "Rock N' Roll Comics",
+      "18",
+      "Revolutionary",
+      "1990-12-01",
+      "",
+      "",
+      "Rock N' Roll Comics #18",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630815-18.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-16",
+      "Rock N' Roll Comics",
+      "16",
+      "Revolutionary",
+      "1990-10-01",
+      "",
+      "",
+      "Rock N' Roll Comics #16",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630812-16.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-15",
+      "Rock N' Roll Comics",
+      "15",
+      "Revolutionary",
+      "1990-09-01",
+      "",
+      "",
+      "Rock N' Roll Comics #15",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/28027/2184896-file_699.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-14",
+      "Rock N' Roll Comics",
+      "14",
+      "Revolutionary",
+      "1990-08-01",
+      "",
+      "",
+      "Rock N' Roll Comics #14",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630811-14.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-13",
+      "Rock N' Roll Comics",
+      "13",
+      "Revolutionary",
+      "1990-07-31",
+      "",
+      "",
+      "Rock N' Roll Comics #13",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630809-13.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-11",
+      "Rock N' Roll Comics",
+      "11",
+      "Revolutionary",
+      "1990-05-01",
+      "",
+      "",
+      "Rock N' Roll Comics #11",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630805-11.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-10",
+      "Rock N' Roll Comics",
+      "10",
+      "Revolutionary",
+      "1990-04-01",
+      "",
+      "",
+      "Rock N' Roll Comics #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630793-10.jpg"
+      }
+    ],
+    [
+      "revolutionary-stan-back-1990-1",
+      "Stan Back!",
+      "1",
+      "Revolutionary",
+      "1990-01-01",
+      "",
+      "",
+      "Stan Back! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2807453-stan1.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-7",
+      "Rock N' Roll Comics",
+      "7",
+      "Revolutionary",
+      "1990-01-01",
+      "",
+      "",
+      "Rock N' Roll Comics #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630788-7.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-5",
+      "Rock N' Roll Comics",
+      "5",
+      "Revolutionary",
+      "1989-11-01",
+      "",
+      "",
+      "Rock N' Roll Comics #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630786-5.jpg"
+      }
+    ],
+    [
+      "revolutionary-rock-n-roll-comics-1989-3",
+      "Rock N' Roll Comics",
+      "3",
+      "Revolutionary",
+      "1989-09-01",
+      "",
+      "",
+      "Rock N' Roll Comics #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/630784-3.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; GCD key_date for GCD issues (unknown day normalized to 01)",
+    "msrp": "Comic Vine rows: 3.99 placeholder; GCD rows: recorded price or 3.99 placeholder",
+    "covers": "Comic Vine cover image URL where available"
+  }
+}
