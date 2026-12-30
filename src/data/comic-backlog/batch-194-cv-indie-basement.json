@@ -1,0 +1,133 @@
+{
+  "id": "batch-194-cv-indie-basement",
+  "title": "Basement Comics US indie print gap fill",
+  "created": "2026-12-30",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Basement Comics (CV 1899), catalog label Basement; supplemented and cross-checked with GCD US publishers 728 and 891. GCD dates with unknown day use day 01. Alternate-title duplicates, collections and pin-up specials excluded.",
+  "source": "comicvine-api+gcd-dump",
+  "addedCount": 6,
+  "byPublisher": {
+    "Basement": 6
+  },
+  "rows": [
+    [
+      "base-cavewoman-the-river-styx-2016-nn",
+      "Cavewoman: The River Styx",
+      "[nn]",
+      "Basement",
+      "2016-05-18",
+      "",
+      "",
+      "Cavewoman: The River Styx #[nn]",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "2057014",
+        "streetDate": "2016-05-18",
+        "upc": "756970350880"
+      }
+    ],
+    [
+      "base-cavewoman-killing-dinos-101-summer-break-2015-nn",
+      "Cavewoman: Killing Dinos 101 Summer Break",
+      "[nn]",
+      "Basement",
+      "2015-09-09",
+      "",
+      "",
+      "Cavewoman: Killing Dinos 101 Summer Break #[nn]",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "2055549",
+        "streetDate": "2015-09-09",
+        "upc": "702168730897"
+      }
+    ],
+    [
+      "base-cavewoman-journey-2014-2",
+      "Cavewoman: Journey",
+      "2",
+      "Basement",
+      "2014-07-23",
+      "",
+      "",
+      "Cavewoman: Journey #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "1245160",
+        "streetDate": "2014-07-23"
+      }
+    ],
+    [
+      "base-cavewoman-he-said-she-said-2003-nn",
+      "Cavewoman: He Said, She Said",
+      "[nn]",
+      "Basement",
+      "2003-06-01",
+      "",
+      "",
+      "Cavewoman: He Said, She Said #[nn]",
+      3.25,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "2054830"
+      }
+    ],
+    [
+      "basement-tigress-1998-2",
+      "Tigress",
+      "2",
+      "Basement",
+      "1998-08-01",
+      "",
+      "",
+      "Tigress #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/387857-21568-130248-1-tigress.jpg"
+      }
+    ],
+    [
+      "basement-cavewoman-meets-explorers-1997-1",
+      "Cavewoman Meets Explorers",
+      "1",
+      "Basement",
+      "1997-08-01",
+      "",
+      "",
+      "Cavewoman Meets Explorers #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50638/987943-cavewoman___meets_explorers__1___page_1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; GCD key_date or on-sale date for GCD issues (unknown day normalized to 01)",
+    "msrp": "Comic Vine rows: 3.99 placeholder; GCD rows: recorded price",
+    "covers": "Comic Vine cover image URL where available"
+  }
+}
