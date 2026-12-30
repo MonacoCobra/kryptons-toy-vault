@@ -1,0 +1,146 @@
+{
+  "id": "batch-196-cv-indie-brainstorm",
+  "title": "Brainstorm Comics US indie print gap fill",
+  "created": "2026-12-30",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Brainstorm (CV 2244), cross-checked against GCD US publishers 3336 and 4377. Issues that GCD assigns to successor Vamperotica Entertainment retain that publisher label. Alternate-title duplicates and pin-up collections excluded.",
+  "source": "comicvine-api",
+  "addedCount": 7,
+  "byPublisher": {
+    "Vamperotica Entertainment": 7
+  },
+  "rows": [
+    [
+      "brainstorm-vamperotica-dark-fantasy-2003-1",
+      "Vamperotica: Dark Fantasy",
+      "1",
+      "Vamperotica Entertainment",
+      "2003-01-01",
+      "",
+      "",
+      "Vamperotica: Dark Fantasy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/1032209-vampidarkfantasy1a.jpg"
+      }
+    ],
+    [
+      "brainstorm-vamperotica-dark-fiction-2001-4",
+      "Vamperotica: Dark Fiction",
+      "4",
+      "Vamperotica Entertainment",
+      "2001-12-31",
+      "",
+      "",
+      "Vamperotica: Dark Fiction #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/4382351-0001.jpg"
+      }
+    ],
+    [
+      "brainstorm-vamperotica-dark-fiction-2001-2",
+      "Vamperotica: Dark Fiction",
+      "2",
+      "Vamperotica Entertainment",
+      "2001-07-01",
+      "",
+      "",
+      "Vamperotica: Dark Fiction #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/4823369-624c601dbda99d757537f9c379dcc551_xl.jpg"
+      }
+    ],
+    [
+      "brainstorm-vamperotica-illustrated-2000-6",
+      "Vamperotica Illustrated",
+      "6",
+      "Vamperotica Entertainment",
+      "2000-10-01",
+      "",
+      "",
+      "Vamperotica Illustrated #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/1032208-vampiillu6a.jpg"
+      }
+    ],
+    [
+      "brainstorm-vamperotica-illustrated-2000-5",
+      "Vamperotica Illustrated",
+      "5",
+      "Vamperotica Entertainment",
+      "2000-09-01",
+      "",
+      "",
+      "Vamperotica Illustrated #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/1032207-vampiillu5a.jpg"
+      }
+    ],
+    [
+      "brainstorm-vamperotica-illustrated-2000-3",
+      "Vamperotica Illustrated",
+      "3",
+      "Vamperotica Entertainment",
+      "2000-08-01",
+      "",
+      "",
+      "Vamperotica Illustrated #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/1032204-vampiillu3a.jpg"
+      }
+    ],
+    [
+      "brainstorm-vamperotica-illustrated-2000-4",
+      "Vamperotica Illustrated",
+      "4",
+      "Vamperotica Entertainment",
+      "2000-08-01",
+      "",
+      "",
+      "Vamperotica Illustrated #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/1032205-vampiillu4a.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
