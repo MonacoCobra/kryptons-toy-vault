@@ -1,0 +1,182 @@
+{
+  "id": "batch-201-cv-indie-blackout",
+  "title": "Blackout Comics US indie print gap fill",
+  "created": "2026-12-31",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Blackout Comics (CV 2157); cross-checked against GCD US publisher 2114.",
+  "source": "comicvine-api",
+  "addedCount": 9,
+  "byPublisher": {
+    "Blackout Comics": 9
+  },
+  "rows": [
+    [
+      "blackout-hari-kari-goes-hollywood-1998-1",
+      "Hari Kari Goes Hollywood",
+      "1",
+      "Blackout Comics",
+      "1998-01-01",
+      "",
+      "",
+      "Hari Kari Goes Hollywood #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/615524-hari_kari_goes_hollywood___no.1__1998.jpg"
+      }
+    ],
+    [
+      "blackout-the-death-of-hari-kari-1997-0",
+      "The Death of Hari Kari",
+      "0",
+      "Blackout Comics",
+      "1997-01-01",
+      "",
+      "",
+      "The Death of Hari Kari #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/8338742-hari_kari_death_00.jpg"
+      }
+    ],
+    [
+      "blackout-hari-kari-the-diary-of-kari-sun-1997-1-2",
+      "Hari Kari: The Diary of Kari Sun",
+      "1/2",
+      "Blackout Comics",
+      "1997-01-01",
+      "",
+      "",
+      "Hari Kari: The Diary of Kari Sun #1/2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/8338755-hari_kari_diary_00.jpg"
+      }
+    ],
+    [
+      "blackout-hari-kari-sexy-summer-rampage-1997-1",
+      "Hari Kari: Sexy Summer Rampage",
+      "1",
+      "Blackout Comics",
+      "1997-01-01",
+      "",
+      "",
+      "Hari Kari: Sexy Summer Rampage #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/620525-harikarisexy1.jpg"
+      }
+    ],
+    [
+      "blackout-hari-kari-bloodshed-1997-1",
+      "Hari Kari: Bloodshed",
+      "1",
+      "Blackout Comics",
+      "1997-01-01",
+      "",
+      "",
+      "Hari Kari: Bloodshed #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/620516-harikaribloodshed1.jpg"
+      }
+    ],
+    [
+      "blackout-hari-kari-manga-adventures-1997-1",
+      "Hari Kari Manga Adventures",
+      "1",
+      "Blackout Comics",
+      "1997-01-01",
+      "",
+      "",
+      "Hari Kari Manga Adventures #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/8338750-hari_kari_manga_01_00.jpg"
+      }
+    ],
+    [
+      "blackout-high-voltage-1996-0",
+      "High Voltage",
+      "0",
+      "Blackout Comics",
+      "1996-04-01",
+      "",
+      "",
+      "High Voltage #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3292914-high1.jpg"
+      }
+    ],
+    [
+      "blackout-hari-kari-the-silence-of-evil-1996-0",
+      "Hari Kari: The Silence of Evil",
+      "0",
+      "Blackout Comics",
+      "1996-01-01",
+      "",
+      "",
+      "Hari Kari: The Silence of Evil #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/8338772-wwww.jpg"
+      }
+    ],
+    [
+      "blackout-hari-kari-live-untamed-1996-0",
+      "Hari Kari: Live & Untamed",
+      "0",
+      "Blackout Comics",
+      "1996-01-01",
+      "",
+      "",
+      "Hari Kari: Live & Untamed #0",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/620519-harikarilive1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
