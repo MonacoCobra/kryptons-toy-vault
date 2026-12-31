@@ -1,0 +1,398 @@
+{
+  "id": "batch-203-cv-indie-boneyard",
+  "title": "Boneyard Press US indie print gap fill",
+  "created": "2026-12-31",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Boneyard Press (CV 1916); cross-checked against GCD US publisher 3467. Dark Angel (1997) is a separate GCD series from Dark Angel (1991).",
+  "source": "comicvine-api",
+  "addedCount": 21,
+  "byPublisher": {
+    "Boneyard Press": 21
+  },
+  "rows": [
+    [
+      "boneyard-zombie-commandos-from-hell-2002-1",
+      "Zombie Commandos from Hell!",
+      "1",
+      "Boneyard Press",
+      "2002-01-01",
+      "",
+      "",
+      "Zombie Commandos from Hell! #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2528523-zom1.jpg"
+      }
+    ],
+    [
+      "boneyard-dead-grrrl-dead-at-21-1998-1",
+      "Dead Grrrl: Dead at 21",
+      "1",
+      "Boneyard Press",
+      "1998-01-01",
+      "",
+      "",
+      "Dead Grrrl: Dead at 21 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2402991-dea1.jpg"
+      }
+    ],
+    [
+      "boneyard-dark-angel-1997-3",
+      "Dark Angel (1997)",
+      "3",
+      "Boneyard Press",
+      "1997-10-01",
+      "",
+      "",
+      "Dark Angel (1997) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/8291851-darkangel_v2003_page_00.jpg"
+      }
+    ],
+    [
+      "boneyard-dark-angel-1997-2",
+      "Dark Angel (1997)",
+      "2",
+      "Boneyard Press",
+      "1997-08-01",
+      "",
+      "",
+      "Dark Angel (1997) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/8291859-darkangel_v2002_page_00.jpg"
+      }
+    ],
+    [
+      "boneyard-dark-angel-1997-1",
+      "Dark Angel (1997)",
+      "1",
+      "Boneyard Press",
+      "1997-05-01",
+      "",
+      "",
+      "Dark Angel (1997) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/612798-dark_angel___no.1__1997.jpg"
+      }
+    ],
+    [
+      "boneyard-young-dracula-prayer-of-the-vampire-1997-1",
+      "Young Dracula: Prayer of the Vampire",
+      "1",
+      "Boneyard Press",
+      "1997-01-01",
+      "",
+      "",
+      "Young Dracula: Prayer of the Vampire #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2799331-you1.jpg"
+      }
+    ],
+    [
+      "boneyard-mazy-devil-1997-1",
+      "Mazy Devil",
+      "1",
+      "Boneyard Press",
+      "1997-01-01",
+      "",
+      "",
+      "Mazy Devil #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2763102-mazy1.jpg"
+      }
+    ],
+    [
+      "boneyard-babylon-crush-1995-5",
+      "Babylon Crush",
+      "5",
+      "Boneyard Press",
+      "1996-03-01",
+      "",
+      "",
+      "Babylon Crush #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/1016559-babyloncrush05.jpg"
+      }
+    ],
+    [
+      "boneyard-babylon-crush-1995-4",
+      "Babylon Crush",
+      "4",
+      "Boneyard Press",
+      "1996-01-01",
+      "",
+      "",
+      "Babylon Crush #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/31300/612788-babylon_crush___no.4__1996.jpg"
+      }
+    ],
+    [
+      "boneyard-babylon-crush-1995-3",
+      "Babylon Crush",
+      "3",
+      "Boneyard Press",
+      "1995-10-01",
+      "",
+      "",
+      "Babylon Crush #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/1016518-babyloncrush03.jpg"
+      }
+    ],
+    [
+      "boneyard-sever-1995-2",
+      "Sever",
+      "2",
+      "Boneyard Press",
+      "1995-08-01",
+      "",
+      "",
+      "Sever #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11/110017/8545629-wwww.jpg"
+      }
+    ],
+    [
+      "boneyard-babylon-crush-1995-1",
+      "Babylon Crush",
+      "1",
+      "Boneyard Press",
+      "1995-05-01",
+      "",
+      "",
+      "Babylon Crush #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/13923/1016475-babyloncrush01sm.jpg"
+      }
+    ],
+    [
+      "boneyard-true-sin-1995-1",
+      "True Sin",
+      "1",
+      "Boneyard Press",
+      "1995-01-01",
+      "",
+      "",
+      "True Sin #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2804412-true1.jpg"
+      }
+    ],
+    [
+      "boneyard-rant-1994-1",
+      "Rant",
+      "1",
+      "Boneyard Press",
+      "1994-01-01",
+      "",
+      "",
+      "Rant #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2772652-rant1.jpg"
+      }
+    ],
+    [
+      "boneyard-outlaw-nation-1993-2",
+      "Outlaw Nation (1993)",
+      "2",
+      "Boneyard Press",
+      "1994-01-01",
+      "",
+      "",
+      "Outlaw Nation (1993) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2771338-out2.jpg"
+      }
+    ],
+    [
+      "boneyard-darkseed-and-other-defamations-1993-1",
+      "Darkseed and Other Defamations",
+      "1",
+      "Boneyard Press",
+      "1993-09-01",
+      "",
+      "",
+      "Darkseed and Other Defamations #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/1866725-01.jpg"
+      }
+    ],
+    [
+      "boneyard-dahmer-s-zombie-squad-1993-1",
+      "Dahmer's Zombie Squad",
+      "1",
+      "Boneyard Press",
+      "1993-02-01",
+      "",
+      "",
+      "Dahmer's Zombie Squad #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2468731-dah1.jpg"
+      }
+    ],
+    [
+      "boneyard-true-gein-1993-1",
+      "True Gein",
+      "1",
+      "Boneyard Press",
+      "1993-01-01",
+      "",
+      "",
+      "True Gein #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2797313-true1.jpg"
+      }
+    ],
+    [
+      "boneyard-billy-the-kid-cowboy-psycho-1993-1",
+      "Billy the Kid: Cowboy Psycho",
+      "1",
+      "Boneyard Press",
+      "1993-01-01",
+      "",
+      "",
+      "Billy the Kid: Cowboy Psycho #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2811033-bill1.jpg"
+      }
+    ],
+    [
+      "boneyard-thanatos-syndrome-1992-1",
+      "Thanatos Syndrome",
+      "1",
+      "Boneyard Press",
+      "1992-01-01",
+      "",
+      "",
+      "Thanatos Syndrome #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2790162-tha.jpg"
+      }
+    ],
+    [
+      "boneyard-dead-man-walking-1992-1",
+      "Dead Man Walking",
+      "1",
+      "Boneyard Press",
+      "1992-01-01",
+      "",
+      "",
+      "Dead Man Walking #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2451998-dead1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
