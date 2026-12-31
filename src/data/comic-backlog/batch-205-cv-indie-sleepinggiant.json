@@ -1,0 +1,112 @@
+{
+  "id": "batch-205-cv-indie-sleepinggiant",
+  "title": "Sleeping Giant Comics US indie print gap fill",
+  "created": "2026-12-31",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Sleeping Giant Comics (CV 2251); cross-checked and supplemented with GCD US publisher 880.",
+  "source": "comicvine-api+gcd-dump",
+  "addedCount": 5,
+  "byPublisher": {
+    "Sleeping Giant Comics": 5
+  },
+  "rows": [
+    [
+      "sleepinggiant-the-s-h-o-p-2000-1",
+      "The S.H.O.P.",
+      "1",
+      "Sleeping Giant Comics",
+      "2000-12-31",
+      "",
+      "",
+      "The S.H.O.P. #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/6109535-sho1.jpg"
+      }
+    ],
+    [
+      "sleepinggiant-broccoli-agenda-1999-1",
+      "The Broccoli Agenda",
+      "1",
+      "Sleeping Giant Comics",
+      "1999-12-31",
+      "",
+      "",
+      "The Broccoli Agenda #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/667376-broc1.jpg"
+      }
+    ],
+    [
+      "sleepinggiant-threshold-the-stamp-collector-1997-1",
+      "Threshold: The Stamp Collector",
+      "1",
+      "Sleeping Giant Comics",
+      "1997-12-31",
+      "",
+      "",
+      "Threshold: The Stamp Collector #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/6109493-thr1.jpg"
+      }
+    ],
+    [
+      "sleepinggiant-death-by-chocolate-sir-geoffrey-and-the--1997-nn",
+      "Death by Chocolate: Sir Geoffrey and the Chocolate Car",
+      "[nn]",
+      "Sleeping Giant Comics",
+      "1997-07-02",
+      "",
+      "",
+      "Death by Chocolate: Sir Geoffrey and the Chocolate Car #[nn]",
+      2.5,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "1774133",
+        "streetDate": "1997-07-02"
+      }
+    ],
+    [
+      "sleepinggiant-death-by-chocolate-the-metabolators-1996-nn",
+      "Death by Chocolate: The Metabolators",
+      "[nn]",
+      "Sleeping Giant Comics",
+      "1996-12-11",
+      "",
+      "",
+      "Death by Chocolate: The Metabolators #[nn]",
+      2.5,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "1774132",
+        "streetDate": "1996-12-11"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; GCD key_date or on-sale date for GCD issues (unknown day normalized to 01)",
+    "msrp": "Comic Vine rows: 3.99 placeholder; GCD rows: recorded price or 3.99 placeholder",
+    "covers": "Comic Vine cover image URL where available"
+  }
+}
