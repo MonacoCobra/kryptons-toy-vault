@@ -1,0 +1,200 @@
+{
+  "id": "batch-208-cv-indie-burcham",
+  "title": "Burcham Studio US indie print gap fill",
+  "created": "2026-12-31",
+  "status": "queued",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Burcham Studio (CV 3478), queued for next run; cross-checked against GCD US publisher 3298.",
+  "source": "comicvine-api",
+  "addedCount": 10,
+  "byPublisher": {
+    "Burcham Studio": 10
+  },
+  "rows": [
+    [
+      "burcham-sirens-of-the-lost-world-1991-1",
+      "Sirens of the Lost World",
+      "1",
+      "Burcham Studio",
+      "1991-12-31",
+      "",
+      "",
+      "Sirens of the Lost World #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5507696-sir1.jpg"
+      }
+    ],
+    [
+      "burcham-chamber-of-evil-1991-1",
+      "Chamber of Evil",
+      "1",
+      "Burcham Studio",
+      "1991-12-31",
+      "",
+      "",
+      "Chamber of Evil #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5507679-cha1.jpg"
+      }
+    ],
+    [
+      "burcham-the-scarlet-zombie-1991-1",
+      "The Scarlet Zombie",
+      "1",
+      "Burcham Studio",
+      "1991-01-20",
+      "",
+      "",
+      "The Scarlet Zombie #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3120700-the%20scarlet%20zombie%20v2001%20001%20%282001%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "burcham-dark-wolf-halloween-special-1991-1",
+      "Dark Wolf Halloween Special",
+      "1",
+      "Burcham Studio",
+      "1991-01-01",
+      "",
+      "",
+      "Dark Wolf Halloween Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2540783-dark1.jpg"
+      }
+    ],
+    [
+      "burcham-fana-1990-1",
+      "Fana",
+      "1",
+      "Burcham Studio",
+      "1990-12-31",
+      "",
+      "",
+      "Fana #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/51078/1125857-fana1.jpeg"
+      }
+    ],
+    [
+      "burcham-alien-princess-1990-1",
+      "Alien Princess",
+      "1",
+      "Burcham Studio",
+      "1990-12-31",
+      "",
+      "",
+      "Alien Princess #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5107747-ali1.jpg"
+      }
+    ],
+    [
+      "burcham-star-rovers-1990-1",
+      "Star Rovers",
+      "1",
+      "Burcham Studio",
+      "1990-01-01",
+      "",
+      "",
+      "Star Rovers #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3464263-star1.jpg"
+      }
+    ],
+    [
+      "burcham-dark-wolf-1990-1",
+      "Dark Wolf (1990)",
+      "1",
+      "Burcham Studio",
+      "1990-01-01",
+      "",
+      "",
+      "Dark Wolf (1990) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2563515-dark1.jpg"
+      }
+    ],
+    [
+      "burcham-stargators-1989-1",
+      "Stargators",
+      "1",
+      "Burcham Studio",
+      "1989-12-31",
+      "",
+      "",
+      "Stargators #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/5677364-stargators1a.jpg"
+      }
+    ],
+    [
+      "burcham-dober-man-1989-1",
+      "Dober-Man (1989)",
+      "1",
+      "Burcham Studio",
+      "1989-12-31",
+      "",
+      "",
+      "Dober-Man (1989) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/639043-dober1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
