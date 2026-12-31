@@ -1,0 +1,434 @@
+{
+  "id": "batch-204-cv-indie-bravenewwords",
+  "title": "Brave New Words US indie print gap fill",
+  "created": "2026-12-31",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Brave New Words (CV 462); cross-checked and supplemented with GCD US publisher 635.",
+  "source": "comicvine-api+gcd-dump",
+  "addedCount": 23,
+  "byPublisher": {
+    "Brave New Words": 23
+  },
+  "rows": [
+    [
+      "bravenewwords-uberdub-1991-3",
+      "Uberdub",
+      "3",
+      "Brave New Words",
+      "1992-07-01",
+      "",
+      "",
+      "Uberdub #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9029541-2943648248-81441.jpg"
+      }
+    ],
+    [
+      "bravenewwords-crazy-for-the-girl-1992-1",
+      "Crazy for the Girl",
+      "1",
+      "Brave New Words",
+      "1992-07-01",
+      "",
+      "",
+      "Crazy for the Girl #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9027810-1.jpg"
+      }
+    ],
+    [
+      "bravenewwords-oz-squad-1991-3",
+      "Oz Squad",
+      "3",
+      "Brave New Words",
+      "1992-02-01",
+      "",
+      "",
+      "Oz Squad #3",
+      2.5,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "50647"
+      }
+    ],
+    [
+      "bravenewwords-oz-squad-1991-2",
+      "Oz Squad",
+      "2",
+      "Brave New Words",
+      "1992-01-01",
+      "",
+      "",
+      "Oz Squad #2",
+      2.5,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "799707"
+      }
+    ],
+    [
+      "bravenewwords-misspent-youths-1991-5",
+      "Misspent Youths",
+      "5",
+      "Brave New Words",
+      "1991-12-01",
+      "",
+      "",
+      "Misspent Youths #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9019907-1967266427-79419.jpg"
+      }
+    ],
+    [
+      "bravenewwords-oz-squad-1991-1",
+      "Oz Squad",
+      "1",
+      "Brave New Words",
+      "1991-10-01",
+      "",
+      "",
+      "Oz Squad #1",
+      2.5,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "799706"
+      }
+    ],
+    [
+      "bravenewwords-uberdub-1991-1",
+      "Uberdub",
+      "1",
+      "Brave New Words",
+      "1991-08-01",
+      "",
+      "",
+      "Uberdub #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9029535-1.jpg"
+      }
+    ],
+    [
+      "bravenewwords-uberdub-1991-2",
+      "Uberdub",
+      "2",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Uberdub #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9029537-2.jpg"
+      }
+    ],
+    [
+      "bravenewwords-the-contaminated-zone-1991-1",
+      "The Contaminated Zone",
+      "1",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "The Contaminated Zone #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9024792-1905610363-79418.jpg"
+      }
+    ],
+    [
+      "bravenewwords-the-contaminated-zone-1991-2",
+      "The Contaminated Zone",
+      "2",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "The Contaminated Zone #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9024798-2.jpg"
+      }
+    ],
+    [
+      "bravenewwords-the-contaminated-zone-1991-3",
+      "The Contaminated Zone",
+      "3",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "The Contaminated Zone #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9024802-0991888109-79481.jpg"
+      }
+    ],
+    [
+      "bravenewwords-stinz-1991-3",
+      "Stinz (1991)",
+      "3",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Stinz (1991) #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30860-4683-34351-1-stinz.jpg"
+      }
+    ],
+    [
+      "bravenewwords-polis-1991-1",
+      "Polis",
+      "1",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Polis #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9021280-1.jpg"
+      }
+    ],
+    [
+      "bravenewwords-polis-1991-2",
+      "Polis",
+      "2",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Polis #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9021281-2.jpg"
+      }
+    ],
+    [
+      "bravenewwords-polis-1991-3",
+      "Polis",
+      "3",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Polis #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9021282-3.jpg"
+      }
+    ],
+    [
+      "bravenewwords-misspent-youths-1991-2",
+      "Misspent Youths",
+      "2",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Misspent Youths #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9019903-2713416642-79419.jpg"
+      }
+    ],
+    [
+      "bravenewwords-misspent-youths-1991-3",
+      "Misspent Youths",
+      "3",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Misspent Youths #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9019905-9581036095-39192.jpg"
+      }
+    ],
+    [
+      "bravenewwords-misspent-youths-1991-4",
+      "Misspent Youths",
+      "4",
+      "Brave New Words",
+      "1991-07-01",
+      "",
+      "",
+      "Misspent Youths #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9019906-0556985298-79419.jpg"
+      }
+    ],
+    [
+      "bravenewwords-stinz-1991-2",
+      "Stinz (1991)",
+      "2",
+      "Brave New Words",
+      "1991-05-01",
+      "",
+      "",
+      "Stinz (1991) #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30683-4683-34149-1-stinz.jpg"
+      }
+    ],
+    [
+      "bravenewwords-misspent-youths-1991-1",
+      "Misspent Youths",
+      "1",
+      "Brave New Words",
+      "1991-05-01",
+      "",
+      "",
+      "Misspent Youths #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9019902-2540411782-79419.jpg"
+      }
+    ],
+    [
+      "bravenewwords-post-mortem-1991-1",
+      "Post-Mortem",
+      "1",
+      "Brave New Words",
+      "1991-01-02",
+      "",
+      "",
+      "Post-Mortem #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/55858/3083212-post%20mortem%20%281990_10_13%29%20-%20page%201.jpg"
+      }
+    ],
+    [
+      "bravenewwords-stinz-1991-1",
+      "Stinz (1991)",
+      "1",
+      "Brave New Words",
+      "1991-01-01",
+      "",
+      "",
+      "Stinz (1991) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/4/30311-4683-33721-1-stinz.jpg"
+      }
+    ],
+    [
+      "bravenewwords-fix-1990-1",
+      "Fix (1990)",
+      "1",
+      "Brave New Words",
+      "1990-01-15",
+      "",
+      "",
+      "Fix (1990) #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3046370-fix1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; GCD key_date or on-sale date for GCD issues (unknown day normalized to 01)",
+    "msrp": "Comic Vine rows: 3.99 placeholder; GCD rows: recorded price or 3.99 placeholder",
+    "covers": "Comic Vine cover image URL where available"
+  }
+}
