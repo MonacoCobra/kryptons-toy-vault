@@ -1,0 +1,326 @@
+{
+  "id": "batch-207-cv-indie-comiczone",
+  "title": "Comic Zone Productions US indie print gap fill",
+  "created": "2026-12-31",
+  "status": "queued",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comic Zone Productions (CV 2946), queued for next run; cross-checked against GCD US publisher 2878.",
+  "source": "comicvine-api",
+  "addedCount": 17,
+  "byPublisher": {
+    "Comic Zone Productions": 17
+  },
+  "rows": [
+    [
+      "comiczone-jfk-assassination-frame-313-1993-1",
+      "JFK Assassination: Frame 313",
+      "1",
+      "Comic Zone Productions",
+      "1993-12-31",
+      "",
+      "",
+      "JFK Assassination: Frame 313 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/3996046-jfk1.jpg"
+      }
+    ],
+    [
+      "comiczone-day-of-the-dead-stooperman-1993-1",
+      "Day of the Dead Stooperman",
+      "1",
+      "Comic Zone Productions",
+      "1993-06-29",
+      "",
+      "",
+      "Day of the Dead Stooperman #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3074330-day%20of%20the%20dead%20stooperman%20v1993%20%281993%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "comiczone-lycra-woman-and-spandex-girl-valentine-s-1993-1",
+      "Lycra-Woman and Spandex Girl Valentine Special",
+      "1",
+      "Comic Zone Productions",
+      "1993-04-01",
+      "",
+      "",
+      "Lycra-Woman and Spandex Girl Valentine Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2188195-lyc.jpg"
+      }
+    ],
+    [
+      "comiczone-lycra-woman-spandex-girl-christmas-77-sp-1993-1",
+      "Lycra Woman & Spandex Girl Christmas '77 Special",
+      "1",
+      "Comic Zone Productions",
+      "1993-03-31",
+      "",
+      "",
+      "Lycra Woman & Spandex Girl Christmas '77 Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/12/124613/3909960-lycra%20woman%20%26%20spandex%20girl%20-%20christmas%20%27%20special%20077%20%281993%29%20pagecover.jpg"
+      }
+    ],
+    [
+      "comiczone-psycho-killers-1995-12",
+      "Psycho Killers",
+      "12",
+      "Comic Zone Productions",
+      "1993-03-01",
+      "",
+      "",
+      "Psycho Killers #12",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50734/2156095-psychokillers12.jpg"
+      }
+    ],
+    [
+      "comiczone-psycho-killers-1995-10",
+      "Psycho Killers",
+      "10",
+      "Comic Zone Productions",
+      "1993-01-01",
+      "",
+      "",
+      "Psycho Killers #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50734/2156090-psychokillers10.jpg"
+      }
+    ],
+    [
+      "comiczone-lycra-woman-and-spandex-girl-time-travel-1993-1",
+      "Lycra-Woman and Spandex Girl Time Travel Special",
+      "1",
+      "Comic Zone Productions",
+      "1993-01-01",
+      "",
+      "",
+      "Lycra-Woman and Spandex Girl Time Travel Special #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2187006-lyc1.jpg"
+      }
+    ],
+    [
+      "comiczone-ufo-s-alien-contact-1992-1",
+      "UFO's: Alien Contact",
+      "1",
+      "Comic Zone Productions",
+      "1992-12-31",
+      "",
+      "",
+      "UFO's: Alien Contact #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4230143-ufo1.jpg"
+      }
+    ],
+    [
+      "comiczone-killer-cults-1992-1",
+      "Killer Cults",
+      "1",
+      "Comic Zone Productions",
+      "1992-12-31",
+      "",
+      "",
+      "Killer Cults #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4012583-kil1.jpg"
+      }
+    ],
+    [
+      "comiczone-freaks-of-nature-1992-1",
+      "Freaks of Nature",
+      "1",
+      "Comic Zone Productions",
+      "1992-12-31",
+      "",
+      "",
+      "Freaks of Nature #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4003665-fre1.jpg"
+      }
+    ],
+    [
+      "comiczone-psycho-killers-1995-9",
+      "Psycho Killers",
+      "9",
+      "Comic Zone Productions",
+      "1992-12-01",
+      "",
+      "",
+      "Psycho Killers #9",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50734/2156088-psychokillers9.jpg"
+      }
+    ],
+    [
+      "comiczone-war-criminals-1992-1",
+      "War Criminals",
+      "1",
+      "Comic Zone Productions",
+      "1992-11-30",
+      "",
+      "",
+      "War Criminals #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4215774-war1.jpg"
+      }
+    ],
+    [
+      "comiczone-psycho-killers-1995-8",
+      "Psycho Killers",
+      "8",
+      "Comic Zone Productions",
+      "1992-11-01",
+      "",
+      "",
+      "Psycho Killers #8",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/1832914-gacy1.jpg"
+      }
+    ],
+    [
+      "comiczone-psycho-killers-1995-7",
+      "Psycho Killers",
+      "7",
+      "Comic Zone Productions",
+      "1992-10-01",
+      "",
+      "",
+      "Psycho Killers #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/5/50734/2156084-judiasbuenoano7.jpg"
+      }
+    ],
+    [
+      "comiczone-legends-folklore-1992-1",
+      "Legends & Folklore",
+      "1",
+      "Comic Zone Productions",
+      "1992-09-30",
+      "",
+      "",
+      "Legends & Folklore #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4033617-leg1.jpg"
+      }
+    ],
+    [
+      "comiczone-psycho-killers-1995-5",
+      "Psycho Killers",
+      "5",
+      "Comic Zone Productions",
+      "1992-08-01",
+      "",
+      "",
+      "Psycho Killers #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/1832913-dahmer1.jpg"
+      }
+    ],
+    [
+      "comiczone-psycho-killers-1995-3",
+      "Psycho Killers",
+      "3",
+      "Comic Zone Productions",
+      "1992-04-01",
+      "",
+      "",
+      "Psycho Killers #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/1832911-81801_20070410121953_large.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
