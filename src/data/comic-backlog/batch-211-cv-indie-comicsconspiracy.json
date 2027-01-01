@@ -1,0 +1,224 @@
+{
+  "id": "batch-211-cv-indie-comicsconspiracy",
+  "title": "Comics Conspiracy US indie print gap fill",
+  "created": "2027-01-01",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Comics Conspiracy (CV 3007); cross-checked and supplemented with US GCD publisher 3134.",
+  "source": "comicvine-api+gcd-dump",
+  "addedCount": 11,
+  "byPublisher": {
+    "Comics Conspiracy": 11
+  },
+  "rows": [
+    [
+      "comicsconspiracy-b-a-b-e-force-2002-3",
+      "B.A.B.E. Force",
+      "3",
+      "Comics Conspiracy",
+      "2002-11-01",
+      "",
+      "",
+      "B.A.B.E. Force #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/622953-babe3.jpg"
+      }
+    ],
+    [
+      "comicsconspiracy-b-a-b-e-force-2002-2",
+      "B.A.B.E. Force",
+      "2",
+      "Comics Conspiracy",
+      "2002-09-01",
+      "",
+      "",
+      "B.A.B.E. Force #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/622952-babe2.jpg"
+      }
+    ],
+    [
+      "comicsconspiracy-b-a-b-e-force-2002-1",
+      "B.A.B.E. Force",
+      "1",
+      "Comics Conspiracy",
+      "2002-07-01",
+      "",
+      "",
+      "B.A.B.E. Force #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/622948-babe1.jpg"
+      }
+    ],
+    [
+      "comicsconspiracy-the-exec-2001-1",
+      "The Exec",
+      "1",
+      "Comics Conspiracy",
+      "2001-08-01",
+      "",
+      "",
+      "The Exec #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/11307/247288-19836-118912-1-the-exec.jpg"
+      }
+    ],
+    [
+      "comicsconspiracy-taxman-2000-1",
+      "Taxman",
+      "1",
+      "Comics Conspiracy",
+      "2000-04-01",
+      "",
+      "",
+      "Taxman #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/2/26751/623050-tax1.jpg"
+      }
+    ],
+    [
+      "comicsconspiracy-operator-99-1999-1",
+      "Operator 99",
+      "1",
+      "Comics Conspiracy",
+      "1999-12-01",
+      "",
+      "",
+      "Operator 99 #1",
+      3.95,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "2519027",
+        "upc": "65566767372400111"
+      }
+    ],
+    [
+      "comicsconspiracy-para-troop-1998-6",
+      "Para Troop",
+      "6",
+      "Comics Conspiracy",
+      "1999-04-01",
+      "",
+      "",
+      "Para Troop #6",
+      2.95,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "717278",
+        "upc": "65566727272900611"
+      }
+    ],
+    [
+      "comicsconspiracy-para-troop-1998-5",
+      "Para Troop",
+      "5",
+      "Comics Conspiracy",
+      "1999-02-01",
+      "",
+      "",
+      "Para Troop #5",
+      2.95,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "717277",
+        "upc": "65566727272900511"
+      }
+    ],
+    [
+      "comicsconspiracy-para-troop-1998-4",
+      "Para Troop",
+      "4",
+      "Comics Conspiracy",
+      "1998-12-01",
+      "",
+      "",
+      "Para Troop #4",
+      2.95,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "717276",
+        "upc": "65566727272900411"
+      }
+    ],
+    [
+      "comicsconspiracy-para-troop-1998-3",
+      "Para Troop",
+      "3",
+      "Comics Conspiracy",
+      "1998-10-01",
+      "",
+      "",
+      "Para Troop #3",
+      2.95,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "717275",
+        "upc": "65566727272900311"
+      }
+    ],
+    [
+      "comicsconspiracy-para-troop-1998-2",
+      "Para Troop",
+      "2",
+      "Comics Conspiracy",
+      "1998-08-01",
+      "",
+      "",
+      "Para Troop #2",
+      2.95,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "gcdIssueId": "717274",
+        "upc": "65566727272900211"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; GCD key_date or on-sale date for GCD issues (unknown day normalized to 01)",
+    "msrp": "Comic Vine rows: 3.99 placeholder; GCD rows: recorded price or 3.99 placeholder",
+    "covers": "Comic Vine cover image URL where available"
+  }
+}
