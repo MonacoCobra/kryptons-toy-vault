@@ -1,0 +1,56 @@
+{
+  "id": "batch-210-cv-indie-phantasy",
+  "title": "Phantasy Press US indie print gap fill",
+  "created": "2027-01-01",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Phantasy Press (CV 4095); cross-checked against US GCD publisher 3404.",
+  "source": "comicvine-api",
+  "addedCount": 2,
+  "byPublisher": {
+    "Phantasy Press": 2
+  },
+  "rows": [
+    [
+      "phantasy-lordy-lordy-where-s-mr-morty-1984-1",
+      "Lordy, Lordy, Where's Mr. Morty?",
+      "1",
+      "Phantasy Press",
+      "1984-12-31",
+      "",
+      "",
+      "Lordy, Lordy, Where's Mr. Morty? #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/4852953-lor1.jpg"
+      }
+    ],
+    [
+      "phantasy-white-boy-goes-to-hell-1983-1",
+      "White Boy Goes to Hell",
+      "1",
+      "Phantasy Press",
+      "1983-12-31",
+      "",
+      "",
+      "White Boy Goes to Hell #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/5312390-white.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
