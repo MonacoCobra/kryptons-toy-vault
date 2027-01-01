@@ -1,0 +1,404 @@
+{
+  "id": "batch-213-cv-indie-alternative",
+  "title": "Alternative Comics US indie print gap fill",
+  "created": "2027-01-01",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Alternative Comics (CV 3068); cross-checked against US GCD publisher 1245. Graphic novels, collections, reprint and foreign editions excluded.",
+  "source": "comicvine-api",
+  "addedCount": 21,
+  "byPublisher": {
+    "Alternative Comics": 21
+  },
+  "rows": [
+    [
+      "alternative-the-willows-2017-2",
+      "The Willows",
+      "2",
+      "Alternative Comics",
+      "2018-02-28",
+      "",
+      "",
+      "The Willows #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2018-02-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6267260-02.jpg"
+      }
+    ],
+    [
+      "alternative-the-willows-2017-1",
+      "The Willows",
+      "1",
+      "Alternative Comics",
+      "2017-11-30",
+      "",
+      "",
+      "The Willows #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-11-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6149501-01.jpg"
+      }
+    ],
+    [
+      "alternative-vile-2016-2",
+      "Vile",
+      "2",
+      "Alternative Comics",
+      "2016-10-31",
+      "",
+      "",
+      "Vile #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-10-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5490602-02.jpg"
+      }
+    ],
+    [
+      "alternative-vile-2016-1",
+      "Vile",
+      "1",
+      "Alternative Comics",
+      "2016-07-31",
+      "",
+      "",
+      "Vile #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2016-07-13",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5316404-01.jpg"
+      }
+    ],
+    [
+      "alternative-sugar-booger-2013-2",
+      "Sugar Booger",
+      "2",
+      "Alternative Comics",
+      "2014-04-30",
+      "",
+      "",
+      "Sugar Booger #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2014-04-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3779749-02.jpg"
+      }
+    ],
+    [
+      "alternative-sugar-booger-2013-1",
+      "Sugar Booger",
+      "1",
+      "Alternative Comics",
+      "2013-12-01",
+      "",
+      "",
+      "Sugar Booger #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2013-12-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/3524465-01.jpg"
+      }
+    ],
+    [
+      "alternative-hickee-2005-3",
+      "Hickee",
+      "3",
+      "Alternative Comics",
+      "2007-01-01",
+      "",
+      "",
+      "Hickee #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2813365-hick3.jpg"
+      }
+    ],
+    [
+      "alternative-magic-whistle-1998-10",
+      "The Magic Whistle",
+      "10",
+      "Alternative Comics",
+      "2006-05-01",
+      "",
+      "",
+      "The Magic Whistle #10",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2727318-mag10.jpg"
+      }
+    ],
+    [
+      "alternative-hickee-2005-2",
+      "Hickee",
+      "2",
+      "Alternative Comics",
+      "2006-01-01",
+      "",
+      "",
+      "Hickee #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2810669-hick2.jpg"
+      }
+    ],
+    [
+      "alternative-triple-dare-1998-2",
+      "Triple Dare",
+      "2",
+      "Alternative Comics",
+      "2002-07-01",
+      "",
+      "",
+      "Triple Dare #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2794741-trip2.jpg"
+      }
+    ],
+    [
+      "alternative-magic-whistle-1998-7",
+      "The Magic Whistle",
+      "7",
+      "Alternative Comics",
+      "2002-07-01",
+      "",
+      "",
+      "The Magic Whistle #7",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2721366-mag7.jpg"
+      }
+    ],
+    [
+      "alternative-peanutbutter-jeremy-2001-3",
+      "Peanutbutter & Jeremy",
+      "3",
+      "Alternative Comics",
+      "2002-06-01",
+      "",
+      "",
+      "Peanutbutter & Jeremy #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2738352-pea3.jpg"
+      }
+    ],
+    [
+      "alternative-magic-whistle-1998-6",
+      "The Magic Whistle",
+      "6",
+      "Alternative Comics",
+      "2002-02-01",
+      "",
+      "",
+      "The Magic Whistle #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2720030-mag6.jpg"
+      }
+    ],
+    [
+      "alternative-peanutbutter-jeremy-2001-2",
+      "Peanutbutter & Jeremy",
+      "2",
+      "Alternative Comics",
+      "2001-06-01",
+      "",
+      "",
+      "Peanutbutter & Jeremy #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2736677-pea2.jpg"
+      }
+    ],
+    [
+      "alternative-peanutbutter-jeremy-2001-1",
+      "Peanutbutter & Jeremy",
+      "1",
+      "Alternative Comics",
+      "2000-08-01",
+      "",
+      "",
+      "Peanutbutter & Jeremy #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2734123-pea1.jpg"
+      }
+    ],
+    [
+      "alternative-magic-whistle-1998-3",
+      "The Magic Whistle",
+      "3",
+      "Alternative Comics",
+      "1999-02-01",
+      "",
+      "",
+      "The Magic Whistle #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2714351-mag3.jpg"
+      }
+    ],
+    [
+      "alternative-triple-dare-1998-1",
+      "Triple Dare",
+      "1",
+      "Alternative Comics",
+      "1998-05-01",
+      "",
+      "",
+      "Triple Dare #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2791995-trip1.jpg"
+      }
+    ],
+    [
+      "alternative-humongous-man-1997-4",
+      "Humongous Man",
+      "4",
+      "Alternative Comics",
+      "1998-03-01",
+      "",
+      "",
+      "Humongous Man #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2775863-hum4.jpg"
+      }
+    ],
+    [
+      "alternative-humongous-man-1997-3",
+      "Humongous Man",
+      "3",
+      "Alternative Comics",
+      "1998-01-01",
+      "",
+      "",
+      "Humongous Man #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2773699-hum3.jpg"
+      }
+    ],
+    [
+      "alternative-humongous-man-1997-2",
+      "Humongous Man",
+      "2",
+      "Alternative Comics",
+      "1997-11-01",
+      "",
+      "",
+      "Humongous Man #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2772007-hum2.jpg"
+      }
+    ],
+    [
+      "alternative-humongous-man-1997-1",
+      "Humongous Man",
+      "1",
+      "Alternative Comics",
+      "1997-09-01",
+      "",
+      "",
+      "Humongous Man #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/3125/2770899-hum1.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
