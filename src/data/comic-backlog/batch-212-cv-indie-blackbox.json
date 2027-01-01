@@ -1,0 +1,853 @@
+{
+  "id": "batch-212-cv-indie-blackbox",
+  "title": "Blackbox Comics US indie print gap fill",
+  "created": "2027-01-01",
+  "status": "injected",
+  "focus": "US indie expansion via Comic Vine API publisher volume/issue lists (collected-edition volumes excluded); deduped vs whole catalog + queued backlog by normalized series+issue then hand-checked series-by-series vs catalog volumes. Blackbox Comics (CV 7823); cross-checked against US GCD publisher 12051. Existing I.T. issues retained under catalog series names.",
+  "source": "comicvine-api",
+  "addedCount": 44,
+  "byPublisher": {
+    "Blackbox Comics": 44
+  },
+  "rows": [
+    [
+      "blackbox-empath-2023-5",
+      "Empath",
+      "5",
+      "Blackbox Comics",
+      "2024-02-01",
+      "",
+      "",
+      "Empath #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-03-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/35620/9530157-3701922145-s-l16.jpg"
+      }
+    ],
+    [
+      "blackbox-empath-2023-4",
+      "Empath",
+      "4",
+      "Blackbox Comics",
+      "2023-11-01",
+      "",
+      "",
+      "Empath #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2024-01-31",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9544061-empath4.jpg"
+      }
+    ],
+    [
+      "blackbox-empath-2023-2",
+      "Empath",
+      "2",
+      "Blackbox Comics",
+      "2023-11-01",
+      "",
+      "",
+      "Empath #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-06",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9544092-empath1b.jpg"
+      }
+    ],
+    [
+      "blackbox-empath-2023-3",
+      "Empath",
+      "3",
+      "Blackbox Comics",
+      "2023-10-01",
+      "",
+      "",
+      "Empath #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-12-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/35620/9529196-2667595337-EMPAT.jpg"
+      }
+    ],
+    [
+      "blackbox-empath-2023-1",
+      "Empath",
+      "1",
+      "Blackbox Comics",
+      "2023-08-01",
+      "",
+      "",
+      "Empath #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-10-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/35620/9528376-000.jpg"
+      }
+    ],
+    [
+      "blackbox-dream-master-2022-5",
+      "Dream Master",
+      "5",
+      "Blackbox Comics",
+      "2023-03-01",
+      "",
+      "",
+      "Dream Master #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-05-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9625559-dreammaster5a.jpg"
+      }
+    ],
+    [
+      "blackbox-dream-master-2022-4",
+      "Dream Master",
+      "4",
+      "Blackbox Comics",
+      "2023-02-01",
+      "",
+      "",
+      "Dream Master #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9543054-cover.jpg"
+      }
+    ],
+    [
+      "blackbox-dream-master-2022-3",
+      "Dream Master",
+      "3",
+      "Blackbox Comics",
+      "2023-01-01",
+      "",
+      "",
+      "Dream Master #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2023-02-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9625558-dreammaster3a.jpg"
+      }
+    ],
+    [
+      "blackbox-dream-master-2022-2",
+      "Dream Master",
+      "2",
+      "Blackbox Comics",
+      "2022-12-01",
+      "",
+      "",
+      "Dream Master #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/11161/111615891/9543052-cover.jpg"
+      }
+    ],
+    [
+      "blackbox-ninja-kaidan-2022-5",
+      "Ninja Kaidan",
+      "5",
+      "Blackbox Comics",
+      "2022-11-01",
+      "",
+      "",
+      "Ninja Kaidan #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-11-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/3/35620/9542685-3799768493-s-l96.jpg"
+      }
+    ],
+    [
+      "blackbox-dream-master-2022-1",
+      "Dream Master",
+      "1",
+      "Blackbox Comics",
+      "2022-11-01",
+      "",
+      "",
+      "Dream Master #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-12-14",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9625563-dreammaster1a.jpg"
+      }
+    ],
+    [
+      "blackbox-ninja-kaidan-2022-4",
+      "Ninja Kaidan",
+      "4",
+      "Blackbox Comics",
+      "2022-10-01",
+      "",
+      "",
+      "Ninja Kaidan #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-11-09",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9544115-ninjakaidan4.jpg"
+      }
+    ],
+    [
+      "blackbox-ninja-kaidan-2022-3",
+      "Ninja Kaidan",
+      "3",
+      "Blackbox Comics",
+      "2022-09-01",
+      "",
+      "",
+      "Ninja Kaidan #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-10-12",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9544120-ninjakaidan3b.jpg"
+      }
+    ],
+    [
+      "blackbox-ninja-kaidan-2022-2",
+      "Ninja Kaidan",
+      "2",
+      "Blackbox Comics",
+      "2022-08-01",
+      "",
+      "",
+      "Ninja Kaidan #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9544118-ninjakaidan2a.jpg"
+      }
+    ],
+    [
+      "blackbox-ninja-kaidan-2022-1",
+      "Ninja Kaidan",
+      "1",
+      "Blackbox Comics",
+      "2022-07-01",
+      "",
+      "",
+      "Ninja Kaidan #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-07-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9544176-ninjakaidan1b.jpg"
+      }
+    ],
+    [
+      "blackbox-doctor-wilder-2022-5",
+      "Doctor Wilder",
+      "5",
+      "Blackbox Comics",
+      "2022-06-01",
+      "",
+      "",
+      "Doctor Wilder #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-06-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/9632265-6461312608-large.jpg"
+      }
+    ],
+    [
+      "blackbox-doctor-wilder-2022-3",
+      "Doctor Wilder",
+      "3",
+      "Blackbox Comics",
+      "2022-04-01",
+      "",
+      "",
+      "Doctor Wilder #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-04-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/9632262-5781554200-large.jpg"
+      }
+    ],
+    [
+      "blackbox-doctor-wilder-2022-2",
+      "Doctor Wilder",
+      "2",
+      "Blackbox Comics",
+      "2022-03-30",
+      "",
+      "",
+      "Doctor Wilder #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-03-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9625530-doctorwilder2.jpg"
+      }
+    ],
+    [
+      "blackbox-doctor-wilder-2022-4",
+      "Doctor Wilder",
+      "4",
+      "Blackbox Comics",
+      "2022-03-01",
+      "",
+      "",
+      "Doctor Wilder #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-06-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/0/77/9632264-8204522761-large.jpg"
+      }
+    ],
+    [
+      "blackbox-doctor-wilder-2022-1",
+      "Doctor Wilder",
+      "1",
+      "Blackbox Comics",
+      "2022-02-01",
+      "",
+      "",
+      "Doctor Wilder #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2022-02-23",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/1/15776/9625529-doctorwilder1.jpg"
+      }
+    ],
+    [
+      "blackbox-djinn-hunter-2021-4",
+      "Djinn Hunter",
+      "4",
+      "Blackbox Comics",
+      "2021-10-01",
+      "",
+      "",
+      "Djinn Hunter #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-10-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8224304-04a.jpg"
+      }
+    ],
+    [
+      "blackbox-devil-s-dominion-2020-5",
+      "Devil's Dominion",
+      "5",
+      "Blackbox Comics",
+      "2021-09-10",
+      "",
+      "",
+      "Devil's Dominion #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-09-08",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/8145027-05.jpg"
+      }
+    ],
+    [
+      "blackbox-devil-s-dominion-2020-4",
+      "Devil's Dominion",
+      "4",
+      "Blackbox Comics",
+      "2021-05-20",
+      "",
+      "",
+      "Devil's Dominion #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-05-19",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7977979-04.jpg"
+      }
+    ],
+    [
+      "blackbox-devil-s-dominion-2020-3",
+      "Devil's Dominion",
+      "3",
+      "Blackbox Comics",
+      "2021-04-11",
+      "",
+      "",
+      "Devil's Dominion #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-04-07",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7905724-03.jpg"
+      }
+    ],
+    [
+      "blackbox-devil-s-dominion-2020-2",
+      "Devil's Dominion",
+      "2",
+      "Blackbox Comics",
+      "2021-02-21",
+      "",
+      "",
+      "Devil's Dominion #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-24",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7821463-02.jpg"
+      }
+    ],
+    [
+      "blackbox-devil-s-dominion-2020-1",
+      "Devil's Dominion",
+      "1",
+      "Blackbox Comics",
+      "2020-12-01",
+      "",
+      "",
+      "Devil's Dominion #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2021-02-03",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7743087-01.jpg"
+      }
+    ],
+    [
+      "blackbox-bigs-and-tiny-2020-5",
+      "Bigs and Tiny",
+      "5",
+      "Blackbox Comics",
+      "2020-11-29",
+      "",
+      "",
+      "Bigs and Tiny #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-12-02",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7689321-05.jpg"
+      }
+    ],
+    [
+      "blackbox-bigs-and-tiny-2020-4",
+      "Bigs and Tiny",
+      "4",
+      "Blackbox Comics",
+      "2020-11-08",
+      "",
+      "",
+      "Bigs and Tiny #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-11-04",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7656706-04.jpg"
+      }
+    ],
+    [
+      "blackbox-bigs-and-tiny-2020-2",
+      "Bigs and Tiny",
+      "2",
+      "Blackbox Comics",
+      "2020-09-17",
+      "",
+      "",
+      "Bigs and Tiny #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-16",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7572349-02.jpg"
+      }
+    ],
+    [
+      "blackbox-bigs-and-tiny-2020-3",
+      "Bigs and Tiny",
+      "3",
+      "Blackbox Comics",
+      "2020-09-01",
+      "",
+      "",
+      "Bigs and Tiny #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-09-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7596235-03.jpg"
+      }
+    ],
+    [
+      "blackbox-project-icarus-2020-4",
+      "Project Icarus",
+      "4",
+      "Blackbox Comics",
+      "2020-07-02",
+      "",
+      "",
+      "Project Icarus #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-01",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7446630-04.jpg"
+      }
+    ],
+    [
+      "blackbox-project-icarus-2020-5",
+      "Project Icarus",
+      "5",
+      "Blackbox Comics",
+      "2020-07-01",
+      "",
+      "",
+      "Project Icarus #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7495122-05.jpg"
+      }
+    ],
+    [
+      "blackbox-bigs-and-tiny-2020-1",
+      "Bigs and Tiny",
+      "1",
+      "Blackbox Comics",
+      "2020-07-01",
+      "",
+      "",
+      "Bigs and Tiny #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-07-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7495161-01.jpg"
+      }
+    ],
+    [
+      "blackbox-project-icarus-2020-3",
+      "Project Icarus",
+      "3",
+      "Blackbox Comics",
+      "2020-04-01",
+      "",
+      "",
+      "Project Icarus #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-06-10",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7303110-03.jpg"
+      }
+    ],
+    [
+      "blackbox-project-icarus-2020-2",
+      "Project Icarus",
+      "2",
+      "Blackbox Comics",
+      "2020-02-28",
+      "",
+      "",
+      "Project Icarus #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-26",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7260986-02.jpg"
+      }
+    ],
+    [
+      "blackbox-project-icarus-2020-1",
+      "Project Icarus",
+      "1",
+      "Blackbox Comics",
+      "2020-01-31",
+      "",
+      "",
+      "Project Icarus #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-01-29",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7235229-01.jpg"
+      }
+    ],
+    [
+      "blackbox-psycho-list-2019-6",
+      "Psycho List",
+      "6",
+      "Blackbox Comics",
+      "2020-01-29",
+      "",
+      "",
+      "Psycho List #6",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2020-02-05",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7235230-06.jpg"
+      }
+    ],
+    [
+      "blackbox-psycho-list-2019-5",
+      "Psycho List",
+      "5",
+      "Blackbox Comics",
+      "2019-12-19",
+      "",
+      "",
+      "Psycho List #5",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-12-18",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7213786-05.jpg"
+      }
+    ],
+    [
+      "blackbox-psycho-list-2019-4",
+      "Psycho List",
+      "4",
+      "Blackbox Comics",
+      "2019-11-29",
+      "",
+      "",
+      "Psycho List #4",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-11-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7198730-2152449043-82431.jpg"
+      }
+    ],
+    [
+      "blackbox-psycho-list-2019-3",
+      "Psycho List",
+      "3",
+      "Blackbox Comics",
+      "2019-10-31",
+      "",
+      "",
+      "Psycho List #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-10-30",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7127209-03.jpg"
+      }
+    ],
+    [
+      "blackbox-psycho-list-2019-2",
+      "Psycho List",
+      "2",
+      "Blackbox Comics",
+      "2019-09-26",
+      "",
+      "",
+      "Psycho List #2",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-09-25",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7085968-02.jpg"
+      }
+    ],
+    [
+      "blackbox-psycho-list-2019-1",
+      "Psycho List",
+      "1",
+      "Blackbox Comics",
+      "2019-08-21",
+      "",
+      "",
+      "Psycho List #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2019-08-21",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/7047240-01.jpg"
+      }
+    ],
+    [
+      "blackbox-i-t-the-secret-world-of-modern-banking-2-2017-1",
+      "I. T. The Secret World of Modern Banking v2",
+      "1",
+      "Blackbox Comics",
+      "2017-09-30",
+      "",
+      "",
+      "I. T. The Secret World of Modern Banking v2 #1",
+      3.99,
+      "single",
+      0.8,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-09-27",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/6069438-01.jpg"
+      }
+    ],
+    [
+      "blackbox-i-t-the-secret-world-of-modern-banking-2017-3",
+      "I. T. The Secret World of Modern Banking",
+      "3",
+      "Blackbox Comics",
+      "2017-05-31",
+      "",
+      "",
+      "I. T. The Secret World of Modern Banking #3",
+      3.99,
+      "single",
+      0.55,
+      0,
+      "111827,e5e7eb,f8fafc",
+      {
+        "streetDate": "2017-05-17",
+        "cover": "https://comicvine.gamespot.com/a/uploads/original/6/67663/5870529-02.jpg"
+      }
+    ]
+  ],
+  "conventions": {
+    "floor": "1938-01-01",
+    "dates": "Comic Vine cover_date; streetDate = CV store_date",
+    "msrp": "3.99 placeholder (CV list has no price)",
+    "covers": "Comic Vine cover image URL"
+  }
+}
