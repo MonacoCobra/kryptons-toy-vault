@@ -1,0 +1,92 @@
+{
+  "wave": "wave123",
+  "date": "2027-01-01",
+  "checklists_refetched": 79,
+  "new_entries": 13,
+  "added": 5,
+  "out": [
+    {
+      "fid": "14633",
+      "url": "https://www.actionfigure411.com/star-wars/6-black-series/exclusives/darth-vader-kith-14633.php",
+      "title": "Star Wars 6\" Black Series Darth Vader (Kith)",
+      "name": "Darth Vader (Kith)",
+      "no": "Kith",
+      "year": "2026",
+      "retail": "45.00",
+      "file": "star-wars_black-series-checklist.php.html",
+      "upc": ""
+    },
+    {
+      "fid": "14634",
+      "url": "https://www.actionfigure411.com/star-wars/6-black-series/exclusives/darth-maul-kith-14634.php",
+      "title": "Star Wars 6\" Black Series Darth Maul (Kith)",
+      "name": "Darth Maul (Kith)",
+      "no": "Kith",
+      "year": "2026",
+      "retail": "45.00",
+      "file": "star-wars_black-series-checklist.php.html",
+      "upc": ""
+    },
+    {
+      "fid": "14635",
+      "url": "https://www.actionfigure411.com/star-wars/micro-galaxy-squadron/light-armor-class/xj-6-airspeeder-14635.php",
+      "title": "Star Wars Micro Galaxy Squadron XJ-6 Airspeeder",
+      "name": "XJ-6 Airspeeder",
+      "no": "15",
+      "year": "2027",
+      "retail": "15.99",
+      "file": "star-wars_micro-galaxy-squadron-checklist.php.html",
+      "upc": ""
+    },
+    {
+      "fid": "14638",
+      "url": "https://www.actionfigure411.com/star-wars/micro-galaxy-squadron/battle-packs/tie-fighter-x-wing-50th-anniversary-14638.php",
+      "title": "Star Wars Micro Galaxy Squadron Tie Fighter & X-Wing (50th Anniversary)",
+      "name": "Tie Fighter & X-Wing (50th Anniversary)",
+      "no": "",
+      "year": "2027",
+      "retail": "39.99",
+      "file": "star-wars_micro-galaxy-squadron-checklist.php.html",
+      "upc": ""
+    },
+    {
+      "fid": "14639",
+      "url": "https://www.actionfigure411.com/star-wars/micro-galaxy-squadron/battle-packs/rz-1-a-wing-vs-tie-bomber-50th-anniversary-14639.php",
+      "title": "Star Wars Micro Galaxy Squadron RZ-1 A-Wing vs Tie Bomber (50th Anniversary)",
+      "name": "RZ-1 A-Wing vs Tie Bomber (50th Anniversary)",
+      "no": "Target",
+      "year": "2027",
+      "retail": "39.99",
+      "file": "star-wars_micro-galaxy-squadron-checklist.php.html",
+      "upc": ""
+    }
+  ],
+  "duplicates": {
+    "14632": {
+      "title": "DC Batman: The Animated Series Poison Ivy & Live Wire & Supergirl (Gold Label - Girl's Night Out)",
+      "existing": "lv-mcfarlane-dc-direct-the-new-batman-adventures-poison-ivy-live-wire-supergirl-girls-night-out-3pk"
+    },
+    "14640": {
+      "title": "G.I. Joe Super7 ReAction Cobra-La Royal Guard Force Pack",
+      "existing": "afmon-super7-g-i-joe-reaction-cobra-la-royal-guard-force-pack-bbts-exclusive-action-fi-bbts-192769"
+    },
+    "14641": {
+      "title": "G.I. Joe Super7 ReAction Cobra Trubble Bubble with Pilot",
+      "existing": "sf-super7-gi-joe-reaction-vehicle-trubble-bubbles-cobra-trooper-trubble-bubble-b"
+    },
+    "14642": {
+      "title": "G.I. Joe Super7 ReAction Cobra Trubble Bubble with Pilot (Python Patrol)",
+      "existing": "sf-super7-g-i-joe-reaction-vehicle-trubble-bubbles-cobra-trooper-trubble-bubble-"
+    },
+    "14643": {
+      "title": "G.I. Joe Super7 ReAction Fatal Fluffy Force Pack",
+      "existing": "sf-super7-g-i-joe-reaction-figures-fatal-fluffy-force-pack"
+    }
+  },
+  "cross": {
+    "14631": "McFarlane DC Batman: The Animated Series Batman, Mutant Leader and Robin (Gold Label - Legends of The Dark Knight) 2024 (UPC 787926173413): fuzzy match DC Collectibles Batman, Robin & Mutant Leader (Legends of the Dark Knight 3 Pack) 2017; also Mezco Batman The Dark Knight Returns Mutant Leader",
+    "14636": "Jazwares Micro Galaxy Squadron Tie Fighter (Battle Damaged) 2027: name match Kenner Star Wars (Kenner Vintage 1977-85) Tie Fighter (Battle Damaged) 1983; Jazwares Mephitsu data also lists Tie Fighter, Battle Damaged Series 2 (2022)",
+    "14637": "Jazwares Micro Galaxy Squadron Colonel Ward's X-Wing 2027: fuzzy character-name match Hasbro Star Wars Black Series Colonel Ward 2026"
+  },
+  "note": "All 79 AF411 checklists re-fetched into af411-20270101/cl (78 HTTP 200, 1 permanent 301 black-series-saga-collection, no 000 timeouts; 3 Mafex PARSE0 pages + the 301 page as on 2026-12-31). No checklist file truncated at 65536 bytes; total bytes 7,571,320 vs 7,565,600 on 2026-12-31 (+5,720). Diff vs af411-20261231: 13 new, 0 removed, 0 changed; includes 3 numbered Micro Galaxy Squadron rows missed by the old diff regex. Mafex table rows unchanged."
+}
