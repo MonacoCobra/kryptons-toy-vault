@@ -1,325 +1,435 @@
 {
-  "coversAfter": 11179,
-  "coversBefore": 11121,
+  "coversAfter": 11312,
+  "coversBefore": 11179,
   "cvHourlyCap": 150,
   "cvMinInterval": 24.0,
   "cvRequestInterval": 36.0,
   "details": [
     {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6529681-01.jpg",
-      "id": "mv-true-believers-fantastic-four-birth-of-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6517774-01.jpg",
-      "id": "mv-true-believers-fantastic-four-by-john-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6517776-01.jpg",
-      "id": "mv-true-believers-fantastic-four-by-walter-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6498655-01.jpg",
-      "id": "mv-true-believers-fantastic-four-coming-of-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6517777-01.jpg",
-      "id": "mv-true-believers-fantastic-four-coming-of-2018-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6508779-01.jpg",
-      "id": "mv-true-believers-fantastic-four-galactus-hungers-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6508780-01.jpg",
-      "id": "mv-true-believers-fantastic-four-hulk-vs-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6508783-01.jpg",
-      "id": "mv-true-believers-fantastic-four-marvel-two-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6508784-01.jpg",
-      "id": "mv-true-believers-fantastic-four-vs-doctor-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6529682-01.jpg",
-      "id": "mv-true-believers-fantastic-four-what-if-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6396960-01.jpg",
-      "id": "mv-true-believers-infinity-incoming-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6616008-01.jpg",
-      "id": "mv-true-believers-marvel-knights-20th-anniv-2018-1-g1849233",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6184540-01.jpg",
-      "id": "mv-true-believers-phoenix-bizarre-adventures-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6184541-01.jpg",
-      "id": "mv-true-believers-phoenix-classic-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6203599-01.jpg",
-      "id": "mv-true-believers-phoenix-origins-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6195228-01.jpg",
-      "id": "mv-true-believers-phoenix-presents-jean-grey-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6195229-01.jpg",
-      "id": "mv-true-believers-phoenix-presents-wedding-of-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6184542-01.jpg",
-      "id": "mv-true-believers-phoenix-returns-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6396962-01.jpg",
-      "id": "mv-true-believers-rebirth-of-thanos-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6479081-01.jpg",
-      "id": "mv-true-believers-scott-lang-astonishing-ant-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6364909-01.jpg",
-      "id": "mv-true-believers-thanos-first-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6375289-01.jpg",
-      "id": "mv-true-believers-thanos-rising-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6352599-01.jpg",
-      "id": "mv-true-believers-venom-agent-venom-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6335153-01.jpg",
-      "id": "mv-true-believers-venom-carnage-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6339720-01.jpg",
-      "id": "mv-true-believers-venom-dark-origin-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6339721-01.jpg",
-      "id": "mv-true-believers-venom-flashpoint-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6352600-01.jpg",
-      "id": "mv-true-believers-venom-homecoming-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6335154-01.jpg",
-      "id": "mv-true-believers-venom-lethal-protector-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6335155-01.jpg",
-      "id": "mv-true-believers-venom-shiver-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6315483-01.jpg",
-      "id": "mv-true-believers-venom-symbiosis-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6352601-01.jpg",
-      "id": "mv-true-believers-venom-toxin-1",
-      "source": "cv"
-    },
-    {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/11/02/8cf10b3242b6433aba9e5fa19811c519.jpg",
-      "id": "dh-joe-golem-drowning-city-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/10/09/ec0bfbac983e450c8bbe2a8d042a0471.jpg",
+      "id": "vaul-cult-classic-return-to-whisper-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/07/10/bfa3dfd6d18a44cb99e222af40877737.jpg",
-      "id": "dh-mystery-science-theater-3000-comic-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2025/02/24/Cover-A_5nPH4LH.jpg",
+      "id": "vaul-deep-roots-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/09/01/dae74701037042f694126695ecdaec2f.jpg",
-      "id": "dh-quantum-age-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2025/03/13/Cover-A_ARPhCXx.jpg",
+      "id": "vaul-fearscape-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/09/07/Resident_Alien_-_An_Alien_in_New_York_001-000.jpg",
-      "id": "dh-resident-alien-alien-in-new-york-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2025/03/14/Cover-A_A0AxIRZ.jpg",
+      "id": "vaul-friendo-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2023/12/15/c0d8b48e0af64f51a8f20c796afa59cc.jpg",
-      "id": "dh-stranger-things-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/10/11/33039445c84f425582d92314dcbf8515.jpg",
+      "id": "vaul-songs-for-dead-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/04/27/51d44275a3284198bf9198c01d2cc4c8.jpg",
-      "id": "dh-terminator-sector-war-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/10/11/91cbb4e598a640e99e48ac21c8680e22.jpg",
+      "id": "vaul-submerged-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/08/20/William_Gibsons_Alien_3-000.jpg",
-      "id": "dh-william-gibson-s-alien-3-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/10/11/16e95697e5934be0963ebf08f49f7647.jpg",
+      "id": "vaul-these-savage-shores-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2021/04/29/taarna-1.jpg",
-      "id": "heav-taarna-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/10/11/5d03e2bd0b624063a940f1e5f06d3660.jpg",
+      "id": "vaul-vagrant-queen-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2018/12/14/av-1.jpg",
-      "id": "idw-avengers-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/06/02/202152c120a642da877b5aae86273f56.jpg",
+      "id": "vaul-wasted-space-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/05/25/4a5bd50117cd49dea9df0125cf1189dd.jpg",
-      "id": "idw-batman-maxx-arkham-dreams-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2024/03/02/6b32e06438ee4d2db4761270a9d2aeb7.jpg",
+      "id": "zene-ripley-s-believe-it-or-not-1",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/09/22/3a75a6aaa743432ab4efcfff2497037d.jpg",
-      "id": "idw-bubba-ho-tep-and-cosmic-blood-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/09/archie-28.jpg",
+      "id": "arch-archie2015-28",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/01/18/30a6b7f7bd744b95b29941c458d5622d.jpg",
-      "id": "idw-cape-fallen-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/09/archie-29.jpg",
+      "id": "arch-archie2015-29",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/02/20/110f265b802049dd9d39707d67f651af.jpg",
-      "id": "idw-disney-afternoon-giant-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/09/archie-30.jpg",
+      "id": "arch-archie2015-30",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/02/03/cover_sXajMEa.jpg",
-      "id": "idw-dungeons-dragons-evil-at-baldur-s-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/09/archie-31.jpg",
+      "id": "arch-archie2015-31",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/09/24/ae8e19a20f614635b72b3cb3810c3ebd.jpg",
-      "id": "idw-euthanauts-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/09/archie-32.jpg",
+      "id": "arch-archie2015-32",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/10/13/e80d7b73f54942348fadc05bc08f3ec4.jpg",
-      "id": "idw-judge-dredd-under-siege-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2020/09/03/adventures-super-sons-2.jpg",
+      "id": "dc-adventures-of-super-sons-2",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/08/31/Ponyville_Mysteries_issue_1_cover_A.webp",
-      "id": "idw-my-little-pony-ponyville-mysteries-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2020/09/03/adventures-super-sons-3.jpg",
+      "id": "dc-adventures-of-super-sons-3",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/06/16/5b5a5de401f2411a931b7206e655de52.jpg",
-      "id": "idw-punks-not-dead-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/09/06/c5e920b297114c5ea7e03c086d333d28.jpg",
+      "id": "dc-american-way-those-above-and-those-4",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2023/12/10/d7904d3a834645fda5d6a2ae4ba68965.jpg",
-      "id": "idw-rick-and-morty-vs-dungeons-dragons-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/09/06/4e85a09b52b7431e8cfc2592d73b2fa2.jpg",
+      "id": "dc-american-way-those-above-and-those-5",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/03/10/Cover-A_ZHdnEY3.jpg",
-      "id": "idw-rise-of-teenage-mutant-ninja-turtles-2018-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2026/09/06/54353efa653b49c5b3a810b6dcc14422.jpg",
+      "id": "dc-american-way-those-above-and-those-6",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/09/18/STVT11.jpg",
-      "id": "idw-star-trek-vs-transformers-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-30.jpg",
+      "id": "dc-aquaman-2016-2018-30",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/12/20/af57a1fa123641d28e0ddbfb91891139.jpg",
-      "id": "idw-star-wars-adventures-tales-from-vader-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-31.jpg",
+      "id": "dc-aquaman-2016-2018-31",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/04/26/d2ee39a4b532403bad0808f5679e92d5.jpg",
-      "id": "idw-teenage-mutant-ninja-turtles-bebop-rocksteady-2018-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-32.jpg",
+      "id": "dc-aquaman-2016-2018-32",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/04/26/df8f5f60a6b649efb0672f122d8038b8.jpg",
-      "id": "idw-teenage-mutant-ninja-turtles-macro-series-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-33.jpg",
+      "id": "dc-aquaman-2016-2018-33",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2025/04/27/3ef8426667784123828d32208ac7c801.jpg",
-      "id": "idw-teenage-mutant-ninja-turtles-urban-legends-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-34.jpg",
+      "id": "dc-aquaman-2016-2018-34",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/09/07/TBMP11.jpg",
-      "id": "idw-transformers-bumblebee-movie-prequel-1",
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-35.jpg",
+      "id": "dc-aquaman-2016-2018-35",
       "source": "metron"
     },
     {
-      "coverUrl": "https://static.metron.cloud/media/issue/2026/09/23/TRUNIC00.jpg",
-      "id": "idw-transformers-unicron-0",
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-36.jpg",
+      "id": "dc-aquaman-2016-2018-36",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-37.jpg",
+      "id": "dc-aquaman-2016-2018-37",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/24/aquaman-v8-38.jpg",
+      "id": "dc-aquaman-2016-2018-38",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/25/aquaman-v8-39.jpg",
+      "id": "dc-aquaman-2016-2018-39",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/06/25/aquaman-v8-40.jpg",
+      "id": "dc-aquaman-2016-2018-40",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/21/astro-city-50.jpg",
+      "id": "dc-astro-city-50",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/21/astro-city-51.jpg",
+      "id": "dc-astro-city-51",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/08/21/astro-city-52.jpg",
+      "id": "dc-astro-city-52",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2024/09/13/f05de39c84ec4d8994ae044f1a782f5b.jpg",
+      "id": "dc-bane-conquest-10",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2024/09/13/29620234d61b48deaaac1a5d82eb8790.jpg",
+      "id": "dc-bane-conquest-11",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2024/09/13/8c9160e6fe7b42aaa2d6ca0f47a27ccc.jpg",
+      "id": "dc-bane-conquest-12",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2024/09/13/3a98b37bb5c6462ca0bd2b1c690bfab2.jpg",
+      "id": "dc-bane-conquest-7",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2024/09/13/ddfa3f87982b40c9abf1a06eea3aecfc.jpg",
+      "id": "dc-bane-conquest-8",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2024/09/13/b6015bca64894a5d9f56ed7af73457db.jpg",
+      "id": "dc-bane-conquest-9",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/08/10/batgirl-annual-2.jpg",
+      "id": "dc-batgirl-annual-2",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-34.jpg",
+      "id": "dc-batman-2016-2018-34",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-35.jpg",
+      "id": "dc-batman-2016-2018-35",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-36.jpg",
+      "id": "dc-batman-2016-2018-36",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-37.jpg",
+      "id": "dc-batman-2016-2018-37",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-38.jpg",
+      "id": "dc-batman-2016-2018-38",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-39.jpg",
+      "id": "dc-batman-2016-2018-39",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-40.jpg",
+      "id": "dc-batman-2016-2018-40",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-41.jpg",
+      "id": "dc-batman-2016-2018-41",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-42.jpg",
+      "id": "dc-batman-2016-2018-42",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-43.jpg",
+      "id": "dc-batman-2016-2018-43",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-45.jpg",
+      "id": "dc-batman-2016-2018-45",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/09/batman-46.jpg",
+      "id": "dc-batman-2016-2018-46",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/09/batman-47.jpg",
+      "id": "dc-batman-2016-2018-47",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/09/batman-48.jpg",
+      "id": "dc-batman-2016-2018-48",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/09/batman-49.jpg",
+      "id": "dc-batman-2016-2018-49",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/10/batman-51.jpg",
+      "id": "dc-batman-2016-2018-51",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/10/batman-52.jpg",
+      "id": "dc-batman-2016-2018-52",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/10/batman-53.jpg",
+      "id": "dc-batman-2016-2018-53",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/10/batman-54.jpg",
+      "id": "dc-batman-2016-2018-54",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/10/batman-55.jpg",
+      "id": "dc-batman-2016-2018-55",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/10/batman-56.jpg",
+      "id": "dc-batman-2016-2018-56",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/10/batman-57.jpg",
+      "id": "dc-batman-2016-2018-57",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-24.jpg",
+      "id": "dc-batman-2016-24",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-25.jpg",
+      "id": "dc-batman-2016-25",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-26.jpg",
+      "id": "dc-batman-2016-26",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-27.jpg",
+      "id": "dc-batman-2016-27",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-28.jpg",
+      "id": "dc-batman-2016-28",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-29.jpg",
+      "id": "dc-batman-2016-29",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-30.jpg",
+      "id": "dc-batman-2016-30",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-31.jpg",
+      "id": "dc-batman-2016-31",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/07/batman-32.jpg",
+      "id": "dc-batman-2016-32",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-33.jpg",
+      "id": "dc-batman-2016-33",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-34.jpg",
+      "id": "dc-batman-2016-34",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-35.jpg",
+      "id": "dc-batman-2016-35",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-36.jpg",
+      "id": "dc-batman-2016-36",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-37.jpg",
+      "id": "dc-batman-2016-37",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-38.jpg",
+      "id": "dc-batman-2016-38",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2019/01/08/batman-39.jpg",
+      "id": "dc-batman-2016-39",
+      "source": "metron"
+    },
+    {
+      "coverUrl": "https://static.metron.cloud/media/issue/2021/03/02/batman-annual-2.jpg",
+      "id": "dc-batman-2016-annual-2018-2",
       "source": "metron"
     }
   ],
-  "errors": 0,
-  "filled": 58,
-  "filledCv": 31,
-  "filledMetron": 27,
+  "errors": 1,
+  "filled": 133,
+  "filledCv": 41,
+  "filledMetron": 92,
   "metronDailyCap": 2500,
-  "metronDailyUsed": 355,
+  "metronDailyUsed": 486,
   "metronRpm": 10,
   "missTtlDays": 14.0,
-  "misses": 329,
+  "misses": 165,
   "recentMissSkips": {
-    "cv": 415,
-    "metron": 703
+    "cv": 501,
+    "metron": 861
   },
   "requests": {
-    "cv": 100,
-    "metron": 515
+    "cv": 96,
+    "metron": 487
   },
   "skipped": 0,
   "source": "both",
   "sourceMinutes": {
-    "cv": 60.17,
-    "metron": 60.27
+    "cv": 60.56,
+    "metron": 64.63
   },
   "stoppedReason": "cv max-minutes 60 reached; metron max-minutes 60 reached",
-  "updatedAt": "2026-12-31T07:00:27Z",
+  "updatedAt": "2027-01-01T17:00:08Z",
   "yearBand": "2010-2019 singles"
 }
